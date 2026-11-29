@@ -1,0 +1,150 @@
+{
+  "checks": [
+    {
+      "name": "Resolución",
+      "ok": true,
+      "level": "ok",
+      "detail": "1080x1920 (revisión)"
+    },
+    {
+      "name": "Bitrate de video",
+      "ok": true,
+      "level": "ok",
+      "detail": "7.9 Mbps"
+    },
+    {
+      "name": "Espacio de color",
+      "ok": true,
+      "level": "ok",
+      "detail": "yuv420p · bt709 · rango tv (esperado bt709/tv como el original)"
+    },
+    {
+      "name": "FPS",
+      "ok": true,
+      "level": "ok",
+      "detail": "30 (footage 30)"
+    },
+    {
+      "name": "Duración",
+      "ok": true,
+      "level": "ok",
+      "detail": "32.10 s (EDL 32.07 s)"
+    },
+    {
+      "name": "Fotogramas negros",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Loudness",
+      "ok": true,
+      "level": "ok",
+      "detail": "-14 LUFS (objetivo −14 ±1)"
+    },
+    {
+      "name": "True peak",
+      "ok": true,
+      "level": "ok",
+      "detail": "-1.5 dBFS"
+    },
+    {
+      "name": "Silencios residuales (>0.6 s)",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Primera palabra en el frame 0",
+      "ok": true,
+      "level": "ok",
+      "detail": "0.00 s"
+    },
+    {
+      "name": "Sincronía de subtítulos",
+      "ok": true,
+      "level": "ok",
+      "detail": "mediana -27 ms, p90 |73| ms, 95/107 palabras alineadas"
+    },
+    {
+      "name": "Ortografía / términos",
+      "ok": false,
+      "level": "warn",
+      "detail": "12 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+    }
+  ],
+  "sync": {
+    "matched": 95,
+    "total": 107,
+    "medianOffset": -0.026999999999999247,
+    "p90AbsOffset": 0.0730000000000004,
+    "mismatches": [
+      {
+        "at": 0.2,
+        "caption": "CAS",
+        "heard": "¿Eres C .A .S.?"
+      },
+      {
+        "at": 0.613,
+        "caption": "Esto",
+        "heard": "C .A .S.? Eso es lo que"
+      },
+      {
+        "at": 1.793,
+        "caption": "A",
+        "heard": "dice. Alguien lo contrataron"
+      },
+      {
+        "at": 1.853,
+        "caption": "Luis",
+        "heard": "dice. Alguien lo contrataron"
+      },
+      {
+        "at": 3.513,
+        "caption": "CAS",
+        "heard": "por C .A .S. Y le"
+      },
+      {
+        "at": 4.413,
+        "caption": "CAS",
+        "heard": "dijeron que C .A .S .I. no"
+      },
+      {
+        "at": 4.633,
+        "caption": "si",
+        "heard": "que C .A .S .I. no tenía"
+      },
+      {
+        "at": 8.873,
+        "caption": "CAS",
+        "heard": "En el régimen C .A .S."
+      },
+      {
+        "at": 13.047,
+        "caption": "1057",
+        "heard": "157."
+      },
+      {
+        "at": 14.467,
+        "caption": "es",
+        "heard": "Al inicio, la verdad, quedaba"
+      },
+      {
+        "at": 28.487,
+        "caption": "31131",
+        "heard": "La ley 31"
+      },
+      {
+        "at": 31.747,
+        "caption": "CAS",
+        "heard": "el caso."
+      }
+    ]
+  },
+  "loudness": {
+    "integratedLufs": -14,
+    "lra": 3.6,
+    "truePeakDb": -1.5
+  },
+  "file": "/home/user/iusdare-web-/video-studio/previews/video-12/video-12-preview.mp4"
+}
