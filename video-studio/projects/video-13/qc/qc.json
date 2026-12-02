@@ -1,0 +1,130 @@
+{
+  "checks": [
+    {
+      "name": "Resolución",
+      "ok": true,
+      "level": "ok",
+      "detail": "1080x1920 (revisión)"
+    },
+    {
+      "name": "Bitrate de video",
+      "ok": true,
+      "level": "ok",
+      "detail": "7.9 Mbps"
+    },
+    {
+      "name": "Espacio de color",
+      "ok": true,
+      "level": "ok",
+      "detail": "yuv420p · bt709 · rango tv (esperado bt709/tv como el original)"
+    },
+    {
+      "name": "FPS",
+      "ok": true,
+      "level": "ok",
+      "detail": "30 (footage 30)"
+    },
+    {
+      "name": "Duración",
+      "ok": true,
+      "level": "ok",
+      "detail": "43.00 s (EDL 42.97 s)"
+    },
+    {
+      "name": "Fotogramas negros",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Loudness",
+      "ok": true,
+      "level": "ok",
+      "detail": "-14 LUFS (objetivo −14 ±1)"
+    },
+    {
+      "name": "True peak",
+      "ok": true,
+      "level": "ok",
+      "detail": "-1.4 dBFS"
+    },
+    {
+      "name": "Silencios residuales (>0.6 s)",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Primera palabra en el frame 0",
+      "ok": true,
+      "level": "ok",
+      "detail": "0.03 s"
+    },
+    {
+      "name": "Sincronía de subtítulos",
+      "ok": true,
+      "level": "ok",
+      "detail": "mediana -33 ms, p90 |63| ms, 142/150 palabras alineadas"
+    },
+    {
+      "name": "Ortografía / términos",
+      "ok": true,
+      "level": "ok",
+      "detail": "8 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+    }
+  ],
+  "sync": {
+    "matched": 142,
+    "total": 150,
+    "medianOffset": -0.0329999999999977,
+    "p90AbsOffset": 0.06300000000000239,
+    "mismatches": [
+      {
+        "at": 4.187,
+        "caption": "del",
+        "heard": "el equipo de asesor"
+      },
+      {
+        "at": 10.687,
+        "caption": "Son",
+        "heard": "puestos"
+      },
+      {
+        "at": 39.367,
+        "caption": "sigue a",
+        "heard": "Así que siga a vocare"
+      },
+      {
+        "at": 40.327,
+        "caption": "y",
+        "heard": "Iuris."
+      },
+      {
+        "at": 40.407,
+        "caption": "guarda",
+        "heard": "Iuris."
+      },
+      {
+        "at": 40.647,
+        "caption": "este",
+        "heard": "sabes"
+      },
+      {
+        "at": 40.767,
+        "caption": "video",
+        "heard": "sabes"
+      },
+      {
+        "at": 41.287,
+        "caption": "No",
+        "heard": "sabes cuándo"
+      }
+    ]
+  },
+  "loudness": {
+    "integratedLufs": -14,
+    "lra": 3,
+    "truePeakDb": -1.4
+  },
+  "file": "/home/user/iusdare-web-/video-studio/previews/video-13/video-13-preview.mp4"
+}
