@@ -1,9 +1,9 @@
 [
  {
   "in": 0,
-  "out": 25.91,
+  "out": 25.87,
   "voiceIn": 0.14,
-  "voiceOut": 25.91,
+  "voiceOut": 25.87,
   "thrDb": -44.6,
   "pauses": [
    [
@@ -30,10 +30,15 @@
  },
  {
   "in": 26.04,
-  "out": 33.11,
+  "out": 37.07,
   "voiceIn": 26.08,
-  "voiceOut": 33.03,
-  "thrDb": -42.5,
-  "pauses": []
+  "voiceOut": 36.96,
+  "thrDb": -41.5,
+  "pauses": [
+   [
+    33.02,
+    33.29
+   ]
+  ]
  }
 ]

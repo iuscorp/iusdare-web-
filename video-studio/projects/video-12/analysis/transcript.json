@@ -1,8 +1,8 @@
 {
  "model": "small",
  "language": "es",
- "duration": 33.342,
- "text": "¿Eres CAS? Eso es lo que nadie te dice. A Luis lo contrataron en un ministerio por CAS. Y le dijeron que CAS si no tenía derechos. Eso podría haber sido cierto en el 2008, pero hoy no. En el régimen CAS trabajas con un contrato administrativo de servicios, regulado por el Decreto Legislativo 1057. Al inicio, la verdad, quedaba menos beneficios que los otros regímenes. Y por eso fue muy criticado. Pero el TC y varias reformas fueron ampliando la protección de los trabajadores CAS. Así que hoy tienes vacaciones, salud, licencias y relativamente mayor estabilidad. ¿Sabías esto? La ley 31.3.1, ordenó eliminar progresivamente el CAS.",
+ "duration": 37.082,
+ "text": "¿Eres CAS? Eso es lo que nadie te dice. A Luis lo contrataron en un ministerio por CAS. Y le dijeron que CAS si no tenía derechos. Eso podría haber sido cierto en el 2008, pero hoy no. En el régimen CAS trabajas con un contrato administrativo de servicios, regulado por el Decreto Legislativo 1057. Al inicio, la verdad, quedaba menos beneficios que los otros regímenes. Y por eso fue muy criticado. Pero el TC y varias reformas fueron ampliando la protección de los trabajadores CAS. Así que hoy tienes vacaciones, salud, licencias y relativamente mayor estabilidad. ¿Sabías esto? La ley 31.3.1, ordenó eliminar progresivamente el CASP. Así que si evocaré Yuri si guardo este video, no sabes cuándo puede necesitarlo.",
  "segments": [
   {
    "start": 0.0,
@@ -16,7 +16,7 @@
   },
   {
    "start": 4.12,
-   "end": 5.82,
+   "end": 5.8,
    "text": "Y le dijeron que CAS si no tenía derechos."
   },
   {
@@ -30,8 +30,8 @@
    "text": "En el régimen CAS trabajas con un contrato administrativo de servicios,"
   },
   {
-   "start": 12.3,
-   "end": 14.58,
+   "start": 12.32,
+   "end": 14.6,
    "text": "regulado por el Decreto Legislativo 1057."
   },
   {
@@ -46,7 +46,7 @@
   },
   {
    "start": 19.44,
-   "end": 23.42,
+   "end": 23.44,
    "text": "Pero el TC y varias reformas fueron ampliando la protección de los trabajadores CAS."
   },
   {
@@ -56,8 +56,13 @@
   },
   {
    "start": 28.58,
-   "end": 33.02,
-   "text": "¿Sabías esto? La ley 31.3.1, ordenó eliminar progresivamente el CAS."
+   "end": 33.32,
+   "text": "¿Sabías esto? La ley 31.3.1, ordenó eliminar progresivamente el CASP."
+  },
+  {
+   "start": 33.32,
+   "end": 36.98,
+   "text": "Así que si evocaré Yuri si guardo este video, no sabes cuándo puede necesitarlo."
   }
  ],
  "words": [
@@ -65,19 +70,19 @@
    "w": "¿Eres",
    "s": 0.0,
    "e": 0.3,
-   "p": 0.622
+   "p": 0.642
   },
   {
    "w": "CAS?",
    "s": 0.3,
    "e": 0.54,
-   "p": 0.299
+   "p": 0.303
   },
   {
    "w": "Eso",
-   "s": 0.88,
+   "s": 0.86,
    "e": 1.06,
-   "p": 0.655
+   "p": 0.666
   },
   {
    "w": "es",
@@ -101,13 +106,13 @@
    "w": "nadie",
    "s": 1.32,
    "e": 1.54,
-   "p": 0.997
+   "p": 0.998
   },
   {
    "w": "te",
    "s": 1.54,
    "e": 1.72,
-   "p": 0.986
+   "p": 0.988
   },
   {
    "w": "dice.",
@@ -119,49 +124,49 @@
    "w": "A",
    "s": 2.06,
    "e": 2.12,
-   "p": 0.406
+   "p": 0.471
   },
   {
    "w": "Luis",
    "s": 2.12,
    "e": 2.24,
-   "p": 0.513
+   "p": 0.492
   },
   {
    "w": "lo",
    "s": 2.24,
    "e": 2.36,
-   "p": 0.578
+   "p": 0.53
   },
   {
    "w": "contrataron",
    "s": 2.36,
    "e": 2.82,
-   "p": 0.881
+   "p": 0.895
   },
   {
    "w": "en",
    "s": 2.82,
    "e": 3.04,
-   "p": 0.978
+   "p": 0.981
   },
   {
    "w": "un",
    "s": 3.04,
    "e": 3.16,
-   "p": 0.983
+   "p": 0.981
   },
   {
    "w": "ministerio",
    "s": 3.16,
    "e": 3.56,
-   "p": 0.923
+   "p": 0.93
   },
   {
    "w": "por",
    "s": 3.56,
    "e": 3.78,
-   "p": 0.99
+   "p": 0.989
   },
   {
    "w": "CAS.",
@@ -173,37 +178,37 @@
    "w": "Y",
    "s": 4.12,
    "e": 4.16,
-   "p": 0.663
+   "p": 0.675
   },
   {
    "w": "le",
    "s": 4.16,
    "e": 4.24,
-   "p": 0.942
+   "p": 0.947
   },
   {
    "w": "dijeron",
    "s": 4.24,
    "e": 4.56,
-   "p": 0.995
+   "p": 0.994
   },
   {
    "w": "que",
    "s": 4.56,
    "e": 4.68,
-   "p": 0.993
+   "p": 0.994
   },
   {
    "w": "CAS",
    "s": 4.68,
    "e": 4.9,
-   "p": 0.736
+   "p": 0.765
   },
   {
    "w": "si",
    "s": 4.9,
    "e": 5.02,
-   "p": 0.187
+   "p": 0.19
   },
   {
    "w": "no",
@@ -215,31 +220,31 @@
    "w": "tenía",
    "s": 5.14,
    "e": 5.42,
-   "p": 0.751
+   "p": 0.761
   },
   {
    "w": "derechos.",
    "s": 5.42,
-   "e": 5.82,
+   "e": 5.8,
    "p": 0.964
   },
   {
    "w": "Eso",
    "s": 6.0,
    "e": 6.16,
-   "p": 0.975
+   "p": 0.972
   },
   {
    "w": "podría",
    "s": 6.16,
    "e": 6.68,
-   "p": 0.983
+   "p": 0.985
   },
   {
    "w": "haber",
    "s": 6.68,
    "e": 6.98,
-   "p": 0.996
+   "p": 0.997
   },
   {
    "w": "sido",
@@ -262,74 +267,74 @@
   {
    "w": "el",
    "s": 7.6,
-   "e": 7.68,
-   "p": 0.93
+   "e": 7.7,
+   "p": 0.933
   },
   {
    "w": "2008,",
-   "s": 7.68,
-   "e": 8.04,
+   "s": 7.7,
+   "e": 8.02,
    "p": 0.989
   },
   {
    "w": "pero",
    "s": 8.28,
    "e": 8.48,
-   "p": 0.951
+   "p": 0.952
   },
   {
    "w": "hoy",
    "s": 8.48,
    "e": 8.68,
-   "p": 0.976
+   "p": 0.98
   },
   {
    "w": "no.",
    "s": 8.68,
    "e": 8.84,
-   "p": 0.97
+   "p": 0.974
   },
   {
    "w": "En",
    "s": 9.06,
    "e": 9.18,
-   "p": 0.951
+   "p": 0.941
   },
   {
    "w": "el",
    "s": 9.18,
    "e": 9.26,
-   "p": 0.539
+   "p": 0.547
   },
   {
    "w": "régimen",
    "s": 9.26,
    "e": 9.54,
-   "p": 0.917
+   "p": 0.918
   },
   {
    "w": "CAS",
    "s": 9.54,
-   "e": 9.84,
-   "p": 0.944
+   "e": 9.86,
+   "p": 0.941
   },
   {
    "w": "trabajas",
-   "s": 9.84,
-   "e": 10.38,
-   "p": 0.937
+   "s": 9.86,
+   "e": 10.36,
+   "p": 0.915
   },
   {
    "w": "con",
-   "s": 10.38,
+   "s": 10.36,
    "e": 10.54,
-   "p": 0.914
+   "p": 0.933
   },
   {
    "w": "un",
    "s": 10.54,
    "e": 10.7,
-   "p": 0.992
+   "p": 0.991
   },
   {
    "w": "contrato",
@@ -341,25 +346,25 @@
    "w": "administrativo",
    "s": 11.04,
    "e": 11.54,
-   "p": 0.974
+   "p": 0.972
   },
   {
    "w": "de",
    "s": 11.54,
    "e": 11.66,
-   "p": 0.995
+   "p": 0.996
   },
   {
    "w": "servicios,",
    "s": 11.66,
    "e": 12.08,
-   "p": 0.977
+   "p": 0.978
   },
   {
    "w": "regulado",
-   "s": 12.3,
+   "s": 12.32,
    "e": 12.74,
-   "p": 0.984
+   "p": 0.986
   },
   {
    "w": "por",
@@ -377,37 +382,37 @@
    "w": "Decreto",
    "s": 13.06,
    "e": 13.3,
-   "p": 0.817
+   "p": 0.81
   },
   {
    "w": "Legislativo",
    "s": 13.3,
    "e": 13.88,
-   "p": 0.976
+   "p": 0.974
   },
   {
    "w": "1057.",
    "s": 13.88,
-   "e": 14.58,
-   "p": 0.507
+   "e": 14.6,
+   "p": 0.526
   },
   {
    "w": "Al",
    "s": 14.82,
    "e": 14.94,
-   "p": 0.936
+   "p": 0.93
   },
   {
    "w": "inicio,",
    "s": 14.94,
    "e": 15.22,
-   "p": 0.991
+   "p": 0.992
   },
   {
    "w": "la",
    "s": 15.3,
    "e": 15.34,
-   "p": 0.532
+   "p": 0.485
   },
   {
    "w": "verdad,",
@@ -419,55 +424,55 @@
    "w": "quedaba",
    "s": 15.6,
    "e": 15.84,
-   "p": 0.916
+   "p": 0.898
   },
   {
    "w": "menos",
    "s": 15.84,
    "e": 16.08,
-   "p": 0.793
+   "p": 0.81
   },
   {
    "w": "beneficios",
    "s": 16.08,
    "e": 16.68,
-   "p": 0.891
+   "p": 0.906
   },
   {
    "w": "que",
    "s": 16.68,
    "e": 16.82,
-   "p": 0.982
+   "p": 0.984
   },
   {
    "w": "los",
    "s": 16.82,
    "e": 16.96,
-   "p": 0.835
+   "p": 0.807
   },
   {
    "w": "otros",
    "s": 16.96,
    "e": 17.2,
-   "p": 0.993
+   "p": 0.994
   },
   {
    "w": "regímenes.",
    "s": 17.2,
    "e": 17.88,
-   "p": 0.764
+   "p": 0.76
   },
   {
    "w": "Y",
    "s": 17.88,
    "e": 18.06,
-   "p": 0.949
+   "p": 0.953
   },
   {
    "w": "por",
    "s": 18.06,
    "e": 18.2,
-   "p": 0.979
+   "p": 0.98
   },
   {
    "w": "eso",
@@ -479,43 +484,43 @@
    "w": "fue",
    "s": 18.36,
    "e": 18.56,
-   "p": 0.897
+   "p": 0.879
   },
   {
    "w": "muy",
    "s": 18.56,
    "e": 18.68,
-   "p": 0.954
+   "p": 0.958
   },
   {
    "w": "criticado.",
    "s": 18.68,
    "e": 19.28,
-   "p": 0.98
+   "p": 0.978
   },
   {
    "w": "Pero",
    "s": 19.44,
    "e": 19.62,
-   "p": 0.983
+   "p": 0.985
   },
   {
    "w": "el",
    "s": 19.62,
    "e": 19.78,
-   "p": 0.97
+   "p": 0.968
   },
   {
    "w": "TC",
    "s": 19.78,
    "e": 19.98,
-   "p": 0.848
+   "p": 0.797
   },
   {
    "w": "y",
    "s": 19.98,
    "e": 20.34,
-   "p": 0.933
+   "p": 0.929
   },
   {
    "w": "varias",
@@ -533,35 +538,35 @@
    "w": "fueron",
    "s": 21.22,
    "e": 21.52,
-   "p": 0.955
+   "p": 0.953
   },
   {
    "w": "ampliando",
    "s": 21.52,
-   "e": 21.96,
-   "p": 0.989
+   "e": 21.98,
+   "p": 0.99
   },
   {
    "w": "la",
-   "s": 21.96,
+   "s": 21.98,
    "e": 22.1,
    "p": 0.994
   },
   {
    "w": "protección",
    "s": 22.1,
-   "e": 22.5,
+   "e": 22.48,
    "p": 0.997
   },
   {
    "w": "de",
-   "s": 22.5,
-   "e": 22.62,
+   "s": 22.48,
+   "e": 22.6,
    "p": 0.995
   },
   {
    "w": "los",
-   "s": 22.62,
+   "s": 22.6,
    "e": 22.7,
    "p": 0.997
   },
@@ -574,8 +579,8 @@
   {
    "w": "CAS.",
    "s": 23.1,
-   "e": 23.42,
-   "p": 0.979
+   "e": 23.44,
+   "p": 0.975
   },
   {
    "w": "Así",
@@ -587,55 +592,55 @@
    "w": "que",
    "s": 23.86,
    "e": 24.08,
-   "p": 0.994
+   "p": 0.995
   },
   {
    "w": "hoy",
    "s": 24.08,
    "e": 24.3,
-   "p": 0.904
+   "p": 0.943
   },
   {
    "w": "tienes",
    "s": 24.3,
    "e": 24.62,
-   "p": 0.986
+   "p": 0.985
   },
   {
    "w": "vacaciones,",
    "s": 24.62,
    "e": 25.36,
-   "p": 0.949
+   "p": 0.941
   },
   {
    "w": "salud,",
-   "s": 25.56,
-   "e": 25.82,
-   "p": 0.926
+   "s": 25.58,
+   "e": 25.78,
+   "p": 0.937
   },
   {
    "w": "licencias",
    "s": 26.12,
    "e": 26.62,
-   "p": 0.986
+   "p": 0.984
   },
   {
    "w": "y",
    "s": 26.62,
    "e": 26.84,
-   "p": 0.841
+   "p": 0.796
   },
   {
    "w": "relativamente",
    "s": 26.84,
-   "e": 27.66,
-   "p": 0.979
+   "e": 27.64,
+   "p": 0.976
   },
   {
    "w": "mayor",
-   "s": 27.66,
+   "s": 27.64,
    "e": 28.02,
-   "p": 0.947
+   "p": 0.93
   },
   {
    "w": "estabilidad.",
@@ -647,73 +652,157 @@
    "w": "¿Sabías",
    "s": 28.58,
    "e": 28.9,
-   "p": 0.798
+   "p": 0.828
   },
   {
    "w": "esto?",
    "s": 28.9,
    "e": 29.2,
-   "p": 0.983
+   "p": 0.984
   },
   {
    "w": "La",
    "s": 29.4,
    "e": 29.48,
-   "p": 0.532
+   "p": 0.51
   },
   {
    "w": "ley",
    "s": 29.48,
-   "e": 29.62,
-   "p": 0.715
+   "e": 29.64,
+   "p": 0.891
   },
   {
    "w": "31",
-   "s": 29.62,
+   "s": 29.64,
    "e": 30.12,
-   "p": 0.878
+   "p": 0.857
   },
   {
    "w": ".3",
    "s": 30.12,
-   "e": 30.4,
-   "p": 0.579
+   "e": 30.38,
+   "p": 0.585
   },
   {
    "w": ".1,",
-   "s": 30.4,
+   "s": 30.38,
    "e": 30.8,
-   "p": 0.963
+   "p": 0.97
   },
   {
    "w": "ordenó",
    "s": 30.98,
    "e": 31.36,
-   "p": 0.907
+   "p": 0.949
   },
   {
    "w": "eliminar",
    "s": 31.36,
    "e": 32.02,
-   "p": 0.98
+   "p": 0.973
   },
   {
    "w": "progresivamente",
    "s": 32.02,
    "e": 32.62,
-   "p": 0.949
+   "p": 0.894
   },
   {
    "w": "el",
    "s": 32.62,
-   "e": 32.88,
-   "p": 0.979
+   "e": 32.86,
+   "p": 0.985
   },
   {
-   "w": "CAS.",
-   "s": 32.88,
-   "e": 33.02,
-   "p": 0.185
+   "w": "CASP.",
+   "s": 32.86,
+   "e": 33.32,
+   "p": 0.362
+  },
+  {
+   "w": "Así",
+   "s": 33.32,
+   "e": 33.52,
+   "p": 0.945
+  },
+  {
+   "w": "que",
+   "s": 33.52,
+   "e": 33.68,
+   "p": 0.994
+  },
+  {
+   "w": "si",
+   "s": 33.68,
+   "e": 33.84,
+   "p": 0.607
+  },
+  {
+   "w": "evocaré",
+   "s": 33.84,
+   "e": 34.3,
+   "p": 0.483
+  },
+  {
+   "w": "Yuri",
+   "s": 34.3,
+   "e": 34.54,
+   "p": 0.463
+  },
+  {
+   "w": "si",
+   "s": 34.54,
+   "e": 34.74,
+   "p": 0.775
+  },
+  {
+   "w": "guardo",
+   "s": 34.74,
+   "e": 34.96,
+   "p": 0.703
+  },
+  {
+   "w": "este",
+   "s": 34.96,
+   "e": 35.1,
+   "p": 0.976
+  },
+  {
+   "w": "video,",
+   "s": 35.1,
+   "e": 35.4,
+   "p": 0.692
+  },
+  {
+   "w": "no",
+   "s": 35.52,
+   "e": 35.58,
+   "p": 0.961
+  },
+  {
+   "w": "sabes",
+   "s": 35.58,
+   "e": 35.76,
+   "p": 0.982
+  },
+  {
+   "w": "cuándo",
+   "s": 35.76,
+   "e": 36.18,
+   "p": 0.949
+  },
+  {
+   "w": "puede",
+   "s": 36.18,
+   "e": 36.36,
+   "p": 0.456
+  },
+  {
+   "w": "necesitarlo.",
+   "s": 36.36,
+   "e": 36.98,
+   "p": 0.99
   }
  ]
 }

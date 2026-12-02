@@ -60,14 +60,24 @@ function S(w, after = 0) {
   const qd = at('quedaba');
   qd.text = 'que daba';
   at('3131').text = '31131';
+  // cierre del video 4: «Así que si evocaré Yuri si guardo este video» → «Así que sigue a Vocare Iuris y guarda este video»
+  const casp = e.captions.find((c) => norm(c.text) === 'casp');
+  if (casp) casp.text = 'CAS';
+  const ev = at('evocare');
+  const i = e.captions.indexOf(ev);
+  e.captions[i - 1].text = 'sigue a';
+  ev.text = 'Vocare';
+  e.captions[i + 1].text = 'Iuris';
+  e.captions[i + 2].text = 'y';
+  e.captions[i + 3].text = 'guarda';
 }
 for (const c of e.captions) c.emphasis = false;
-// final con aire para que «CAS» no quede cortado
-e.segments[e.segments.length - 1].out = 33.2;
+// cierre «Así que sigue a Vocare Iuris…» tomado del video 4 (misma presentadora y set), pegado al final del source
 
 const until = (w, after = 0) => S(w, after) - 0.03;
 const st = (emoji, t, end, x, note) => sticker(emoji, t, end - t, x, 0.6, note);
-const endT = e.captions[e.captions.length - 1].end + 0.2;
+const cta = at('sigue a');
+const ctaStart = e.captions[e.captions.indexOf(cta) - 2]?.start ?? cta.start; // «Así que»
 
 // ── 1. HOOK
 add({type: 'kineticWord', syllables: ['¿ERES', 'CAS?'], layout: 'stack', uppercase: true, stepFrames: 3, x: 0.5, y: 0.58, start: 0, end: until('A')}, 'hook: pregunta directa (se queda mientras dice «esto es lo que nadie te dice»)');
@@ -97,7 +107,7 @@ add({type: 'stepList', title: 'Hoy tienes', steps: ['Vacaciones', 'Salud', 'Lice
 st('😲', S('Sabias'), until('La', S('Sabias')), 0.64, '¿sabías esto?');
 
 // ── 6. LEY 31131
-add({type: 'lawCard', title: 'Ley N.° 31131', subtitle: 'Eliminación progresiva del CAS', color: 'yellow', x: 0.47, y: 0.66, start: S('La', S('Sabias')), end: endT}, 'normativa (verificar alcance tras el TC)');
+add({type: 'lawCard', title: 'Ley N.° 31131', subtitle: 'Eliminación progresiva del CAS', color: 'yellow', x: 0.47, y: 0.66, start: S('La', S('Sabias')), end: ctaStart - 0.05}, 'normativa (verificar alcance tras el TC)');
 
 // ── Encuadres: cambio cada ~5 s; crash sólo en los choques
 const hits = [0, hoy.start, pero.start];
