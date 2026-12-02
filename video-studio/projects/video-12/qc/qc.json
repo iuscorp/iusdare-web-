@@ -28,7 +28,7 @@
       "name": "Duración",
       "ok": true,
       "level": "ok",
-      "detail": "32.10 s (EDL 32.07 s)"
+      "detail": "35.80 s (EDL 35.73 s)"
     },
     {
       "name": "Fotogramas negros",
@@ -64,19 +64,19 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana -27 ms, p90 |73| ms, 95/107 palabras alineadas"
+      "detail": "mediana -20 ms, p90 |73| ms, 95/121 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": false,
       "level": "warn",
-      "detail": "12 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "26 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
     "matched": 95,
-    "total": 107,
-    "medianOffset": -0.026999999999999247,
+    "total": 121,
+    "medianOffset": -0.019999999999999574,
     "p90AbsOffset": 0.0730000000000004,
     "mismatches": [
       {
@@ -85,7 +85,7 @@
         "heard": "¿Eres C .A .S.?"
       },
       {
-        "at": 0.613,
+        "at": 0.603,
         "caption": "Esto",
         "heard": "C .A .S.? Eso es lo que"
       },
@@ -125,25 +125,95 @@
         "heard": "157."
       },
       {
-        "at": 14.467,
-        "caption": "es",
-        "heard": "Al inicio, la verdad, quedaba"
+        "at": 14.767,
+        "caption": "que daba",
+        "heard": "es verdad que daba menos"
       },
       {
-        "at": 28.487,
+        "at": 28.507,
         "caption": "31131",
         "heard": "La ley 31"
       },
       {
-        "at": 31.747,
+        "at": 30.227,
+        "caption": "eliminar",
+        "heard": "ordenó el"
+      },
+      {
+        "at": 30.887,
+        "caption": "progresivamente",
+        "heard": "(nada)"
+      },
+      {
+        "at": 31.487,
+        "caption": "el",
+        "heard": "(nada)"
+      },
+      {
+        "at": 31.917,
         "caption": "CAS",
-        "heard": "el caso."
+        "heard": "No"
+      },
+      {
+        "at": 31.987,
+        "caption": "Así",
+        "heard": "No"
+      },
+      {
+        "at": 32.187,
+        "caption": "que",
+        "heard": "No"
+      },
+      {
+        "at": 32.347,
+        "caption": "sigue a",
+        "heard": "No"
+      },
+      {
+        "at": 32.507,
+        "caption": "Vocare",
+        "heard": "No"
+      },
+      {
+        "at": 32.967,
+        "caption": "Iuris",
+        "heard": "(nada)"
+      },
+      {
+        "at": 33.207,
+        "caption": "y",
+        "heard": "sabes"
+      },
+      {
+        "at": 33.407,
+        "caption": "guarda",
+        "heard": "sabes"
+      },
+      {
+        "at": 33.627,
+        "caption": "este",
+        "heard": "sabes"
+      },
+      {
+        "at": 33.767,
+        "caption": "video",
+        "heard": "sabes"
+      },
+      {
+        "at": 34.187,
+        "caption": "no",
+        "heard": "cuándo"
+      },
+      {
+        "at": 34.247,
+        "caption": "sabes",
+        "heard": "cuándo"
       }
     ]
   },
   "loudness": {
     "integratedLufs": -14,
-    "lra": 3.6,
+    "lra": 3.5,
     "truePeakDb": -1.5
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-12/video-12-preview.mp4"
