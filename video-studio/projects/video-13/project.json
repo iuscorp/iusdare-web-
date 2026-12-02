@@ -1,0 +1,34 @@
+{
+  "slug": "video-13",
+  "title": "¿Te pueden sacar de un cargo porque sí? Cargos de confianza",
+  "createdAt": "2026-12-02T21:42:27.360Z",
+  "raw": "footage/raw/video-13/raw.MOV",
+  "proxy": "footage/video-13/source.mp4",
+  "status": "borrador-edl",
+  "workflow": [
+    "ANÁLISIS",
+    "ESTRUCTURA NARRATIVA",
+    "CÓDIGOS NATIVOS",
+    "CANVAS VISUAL",
+    "APROBACIÓN",
+    "EDICIÓN COMPLETA",
+    "CONTROL DE CALIDAD",
+    "EXPORTACIÓN"
+  ],
+  "approval": {
+    "approved": false,
+    "approvedAt": null,
+    "notes": []
+  },
+  "editing": {
+    "minPause": 0.25,
+    "dropDb": 22,
+    "audio": {
+      "denoise": {
+        "nr": 20,
+        "nf": -38,
+        "highpass": 80
+      }
+    }
+  }
+}
