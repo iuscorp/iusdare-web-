@@ -160,10 +160,10 @@ e.overlays = overlays;
 {
   const ser = at('Seria');
   const arb = at('arbitrario');
-  fx('riser', no.start - 1.6, -14);
+  fx('riser', no.start - 1.6, -20);
   fx('boom', no.start - 0.02, -7);
   fx('stamp', no.start + 0.55, -12);
-  fx('whoosh', S('pero') - 0.12, -16);
+  fx('whoosh', S('pero') - 0.32, -20);
   fx('swish', pe - 0.05, -14);
   fx('hit', regla.start - 0.02, -11);
   fx('boom', ojo.start - 0.02, -10);

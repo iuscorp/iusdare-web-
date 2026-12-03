@@ -1360,7 +1360,7 @@
     {
       "name": "riser",
       "at": 5.227,
-      "volumeDb": -14
+      "volumeDb": -20
     },
     {
       "name": "pop",
@@ -1379,8 +1379,8 @@
     },
     {
       "name": "whoosh",
-      "at": 8.827,
-      "volumeDb": -16
+      "at": 8.627,
+      "volumeDb": -20
     },
     {
       "name": "pop",

@@ -78,10 +78,14 @@ if (vfx.length) {
     const b = cuts[i + 1];
     const fx = i % 2 === 1 ? vfx[(i - 1) / 2] : null;
     const trim = b === undefined ? `atrim=start=${a}` : `atrim=start=${a}:end=${b}`;
-    let ch = `[s${i}]${trim},asetpts=PTS-STARTPTS`;
+    let ch = `[s${i}]${trim},asetpts=PTS-STARTPTS,aresample=48000`;
     if (fx) {
-      if (fx.semitones) ch += `,rubberband=pitch=${Math.pow(2, fx.semitones / 12).toFixed(5)}:formant=preserved`;
+      // cambio de tono sin latencia (asetrate + atempo, estilo «voz aguda/grave» de CapCut) y duración exacta
+      // del tramo (apad + atrim): así el audio no se desplaza respecto del video ni de los subtítulos
+      const k = Math.pow(2, (fx.semitones ?? 0) / 12);
+      if (fx.semitones) ch += `,asetrate=48000*${k.toFixed(5)},aresample=48000,atempo=${(1 / k).toFixed(5)}`;
       if (fx.echo) ch += `,aecho=0.8:0.7:${Math.round(60 + fx.echo * 60)}|${Math.round(120 + fx.echo * 120)}:${(0.25 * fx.echo).toFixed(2)}|${(0.15 * fx.echo).toFixed(2)}`;
+      ch += `,apad,atrim=duration=${(b - a).toFixed(4)}`;
     }
     chains.push(`${ch}[p${i}]`);
     parts.push(`[p${i}]`);
