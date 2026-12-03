@@ -30,7 +30,7 @@ const add = (o, note) => overlays.push({...o, start: r(o.start), end: r(o.end), 
 const fx = (name, t, volumeDb = -16) => sfx.push({name, at: r(Math.max(0, t)), volumeDb});
 const sticker = (emoji, t, dur, x, y = 0.62, note = '') => {
   add({type: 'sticker', emoji, size: 175, x, y, start: t, end: t + dur}, note);
-  fx('pop', t, -10);
+  fx('pop', t, -17);
 };
 const photo = (name, t, dur, {x = 0.5, y = 0.64, w = 500, h = 380, rotate = -3, label, emoji, note, cw}) => {
   const dirRel = `footage/${path.basename(dir)}/photos`;
@@ -154,7 +154,29 @@ overlays.forEach((o, i) => {
 for (const t of [no.start, ojo.start, cuid.start]) overlays.push({type: 'flash', opacity: 0.6, start: r(t - 0.02), end: r(t + 0.16), note: 'ruptura de patrón'});
 overlays.sort((a, b) => a.start - b.start);
 e.overlays = overlays;
-e.sfx = []; // sin SFX: el equipo los pone en su edición
+// ── Efectos de sonido y de voz al estilo del video de referencia (pedido del equipo para este video):
+//    voz aguda en la pregunta del público, voz grave con eco en el remate, riser que sube hacia el remate
+//    y golpe grave en el «No»; golpes / sello en los choques; pops suaves en los emojis.
+{
+  const ser = at('Seria');
+  const arb = at('arbitrario');
+  fx('riser', no.start - 1.6, -14);
+  fx('boom', no.start - 0.02, -7);
+  fx('stamp', no.start + 0.55, -12);
+  fx('whoosh', S('pero') - 0.12, -16);
+  fx('swish', pe - 0.05, -14);
+  fx('hit', regla.start - 0.02, -11);
+  fx('boom', ojo.start - 0.02, -10);
+  fx('stamp', S('el', ojo.start) + 0.02, -9);
+  fx('hit', cuid.start - 0.02, -10);
+  fx('whoosh', S('y', S('arbitrariedad')) - 0.1, -15);
+  fx('swish', cta.start - 0.1, -16);
+  e.voiceFx = [
+    {start: r(ser.start - 0.04), end: r(arb.end + 0.06), semitones: 6, note: 'voz aguda: la pregunta del público («¿Sería un despido arbitrario?»)'},
+    {start: r(no.start - 0.03), end: r(Math.min(no.end + 0.45, S('De') - 0.04)), semitones: -7, echo: 1, note: 'voz grave con eco: el remate («No.»)'},
+  ];
+}
+e.sfx = sfx.sort((a, b) => a.at - b.at);
 e.colorPreset = 'none';
 fs.writeFileSync(f, JSON.stringify(e, null, 2));
 console.log(`✓ plan aplicado: ${overlays.length} recursos`);

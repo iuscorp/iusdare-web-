@@ -183,6 +183,8 @@ export const edlSchema = z.object({
   overlays: z.array(overlaySchema).default([]),
   sfx: z.array(sfxSchema).default([]),
   music: z.object({file: z.string(), volumeDb: z.number().default(-30)}).optional(),
+  /** efectos de voz por tramo (tiempo final): cambio de tono (semitonos) y eco/reverb; se aplican al mezclar en render */
+  voiceFx: z.array(z.object({start: z.number(), end: z.number(), semitones: z.number().default(0), echo: z.number().optional(), note: z.string().optional()})).optional(),
   showSafeZones: z.boolean().default(false),
   /**
    * Trayectoria de la cabeza del presentador en tiempo FUENTE (scripts/track-head.py).

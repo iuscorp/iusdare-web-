@@ -1341,7 +1341,108 @@
       "note": "la ley prohíbe remociones discriminatorias"
     }
   ],
-  "sfx": [],
+  "sfx": [
+    {
+      "name": "pop",
+      "at": 1.767,
+      "volumeDb": -17
+    },
+    {
+      "name": "pop",
+      "at": 3.507,
+      "volumeDb": -17
+    },
+    {
+      "name": "pop",
+      "at": 4.987,
+      "volumeDb": -17
+    },
+    {
+      "name": "riser",
+      "at": 5.227,
+      "volumeDb": -14
+    },
+    {
+      "name": "pop",
+      "at": 5.467,
+      "volumeDb": -17
+    },
+    {
+      "name": "boom",
+      "at": 6.807,
+      "volumeDb": -7
+    },
+    {
+      "name": "stamp",
+      "at": 7.377,
+      "volumeDb": -12
+    },
+    {
+      "name": "whoosh",
+      "at": 8.827,
+      "volumeDb": -16
+    },
+    {
+      "name": "pop",
+      "at": 13.367,
+      "volumeDb": -17
+    },
+    {
+      "name": "swish",
+      "at": 15.897,
+      "volumeDb": -14
+    },
+    {
+      "name": "hit",
+      "at": 19.947,
+      "volumeDb": -11
+    },
+    {
+      "name": "pop",
+      "at": 20.627,
+      "volumeDb": -17
+    },
+    {
+      "name": "pop",
+      "at": 22.027,
+      "volumeDb": -17
+    },
+    {
+      "name": "boom",
+      "at": 25.507,
+      "volumeDb": -10
+    },
+    {
+      "name": "stamp",
+      "at": 26.207,
+      "volumeDb": -9
+    },
+    {
+      "name": "pop",
+      "at": 28.007,
+      "volumeDb": -17
+    },
+    {
+      "name": "pop",
+      "at": 29.407,
+      "volumeDb": -17
+    },
+    {
+      "name": "hit",
+      "at": 33.207,
+      "volumeDb": -10
+    },
+    {
+      "name": "whoosh",
+      "at": 36.407,
+      "volumeDb": -15
+    },
+    {
+      "name": "swish",
+      "at": 38.987,
+      "volumeDb": -16
+    }
+  ],
   "showSafeZones": false,
   "headTrack": {
     "fps": 30,
@@ -3941,5 +4042,20 @@
       0.2445,
       0.2442
     ]
-  }
+  },
+  "voiceFx": [
+    {
+      "start": 5.427,
+      "end": 6.727,
+      "semitones": 6,
+      "note": "voz aguda: la pregunta del público («¿Sería un despido arbitrario?»)"
+    },
+    {
+      "start": 6.797,
+      "end": 0.507,
+      "semitones": -7,
+      "echo": 1,
+      "note": "voz grave con eco: el remate («No.»)"
+    }
+  ]
 }
