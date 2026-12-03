@@ -1,0 +1,961 @@
+{
+ "model": "small",
+ "language": "es",
+ "duration": 42.987,
+ "text": "¿Te pueden sacar de un cargo porque sí? Hubo cambio de directivo y el día siguiente todo el equipo de asesor estaba afuera. ¿Sería un despido arbitrario? De hecho, es completamente legal, pero existen los cargos de confianza. Son puestos donde lo esencial no es solo tu perfil profesional, sino la confianza directa de la autoridad que te designa. Por ejemplo, los asesores de ministro, jefes de gabinete o asesores municipales, la regla La regla, entras por designación y sales cuando esa confianza desaparece, sin concurso o proceso disciplinario. Y ojo, el retiro de confianza no es una sanción, es una facultad de la autoridad y por eso cuando entro un... Cuando entra un nuevo alcalde o ministro, se dice que entra con su equipo, pero cuidado. La libre remoción no significa arbitrariedad, y la ley sí prohíbe remociones discriminatorias. Así que sigue a vocare Iuris y... No sabes cuándo podrás necesitarlo.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.58,
+   "text": "¿Te pueden sacar de un cargo porque sí?"
+  },
+  {
+   "start": 1.78,
+   "end": 5.42,
+   "text": "Hubo cambio de directivo y el día siguiente todo el equipo de asesor estaba afuera."
+  },
+  {
+   "start": 5.46,
+   "end": 6.58,
+   "text": "¿Sería un despido arbitrario?"
+  },
+  {
+   "start": 7.12,
+   "end": 10.48,
+   "text": "De hecho, es completamente legal, pero existen los cargos de confianza."
+  },
+  {
+   "start": 10.0,
+   "end": 14.6,
+   "text": "Son puestos donde lo esencial no es solo tu perfil profesional, sino la confianza directa"
+  },
+  {
+   "start": 14.6,
+   "end": 15.86,
+   "text": "de la autoridad que te designa."
+  },
+  {
+   "start": 15.92,
+   "end": 20.44,
+   "text": "Por ejemplo, los asesores de ministro, jefes de gabinete o asesores municipales, la regla"
+  },
+  {
+   "start": 20.0,
+   "end": 24.34,
+   "text": "La regla, entras por designación y sales cuando esa confianza desaparece, sin concurso"
+  },
+  {
+   "start": 24.34,
+   "end": 25.4,
+   "text": "o proceso disciplinario."
+  },
+  {
+   "start": 25.56,
+   "end": 29.88,
+   "text": "Y ojo, el retiro de confianza no es una sanción, es una facultad de la autoridad y por eso"
+  },
+  {
+   "start": 29.88,
+   "end": 30.48,
+   "text": "cuando entro un..."
+  },
+  {
+   "start": 30.0,
+   "end": 33.84,
+   "text": "Cuando entra un nuevo alcalde o ministro, se dice que entra con su equipo, pero cuidado."
+  },
+  {
+   "start": 34.06,
+   "end": 38.94,
+   "text": "La libre remoción no significa arbitrariedad, y la ley sí prohíbe remociones discriminatorias."
+  },
+  {
+   "start": 39.04,
+   "end": 40.48,
+   "text": "Así que sigue a vocare Iuris y..."
+  },
+  {
+   "start": 40.0,
+   "end": 42.92,
+   "text": "No sabes cuándo podrás necesitarlo."
+  }
+ ],
+ "words": [
+  {
+   "w": "¿Te",
+   "s": 0.0,
+   "e": 0.14,
+   "p": 0.597
+  },
+  {
+   "w": "pueden",
+   "s": 0.14,
+   "e": 0.34,
+   "p": 0.738
+  },
+  {
+   "w": "sacar",
+   "s": 0.34,
+   "e": 0.56,
+   "p": 0.982
+  },
+  {
+   "w": "de",
+   "s": 0.56,
+   "e": 0.76,
+   "p": 0.976
+  },
+  {
+   "w": "un",
+   "s": 0.76,
+   "e": 0.84,
+   "p": 0.993
+  },
+  {
+   "w": "cargo",
+   "s": 0.84,
+   "e": 1.0,
+   "p": 0.992
+  },
+  {
+   "w": "porque",
+   "s": 1.0,
+   "e": 1.34,
+   "p": 0.371
+  },
+  {
+   "w": "sí?",
+   "s": 1.34,
+   "e": 1.58,
+   "p": 0.711
+  },
+  {
+   "w": "Hubo",
+   "s": 1.78,
+   "e": 2.02,
+   "p": 0.732
+  },
+  {
+   "w": "cambio",
+   "s": 2.02,
+   "e": 2.24,
+   "p": 0.832
+  },
+  {
+   "w": "de",
+   "s": 2.24,
+   "e": 2.42,
+   "p": 0.748
+  },
+  {
+   "w": "directivo",
+   "s": 2.42,
+   "e": 2.9,
+   "p": 0.851
+  },
+  {
+   "w": "y",
+   "s": 2.9,
+   "e": 3.04,
+   "p": 0.779
+  },
+  {
+   "w": "el",
+   "s": 3.04,
+   "e": 3.14,
+   "p": 0.969
+  },
+  {
+   "w": "día",
+   "s": 3.14,
+   "e": 3.26,
+   "p": 0.99
+  },
+  {
+   "w": "siguiente",
+   "s": 3.26,
+   "e": 3.56,
+   "p": 0.992
+  },
+  {
+   "w": "todo",
+   "s": 3.56,
+   "e": 3.86,
+   "p": 0.867
+  },
+  {
+   "w": "el",
+   "s": 3.86,
+   "e": 4.02,
+   "p": 0.998
+  },
+  {
+   "w": "equipo",
+   "s": 4.02,
+   "e": 4.22,
+   "p": 0.981
+  },
+  {
+   "w": "de",
+   "s": 4.22,
+   "e": 4.42,
+   "p": 0.976
+  },
+  {
+   "w": "asesor",
+   "s": 4.42,
+   "e": 4.8,
+   "p": 0.933
+  },
+  {
+   "w": "estaba",
+   "s": 4.8,
+   "e": 5.0,
+   "p": 0.992
+  },
+  {
+   "w": "afuera.",
+   "s": 5.0,
+   "e": 5.42,
+   "p": 0.818
+  },
+  {
+   "w": "¿Sería",
+   "s": 5.46,
+   "e": 5.68,
+   "p": 0.68
+  },
+  {
+   "w": "un",
+   "s": 5.68,
+   "e": 5.74,
+   "p": 0.986
+  },
+  {
+   "w": "despido",
+   "s": 5.74,
+   "e": 6.08,
+   "p": 0.921
+  },
+  {
+   "w": "arbitrario?",
+   "s": 6.08,
+   "e": 6.58,
+   "p": 0.696
+  },
+  {
+   "w": "De",
+   "s": 7.12,
+   "e": 7.52,
+   "p": 0.92
+  },
+  {
+   "w": "hecho,",
+   "s": 7.52,
+   "e": 7.76,
+   "p": 0.999
+  },
+  {
+   "w": "es",
+   "s": 7.86,
+   "e": 7.98,
+   "p": 0.987
+  },
+  {
+   "w": "completamente",
+   "s": 7.98,
+   "e": 8.42,
+   "p": 0.998
+  },
+  {
+   "w": "legal,",
+   "s": 8.42,
+   "e": 8.86,
+   "p": 0.415
+  },
+  {
+   "w": "pero",
+   "s": 9.02,
+   "e": 9.22,
+   "p": 0.962
+  },
+  {
+   "w": "existen",
+   "s": 9.22,
+   "e": 9.66,
+   "p": 0.909
+  },
+  {
+   "w": "los",
+   "s": 9.66,
+   "e": 9.78,
+   "p": 0.986
+  },
+  {
+   "w": "cargos",
+   "s": 9.78,
+   "e": 10.04,
+   "p": 0.981
+  },
+  {
+   "w": "de",
+   "s": 10.04,
+   "e": 10.12,
+   "p": 0.998
+  },
+  {
+   "w": "confianza.",
+   "s": 10.12,
+   "e": 10.48,
+   "p": 0.967
+  },
+  {
+   "w": "puestos",
+   "s": 10.7,
+   "e": 11.14,
+   "p": 0.974
+  },
+  {
+   "w": "donde",
+   "s": 11.14,
+   "e": 11.3,
+   "p": 0.986
+  },
+  {
+   "w": "lo",
+   "s": 11.3,
+   "e": 11.46,
+   "p": 0.948
+  },
+  {
+   "w": "esencial",
+   "s": 11.46,
+   "e": 11.86,
+   "p": 0.99
+  },
+  {
+   "w": "no",
+   "s": 11.86,
+   "e": 12.04,
+   "p": 0.972
+  },
+  {
+   "w": "es",
+   "s": 12.04,
+   "e": 12.18,
+   "p": 0.966
+  },
+  {
+   "w": "solo",
+   "s": 12.18,
+   "e": 12.32,
+   "p": 0.749
+  },
+  {
+   "w": "tu",
+   "s": 12.32,
+   "e": 12.5,
+   "p": 0.975
+  },
+  {
+   "w": "perfil",
+   "s": 12.5,
+   "e": 12.8,
+   "p": 0.965
+  },
+  {
+   "w": "profesional,",
+   "s": 12.8,
+   "e": 13.28,
+   "p": 0.997
+  },
+  {
+   "w": "sino",
+   "s": 13.4,
+   "e": 13.54,
+   "p": 0.989
+  },
+  {
+   "w": "la",
+   "s": 13.54,
+   "e": 13.7,
+   "p": 0.967
+  },
+  {
+   "w": "confianza",
+   "s": 13.7,
+   "e": 14.16,
+   "p": 0.994
+  },
+  {
+   "w": "directa",
+   "s": 14.16,
+   "e": 14.6,
+   "p": 0.99
+  },
+  {
+   "w": "de",
+   "s": 14.6,
+   "e": 14.68,
+   "p": 0.985
+  },
+  {
+   "w": "la",
+   "s": 14.68,
+   "e": 14.76,
+   "p": 0.994
+  },
+  {
+   "w": "autoridad",
+   "s": 14.76,
+   "e": 15.1,
+   "p": 0.981
+  },
+  {
+   "w": "que",
+   "s": 15.1,
+   "e": 15.22,
+   "p": 0.991
+  },
+  {
+   "w": "te",
+   "s": 15.22,
+   "e": 15.38,
+   "p": 0.986
+  },
+  {
+   "w": "designa.",
+   "s": 15.38,
+   "e": 15.86,
+   "p": 0.652
+  },
+  {
+   "w": "Por",
+   "s": 15.92,
+   "e": 16.08,
+   "p": 0.977
+  },
+  {
+   "w": "ejemplo,",
+   "s": 16.08,
+   "e": 16.36,
+   "p": 0.997
+  },
+  {
+   "w": "los",
+   "s": 16.56,
+   "e": 16.62,
+   "p": 0.971
+  },
+  {
+   "w": "asesores",
+   "s": 16.62,
+   "e": 16.98,
+   "p": 0.961
+  },
+  {
+   "w": "de",
+   "s": 16.98,
+   "e": 17.16,
+   "p": 0.943
+  },
+  {
+   "w": "ministro,",
+   "s": 17.16,
+   "e": 17.74,
+   "p": 0.902
+  },
+  {
+   "w": "jefes",
+   "s": 17.82,
+   "e": 18.12,
+   "p": 0.911
+  },
+  {
+   "w": "de",
+   "s": 18.12,
+   "e": 18.2,
+   "p": 0.989
+  },
+  {
+   "w": "gabinete",
+   "s": 18.2,
+   "e": 18.74,
+   "p": 0.953
+  },
+  {
+   "w": "o",
+   "s": 18.74,
+   "e": 18.9,
+   "p": 0.681
+  },
+  {
+   "w": "asesores",
+   "s": 18.9,
+   "e": 19.26,
+   "p": 0.989
+  },
+  {
+   "w": "municipales,",
+   "s": 19.26,
+   "e": 19.9,
+   "p": 0.99
+  },
+  {
+   "w": "la",
+   "s": 19.98,
+   "e": 20.06,
+   "p": 0.796
+  },
+  {
+   "w": "regla",
+   "s": 20.06,
+   "e": 20.44,
+   "p": 0.992
+  },
+  {
+   "w": "entras",
+   "s": 20.6,
+   "e": 20.96,
+   "p": 0.956
+  },
+  {
+   "w": "por",
+   "s": 20.96,
+   "e": 21.12,
+   "p": 0.991
+  },
+  {
+   "w": "designación",
+   "s": 21.12,
+   "e": 21.72,
+   "p": 0.934
+  },
+  {
+   "w": "y",
+   "s": 21.72,
+   "e": 22.06,
+   "p": 0.809
+  },
+  {
+   "w": "sales",
+   "s": 22.06,
+   "e": 22.24,
+   "p": 0.78
+  },
+  {
+   "w": "cuando",
+   "s": 22.24,
+   "e": 22.5,
+   "p": 0.941
+  },
+  {
+   "w": "esa",
+   "s": 22.5,
+   "e": 22.68,
+   "p": 0.982
+  },
+  {
+   "w": "confianza",
+   "s": 22.68,
+   "e": 23.08,
+   "p": 0.982
+  },
+  {
+   "w": "desaparece,",
+   "s": 23.08,
+   "e": 23.6,
+   "p": 0.955
+  },
+  {
+   "w": "sin",
+   "s": 23.6,
+   "e": 23.72,
+   "p": 0.989
+  },
+  {
+   "w": "concurso",
+   "s": 23.72,
+   "e": 24.34,
+   "p": 0.954
+  },
+  {
+   "w": "o",
+   "s": 24.34,
+   "e": 24.44,
+   "p": 0.963
+  },
+  {
+   "w": "proceso",
+   "s": 24.44,
+   "e": 24.7,
+   "p": 0.995
+  },
+  {
+   "w": "disciplinario.",
+   "s": 24.7,
+   "e": 25.4,
+   "p": 0.97
+  },
+  {
+   "w": "Y",
+   "s": 25.56,
+   "e": 25.68,
+   "p": 0.869
+  },
+  {
+   "w": "ojo,",
+   "s": 25.68,
+   "e": 26.12,
+   "p": 0.835
+  },
+  {
+   "w": "el",
+   "s": 26.22,
+   "e": 26.32,
+   "p": 0.954
+  },
+  {
+   "w": "retiro",
+   "s": 26.32,
+   "e": 26.6,
+   "p": 0.956
+  },
+  {
+   "w": "de",
+   "s": 26.6,
+   "e": 26.68,
+   "p": 0.998
+  },
+  {
+   "w": "confianza",
+   "s": 26.68,
+   "e": 27.14,
+   "p": 0.997
+  },
+  {
+   "w": "no",
+   "s": 27.14,
+   "e": 27.28,
+   "p": 0.993
+  },
+  {
+   "w": "es",
+   "s": 27.28,
+   "e": 27.38,
+   "p": 0.998
+  },
+  {
+   "w": "una",
+   "s": 27.38,
+   "e": 27.52,
+   "p": 0.997
+  },
+  {
+   "w": "sanción,",
+   "s": 27.52,
+   "e": 27.94,
+   "p": 0.869
+  },
+  {
+   "w": "es",
+   "s": 28.02,
+   "e": 28.14,
+   "p": 0.985
+  },
+  {
+   "w": "una",
+   "s": 28.14,
+   "e": 28.28,
+   "p": 0.992
+  },
+  {
+   "w": "facultad",
+   "s": 28.28,
+   "e": 28.88,
+   "p": 0.995
+  },
+  {
+   "w": "de",
+   "s": 28.88,
+   "e": 28.96,
+   "p": 0.995
+  },
+  {
+   "w": "la",
+   "s": 28.96,
+   "e": 29.04,
+   "p": 0.972
+  },
+  {
+   "w": "autoridad",
+   "s": 29.04,
+   "e": 29.44,
+   "p": 0.989
+  },
+  {
+   "w": "y",
+   "s": 29.44,
+   "e": 29.6,
+   "p": 0.306
+  },
+  {
+   "w": "por",
+   "s": 29.6,
+   "e": 29.72,
+   "p": 0.901
+  },
+  {
+   "w": "eso",
+   "s": 29.72,
+   "e": 29.88,
+   "p": 0.989
+  },
+  {
+   "w": "cuando",
+   "s": 29.88,
+   "e": 30.08,
+   "p": 0.849
+  },
+  {
+   "w": "entro",
+   "s": 30.08,
+   "e": 30.42,
+   "p": 0.629
+  },
+  {
+   "w": "un...",
+   "s": 30.42,
+   "e": 30.48,
+   "p": 0.382
+  },
+  {
+   "w": "un",
+   "s": 30.36,
+   "e": 30.5,
+   "p": 0.915
+  },
+  {
+   "w": "nuevo",
+   "s": 30.5,
+   "e": 30.66,
+   "p": 0.997
+  },
+  {
+   "w": "alcalde",
+   "s": 30.66,
+   "e": 31.18,
+   "p": 0.904
+  },
+  {
+   "w": "o",
+   "s": 31.18,
+   "e": 31.22,
+   "p": 0.854
+  },
+  {
+   "w": "ministro,",
+   "s": 31.22,
+   "e": 31.74,
+   "p": 0.993
+  },
+  {
+   "w": "se",
+   "s": 31.82,
+   "e": 31.9,
+   "p": 0.941
+  },
+  {
+   "w": "dice",
+   "s": 31.9,
+   "e": 32.16,
+   "p": 0.997
+  },
+  {
+   "w": "que",
+   "s": 32.16,
+   "e": 32.36,
+   "p": 0.995
+  },
+  {
+   "w": "entra",
+   "s": 32.36,
+   "e": 32.56,
+   "p": 0.959
+  },
+  {
+   "w": "con",
+   "s": 32.56,
+   "e": 32.74,
+   "p": 0.994
+  },
+  {
+   "w": "su",
+   "s": 32.74,
+   "e": 32.86,
+   "p": 0.998
+  },
+  {
+   "w": "equipo,",
+   "s": 32.86,
+   "e": 33.1,
+   "p": 0.998
+  },
+  {
+   "w": "pero",
+   "s": 33.26,
+   "e": 33.38,
+   "p": 0.972
+  },
+  {
+   "w": "cuidado.",
+   "s": 33.38,
+   "e": 33.84,
+   "p": 0.941
+  },
+  {
+   "w": "La",
+   "s": 34.06,
+   "e": 34.14,
+   "p": 0.911
+  },
+  {
+   "w": "libre",
+   "s": 34.14,
+   "e": 34.34,
+   "p": 0.412
+  },
+  {
+   "w": "remoción",
+   "s": 34.34,
+   "e": 34.98,
+   "p": 0.923
+  },
+  {
+   "w": "no",
+   "s": 34.98,
+   "e": 35.24,
+   "p": 0.973
+  },
+  {
+   "w": "significa",
+   "s": 35.24,
+   "e": 35.66,
+   "p": 0.995
+  },
+  {
+   "w": "arbitrariedad,",
+   "s": 35.66,
+   "e": 36.48,
+   "p": 0.659
+  },
+  {
+   "w": "y",
+   "s": 36.58,
+   "e": 36.6,
+   "p": 0.637
+  },
+  {
+   "w": "la",
+   "s": 36.6,
+   "e": 36.72,
+   "p": 0.998
+  },
+  {
+   "w": "ley",
+   "s": 36.72,
+   "e": 36.9,
+   "p": 0.975
+  },
+  {
+   "w": "sí",
+   "s": 36.9,
+   "e": 37.14,
+   "p": 0.638
+  },
+  {
+   "w": "prohíbe",
+   "s": 37.14,
+   "e": 37.54,
+   "p": 0.946
+  },
+  {
+   "w": "remociones",
+   "s": 37.54,
+   "e": 37.98,
+   "p": 0.904
+  },
+  {
+   "w": "discriminatorias.",
+   "s": 37.98,
+   "e": 38.94,
+   "p": 0.994
+  },
+  {
+   "w": "Así",
+   "s": 39.04,
+   "e": 39.24,
+   "p": 0.965
+  },
+  {
+   "w": "que",
+   "s": 39.24,
+   "e": 39.4,
+   "p": 0.997
+  },
+  {
+   "w": "sigue",
+   "s": 39.4,
+   "e": 39.58,
+   "p": 0.434
+  },
+  {
+   "w": "a",
+   "s": 39.58,
+   "e": 39.7,
+   "p": 0.534
+  },
+  {
+   "w": "vocare",
+   "s": 39.7,
+   "e": 39.98,
+   "p": 0.034
+  },
+  {
+   "w": "Iuris",
+   "s": 39.98,
+   "e": 40.36,
+   "p": 0.601
+  },
+  {
+   "w": "y...",
+   "s": 40.36,
+   "e": 40.48,
+   "p": 0.375
+  },
+  {
+   "w": "sabes",
+   "s": 41.04,
+   "e": 41.64,
+   "p": 0.859
+  },
+  {
+   "w": "cuándo",
+   "s": 41.64,
+   "e": 42.04,
+   "p": 0.9
+  },
+  {
+   "w": "podrás",
+   "s": 42.04,
+   "e": 42.3,
+   "p": 0.715
+  },
+  {
+   "w": "necesitarlo.",
+   "s": 42.3,
+   "e": 42.92,
+   "p": 0.974
+  }
+ ]
+}
