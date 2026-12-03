@@ -10,7 +10,7 @@
       "name": "Bitrate de video",
       "ok": true,
       "level": "ok",
-      "detail": "7.8 Mbps"
+      "detail": "7.9 Mbps"
     },
     {
       "name": "Espacio de color",
@@ -26,9 +26,9 @@
     },
     {
       "name": "Duración",
-      "ok": false,
-      "level": "error",
-      "detail": "43.30 s (EDL 42.97 s)"
+      "ok": true,
+      "level": "ok",
+      "detail": "43.00 s (EDL 42.97 s)"
     },
     {
       "name": "Fotogramas negros",
@@ -46,7 +46,7 @@
       "name": "True peak",
       "ok": true,
       "level": "ok",
-      "detail": "-1.4 dBFS"
+      "detail": "-1.5 dBFS"
     },
     {
       "name": "Silencios residuales (>0.6 s)",
@@ -62,22 +62,22 @@
     },
     {
       "name": "Sincronía de subtítulos",
-      "ok": false,
-      "level": "warn",
-      "detail": "mediana -273 ms, p90 |293| ms, 141/150 palabras alineadas"
+      "ok": true,
+      "level": "ok",
+      "detail": "mediana -33 ms, p90 |67| ms, 143/150 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": true,
       "level": "ok",
-      "detail": "9 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "7 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 141,
+    "matched": 143,
     "total": 150,
-    "medianOffset": -0.27299999999999613,
-    "p90AbsOffset": 0.29299999999999926,
+    "medianOffset": -0.0329999999999977,
+    "p90AbsOffset": 0.06700000000000017,
     "mismatches": [
       {
         "at": 4.187,
@@ -85,51 +85,41 @@
         "heard": "el equipo de asesor"
       },
       {
-        "at": 5.467,
-        "caption": "Sería",
-        "heard": "¿Sabían de espigueros"
-      },
-      {
-        "at": 5.607,
-        "caption": "un",
-        "heard": "¿Sabían de espigueros"
-      },
-      {
-        "at": 5.747,
-        "caption": "despido",
-        "heard": "¿Sabían de espigueros literarios?"
-      },
-      {
-        "at": 6.007,
-        "caption": "arbitrario",
-        "heard": "de espigueros literarios?"
-      },
-      {
         "at": 6.827,
         "caption": "No",
-        "heard": "(nada)"
+        "heard": "De"
       },
       {
-        "at": 10.107,
-        "caption": "confianza",
-        "heard": "los cargos de co..."
+        "at": 10.687,
+        "caption": "Son",
+        "heard": "puestos"
       },
       {
-        "at": 35.647,
-        "caption": "arbitrariedad",
-        "heard": "no significa vetrariedad"
+        "at": 40.407,
+        "caption": "guarda",
+        "heard": "Iuris y..."
       },
       {
-        "at": 39.367,
-        "caption": "sigue a",
-        "heard": "Así que siga"
+        "at": 40.647,
+        "caption": "este",
+        "heard": "y... sabes"
+      },
+      {
+        "at": 40.767,
+        "caption": "video",
+        "heard": "y... sabes"
+      },
+      {
+        "at": 41.287,
+        "caption": "No",
+        "heard": "sabes cuándo"
       }
     ]
   },
   "loudness": {
     "integratedLufs": -14,
-    "lra": 3,
-    "truePeakDb": -1.4
+    "lra": 2.9,
+    "truePeakDb": -1.5
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-13/video-13-preview.mp4"
 }
