@@ -4047,12 +4047,12 @@
     {
       "start": 5.427,
       "end": 6.727,
-      "semitones": 6,
+      "semitones": 5,
       "note": "voz aguda: la pregunta del público («¿Sería un despido arbitrario?»)"
     },
     {
       "start": 6.797,
-      "end": 0.507,
+      "end": 7.367,
       "semitones": -7,
       "echo": 1,
       "note": "voz grave con eco: el remate («No.»)"

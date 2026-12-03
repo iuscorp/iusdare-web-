@@ -172,8 +172,8 @@ e.overlays = overlays;
   fx('whoosh', S('y', S('arbitrariedad')) - 0.1, -15);
   fx('swish', cta.start - 0.1, -16);
   e.voiceFx = [
-    {start: r(ser.start - 0.04), end: r(arb.end + 0.06), semitones: 6, note: 'voz aguda: la pregunta del público («¿Sería un despido arbitrario?»)'},
-    {start: r(no.start - 0.03), end: r(Math.min(no.end + 0.45, S('De') - 0.04)), semitones: -7, echo: 1, note: 'voz grave con eco: el remate («No.»)'},
+    {start: r(ser.start - 0.04), end: r(arb.end + 0.06), semitones: 5, note: 'voz aguda: la pregunta del público («¿Sería un despido arbitrario?»)'},
+    {start: r(no.start - 0.03), end: r(Math.min(no.end + 0.45, S('De', no.start) - 0.04)), semitones: -7, echo: 1, note: 'voz grave con eco: el remate («No.»)'},
   ];
 }
 e.sfx = sfx.sort((a, b) => a.at - b.at);
