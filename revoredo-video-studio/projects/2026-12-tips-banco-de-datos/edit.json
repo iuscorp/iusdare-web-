@@ -62,7 +62,7 @@
       "id": "S02",
       "source": "main",
       "in": 21.52,
-      "out": 23.9,
+      "out": 23.97,
       "role": "context",
       "purpose": "Premisa",
       "framing": {
@@ -176,7 +176,7 @@
       "id": "S08",
       "source": "main",
       "in": 49.14,
-      "out": 50.01,
+      "out": 50.44,
       "role": "tension",
       "purpose": "Riesgos",
       "framing": {
@@ -310,7 +310,7 @@
       "id": "S15",
       "source": "main",
       "in": 81.73,
-      "out": 83.31,
+      "out": 83.38,
       "role": "development",
       "purpose": "Tip 6",
       "framing": {
@@ -329,7 +329,7 @@
       "id": "S16",
       "source": "main",
       "in": 89.86,
-      "out": 91.76,
+      "out": 91.81,
       "role": "development",
       "purpose": "Tip 7",
       "framing": {
@@ -462,7 +462,7 @@
       "id": "S23",
       "source": "main",
       "in": 135.76,
-      "out": 136.89,
+      "out": 137.01,
       "role": "cta",
       "purpose": "Marca",
       "framing": {
@@ -519,7 +519,7 @@
       "id": "S26",
       "source": "main",
       "in": 158.67,
-      "out": 161.88,
+      "out": 162.13,
       "role": "cta",
       "purpose": "Servicio",
       "framing": {
