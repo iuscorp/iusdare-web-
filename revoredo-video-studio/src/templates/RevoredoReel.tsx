@@ -153,11 +153,13 @@ export const RevoredoReel: React.FC<ReelProps> = (props) => {
         }
         // scene: true → full-frame graphic on the brand backdrop, with a gold-blade transition.
         const scene = props.scene === true;
+        const sceneScale = typeof props.sceneScale === "number" ? props.sceneScale : undefined;
         delete props.scene;
+        delete props.sceneScale;
         return (
           <Sequence key={g.id} from={r.from} durationInFrames={r.durationInFrames} name={`mg ${g.component}${scene ? " (scene)" : ""}`}>
             {scene ? (
-              <MGScene durationInFrames={r.durationInFrames}>
+              <MGScene durationInFrames={r.durationInFrames} scale={sceneScale}>
                 <C {...props} />
               </MGScene>
             ) : (

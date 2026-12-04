@@ -1,0 +1,1385 @@
+{
+  "meta": {
+    "slug": "2026-12-tips-banco-de-datos",
+    "title": "Tips para gestionar tu banco de datos personales",
+    "format": "vertical",
+    "fps": 30,
+    "status": "aprobado"
+  },
+  "sources": {
+    "main": "footage/raw/2026-12-tips-banco-de-datos/main.clean.mp4"
+  },
+  "story": {
+    "problem": "Muchas empresas tratan datos personales sin gestionarlos adecuadamente.",
+    "whyItMatters": "En muchos casos la gestión adecuada es una obligación legal, no solo una buena práctica.",
+    "riskOrOpportunity": "Riesgos legales, incidentes de seguridad, sanciones y afectaciones para la organización.",
+    "openQuestion": "¿Qué puntos clave debe cumplir una buena gestión del banco de datos?",
+    "payoff": "9 tips concretos; una buena gestión reduce riesgos y refuerza confianza y reputación.",
+    "cta": "Revoredo Abogados asesora en cumplimiento normativo y protección de datos."
+  },
+  "segments": [
+    {
+      "id": "S01.a",
+      "source": "main",
+      "in": 7.97,
+      "out": 8.19,
+      "role": "hook",
+      "purpose": "Gancho: tips",
+      "framing": {
+        "preset": "medium",
+        "focusY": 0.36,
+        "zoomFrom": 1.0,
+        "zoomTo": 1.03
+      },
+      "nativeCodes": [
+        "hook",
+        "open-loop"
+      ],
+      "rationale": "Toma limpia de la presentadora: «Tips para gestionar correctamente tu banco de datos personales.»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S01.b",
+      "source": "main",
+      "in": 8.29,
+      "out": 10.75,
+      "role": "hook",
+      "purpose": "Gancho: tips",
+      "framing": {
+        "preset": "medium",
+        "focusY": 0.36,
+        "zoomFrom": 1.04,
+        "zoomTo": 1.071
+      },
+      "nativeCodes": [
+        "hook",
+        "open-loop"
+      ],
+      "rationale": "Toma limpia de la presentadora: «Tips para gestionar correctamente tu banco de datos personales.» · micro-corte de silencio",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S02",
+      "source": "main",
+      "in": 21.52,
+      "out": 23.9,
+      "role": "context",
+      "purpose": "Premisa",
+      "framing": {
+        "preset": "close",
+        "focusY": 0.36,
+        "zoomFrom": 1.12,
+        "zoomTo": 1.154
+      },
+      "nativeCodes": [
+        "scale-change"
+      ],
+      "rationale": "Toma limpia de la presentadora: «La gestión adecuada de un banco de datos personales»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S03",
+      "source": "main",
+      "in": 25.95,
+      "out": 27.18,
+      "role": "context",
+      "purpose": "Premisa",
+      "framing": {
+        "preset": "medium",
+        "focusY": 0.36,
+        "zoomFrom": 1.0,
+        "zoomTo": 1.03
+      },
+      "nativeCodes": [
+        "punch-in"
+      ],
+      "rationale": "Toma limpia de la presentadora: «no solo es buena práctica:»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S04",
+      "source": "main",
+      "in": 30.51,
+      "out": 33.37,
+      "role": "tension",
+      "purpose": "Obligación legal",
+      "framing": {
+        "preset": "close",
+        "focusY": 0.36,
+        "zoomFrom": 1.12,
+        "zoomTo": 1.154
+      },
+      "nativeCodes": [
+        "antihook"
+      ],
+      "rationale": "Toma limpia de la presentadora: «en muchos casos también constituye una obligación legal.»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S05",
+      "source": "main",
+      "in": 37.29,
+      "out": 40.35,
+      "role": "tension",
+      "purpose": "Riesgos",
+      "framing": {
+        "preset": "medium",
+        "focusY": 0.36,
+        "zoomFrom": 1.0,
+        "zoomTo": 1.03
+      },
+      "nativeCodes": [
+        "build-up"
+      ],
+      "rationale": "Toma limpia de la presentadora: «Una administración deficiente puede generar riesgos legales,»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S06",
+      "source": "main",
+      "in": 42.32,
+      "out": 43.55,
+      "role": "tension",
+      "purpose": "Riesgos",
+      "framing": {
+        "preset": "close",
+        "focusY": 0.36,
+        "zoomFrom": 1.12,
+        "zoomTo": 1.154
+      },
+      "nativeCodes": [
+        "strategic-text"
+      ],
+      "rationale": "Toma limpia de la presentadora: «incidentes de seguridad,»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S07",
+      "source": "main",
+      "in": 45.66,
+      "out": 47.0,
+      "role": "tension",
+      "purpose": "Riesgos",
+      "framing": {
+        "preset": "medium",
+        "focusY": 0.36,
+        "zoomFrom": 1.0,
+        "zoomTo": 1.03
+      },
+      "nativeCodes": [
+        "strategic-text"
+      ],
+      "rationale": "Toma limpia de la presentadora: «sanciones y afectaciones»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S08",
+      "source": "main",
+      "in": 49.14,
+      "out": 50.01,
+      "role": "tension",
+      "purpose": "Riesgos",
+      "framing": {
+        "preset": "close",
+        "focusY": 0.36,
+        "zoomFrom": 1.12,
+        "zoomTo": 1.154
+      },
+      "nativeCodes": [
+        "scale-change"
+      ],
+      "rationale": "Toma limpia de la presentadora: «para la organización.»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S09",
+      "source": "main",
+      "in": 53.19,
+      "out": 54.85,
+      "role": "development",
+      "purpose": "Lista",
+      "framing": {
+        "preset": "medium",
+        "focusY": 0.36,
+        "zoomFrom": 1.0,
+        "zoomTo": 1.03
+      },
+      "nativeCodes": [
+        "open-loop",
+        "pattern-interrupt"
+      ],
+      "rationale": "Toma limpia de la presentadora: «Algunos puntos clave a considerar:»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S10",
+      "source": "main",
+      "in": 57.1,
+      "out": 58.77,
+      "role": "development",
+      "purpose": "Tip 1",
+      "framing": {
+        "preset": "close",
+        "focusY": 0.36,
+        "zoomFrom": 1.12,
+        "zoomTo": 1.154
+      },
+      "nativeCodes": [
+        "strategic-text"
+      ],
+      "rationale": "Toma limpia de la presentadora: «Identifica qué datos recopilas.»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S11",
+      "source": "main",
+      "in": 62.35,
+      "out": 64.1,
+      "role": "development",
+      "purpose": "Tip 2",
+      "framing": {
+        "preset": "medium",
+        "focusY": 0.36,
+        "zoomFrom": 1.0,
+        "zoomTo": 1.03
+      },
+      "nativeCodes": [
+        "strategic-text"
+      ],
+      "rationale": "Toma limpia de la presentadora: «Define una finalidad clara.»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S12",
+      "source": "main",
+      "in": 66.38,
+      "out": 68.04,
+      "role": "development",
+      "purpose": "Tip 3",
+      "framing": {
+        "preset": "close",
+        "focusY": 0.36,
+        "zoomFrom": 1.12,
+        "zoomTo": 1.154
+      },
+      "nativeCodes": [
+        "strategic-text"
+      ],
+      "rationale": "Toma limpia de la presentadora: «Obtén un consentimiento válido.»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S13",
+      "source": "main",
+      "in": 73.77,
+      "out": 75.73,
+      "role": "development",
+      "purpose": "Tip 4",
+      "framing": {
+        "preset": "medium",
+        "focusY": 0.36,
+        "zoomFrom": 1.0,
+        "zoomTo": 1.03
+      },
+      "nativeCodes": [
+        "strategic-text"
+      ],
+      "rationale": "Toma limpia de la presentadora: «Mantén medidas de seguridad adecuadas.»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S14",
+      "source": "main",
+      "in": 77.99,
+      "out": 79.25,
+      "role": "development",
+      "purpose": "Tip 5",
+      "framing": {
+        "preset": "close",
+        "focusY": 0.36,
+        "zoomFrom": 1.12,
+        "zoomTo": 1.154
+      },
+      "nativeCodes": [
+        "strategic-text"
+      ],
+      "rationale": "Toma limpia de la presentadora: «Controla los accesos.»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S15",
+      "source": "main",
+      "in": 81.73,
+      "out": 83.31,
+      "role": "development",
+      "purpose": "Tip 6",
+      "framing": {
+        "preset": "medium",
+        "focusY": 0.36,
+        "zoomFrom": 1.0,
+        "zoomTo": 1.03
+      },
+      "nativeCodes": [
+        "strategic-text"
+      ],
+      "rationale": "Toma limpia de la presentadora: «Mantén la información actualizada.»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S16",
+      "source": "main",
+      "in": 89.86,
+      "out": 91.76,
+      "role": "development",
+      "purpose": "Tip 7",
+      "framing": {
+        "preset": "close",
+        "focusY": 0.36,
+        "zoomFrom": 1.12,
+        "zoomTo": 1.154
+      },
+      "nativeCodes": [
+        "strategic-text"
+      ],
+      "rationale": "Toma limpia de la presentadora: «Establece los plazos de conservación.»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S17",
+      "source": "main",
+      "in": 94.66,
+      "out": 95.77,
+      "role": "development",
+      "purpose": "Tip 8",
+      "framing": {
+        "preset": "medium",
+        "focusY": 0.36,
+        "zoomFrom": 1.0,
+        "zoomTo": 1.03
+      },
+      "nativeCodes": [
+        "strategic-text"
+      ],
+      "rationale": "Toma limpia de la presentadora: «Capacita a tu equipo.»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S18",
+      "source": "main",
+      "in": 98.67,
+      "out": 100.52,
+      "role": "development",
+      "purpose": "Tip 9",
+      "framing": {
+        "preset": "close",
+        "focusY": 0.36,
+        "zoomFrom": 1.12,
+        "zoomTo": 1.154
+      },
+      "nativeCodes": [
+        "strategic-text"
+      ],
+      "rationale": "Toma limpia de la presentadora: «Verifica obligaciones regulatorias.»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S19",
+      "source": "main",
+      "in": 110.89,
+      "out": 111.64,
+      "role": "resolution",
+      "purpose": "Cierre",
+      "framing": {
+        "preset": "medium",
+        "focusY": 0.36,
+        "zoomFrom": 1.0,
+        "zoomTo": 1.03
+      },
+      "nativeCodes": [
+        "rhythm-change"
+      ],
+      "rationale": "Toma limpia de la presentadora: «Y recuerda:»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S20",
+      "source": "main",
+      "in": 111.82,
+      "out": 113.75,
+      "role": "resolution",
+      "purpose": "Cierre",
+      "framing": {
+        "preset": "close",
+        "focusY": 0.36,
+        "zoomFrom": 1.12,
+        "zoomTo": 1.154
+      },
+      "nativeCodes": [
+        "scale-change"
+      ],
+      "rationale": "Toma limpia de la presentadora: «una buena gestión de datos personales»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S21",
+      "source": "main",
+      "in": 120.15,
+      "out": 122.17,
+      "role": "resolution",
+      "purpose": "Cierre",
+      "framing": {
+        "preset": "medium",
+        "focusY": 0.36,
+        "zoomFrom": 1.0,
+        "zoomTo": 1.03
+      },
+      "nativeCodes": [
+        "punch-in"
+      ],
+      "rationale": "Toma limpia de la presentadora: «no solo reduce riesgos legales,»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S22",
+      "source": "main",
+      "in": 130.02,
+      "out": 133.73,
+      "role": "resolution",
+      "purpose": "Payoff",
+      "framing": {
+        "preset": "close",
+        "focusY": 0.36,
+        "zoomFrom": 1.12,
+        "zoomTo": 1.154
+      },
+      "nativeCodes": [
+        "payoff"
+      ],
+      "rationale": "Toma limpia de la presentadora: «también refuerza la confianza y reputación de la organización.»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S23",
+      "source": "main",
+      "in": 135.76,
+      "out": 136.89,
+      "role": "cta",
+      "purpose": "Marca",
+      "framing": {
+        "preset": "medium",
+        "focusY": 0.36,
+        "zoomFrom": 1.0,
+        "zoomTo": 1.03
+      },
+      "nativeCodes": [
+        "scale-change"
+      ],
+      "rationale": "Toma limpia de la presentadora: «En Revoredo Abogados»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S24",
+      "source": "main",
+      "in": 139.87,
+      "out": 142.35,
+      "role": "cta",
+      "purpose": "Servicio",
+      "framing": {
+        "preset": "close",
+        "focusY": 0.36,
+        "zoomFrom": 1.12,
+        "zoomTo": 1.154
+      },
+      "nativeCodes": [
+        "visual-stimulus"
+      ],
+      "rationale": "Toma limpia de la presentadora: «asesoramos a empresas en cumplimiento normativo,»",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S25",
+      "source": "main",
+      "in": 143.99,
+      "out": 145.44,
+      "role": "cta",
+      "purpose": "Servicio",
+      "framing": {
+        "preset": "medium",
+        "focusY": 0.36,
+        "zoomFrom": 1.0,
+        "zoomTo": 1.03
+      },
+      "nativeCodes": [
+        "visual-stimulus"
+      ],
+      "rationale": "Toma limpia de la presentadora: «protección de datos personales» · toma de la presentadora (la primera era la voz dictada)",
+      "transitionIn": "cut"
+    },
+    {
+      "id": "S26",
+      "source": "main",
+      "in": 158.67,
+      "out": 161.88,
+      "role": "cta",
+      "purpose": "Servicio",
+      "framing": {
+        "preset": "close",
+        "focusY": 0.36,
+        "zoomFrom": 1.12,
+        "zoomTo": 1.154
+      },
+      "nativeCodes": [
+        "payoff"
+      ],
+      "rationale": "Toma limpia de la presentadora: «y gestión de riesgos legales asociados al tratamiento de la información.»",
+      "transitionIn": "cut"
+    }
+  ],
+  "graphics": [
+    {
+      "id": "G01",
+      "component": "TechList",
+      "start": 37.4,
+      "end": 50.0,
+      "function": "comprension",
+      "props": {
+        "title": "Una mala gestión genera",
+        "items": [
+          "Riesgos legales",
+          "Incidentes de seguridad",
+          "Sanciones",
+          "Afectaciones para la organización"
+        ],
+        "numbered": false,
+        "compact": false,
+        "scene": true,
+        "revealAtSource": [
+          39.2,
+          42.4,
+          45.75,
+          46.4
+        ]
+      },
+      "rationale": "Escena: consecuencias de una mala gestión, al ritmo de la voz."
+    },
+    {
+      "id": "G02",
+      "component": "TechList",
+      "start": 57.1,
+      "end": 100.6,
+      "function": "comprension",
+      "props": {
+        "title": "Puntos clave",
+        "items": [
+          "Identifica tus datos",
+          "Define una finalidad clara",
+          "Obtén consentimiento válido",
+          "Mantén medidas de seguridad",
+          "Controla los accesos",
+          "Actualiza la información",
+          "Fija plazos de conservación",
+          "Capacita a tu equipo",
+          "Verifica obligaciones"
+        ],
+        "numbered": true,
+        "compact": true,
+        "scene": true,
+        "sceneScale": 1.15,
+        "revealAtSource": [
+          57.16,
+          62.41,
+          66.44,
+          73.83,
+          78.05,
+          81.79,
+          89.92,
+          94.72,
+          98.73
+        ]
+      },
+      "rationale": "Escena: checklist de 9 tips que se arma con cada frase."
+    }
+  ],
+  "broll": [
+    {
+      "id": "B01",
+      "start": 22.4,
+      "end": 23.84,
+      "src": "b-roll/library/cv-datacenter-servidores.mp4",
+      "trimStart": 1.0,
+      "layout": "full",
+      "phrase": "…un banco de datos personales",
+      "concept": "Banco de datos",
+      "function": "Hace tangible el concepto.",
+      "description": "datacenter servidores",
+      "provider": "Canva · proyecto B-roll Revoredo (DAHajweotaM) · cv-datacenter-servidores",
+      "license": "Canva Content License: usar dentro de videos editados; no redistribuir el clip aislado"
+    },
+    {
+      "id": "B02",
+      "start": 31.6,
+      "end": 33.31,
+      "src": "b-roll/library/cv-firma-documento-manos.mp4",
+      "trimStart": 3.0,
+      "layout": "full",
+      "phrase": "…constituye una obligación legal",
+      "concept": "Obligación legal",
+      "function": "Refuerza el giro de buena práctica a obligación.",
+      "description": "firma documento manos",
+      "provider": "Canva · proyecto B-roll Revoredo (DAHajweotaM) · cv-firma-documento-manos",
+      "license": "Canva Content License: usar dentro de videos editados; no redistribuir el clip aislado"
+    },
+    {
+      "id": "B03",
+      "start": 120.9,
+      "end": 122.1,
+      "src": "b-roll/library/cv-candado-ciberseguridad.mp4",
+      "trimStart": 1.0,
+      "layout": "full",
+      "phrase": "…reduce riesgos legales",
+      "concept": "Protección",
+      "function": "Estímulo visual en el cierre.",
+      "description": "candado ciberseguridad",
+      "provider": "Canva · proyecto B-roll Revoredo (DAHajweotaM) · cv-candado-ciberseguridad",
+      "license": "Canva Content License: usar dentro de videos editados; no redistribuir el clip aislado"
+    },
+    {
+      "id": "B04",
+      "start": 131.2,
+      "end": 133.67,
+      "src": "b-roll/library/cv-directivos-reunion-sofa.mp4",
+      "trimStart": 1.0,
+      "layout": "full",
+      "phrase": "…confianza y reputación",
+      "concept": "Confianza",
+      "function": "Ilustra el beneficio reputacional.",
+      "description": "directivos reunion sofa",
+      "provider": "Canva · proyecto B-roll Revoredo (DAHajweotaM) · cv-directivos-reunion-sofa",
+      "license": "Canva Content License: usar dentro de videos editados; no redistribuir el clip aislado"
+    },
+    {
+      "id": "B05",
+      "start": 140.2,
+      "end": 142.3,
+      "src": "b-roll/library/cv-reunion-ejecutivos-laptop.mp4",
+      "trimStart": 1.0,
+      "layout": "full",
+      "phrase": "asesoramos a empresas…",
+      "concept": "Asesoría",
+      "function": "Muestra el servicio.",
+      "description": "reunion ejecutivos laptop",
+      "provider": "Canva · proyecto B-roll Revoredo (DAHajweotaM) · cv-reunion-ejecutivos-laptop",
+      "license": "Canva Content License: usar dentro de videos editados; no redistribuir el clip aislado"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "wordsPerGroup": 3,
+    "emphasis": [
+      "Tips",
+      "datos",
+      "personales",
+      "obligación",
+      "legal",
+      "riesgos",
+      "seguridad",
+      "sanciones",
+      "consentimiento",
+      "accesos",
+      "confianza",
+      "reputación",
+      "Revoredo",
+      "normativo"
+    ],
+    "words": [
+      {
+        "w": "Tips",
+        "s": 7.86,
+        "e": 8.3
+      },
+      {
+        "w": "para",
+        "s": 8.3,
+        "e": 8.54
+      },
+      {
+        "w": "gestionar",
+        "s": 8.54,
+        "e": 9.0
+      },
+      {
+        "w": "correctamente",
+        "s": 9.0,
+        "e": 9.54
+      },
+      {
+        "w": "tu",
+        "s": 9.54,
+        "e": 9.74
+      },
+      {
+        "w": "banco",
+        "s": 9.74,
+        "e": 9.92
+      },
+      {
+        "w": "de",
+        "s": 9.92,
+        "e": 10.02
+      },
+      {
+        "w": "datos",
+        "s": 10.02,
+        "e": 10.2
+      },
+      {
+        "w": "personales.",
+        "s": 10.2,
+        "e": 10.92
+      },
+      {
+        "w": "La",
+        "s": 21.46,
+        "e": 21.76
+      },
+      {
+        "w": "gestión",
+        "s": 21.76,
+        "e": 22.18
+      },
+      {
+        "w": "adecuada",
+        "s": 22.18,
+        "e": 22.64
+      },
+      {
+        "w": "de",
+        "s": 22.64,
+        "e": 22.72
+      },
+      {
+        "w": "un",
+        "s": 22.72,
+        "e": 22.84
+      },
+      {
+        "w": "banco",
+        "s": 22.84,
+        "e": 23.02
+      },
+      {
+        "w": "de",
+        "s": 23.02,
+        "e": 23.08
+      },
+      {
+        "w": "datos",
+        "s": 23.08,
+        "e": 23.28
+      },
+      {
+        "w": "personales",
+        "s": 23.28,
+        "e": 23.98
+      },
+      {
+        "w": "no",
+        "s": 25.89,
+        "e": 26.25
+      },
+      {
+        "w": "solo",
+        "s": 26.25,
+        "e": 26.39
+      },
+      {
+        "w": "es",
+        "s": 26.39,
+        "e": 26.51
+      },
+      {
+        "w": "buena",
+        "s": 26.51,
+        "e": 26.69
+      },
+      {
+        "w": "práctica:",
+        "s": 26.69,
+        "e": 27.13
+      },
+      {
+        "w": "en",
+        "s": 30.45,
+        "e": 30.75
+      },
+      {
+        "w": "muchos",
+        "s": 30.75,
+        "e": 31.03
+      },
+      {
+        "w": "casos",
+        "s": 31.03,
+        "e": 31.39
+      },
+      {
+        "w": "también",
+        "s": 31.39,
+        "e": 31.85
+      },
+      {
+        "w": "constituye",
+        "s": 31.85,
+        "e": 32.45
+      },
+      {
+        "w": "una",
+        "s": 32.45,
+        "e": 32.67
+      },
+      {
+        "w": "obligación",
+        "s": 32.67,
+        "e": 33.07
+      },
+      {
+        "w": "legal.",
+        "s": 33.07,
+        "e": 33.37
+      },
+      {
+        "w": "Una",
+        "s": 37.23,
+        "e": 37.69
+      },
+      {
+        "w": "administración",
+        "s": 37.69,
+        "e": 38.19
+      },
+      {
+        "w": "deficiente",
+        "s": 38.19,
+        "e": 38.81
+      },
+      {
+        "w": "puede",
+        "s": 38.81,
+        "e": 39.15
+      },
+      {
+        "w": "generar",
+        "s": 39.15,
+        "e": 39.65
+      },
+      {
+        "w": "riesgos",
+        "s": 39.65,
+        "e": 39.97
+      },
+      {
+        "w": "legales,",
+        "s": 39.97,
+        "e": 40.41
+      },
+      {
+        "w": "incidentes",
+        "s": 42.26,
+        "e": 43.02
+      },
+      {
+        "w": "de",
+        "s": 43.02,
+        "e": 43.12
+      },
+      {
+        "w": "seguridad,",
+        "s": 43.12,
+        "e": 43.42
+      },
+      {
+        "w": "sanciones",
+        "s": 45.6,
+        "e": 46.18
+      },
+      {
+        "w": "y",
+        "s": 46.18,
+        "e": 46.36
+      },
+      {
+        "w": "afectaciones",
+        "s": 46.36,
+        "e": 46.96
+      },
+      {
+        "w": "para",
+        "s": 49.08,
+        "e": 49.64
+      },
+      {
+        "w": "la",
+        "s": 49.64,
+        "e": 49.78
+      },
+      {
+        "w": "organización.",
+        "s": 49.78,
+        "e": 50.1
+      },
+      {
+        "w": "Algunos",
+        "s": 53.13,
+        "e": 53.67
+      },
+      {
+        "w": "puntos",
+        "s": 53.67,
+        "e": 53.95
+      },
+      {
+        "w": "clave",
+        "s": 53.95,
+        "e": 54.17
+      },
+      {
+        "w": "a",
+        "s": 54.17,
+        "e": 54.35
+      },
+      {
+        "w": "considerar:",
+        "s": 54.35,
+        "e": 54.89
+      },
+      {
+        "w": "Identifica",
+        "s": 57.04,
+        "e": 57.82
+      },
+      {
+        "w": "qué",
+        "s": 57.82,
+        "e": 57.98
+      },
+      {
+        "w": "datos",
+        "s": 57.98,
+        "e": 58.2
+      },
+      {
+        "w": "recopilas.",
+        "s": 58.2,
+        "e": 58.82
+      },
+      {
+        "w": "Define",
+        "s": 62.29,
+        "e": 63.01
+      },
+      {
+        "w": "una",
+        "s": 63.01,
+        "e": 63.21
+      },
+      {
+        "w": "finalidad",
+        "s": 63.21,
+        "e": 63.71
+      },
+      {
+        "w": "clara.",
+        "s": 63.71,
+        "e": 64.07
+      },
+      {
+        "w": "Obtén",
+        "s": 66.32,
+        "e": 66.84
+      },
+      {
+        "w": "un",
+        "s": 66.84,
+        "e": 67.02
+      },
+      {
+        "w": "consentimiento",
+        "s": 67.02,
+        "e": 67.56
+      },
+      {
+        "w": "válido.",
+        "s": 67.56,
+        "e": 68.02
+      },
+      {
+        "w": "Mantén",
+        "s": 73.71,
+        "e": 74.33
+      },
+      {
+        "w": "medidas",
+        "s": 74.33,
+        "e": 74.65
+      },
+      {
+        "w": "de",
+        "s": 74.65,
+        "e": 74.89
+      },
+      {
+        "w": "seguridad",
+        "s": 74.89,
+        "e": 75.21
+      },
+      {
+        "w": "adecuadas.",
+        "s": 75.21,
+        "e": 75.81
+      },
+      {
+        "w": "Controla",
+        "s": 77.93,
+        "e": 78.59
+      },
+      {
+        "w": "los",
+        "s": 78.59,
+        "e": 78.81
+      },
+      {
+        "w": "accesos.",
+        "s": 78.81,
+        "e": 79.33
+      },
+      {
+        "w": "Mantén",
+        "s": 81.67,
+        "e": 82.21
+      },
+      {
+        "w": "la",
+        "s": 82.21,
+        "e": 82.37
+      },
+      {
+        "w": "información",
+        "s": 82.37,
+        "e": 82.69
+      },
+      {
+        "w": "actualizada.",
+        "s": 82.69,
+        "e": 83.25
+      },
+      {
+        "w": "Establece",
+        "s": 89.8,
+        "e": 90.54
+      },
+      {
+        "w": "los",
+        "s": 90.54,
+        "e": 90.74
+      },
+      {
+        "w": "plazos",
+        "s": 90.74,
+        "e": 91.04
+      },
+      {
+        "w": "de",
+        "s": 91.04,
+        "e": 91.18
+      },
+      {
+        "w": "conservación.",
+        "s": 91.18,
+        "e": 91.72
+      },
+      {
+        "w": "Capacita",
+        "s": 94.6,
+        "e": 95.26
+      },
+      {
+        "w": "a",
+        "s": 95.26,
+        "e": 95.34
+      },
+      {
+        "w": "tu",
+        "s": 95.34,
+        "e": 95.4
+      },
+      {
+        "w": "equipo.",
+        "s": 95.4,
+        "e": 95.68
+      },
+      {
+        "w": "Verifica",
+        "s": 98.61,
+        "e": 99.25
+      },
+      {
+        "w": "obligaciones",
+        "s": 99.25,
+        "e": 99.81
+      },
+      {
+        "w": "regulatorias.",
+        "s": 99.81,
+        "e": 100.57
+      },
+      {
+        "w": "Y",
+        "s": 110.83,
+        "e": 111.21
+      },
+      {
+        "w": "recuerda:",
+        "s": 111.21,
+        "e": 111.69
+      },
+      {
+        "w": "una",
+        "s": 111.73,
+        "e": 112.19
+      },
+      {
+        "w": "buena",
+        "s": 112.19,
+        "e": 112.43
+      },
+      {
+        "w": "gestión",
+        "s": 112.43,
+        "e": 112.83
+      },
+      {
+        "w": "de",
+        "s": 112.83,
+        "e": 112.91
+      },
+      {
+        "w": "datos",
+        "s": 112.91,
+        "e": 113.11
+      },
+      {
+        "w": "personales",
+        "s": 113.11,
+        "e": 113.81
+      },
+      {
+        "w": "no",
+        "s": 120.09,
+        "e": 120.45
+      },
+      {
+        "w": "solo",
+        "s": 120.45,
+        "e": 120.75
+      },
+      {
+        "w": "reduce",
+        "s": 120.75,
+        "e": 121.27
+      },
+      {
+        "w": "riesgos",
+        "s": 121.27,
+        "e": 121.73
+      },
+      {
+        "w": "legales,",
+        "s": 121.73,
+        "e": 122.23
+      },
+      {
+        "w": "también",
+        "s": 129.96,
+        "e": 130.5
+      },
+      {
+        "w": "refuerza",
+        "s": 130.5,
+        "e": 131.0
+      },
+      {
+        "w": "la",
+        "s": 131.0,
+        "e": 131.18
+      },
+      {
+        "w": "confianza",
+        "s": 131.18,
+        "e": 131.8
+      },
+      {
+        "w": "y",
+        "s": 131.8,
+        "e": 132.0
+      },
+      {
+        "w": "reputación",
+        "s": 132.0,
+        "e": 132.8
+      },
+      {
+        "w": "de",
+        "s": 132.8,
+        "e": 132.98
+      },
+      {
+        "w": "la",
+        "s": 132.98,
+        "e": 133.12
+      },
+      {
+        "w": "organización.",
+        "s": 133.12,
+        "e": 133.66
+      },
+      {
+        "w": "En",
+        "s": 135.7,
+        "e": 136.04
+      },
+      {
+        "w": "Revoredo",
+        "s": 136.04,
+        "e": 136.42
+      },
+      {
+        "w": "Abogados",
+        "s": 136.42,
+        "e": 136.92
+      },
+      {
+        "w": "asesoramos",
+        "s": 139.81,
+        "e": 140.61
+      },
+      {
+        "w": "a",
+        "s": 140.61,
+        "e": 140.81
+      },
+      {
+        "w": "empresas",
+        "s": 140.81,
+        "e": 141.09
+      },
+      {
+        "w": "en",
+        "s": 141.09,
+        "e": 141.39
+      },
+      {
+        "w": "cumplimiento",
+        "s": 141.39,
+        "e": 141.77
+      },
+      {
+        "w": "normativo,",
+        "s": 141.77,
+        "e": 142.27
+      },
+      {
+        "w": "protección",
+        "s": 144.04,
+        "e": 144.5
+      },
+      {
+        "w": "de",
+        "s": 144.5,
+        "e": 144.63
+      },
+      {
+        "w": "datos",
+        "s": 144.63,
+        "e": 144.88
+      },
+      {
+        "w": "personales",
+        "s": 144.88,
+        "e": 145.34
+      },
+      {
+        "w": "y",
+        "s": 158.68,
+        "e": 158.9
+      },
+      {
+        "w": "gestión",
+        "s": 158.9,
+        "e": 159.32
+      },
+      {
+        "w": "de",
+        "s": 159.32,
+        "e": 159.48
+      },
+      {
+        "w": "riesgos",
+        "s": 159.48,
+        "e": 159.76
+      },
+      {
+        "w": "legales",
+        "s": 159.76,
+        "e": 160.32
+      },
+      {
+        "w": "asociados",
+        "s": 160.32,
+        "e": 160.84
+      },
+      {
+        "w": "al",
+        "s": 160.84,
+        "e": 161.0
+      },
+      {
+        "w": "tratamiento",
+        "s": 161.0,
+        "e": 161.44
+      },
+      {
+        "w": "de",
+        "s": 161.44,
+        "e": 161.54
+      },
+      {
+        "w": "la",
+        "s": 161.54,
+        "e": 161.68
+      },
+      {
+        "w": "información.",
+        "s": 161.68,
+        "e": 161.84
+      }
+    ],
+    "replace": {}
+  },
+  "audio": {
+    "voiceGainDb": 0,
+    "music": null,
+    "sfx": []
+  },
+  "endCard": {
+    "enabled": true,
+    "durationSec": 2.2,
+    "line": "Tenemos una conversación pendiente",
+    "action": "Escríbenos"
+  },
+  "showLogo": true,
+  "layout": {
+    "faceTop": 0.26,
+    "faceBottom": 0.44,
+    "backdrop": "light"
+  }
+}

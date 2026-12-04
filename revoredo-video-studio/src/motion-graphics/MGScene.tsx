@@ -60,7 +60,11 @@ const wipe = (p: number) => {
   return `polygon(0% 0%, ${x + 20}% 0%, ${x}% 100%, 0% 100%)`;
 };
 
-export const MGScene: React.FC<{ children: React.ReactNode; durationInFrames: number }> = ({ children, durationInFrames }) => {
+export const MGScene: React.FC<{ children: React.ReactNode; durationInFrames: number; scale?: number }> = ({
+  children,
+  durationInFrames,
+  scale = 1.3,
+}) => {
   const frame = useCurrentFrame();
   const { width } = useVideoConfig();
   const pin = interpolate(frame, [0, IN], [0, 1], { ...clamp, easing: easings.easeInOut });
@@ -77,7 +81,7 @@ export const MGScene: React.FC<{ children: React.ReactNode; durationInFrames: nu
     <AbsoluteFill>
       <AbsoluteFill style={{ clipPath: clip }}>
         <Backdrop />
-        <AbsoluteFill style={{ opacity: contentOpacity, transform: `scale(${content * 1.3})`, transformOrigin: "50% 40%" }}>
+        <AbsoluteFill style={{ opacity: contentOpacity, transform: `scale(${content * scale})`, transformOrigin: "50% 40%" }}>
           {/* Center the graphic in the middle band, clear of the captions (≈64 %). */}
           <ZoneContext.Provider value={{ top: 0.26, bottom: 0.54, band: "middle", tone: "light" }}>{children}</ZoneContext.Provider>
         </AbsoluteFill>
