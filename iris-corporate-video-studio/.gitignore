@@ -1,0 +1,8 @@
+node_modules/
+footage/
+public/media/*.mp4
+exports/
+assets/*.mp3
+*.mov
+*.MOV
+public/musica-fondo.mp3

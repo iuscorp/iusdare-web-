@@ -1,0 +1,765 @@
+{
+ "slug": "trial3-b-vertical",
+ "format": "reel",
+ "fps": 30,
+ "sources": {
+  "A": {
+   "file": "media/A.mp4",
+   "w": 2160,
+   "h": 3840
+  },
+  "B": {
+   "file": "media/B.mp4",
+   "w": 2160,
+   "h": 3840,
+   "words": [
+    {
+     "text": " ¿Qué",
+     "startMs": 520,
+     "endMs": 980
+    },
+    {
+     "text": " tal?",
+     "startMs": 980,
+     "endMs": 1120
+    },
+    {
+     "text": " Buenas",
+     "startMs": 1260,
+     "endMs": 1340
+    },
+    {
+     "text": " tardes,",
+     "startMs": 1340,
+     "endMs": 1660
+    },
+    {
+     "text": " ¿cómo",
+     "startMs": 1700,
+     "endMs": 1820
+    },
+    {
+     "text": " está?",
+     "startMs": 1820,
+     "endMs": 2020
+    },
+    {
+     "text": " Buenas",
+     "startMs": 2440,
+     "endMs": 2620
+    },
+    {
+     "text": " tardes,",
+     "startMs": 2620,
+     "endMs": 2980
+    },
+    {
+     "text": " ¿qué",
+     "startMs": 3120,
+     "endMs": 3440
+    },
+    {
+     "text": " tal?",
+     "startMs": 3440,
+     "endMs": 3680
+    },
+    {
+     "text": " Le",
+     "startMs": 4080,
+     "endMs": 4540
+    },
+    {
+     "text": " preguntaba",
+     "startMs": 4540,
+     "endMs": 5020
+    },
+    {
+     "text": " sobre",
+     "startMs": 5020,
+     "endMs": 5360
+    },
+    {
+     "text": " el",
+     "startMs": 5360,
+     "endMs": 5480
+    },
+    {
+     "text": " expediente,",
+     "startMs": 5480,
+     "endMs": 6100
+    },
+    {
+     "text": " ¿cómo",
+     "startMs": 6180,
+     "endMs": 6340
+    },
+    {
+     "text": " está",
+     "startMs": 6340,
+     "endMs": 6600
+    },
+    {
+     "text": " yendo?",
+     "startMs": 6600,
+     "endMs": 6920
+    },
+    {
+     "text": " Ok,",
+     "startMs": 7500,
+     "endMs": 7820
+    },
+    {
+     "text": " un",
+     "startMs": 7880,
+     "endMs": 8100
+    },
+    {
+     "text": " minutito,",
+     "startMs": 8100,
+     "endMs": 8500
+    },
+    {
+     "text": " voy",
+     "startMs": 8500,
+     "endMs": 8660
+    },
+    {
+     "text": " a",
+     "startMs": 8660,
+     "endMs": 8760
+    },
+    {
+     "text": " entrar",
+     "startMs": 8760,
+     "endMs": 8800
+    },
+    {
+     "text": " aquí",
+     "startMs": 8800,
+     "endMs": 9120
+    },
+    {
+     "text": " a",
+     "startMs": 9120,
+     "endMs": 9200
+    },
+    {
+     "text": " la",
+     "startMs": 9200,
+     "endMs": 9300
+    },
+    {
+     "text": " página.",
+     "startMs": 9300,
+     "endMs": 9580
+    }
+   ]
+  },
+  "C": {
+   "file": "media/C.mp4",
+   "w": 2160,
+   "h": 3840
+  },
+  "D": {
+   "file": "media/D.mp4",
+   "w": 2160,
+   "h": 3840,
+   "words": [
+    {
+     "text": " Seguro",
+     "startMs": 740,
+     "endMs": 1380
+    },
+    {
+     "text": " se",
+     "startMs": 1380,
+     "endMs": 1460
+    },
+    {
+     "text": " cayó.",
+     "startMs": 1460,
+     "endMs": 1780
+    }
+   ]
+  },
+  "F": {
+   "file": "media/F.mp4",
+   "w": 2160,
+   "h": 3840
+  },
+  "G": {
+   "file": "media/G.mp4",
+   "w": 2160,
+   "h": 3840,
+   "words": [
+    {
+     "text": " Para",
+     "startMs": 280,
+     "endMs": 480
+    },
+    {
+     "text": " que",
+     "startMs": 480,
+     "endMs": 580
+    },
+    {
+     "text": " notifiquen",
+     "startMs": 580,
+     "endMs": 1120
+    },
+    {
+     "text": " la",
+     "startMs": 1120,
+     "endMs": 2420
+    },
+    {
+     "text": " sentencia",
+     "startMs": 2420,
+     "endMs": 4580
+    },
+    {
+     "text": " y",
+     "startMs": 4580,
+     "endMs": 4780
+    },
+    {
+     "text": " ver",
+     "startMs": 4780,
+     "endMs": 5020
+    },
+    {
+     "text": " si",
+     "startMs": 5020,
+     "endMs": 5700
+    },
+    {
+     "text": " se",
+     "startMs": 5700,
+     "endMs": 5860
+    },
+    {
+     "text": " va",
+     "startMs": 5860,
+     "endMs": 5980
+    },
+    {
+     "text": " a",
+     "startMs": 5980,
+     "endMs": 6060
+    },
+    {
+     "text": " apelar",
+     "startMs": 6060,
+     "endMs": 6380
+    },
+    {
+     "text": " o",
+     "startMs": 6380,
+     "endMs": 6720
+    },
+    {
+     "text": " no.",
+     "startMs": 6720,
+     "endMs": 6920
+    },
+    {
+     "text": " Habría",
+     "startMs": 7700,
+     "endMs": 8100
+    },
+    {
+     "text": " que",
+     "startMs": 8100,
+     "endMs": 8340
+    },
+    {
+     "text": " tener",
+     "startMs": 8340,
+     "endMs": 9860
+    },
+    {
+     "text": " en",
+     "startMs": 9860,
+     "endMs": 10040
+    },
+    {
+     "text": " cuenta",
+     "startMs": 10040,
+     "endMs": 10320
+    },
+    {
+     "text": " esto.",
+     "startMs": 10320,
+     "endMs": 10560
+    }
+   ]
+  },
+  "I": {
+   "file": "media/I.mp4",
+   "w": 2160,
+   "h": 3840,
+   "words": [
+    {
+     "text": " Siempre",
+     "startMs": 1080,
+     "endMs": 1300
+    },
+    {
+     "text": " puedes",
+     "startMs": 1300,
+     "endMs": 1480
+    },
+    {
+     "text": " confiar",
+     "startMs": 1480,
+     "endMs": 1680
+    },
+    {
+     "text": " en",
+     "startMs": 1680,
+     "endMs": 1760
+    },
+    {
+     "text": " Iris.",
+     "startMs": 1760,
+     "endMs": 2050
+    }
+   ]
+  }
+ },
+ "segments": [
+  {
+   "id": "S00",
+   "kind": "card",
+   "duration": 2.4,
+   "tone": "white"
+  },
+  {
+   "id": "S01",
+   "kind": "footage",
+   "src": "A",
+   "in": 0.6,
+   "out": 2.6,
+   "framing": [
+    {
+     "t": 0,
+     "cx": 1500,
+     "cy": 2000,
+     "z": 1.35
+    }
+   ],
+   "muted": true
+  },
+  {
+   "id": "S02",
+   "kind": "footage",
+   "src": "B",
+   "in": 0.5,
+   "out": 9.65,
+   "framing": [
+    {
+     "t": 0,
+     "cx": 1500,
+     "cy": 1900,
+     "z": 1.3
+    },
+    {
+     "t": 3.5,
+     "cx": 1500,
+     "cy": 1800,
+     "z": 1.5,
+     "move": "cut"
+    },
+    {
+     "t": 7.0,
+     "cx": 1400,
+     "cy": 1900,
+     "z": 1.3,
+     "move": "cut"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "footage",
+   "src": "C",
+   "in": 0.55,
+   "out": 3.1,
+   "framing": [
+    {
+     "t": 0,
+     "cx": 1080,
+     "cy": 1900,
+     "z": 1.0
+    },
+    {
+     "t": 2.55,
+     "cx": 1000,
+     "cy": 1850,
+     "z": 1.12,
+     "move": "push"
+    }
+   ],
+   "muted": true
+  },
+  {
+   "id": "S04",
+   "kind": "footage",
+   "src": "D",
+   "in": 0.45,
+   "out": 2.0,
+   "framing": [
+    {
+     "t": 0,
+     "cx": 1500,
+     "cy": 1700,
+     "z": 1.6
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "footage",
+   "src": "D",
+   "in": 16.5,
+   "out": 19.1,
+   "framing": [
+    {
+     "t": 0,
+     "cx": 1500,
+     "cy": 1750,
+     "z": 1.45
+    },
+    {
+     "t": 2.6,
+     "cx": 1500,
+     "cy": 1700,
+     "z": 1.55,
+     "move": "push"
+    }
+   ],
+   "muted": true
+  },
+  {
+   "id": "S06",
+   "kind": "card",
+   "duration": 1.9,
+   "tone": "white"
+  },
+  {
+   "id": "S07",
+   "kind": "footage",
+   "src": "F",
+   "in": 0.5,
+   "out": 2.8,
+   "framing": [
+    {
+     "t": 0,
+     "cx": 1450,
+     "cy": 2000,
+     "z": 1.35
+    }
+   ],
+   "muted": true
+  },
+  {
+   "id": "S08",
+   "kind": "footage",
+   "src": "G",
+   "in": 0.25,
+   "out": 10.65,
+   "framing": [
+    {
+     "t": 0,
+     "cx": 1080,
+     "cy": 2000,
+     "z": 1.0
+    },
+    {
+     "t": 4.5,
+     "cx": 1300,
+     "cy": 2250,
+     "z": 1.45,
+     "move": "cut"
+    },
+    {
+     "t": 7.6,
+     "cx": 1080,
+     "cy": 2000,
+     "z": 1.05,
+     "move": "cut"
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "kind": "footage",
+   "src": "I",
+   "in": 0.5,
+   "out": 2.6,
+   "framing": [
+    {
+     "t": 0,
+     "cx": 1080,
+     "cy": 1650,
+     "z": 1.5
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "card",
+   "duration": 3.6,
+   "tone": "white"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "hook",
+   "seg": "S00",
+   "at": 0,
+   "until": 2.4,
+   "props": {
+    "lines": [
+     {
+      "text": "POV: tu cliente pide",
+      "accent": [
+       "carga",
+       "cae"
+      ]
+     },
+     {
+      "text": "noticias de su caso",
+      "accent": [
+       "carga",
+       "cae"
+      ]
+     },
+     {
+      "text": "justo cuando el CEJ",
+      "accent": [
+       "carga",
+       "cae"
+      ]
+     },
+     {
+      "text": "se cae",
+      "accent": [
+       "carga",
+       "cae"
+      ]
+     }
+    ],
+    "size": 84,
+    "instant": true
+   }
+  },
+  {
+   "type": "kinetic",
+   "seg": "S06",
+   "at": 0,
+   "until": 1.9,
+   "props": {
+    "lines": [
+     {
+      "text": "La misma llamada."
+     },
+     {
+      "text": "Ahora, con Iris.",
+      "accent": [
+       "Iris."
+      ]
+     }
+    ],
+    "size": 80
+   }
+  },
+  {
+   "type": "ctaText",
+   "seg": "S10",
+   "at": 0.05,
+   "until": 3.6,
+   "props": {
+    "lines": [
+     {
+      "text": "Prueba Iris gratis"
+     },
+     {
+      "text": "durante 30 días.",
+      "accent": [
+       "30",
+       "días."
+      ]
+     }
+    ],
+    "size": 76,
+    "y": 600
+   }
+  },
+  {
+   "type": "url",
+   "seg": "S10",
+   "at": 0,
+   "until": 3.6,
+   "props": {
+    "text": "www.irisapp.pe",
+    "typeFrom": 24,
+    "typeTo": 72,
+    "enterAt": 80,
+    "y": 1000
+   }
+  },
+  {
+   "type": "label",
+   "seg": "S03",
+   "at": 0.15,
+   "until": 2.5,
+   "props": {
+    "kicker": "CEJ",
+    "text": "«No se puede acceder a esta página»"
+   }
+  },
+  {
+   "type": "label",
+   "seg": "S08",
+   "at": 0.2,
+   "until": 4.4,
+   "props": {
+    "kicker": "Con Iris",
+    "text": "El contexto del expediente, listo para revisar"
+   }
+  }
+ ],
+ "subtitles": {
+  "enabled": true,
+  "mute": [
+   [
+    0.0,
+    2.4
+   ],
+   [
+    20.25,
+    22.15
+   ],
+   [
+    36.95,
+    40.55
+   ]
+  ]
+ },
+ "voiceover": [],
+ "music": {
+  "file": "musica-fondo.mp3",
+  "level": 0.13,
+  "ducked": 0.045
+ },
+ "sfx": [
+  {
+   "t": 20.25,
+   "name": "whoosh",
+   "gain": 0.45
+  },
+  {
+   "t": 36.95,
+   "name": "whoosh",
+   "gain": 0.45
+  },
+  {
+   "t": 13.55,
+   "name": "hit",
+   "gain": 0.4
+  },
+  {
+   "t": 37.75,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 37.873,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 37.996,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 38.119,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 38.242,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 38.365,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 38.488,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 38.612,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 38.735,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 38.858,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 38.981,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 39.104,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 39.227,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 39.35,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 39.617,
+   "name": "click",
+   "gain": 0.6
+  },
+  {
+   "t": 40.55,
+   "name": "swell",
+   "gain": 0.5
+  }
+ ],
+ "grade": {
+  "brightness": 0.93,
+  "contrast": 1.12,
+  "saturate": 0.95,
+  "vignette": 0.32
+ },
+ "endCard": {
+  "duration": 3.6,
+  "headline": "Entérate. Entiende. Actúa a tiempo.",
+  "cta": "Prueba Iris gratis durante 30 días",
+  "url": "irisapp.pe"
+ }
+}
