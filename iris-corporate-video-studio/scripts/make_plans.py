@@ -34,7 +34,9 @@ WORDS = {
     "K": W("Sí,@43.50-43.60 justo@43.92-44.16 estoy@44.16-44.44 revisando@44.44-45.16 el@45.16-45.90 expediente@45.90-46.68 y,@46.68-47.56 bueno,@47.56-47.66 todavía@47.66-47.98 no@47.98-48.22 hay@48.22-48.30 ningún@49.68-50.46 movimiento@50.46-50.94 al@50.94-51.30 respecto.@51.30-51.48"),
     "L": W("Es@21.44-21.70 un@21.70-21.98 proceso@21.98-22.54 que@22.54-23.64 está@23.64-23.96 en@23.96-24.36 el@24.36-24.50 juzgado@24.50-24.78 civil,@24.78-26.04 es@27.60-27.78 de@27.78-27.86 daños@27.86-28.48 y@28.48-28.62 perjuicios.@28.62-29.20"),
 }
-VO1_WORDS = W("Si@0.05-0.25 tu@0.25-0.40 cliente@0.40-0.80 te@0.80-0.90 llama@0.90-1.25 para@1.25-1.45 consultar@1.45-2.00 por@2.00-2.15 tu@2.15-2.30 caso,@2.30-2.85 ¿qué@3.10-3.40 haces?@3.40-3.95")
+VO1_WORDS = W("Si@0.05-0.25 tu@0.25-0.40 cliente@0.40-0.80 te@0.80-0.90 llama@0.90-1.25 para@1.25-1.45 consultar@1.45-2.00 por@2.00-2.15 tu@2.15-2.30 caso,@2.30-2.60 ¿qué@2.85-3.10 haces?@3.10-3.55")
+# CTA de Jaritza (recursos: «Prueba gratis en www.irisapp.pe»): voz de 0,65 s a 6,6 s; «www…» ≈ 4,05–6,55 s
+CTA_WORDS = W("¿Quieres@0.65-1.30 comprobarlo@1.30-1.80 con@1.80-1.95 tus@1.95-2.05 propios@2.05-2.35 expedientes?@2.35-2.95 Activa@3.10-3.45 la@3.45-3.52 prueba@3.52-3.75 gratis@3.75-4.05 www.irisapp.pe@4.05-6.60")
 VO2_WORDS = W("Eso@0.05-0.30 no@0.30-0.45 pasaría@0.45-0.95 si@0.95-1.05 tuvieras@1.05-1.55 Iris.@1.55-1.95")
 
 HOOK = {"A": ["POV: tu cliente llama", "por su caso y el CEJ", "no carga"], "B": ["POV: tu cliente pide", "noticias de su caso", "justo cuando el CEJ", "se cae"]}
@@ -123,10 +125,17 @@ def build(kind, fmt):
     segs += twist
     segs += sol
     has_url = kind in ("B", "R")
-    if has_url:
+    cta_voice = kind == "R"
+    if has_url and not cta_voice:
         segs.append({"id": "S10", "kind": "card", "duration": 3.6, "tone": "white"})
         ov.append({"type": "ctaText", "seg": "S10", "at": 0.05, "until": 3.6, "props": {"lines": [{"text": "Prueba Iris gratis"}, {"text": "durante 30 días.", "accent": ["30", "días."]}], "size": 76, "y": 380 if land else 600}})
         ov.append({"type": "url", "seg": "S10", "at": 0, "until": 3.6, "props": {"text": "www.irisapp.pe", "typeFrom": 24, "typeTo": 72, "enterAt": 80, "y": 640 if land else 1000}})
+    elif cta_voice:
+        # CTA hablado por Jaritza: pregunta en pantalla y la barra teclea mientras dice «www.irisapp.pe»
+        segs.append({"id": "S10", "kind": "card", "duration": 7.2, "tone": "white"})
+        ov.append({"type": "ctaText", "seg": "S10", "at": 0.05, "until": 3.0, "props": {"lines": [{"text": "¿Quieres comprobarlo"}, {"text": "con tus propios"}, {"text": "expedientes?", "accent": ["expedientes?"]}], "size": 76}})
+        ov.append({"type": "ctaText", "seg": "S10", "at": 3.0, "until": 7.2, "props": {"lines": [{"text": "Activa la prueba", "accent": ["prueba"]}, {"text": "gratis en", "accent": ["gratis"]}], "size": 76, "y": 380 if land else 600}})
+        ov.append({"type": "url", "seg": "S10", "at": 3.0, "until": 7.2, "props": {"text": "www.irisapp.pe", "typeFrom": 32, "typeTo": 107, "enterAt": 112, "y": 640 if land else 1000}})
     # tiempos de salida
     starts, t = {}, 0.0
     for s in segs:
@@ -153,14 +162,19 @@ def build(kind, fmt):
         if s["kind"] == "card" and s["id"] != "S00":
             sfx.append({"t": starts[s["id"]], "name": "whoosh", "gain": 0.45})
     sfx.append({"t": starts["S03"], "name": "hit", "gain": 0.4})
-    if has_url:
+    if has_url and not cta_voice:
         b = starts["S10"]
         sfx += [{"t": round(b + (24 + i * 48 / 13) / FPS, 3), "name": "tick", "gain": 0.3} for i in range(14)]
         sfx.append({"t": round(b + 80 / FPS, 3), "name": "click", "gain": 0.6})
+    elif cta_voice:
+        b = starts["S10"] + 3.0
+        sfx += [{"t": round(b + (32 + i * 75 / 13) / FPS, 3), "name": "tick", "gain": 0.2} for i in range(14)]
+        sfx.append({"t": round(b + 112 / FPS, 3), "name": "click", "gain": 0.5})
+        vo.append({"file": "voice/cta-prueba-gratis.wav", "at": starts["S10"], "gain": 0.75})
     sfx.append({"t": round(total, 3), "name": "swell", "gain": 0.5})
     # palabras de la locución: solo para bajar la música debajo (los subtítulos están silenciados en tarjetas)
     for v in vo:
-        ws = VO1_WORDS if "vo1" in v["file"] else VO2_WORDS
+        ws = VO1_WORDS if "vo1" in v["file"] else CTA_WORDS if "cta" in v["file"] else VO2_WORDS
         v["words"] = [{"text": " " + t, "startMs": round(a * 1000), "endMs": round(b * 1000)} for t, a, b in ws]
     plan = {
         "slug": "", "format": fmt, "fps": FPS, "sources": sources, "segments": segs, "overlays": ov,

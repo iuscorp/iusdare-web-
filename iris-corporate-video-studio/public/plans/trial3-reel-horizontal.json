@@ -561,7 +561,7 @@
   {
    "id": "S10",
    "kind": "card",
-   "duration": 3.6,
+   "duration": 7.2,
    "tone": "white"
   }
  ],
@@ -637,17 +637,42 @@
    "type": "ctaText",
    "seg": "S10",
    "at": 0.05,
-   "until": 3.6,
+   "until": 3.0,
    "props": {
     "lines": [
      {
-      "text": "Prueba Iris gratis"
+      "text": "¿Quieres comprobarlo"
      },
      {
-      "text": "durante 30 días.",
+      "text": "con tus propios"
+     },
+     {
+      "text": "expedientes?",
       "accent": [
-       "30",
-       "días."
+       "expedientes?"
+      ]
+     }
+    ],
+    "size": 76
+   }
+  },
+  {
+   "type": "ctaText",
+   "seg": "S10",
+   "at": 3.0,
+   "until": 7.2,
+   "props": {
+    "lines": [
+     {
+      "text": "Activa la prueba",
+      "accent": [
+       "prueba"
+      ]
+     },
+     {
+      "text": "gratis en",
+      "accent": [
+       "gratis"
       ]
      }
     ],
@@ -658,13 +683,13 @@
   {
    "type": "url",
    "seg": "S10",
-   "at": 0,
-   "until": 3.6,
+   "at": 3.0,
+   "until": 7.2,
    "props": {
     "text": "www.irisapp.pe",
-    "typeFrom": 24,
-    "typeTo": 72,
-    "enterAt": 80,
+    "typeFrom": 32,
+    "typeTo": 107,
+    "enterAt": 112,
     "y": 640
    }
   },
@@ -704,7 +729,7 @@
    ],
    [
     45.2,
-    48.8
+    52.4
    ]
   ]
  },
@@ -762,17 +787,17 @@
     {
      "text": " caso,",
      "startMs": 2300,
-     "endMs": 2850
+     "endMs": 2600
     },
     {
      "text": " ¿qué",
-     "startMs": 3100,
-     "endMs": 3400
+     "startMs": 2850,
+     "endMs": 3100
     },
     {
      "text": " haces?",
-     "startMs": 3400,
-     "endMs": 3950
+     "startMs": 3100,
+     "endMs": 3550
     }
    ]
   },
@@ -812,6 +837,68 @@
      "endMs": 1950
     }
    ]
+  },
+  {
+   "file": "voice/cta-prueba-gratis.wav",
+   "at": 45.2,
+   "gain": 0.75,
+   "words": [
+    {
+     "text": " ¿Quieres",
+     "startMs": 650,
+     "endMs": 1300
+    },
+    {
+     "text": " comprobarlo",
+     "startMs": 1300,
+     "endMs": 1800
+    },
+    {
+     "text": " con",
+     "startMs": 1800,
+     "endMs": 1950
+    },
+    {
+     "text": " tus",
+     "startMs": 1950,
+     "endMs": 2050
+    },
+    {
+     "text": " propios",
+     "startMs": 2050,
+     "endMs": 2350
+    },
+    {
+     "text": " expedientes?",
+     "startMs": 2350,
+     "endMs": 2950
+    },
+    {
+     "text": " Activa",
+     "startMs": 3100,
+     "endMs": 3450
+    },
+    {
+     "text": " la",
+     "startMs": 3450,
+     "endMs": 3520
+    },
+    {
+     "text": " prueba",
+     "startMs": 3520,
+     "endMs": 3750
+    },
+    {
+     "text": " gratis",
+     "startMs": 3750,
+     "endMs": 4050
+    },
+    {
+     "text": " www.irisapp.pe",
+     "startMs": 4050,
+     "endMs": 6600
+    }
+   ]
   }
  ],
  "music": {
@@ -841,82 +928,82 @@
    "gain": 0.4
   },
   {
-   "t": 46.0,
+   "t": 49.267,
    "name": "tick",
-   "gain": 0.3
+   "gain": 0.2
   },
   {
-   "t": 46.123,
+   "t": 49.459,
    "name": "tick",
-   "gain": 0.3
+   "gain": 0.2
   },
   {
-   "t": 46.246,
+   "t": 49.651,
    "name": "tick",
-   "gain": 0.3
+   "gain": 0.2
   },
   {
-   "t": 46.369,
+   "t": 49.844,
    "name": "tick",
-   "gain": 0.3
+   "gain": 0.2
   },
   {
-   "t": 46.492,
+   "t": 50.036,
    "name": "tick",
-   "gain": 0.3
+   "gain": 0.2
   },
   {
-   "t": 46.615,
+   "t": 50.228,
    "name": "tick",
-   "gain": 0.3
+   "gain": 0.2
   },
   {
-   "t": 46.738,
+   "t": 50.421,
    "name": "tick",
-   "gain": 0.3
+   "gain": 0.2
   },
   {
-   "t": 46.862,
+   "t": 50.613,
    "name": "tick",
-   "gain": 0.3
+   "gain": 0.2
   },
   {
-   "t": 46.985,
+   "t": 50.805,
    "name": "tick",
-   "gain": 0.3
+   "gain": 0.2
   },
   {
-   "t": 47.108,
+   "t": 50.997,
    "name": "tick",
-   "gain": 0.3
+   "gain": 0.2
   },
   {
-   "t": 47.231,
+   "t": 51.19,
    "name": "tick",
-   "gain": 0.3
+   "gain": 0.2
   },
   {
-   "t": 47.354,
+   "t": 51.382,
    "name": "tick",
-   "gain": 0.3
+   "gain": 0.2
   },
   {
-   "t": 47.477,
+   "t": 51.574,
    "name": "tick",
-   "gain": 0.3
+   "gain": 0.2
   },
   {
-   "t": 47.6,
+   "t": 51.767,
    "name": "tick",
-   "gain": 0.3
+   "gain": 0.2
   },
   {
-   "t": 47.867,
+   "t": 51.933,
    "name": "click",
-   "gain": 0.6
+   "gain": 0.5
   },
   {
-   "t": 48.8,
+   "t": 52.4,
    "name": "swell",
    "gain": 0.5
   }
