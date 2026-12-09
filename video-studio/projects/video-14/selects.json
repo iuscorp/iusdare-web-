@@ -6,9 +6,8 @@
  },
  {
   "in": 7.3,
-  "out": 8.7,
-  "note": "Corre cinco cuadras",
-  "forceOut": 8.6
+  "out": 8.6,
+  "note": "Corre cinco cuadras"
  },
  {
   "in": 9.7,
@@ -26,24 +25,88 @@
   "note": "Sí."
  },
  {
-  "in": 22.4,
-  "out": 25.2,
-  "note": "De hecho, hay tres que deberías conocer."
+  "in": 150.95,
+  "out": 153.85,
+  "note": "Y hay tres momentos que deberías tener en cuenta."
  },
  {
-  "in": 26.4,
-  "out": 27.25,
+  "in": 155.95,
+  "out": 156.75,
   "note": "Primero,"
  },
  {
-  "in": 30.9,
-  "out": 35.0,
-  "note": "la flagrancia propiamente dicha, es decir, te sorprenden en el mismo momento."
+  "in": 159.3,
+  "out": 162.7,
+  "note": "es flagrancia si te sorprenden en el momento,"
  },
  {
-  "in": 62.95,
-  "out": 67.4,
-  "note": "Por ejemplo, un policía te sorprende llevándote productos sin pagar de una tienda.",
-  "forceOut": 67.35
+  "in": 167.05,
+  "out": 171.1,
+  "note": "por ejemplo, un policía te ve sacando productos sin pagar de una tienda."
+ },
+ {
+  "in": 222.35,
+  "out": 223.2,
+  "note": "Segundo,"
+ },
+ {
+  "in": 227.8,
+  "out": 231.9,
+  "note": "cometes el delito, huyes y te capturan durante la persecución."
+ },
+ {
+  "in": 250.7,
+  "out": 254.3,
+  "note": "¿Pueden perseguirte serenazgo, la policía"
+ },
+ {
+  "in": 267.6,
+  "out": 270.6,
+  "note": "o incluso la propia víctima?"
+ },
+ {
+  "in": 275.85,
+  "out": 279.2,
+  "note": "¿Y te atrapan? Bueno, eso cuenta también como flagrancia."
+ },
+ {
+  "in": 284.5,
+  "out": 292.7,
+  "note": "Tercero. Te encuentran poco después del delito,"
+ },
+ {
+  "in": 292.5,
+  "out": 301.3,
+  "note": "con los objetos robados y las herramientas usadas."
+ },
+ {
+  "in": 301.2,
+  "out": 310.2,
+  "note": "Si bien no te vieron hacerlo, la evidencia te vincula directamente."
+ },
+ {
+  "in": 313.3,
+  "out": 317.2,
+  "note": "Fuera de estos tres supuestos,"
+ },
+ {
+  "in": 321.3,
+  "out": 326.2,
+  "note": "sí necesitan una orden judicial para tu detención."
+ },
+ {
+  "in": 328.3,
+  "out": 335.6,
+  "note": "Sigue a Vocare Iuris para conocer aún más sobre tus derechos."
+ },
+ {
+  "in": 335.85,
+  "out": 338.4,
+  "note": "Y guarda este video,"
+ },
+ {
+  "in": 340.7,
+  "out": 343.1,
+  "note": "aunque esperamos que no tengas que necesitarlo."
  }
 ]
