@@ -146,13 +146,14 @@ export const ChaseScene: React.FC<{times?: ChaseTimes; x?: number; y?: number; s
 };
 
 /** Título-gancho fijo arriba desde el frame 0: plantea la pregunta (bucle abierto) antes de que se diga. */
-export const HookTitle: React.FC<{top: string; main: string; y?: number}> = ({top, main, y = 0.15}) => {
+export const HookTitle: React.FC<{top: string; main: string; bottom?: string; y?: number}> = ({top, main, bottom, y = 0.15}) => {
   const frame = useCurrentFrame();
   const {fps, width, height} = useVideoConfig();
   const p = spring({frame, fps, config: {damping: 12, stiffness: 260}, durationInFrames: 7});
   const pulse = 1 + Math.sin(frame / 6) * 0.018;
   const fsMain = Math.min(118, (width * 0.74) / (main.length * 0.86));
   const fsTop = Math.min(64, (width * 0.7) / (top.length * 0.62));
+  const fsBottom = bottom ? Math.min(56, (width * 0.74) / (bottom.length * 0.56)) : 0;
   return (
     <div
       style={{
@@ -178,6 +179,9 @@ export const HookTitle: React.FC<{top: string; main: string; y?: number}> = ({to
       >
         {main}
       </div>
+      {bottom ? (
+        <div style={{fontFamily: FONTS.card, fontWeight: 800, fontSize: fsBottom, color: COLORS.white, marginTop: 8, textShadow: '0 4px 0 rgba(0,0,0,0.55), 0 0 18px rgba(0,0,0,0.35)'}}>{bottom}</div>
+      ) : null}
     </div>
   );
 };
