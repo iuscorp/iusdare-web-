@@ -1,0 +1,145 @@
+{
+  "checks": [
+    {
+      "name": "Resolución",
+      "ok": true,
+      "level": "ok",
+      "detail": "1080x1920 (revisión)"
+    },
+    {
+      "name": "Bitrate de video",
+      "ok": true,
+      "level": "ok",
+      "detail": "9.0 Mbps"
+    },
+    {
+      "name": "Espacio de color",
+      "ok": true,
+      "level": "ok",
+      "detail": "yuv420p · bt709 · rango tv (esperado bt709/tv como el original)"
+    },
+    {
+      "name": "FPS",
+      "ok": true,
+      "level": "ok",
+      "detail": "30 (footage 30)"
+    },
+    {
+      "name": "Duración",
+      "ok": true,
+      "level": "ok",
+      "detail": "17.30 s (EDL 17.20 s)"
+    },
+    {
+      "name": "Fotogramas negros",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Loudness",
+      "ok": true,
+      "level": "ok",
+      "detail": "-14 LUFS (objetivo −14 ±1)"
+    },
+    {
+      "name": "True peak",
+      "ok": true,
+      "level": "ok",
+      "detail": "-1.7 dBFS"
+    },
+    {
+      "name": "Silencios residuales (>0.6 s)",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Primera palabra en el frame 0",
+      "ok": true,
+      "level": "ok",
+      "detail": "0.01 s"
+    },
+    {
+      "name": "Sincronía de subtítulos",
+      "ok": true,
+      "level": "ok",
+      "detail": "mediana -17 ms, p90 |60| ms, 43/54 palabras alineadas"
+    },
+    {
+      "name": "Ortografía / términos",
+      "ok": false,
+      "level": "warn",
+      "detail": "11 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+    }
+  ],
+  "sync": {
+    "matched": 43,
+    "total": 54,
+    "medianOffset": -0.017000000000000015,
+    "p90AbsOffset": 0.06000000000000005,
+    "mismatches": [
+      {
+        "at": 0.563,
+        "caption": "robó",
+        "heard": "ladrón roba un celular,"
+      },
+      {
+        "at": 10.637,
+        "caption": "dicha",
+        "heard": "(nada)"
+      },
+      {
+        "at": 11.137,
+        "caption": "es",
+        "heard": "(nada)"
+      },
+      {
+        "at": 11.187,
+        "caption": "decir",
+        "heard": "(nada)"
+      },
+      {
+        "at": 11.457,
+        "caption": "te",
+        "heard": "(nada)"
+      },
+      {
+        "at": 11.537,
+        "caption": "sorprenden",
+        "heard": "(nada)"
+      },
+      {
+        "at": 12.057,
+        "caption": "en",
+        "heard": "Por"
+      },
+      {
+        "at": 12.237,
+        "caption": "el",
+        "heard": "Por"
+      },
+      {
+        "at": 12.317,
+        "caption": "mismo",
+        "heard": "Por"
+      },
+      {
+        "at": 12.557,
+        "caption": "momento",
+        "heard": "Por"
+      },
+      {
+        "at": 13.1,
+        "caption": "Por",
+        "heard": "ejemplo,"
+      }
+    ]
+  },
+  "loudness": {
+    "integratedLufs": -14,
+    "lra": 2.7,
+    "truePeakDb": -1.7
+  },
+  "file": "/home/user/iusdare-web-/video-studio/previews/video-14/video-14-preview.mp4"
+}

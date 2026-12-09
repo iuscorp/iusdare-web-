@@ -1,0 +1,305 @@
+{
+ "model": "small",
+ "language": "es",
+ "duration": 17.216,
+ "text": "Un ladrón roba un celular, corre cinco cuadras y lo atrapan. ¿Sigue siendo flagrancia si ya no estaba robando? Sí, de hecho hay tres tipos que deberías conocer. Primero, la flagrancia propia... Por ejemplo, un policía te sorprende llevándote productos sin pagar de una tienda.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.4,
+   "text": "Un ladrón roba un celular, corre cinco cuadras y lo atrapan."
+  },
+  {
+   "start": 3.52,
+   "end": 6.04,
+   "text": "¿Sigue siendo flagrancia si ya no estaba robando?"
+  },
+  {
+   "start": 6.18,
+   "end": 8.84,
+   "text": "Sí, de hecho hay tres tipos que deberías conocer."
+  },
+  {
+   "start": 8.98,
+   "end": 10.34,
+   "text": "Primero, la flagrancia propia..."
+  },
+  {
+   "start": 12.5,
+   "end": 16.94,
+   "text": "Por ejemplo, un policía te sorprende llevándote productos sin pagar de una tienda."
+  }
+ ],
+ "words": [
+  {
+   "w": "Un",
+   "s": 0.0,
+   "e": 0.2,
+   "p": 0.472
+  },
+  {
+   "w": "ladrón",
+   "s": 0.2,
+   "e": 0.56,
+   "p": 0.997
+  },
+  {
+   "w": "roba",
+   "s": 0.56,
+   "e": 0.92,
+   "p": 0.879
+  },
+  {
+   "w": "un",
+   "s": 0.92,
+   "e": 0.92,
+   "p": 0.992
+  },
+  {
+   "w": "celular,",
+   "s": 0.92,
+   "e": 1.3,
+   "p": 0.998
+  },
+  {
+   "w": "corre",
+   "s": 1.54,
+   "e": 1.88,
+   "p": 0.942
+  },
+  {
+   "w": "cinco",
+   "s": 1.88,
+   "e": 2.2,
+   "p": 0.471
+  },
+  {
+   "w": "cuadras",
+   "s": 2.2,
+   "e": 2.8,
+   "p": 0.993
+  },
+  {
+   "w": "y",
+   "s": 2.8,
+   "e": 2.92,
+   "p": 0.888
+  },
+  {
+   "w": "lo",
+   "s": 2.92,
+   "e": 3.02,
+   "p": 0.996
+  },
+  {
+   "w": "atrapan.",
+   "s": 3.02,
+   "e": 3.4,
+   "p": 0.893
+  },
+  {
+   "w": "¿Sigue",
+   "s": 3.52,
+   "e": 3.7,
+   "p": 0.812
+  },
+  {
+   "w": "siendo",
+   "s": 3.7,
+   "e": 3.96,
+   "p": 0.917
+  },
+  {
+   "w": "flagrancia",
+   "s": 3.96,
+   "e": 4.62,
+   "p": 0.581
+  },
+  {
+   "w": "si",
+   "s": 4.62,
+   "e": 5.04,
+   "p": 0.72
+  },
+  {
+   "w": "ya",
+   "s": 5.04,
+   "e": 5.18,
+   "p": 0.983
+  },
+  {
+   "w": "no",
+   "s": 5.18,
+   "e": 5.3,
+   "p": 0.994
+  },
+  {
+   "w": "estaba",
+   "s": 5.3,
+   "e": 5.54,
+   "p": 0.93
+  },
+  {
+   "w": "robando?",
+   "s": 5.54,
+   "e": 6.04,
+   "p": 0.989
+  },
+  {
+   "w": "Sí,",
+   "s": 6.18,
+   "e": 6.3,
+   "p": 0.72
+  },
+  {
+   "w": "de",
+   "s": 6.52,
+   "e": 6.6,
+   "p": 0.985
+  },
+  {
+   "w": "hecho",
+   "s": 6.6,
+   "e": 6.82,
+   "p": 0.995
+  },
+  {
+   "w": "hay",
+   "s": 6.82,
+   "e": 7.08,
+   "p": 0.862
+  },
+  {
+   "w": "tres",
+   "s": 7.08,
+   "e": 7.44,
+   "p": 0.928
+  },
+  {
+   "w": "tipos",
+   "s": 7.44,
+   "e": 7.84,
+   "p": 0.99
+  },
+  {
+   "w": "que",
+   "s": 7.84,
+   "e": 8.06,
+   "p": 0.988
+  },
+  {
+   "w": "deberías",
+   "s": 8.06,
+   "e": 8.4,
+   "p": 0.988
+  },
+  {
+   "w": "conocer.",
+   "s": 8.4,
+   "e": 8.84,
+   "p": 0.998
+  },
+  {
+   "w": "Primero,",
+   "s": 8.98,
+   "e": 9.42,
+   "p": 0.979
+  },
+  {
+   "w": "la",
+   "s": 9.58,
+   "e": 9.64,
+   "p": 0.968
+  },
+  {
+   "w": "flagrancia",
+   "s": 9.64,
+   "e": 10.12,
+   "p": 0.931
+  },
+  {
+   "w": "propia...",
+   "s": 10.12,
+   "e": 10.34,
+   "p": 0.599
+  },
+  {
+   "w": "Por",
+   "s": 12.5,
+   "e": 13.06,
+   "p": 0.001
+  },
+  {
+   "w": "ejemplo,",
+   "s": 13.06,
+   "e": 13.62,
+   "p": 0.975
+  },
+  {
+   "w": "un",
+   "s": 13.9,
+   "e": 14.0,
+   "p": 0.675
+  },
+  {
+   "w": "policía",
+   "s": 14.0,
+   "e": 14.42,
+   "p": 0.515
+  },
+  {
+   "w": "te",
+   "s": 14.42,
+   "e": 14.54,
+   "p": 0.989
+  },
+  {
+   "w": "sorprende",
+   "s": 14.54,
+   "e": 15.0,
+   "p": 0.948
+  },
+  {
+   "w": "llevándote",
+   "s": 15.0,
+   "e": 15.48,
+   "p": 0.618
+  },
+  {
+   "w": "productos",
+   "s": 15.48,
+   "e": 15.82,
+   "p": 0.862
+  },
+  {
+   "w": "sin",
+   "s": 15.82,
+   "e": 16.1,
+   "p": 0.975
+  },
+  {
+   "w": "pagar",
+   "s": 16.1,
+   "e": 16.34,
+   "p": 0.987
+  },
+  {
+   "w": "de",
+   "s": 16.34,
+   "e": 16.52,
+   "p": 0.987
+  },
+  {
+   "w": "una",
+   "s": 16.52,
+   "e": 16.62,
+   "p": 0.993
+  },
+  {
+   "w": "tienda.",
+   "s": 16.62,
+   "e": 16.94,
+   "p": 0.864
+  }
+ ]
+}
