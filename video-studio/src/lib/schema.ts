@@ -140,6 +140,10 @@ export const overlaySchema = z.discriminatedUnion('type', [
   z.object({...base, type: z.literal('denyMark')}),
   z.object({...base, type: z.literal('verdictStamp'), text: z.string(), tone: z.enum(['deny', 'ok']).default('deny')}),
   z.object({...base, type: z.literal('stepList'), title: z.string().optional(), steps: z.array(z.string()), at: z.array(z.number()).optional()}),
+  /** persecución animada con emojis (ladrón → patrulla → ¡atrapado!) */
+  z.object({...base, type: z.literal('chaseScene'), times: z.object({steal: z.number().optional(), run: z.number().optional(), catchAt: z.number().optional(), blocks: z.number().optional()}).optional()}),
+  /** título-gancho arriba desde el frame 0 (pregunta / bucle abierto) */
+  z.object({...base, type: z.literal('hookTitle'), top: z.string(), main: z.string()}),
   /** escena animada con emojis (carro → primo → cámara → papeleta) */
   z.object({
     ...base,

@@ -1,0 +1,49 @@
+[
+ {
+  "in": 3.7,
+  "out": 5.45,
+  "note": "Un ladrón robó un celular."
+ },
+ {
+  "in": 7.3,
+  "out": 8.7,
+  "note": "Corre cinco cuadras",
+  "forceOut": 8.6
+ },
+ {
+  "in": 9.7,
+  "out": 10.75,
+  "note": "y lo atrapa."
+ },
+ {
+  "in": 14.75,
+  "out": 17.75,
+  "note": "¿Sigue siendo flagrancia si ya no estaba robando?"
+ },
+ {
+  "in": 19.05,
+  "out": 19.65,
+  "note": "Sí."
+ },
+ {
+  "in": 22.4,
+  "out": 25.2,
+  "note": "De hecho, hay tres que deberías conocer."
+ },
+ {
+  "in": 26.4,
+  "out": 27.25,
+  "note": "Primero,"
+ },
+ {
+  "in": 30.9,
+  "out": 35.0,
+  "note": "la flagrancia propiamente dicha, es decir, te sorprenden en el mismo momento."
+ },
+ {
+  "in": 62.95,
+  "out": 67.4,
+  "note": "Por ejemplo, un policía te sorprende llevándote productos sin pagar de una tienda.",
+  "forceOut": 67.35
+ }
+]

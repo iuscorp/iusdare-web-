@@ -1,0 +1,462 @@
+{
+ "model": "small",
+ "language": "es",
+ "duration": 130.795,
+ "text": "Un ladrón roba un celular. Corre 5 cuadras y lo corto. Y lo atrapan. ¿Sigue siendo flagrancia si ya no estaba robando? Sí. Sí. De hecho hay tres tipos que deberías conocer. Primero... La flanancia propiamente dicha, es decir, te sorprenden en el mismo momento. Por ejemplo, un policía te sorprende llevando te productos sin pagar de una pierna.",
+ "segments": [
+  {
+   "start": 3.35,
+   "end": 5.01,
+   "text": "Un ladrón roba un celular.",
+   "take": 0
+  },
+  {
+   "start": 7.3,
+   "end": 9.16,
+   "text": "Corre 5 cuadras y lo corto.",
+   "take": 1
+  },
+  {
+   "start": 9.1,
+   "end": 10.34,
+   "text": "Y lo atrapan.",
+   "take": 2
+  },
+  {
+   "start": 14.4,
+   "end": 17.36,
+   "text": "¿Sigue siendo flagrancia si ya no estaba robando?",
+   "take": 3
+  },
+  {
+   "start": 17.76,
+   "end": 17.96,
+   "text": "Sí.",
+   "take": 3
+  },
+  {
+   "start": 18.45,
+   "end": 19.37,
+   "text": "Sí.",
+   "take": 4
+  },
+  {
+   "start": 22.05,
+   "end": 24.83,
+   "text": "De hecho hay tres tipos que deberías conocer.",
+   "take": 5
+  },
+  {
+   "start": 25.8,
+   "end": 27.38,
+   "text": "Primero...",
+   "take": 6
+  },
+  {
+   "start": 30.55,
+   "end": 34.75,
+   "text": "La flanancia propiamente dicha, es decir, te sorprenden en el mismo momento.",
+   "take": 7
+  },
+  {
+   "start": 62.6,
+   "end": 67.1,
+   "text": "Por ejemplo, un policía te sorprende llevando te productos sin pagar de una pierna.",
+   "take": 8
+  }
+ ],
+ "words": [
+  {
+   "w": "Un",
+   "s": 3.6,
+   "e": 3.95,
+   "p": 0.406,
+   "take": 0
+  },
+  {
+   "w": "ladrón",
+   "s": 3.95,
+   "e": 4.33,
+   "p": 0.994,
+   "take": 0
+  },
+  {
+   "w": "roba",
+   "s": 4.33,
+   "e": 4.65,
+   "p": 0.652,
+   "take": 0
+  },
+  {
+   "w": "un",
+   "s": 4.65,
+   "e": 4.65,
+   "p": 0.947,
+   "take": 0
+  },
+  {
+   "w": "celular.",
+   "s": 4.65,
+   "e": 5.01,
+   "p": 0.998,
+   "take": 0
+  },
+  {
+   "w": "Corre",
+   "s": 7.3,
+   "e": 7.74,
+   "p": 0.762,
+   "take": 1
+  },
+  {
+   "w": "5",
+   "s": 7.74,
+   "e": 7.96,
+   "p": 0.536,
+   "take": 1
+  },
+  {
+   "w": "cuadras",
+   "s": 7.96,
+   "e": 8.6,
+   "p": 0.991,
+   "take": 1
+  },
+  {
+   "w": "y",
+   "s": 8.6,
+   "e": 8.76,
+   "p": 0.825,
+   "take": 1
+  },
+  {
+   "w": "Y",
+   "s": 9.6,
+   "e": 9.84,
+   "p": 0.215,
+   "take": 2
+  },
+  {
+   "w": "lo",
+   "s": 9.84,
+   "e": 9.94,
+   "p": 0.97,
+   "take": 2
+  },
+  {
+   "w": "atrapan.",
+   "s": 9.94,
+   "e": 10.34,
+   "p": 0.901,
+   "take": 2
+  },
+  {
+   "w": "¿Sigue",
+   "s": 14.65,
+   "e": 15.02,
+   "p": 0.829,
+   "take": 3
+  },
+  {
+   "w": "siendo",
+   "s": 15.02,
+   "e": 15.28,
+   "p": 0.968,
+   "take": 3
+  },
+  {
+   "w": "flagrancia",
+   "s": 15.28,
+   "e": 15.92,
+   "p": 0.651,
+   "take": 3
+  },
+  {
+   "w": "si",
+   "s": 15.92,
+   "e": 16.34,
+   "p": 0.691,
+   "take": 3
+  },
+  {
+   "w": "ya",
+   "s": 16.34,
+   "e": 16.5,
+   "p": 0.984,
+   "take": 3
+  },
+  {
+   "w": "no",
+   "s": 16.5,
+   "e": 16.6,
+   "p": 0.983,
+   "take": 3
+  },
+  {
+   "w": "estaba",
+   "s": 16.6,
+   "e": 16.88,
+   "p": 0.966,
+   "take": 3
+  },
+  {
+   "w": "robando?",
+   "s": 16.88,
+   "e": 17.36,
+   "p": 0.984,
+   "take": 3
+  },
+  {
+   "w": "Sí.",
+   "s": 18.95,
+   "e": 19.37,
+   "p": 0.163,
+   "take": 4
+  },
+  {
+   "w": "De",
+   "s": 22.3,
+   "e": 22.61,
+   "p": 0.689,
+   "take": 5
+  },
+  {
+   "w": "hecho",
+   "s": 22.61,
+   "e": 22.81,
+   "p": 0.998,
+   "take": 5
+  },
+  {
+   "w": "hay",
+   "s": 22.81,
+   "e": 23.07,
+   "p": 0.626,
+   "take": 5
+  },
+  {
+   "w": "tres",
+   "s": 23.07,
+   "e": 23.45,
+   "p": 0.772,
+   "take": 5
+  },
+  {
+   "w": "tipos",
+   "s": 23.45,
+   "e": 23.85,
+   "p": 0.986,
+   "take": 5
+  },
+  {
+   "w": "que",
+   "s": 23.85,
+   "e": 24.07,
+   "p": 0.991,
+   "take": 5
+  },
+  {
+   "w": "deberías",
+   "s": 24.07,
+   "e": 24.43,
+   "p": 0.983,
+   "take": 5
+  },
+  {
+   "w": "conocer.",
+   "s": 24.43,
+   "e": 24.83,
+   "p": 0.998,
+   "take": 5
+  },
+  {
+   "w": "Primero...",
+   "s": 26.3,
+   "e": 27.38,
+   "p": 0.584,
+   "take": 6
+  },
+  {
+   "w": "La",
+   "s": 30.8,
+   "e": 31.17,
+   "p": 0.721,
+   "take": 7
+  },
+  {
+   "w": "flanancia",
+   "s": 31.17,
+   "e": 31.61,
+   "p": 0.459,
+   "take": 7
+  },
+  {
+   "w": "propiamente",
+   "s": 31.61,
+   "e": 32.17,
+   "p": 0.737,
+   "take": 7
+  },
+  {
+   "w": "dicha,",
+   "s": 32.17,
+   "e": 32.73,
+   "p": 0.951,
+   "take": 7
+  },
+  {
+   "w": "es",
+   "s": 32.87,
+   "e": 32.87,
+   "p": 0.979,
+   "take": 7
+  },
+  {
+   "w": "decir,",
+   "s": 32.87,
+   "e": 33.09,
+   "p": 0.999,
+   "take": 7
+  },
+  {
+   "w": "te",
+   "s": 33.19,
+   "e": 33.27,
+   "p": 0.913,
+   "take": 7
+  },
+  {
+   "w": "sorprenden",
+   "s": 33.27,
+   "e": 33.79,
+   "p": 0.923,
+   "take": 7
+  },
+  {
+   "w": "en",
+   "s": 33.79,
+   "e": 33.97,
+   "p": 0.951,
+   "take": 7
+  },
+  {
+   "w": "el",
+   "s": 33.97,
+   "e": 34.05,
+   "p": 0.995,
+   "take": 7
+  },
+  {
+   "w": "mismo",
+   "s": 34.05,
+   "e": 34.29,
+   "p": 0.993,
+   "take": 7
+  },
+  {
+   "w": "momento.",
+   "s": 34.29,
+   "e": 34.75,
+   "p": 0.998,
+   "take": 7
+  },
+  {
+   "w": "Por",
+   "s": 62.85,
+   "e": 63.44,
+   "p": 0.862,
+   "take": 8
+  },
+  {
+   "w": "ejemplo,",
+   "s": 63.44,
+   "e": 63.72,
+   "p": 0.997,
+   "take": 8
+  },
+  {
+   "w": "un",
+   "s": 64.04,
+   "e": 64.12,
+   "p": 0.964,
+   "take": 8
+  },
+  {
+   "w": "policía",
+   "s": 64.12,
+   "e": 64.54,
+   "p": 0.981,
+   "take": 8
+  },
+  {
+   "w": "te",
+   "s": 64.54,
+   "e": 64.66,
+   "p": 0.992,
+   "take": 8
+  },
+  {
+   "w": "sorprende",
+   "s": 64.66,
+   "e": 65.1,
+   "p": 0.942,
+   "take": 8
+  },
+  {
+   "w": "llevando",
+   "s": 65.1,
+   "e": 65.44,
+   "p": 0.621,
+   "take": 8
+  },
+  {
+   "w": "te",
+   "s": 65.44,
+   "e": 65.58,
+   "p": 0.494,
+   "take": 8
+  },
+  {
+   "w": "productos",
+   "s": 65.58,
+   "e": 65.98,
+   "p": 0.629,
+   "take": 8
+  },
+  {
+   "w": "sin",
+   "s": 65.98,
+   "e": 66.22,
+   "p": 0.985,
+   "take": 8
+  },
+  {
+   "w": "pagar",
+   "s": 66.22,
+   "e": 66.46,
+   "p": 0.992,
+   "take": 8
+  },
+  {
+   "w": "de",
+   "s": 66.46,
+   "e": 66.64,
+   "p": 0.97,
+   "take": 8
+  },
+  {
+   "w": "una",
+   "s": 66.64,
+   "e": 66.72,
+   "p": 0.993,
+   "take": 8
+  },
+  {
+   "w": "pierna.",
+   "s": 66.72,
+   "e": 67.1,
+   "p": 0.56,
+   "take": 8
+  }
+ ]
+}
