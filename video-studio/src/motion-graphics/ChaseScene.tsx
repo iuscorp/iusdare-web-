@@ -63,6 +63,8 @@ export const ChaseScene: React.FC<{times?: ChaseTimes; x?: number; y?: number; s
         width: W,
         height: H,
         transform: `translate(-50%, -50%) scale(${scale * interpolate(appear, [0, 1], [0.94, 1])})`,
+        // nada sale por los lados de la escena (márgenes de Reels); arriba/abajo libre para sirena y sello
+        clipPath: 'inset(-600px 0px -600px 0px)',
       }}
     >
       {/* edificios del fondo */}

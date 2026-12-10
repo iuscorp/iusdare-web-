@@ -35,7 +35,7 @@ export const renderOverlay = (o: Overlay, durationInFrames: number) => {
     case 'ledSign':
       return <LedSign text={o.text} y={o.y} durationInFrames={durationInFrames} />;
     case 'chaseScene':
-      return <ChaseScene times={o.times} {...clean(pos)} />;
+      return <ChaseScene times={o.times} scale={o.scale} {...clean(pos)} />;
     case 'hookTitle':
       return <HookTitle top={o.top} main={o.main} bottom={o.bottom} y={o.y} />;
     case 'carScene':

@@ -1156,6 +1156,21 @@
   ],
   "overlays": [
     {
+      "type": "chaseScene",
+      "x": 0.47,
+      "y": 0.62,
+      "scale": 0.82,
+      "times": {
+        "steal": 0.56,
+        "run": 1.603,
+        "catchAt": 3.08,
+        "blocks": 5
+      },
+      "start": 0,
+      "end": 5.593,
+      "note": "persecución: robo → 5 cuadras → patrulla → ¡atrapado!"
+    },
+    {
       "type": "flash",
       "opacity": 0.6,
       "start": 3.06,

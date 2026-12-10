@@ -100,7 +100,11 @@ si.text = 'Sí';
 const cta = at('Sigue', S('detencion'));
 
 // ── 1. HOOK
-// (sin título ni escena de emojis: el usuario pidió sólo los motions de texto)
+// sin título (pedido del usuario); se mantiene el motion del carro, más chico para quedar dentro de la zona segura
+add(
+  {type: 'chaseScene', x: 0.47, y: 0.62, scale: 0.82, times: {steal: r(S('robo') - 0.05), run: r(S('Corre')), catchAt: r(S('atrapa')), blocks: 5}, start: 0, end: si.start - 0.03},
+  'persecución: robo → 5 cuadras → patrulla → ¡atrapado!',
+);
 add({type: 'textBadge', text: '3 momentos', x: 0.47, y: 0.64, start: S('tres', si.start), end: until('Primero')}, 'promesa');
 
 // ── 2. MOMENTO 1
@@ -157,7 +161,7 @@ overlays.sort((a, b) => a.start - b.start);
 overlays.forEach((o, i) => {
   const next = overlays[i + 1];
   if (o.type === 'hookTitle') return;
-  if (next && o.end > next.start - 0.03) o.end = r(Math.max(o.start + 0.35, next.start - 0.03));
+  if (next && next.type !== 'chaseScene' && o.end > next.start - 0.03) o.end = r(Math.max(o.start + 0.35, next.start - 0.03));
 });
 for (const t of [S('atrapa'), si.start, m2.start, m3.start]) overlays.push({type: 'flash', opacity: 0.6, start: r(t - 0.02), end: r(t + 0.16), note: 'ruptura de patrón'});
 overlays.sort((a, b) => a.start - b.start);
