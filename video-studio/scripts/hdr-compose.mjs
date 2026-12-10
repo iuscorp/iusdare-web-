@@ -27,6 +27,9 @@ const meta = readJson(P.meta);
 const edl = readJson(P.edl);
 const raw = path.join(STUDIO_ROOT, meta.raw);
 const fps = edl.source.fps;
+// blanco de los gráficos en nits: el blanco de referencia HDR es 203, pero una pared iluminada del iPhone
+// queda más arriba y los textos se verían grises; 400 los iguala al fondo más claro
+const WHITE = Number(args.white ?? 400);
 const DISSOLVE = Number(args.dissolve ?? 6); // fotogramas de fundido en cada corte (0 = cortes secos)
 const FRAMING = {base: {scale: 1, x: 0, y: 0}, subtleIn: {scale: 1.08, x: 0, y: -0.02}, subtleOut: {scale: 1, x: 0, y: 0}, punchIn: {scale: 1.16, x: 0, y: -0.04}, crash: {scale: 1.42, x: 0, y: -0.1}};
 
@@ -118,7 +121,7 @@ cleanupBundle();
 // ── 4. composición en el espacio del original + audio limpio del preview
 console.log('→ Componiendo y codificando…');
 const ovlConv = hdr
-  ? `zscale=rangein=tv:matrixin=709:transferin=iec61966-2-1:primariesin=709:range=tv:matrix=2020_ncl:transfer=${trc}:primaries=2020:npl=203`
+  ? `zscale=rangein=tv:matrixin=709:transferin=iec61966-2-1:primariesin=709:range=tv:matrix=2020_ncl:transfer=${trc}:primaries=2020:npl=${WHITE}`
   : 'zscale=rangein=tv:matrixin=709:range=tv:matrix=709';
 // zscale descarta el canal alfa: se separa, se convierte el color y se vuelve a unir
 const fc = `[0:v]format=yuv444p10le[b];[1:v]format=yuva444p10le,split[oc][oa];[oa]alphaextract[a];[oc]${ovlConv},format=yuv444p10le[c];[c][a]alphamerge[o];[b][o]overlay=format=yuv444p10:shortest=1,format=yuv420p10le[v]`;
