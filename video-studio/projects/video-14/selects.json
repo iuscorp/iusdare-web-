@@ -70,42 +70,52 @@
   "note": "¿Y te atrapan? Bueno, eso cuenta también como flagrancia."
  },
  {
-  "in": 284.5,
-  "out": 292.7,
-  "note": "Tercero. Te encuentran poco después del delito,"
+  "in": 284.85,
+  "out": 285.85,
+  "note": "Tercero."
  },
  {
-  "in": 292.5,
+  "in": 290.45,
+  "out": 292.6,
+  "note": "Te encuentran poco después del delito,"
+ },
+ {
+  "in": 296.95,
   "out": 301.3,
-  "note": "con los objetos robados y las herramientas usadas."
+  "note": "con los objetos robados o las herramientas utilizadas."
  },
  {
-  "in": 301.2,
-  "out": 310.2,
-  "note": "Si bien no te vieron hacerlo, la evidencia te vincula directamente."
+  "in": 305.85,
+  "out": 307.55,
+  "note": "No te vieron hacerlo,"
  },
  {
-  "in": 313.3,
-  "out": 317.2,
+  "in": 310.25,
+  "out": 312.45,
+  "note": "la evidencia te vincula directamente."
+ },
+ {
+  "in": 315.1,
+  "out": 317.1,
   "note": "Fuera de estos tres supuestos,"
  },
  {
-  "in": 321.3,
-  "out": 326.2,
+  "in": 321.25,
+  "out": 326.1,
   "note": "sí necesitan una orden judicial para tu detención."
  },
  {
-  "in": 328.3,
-  "out": 335.6,
+  "in": 331.65,
+  "out": 335.55,
   "note": "Sigue a Vocare Iuris para conocer aún más sobre tus derechos."
  },
  {
-  "in": 335.85,
-  "out": 338.4,
+  "in": 337.35,
+  "out": 338.5,
   "note": "Y guarda este video,"
  },
  {
-  "in": 340.7,
+  "in": 340.8,
   "out": 343.1,
   "note": "aunque esperamos que no tengas que necesitarlo."
  }

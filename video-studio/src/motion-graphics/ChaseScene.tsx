@@ -153,7 +153,7 @@ export const HookTitle: React.FC<{top: string; main: string; bottom?: string; y?
   const pulse = 1 + Math.sin(frame / 6) * 0.018;
   const fsMain = Math.min(118, (width * 0.74) / (main.length * 0.86));
   const fsTop = Math.min(64, (width * 0.7) / (top.length * 0.62));
-  const fsBottom = bottom ? Math.min(56, (width * 0.74) / (bottom.length * 0.56)) : 0;
+  const fsBottom = bottom ? Math.min(60, (width * 0.74) / (Math.max(...bottom.split('\n').map((l) => l.length)) * 0.56)) : 0;
   return (
     <div
       style={{
@@ -180,7 +180,7 @@ export const HookTitle: React.FC<{top: string; main: string; bottom?: string; y?
         {main}
       </div>
       {bottom ? (
-        <div style={{fontFamily: FONTS.card, fontWeight: 800, fontSize: fsBottom, color: COLORS.white, marginTop: 8, textShadow: '0 4px 0 rgba(0,0,0,0.55), 0 0 18px rgba(0,0,0,0.35)'}}>{bottom}</div>
+        <div style={{fontFamily: FONTS.card, fontWeight: 800, fontSize: fsBottom, color: COLORS.white, marginTop: 8, whiteSpace: 'pre', lineHeight: 1.08, textShadow: '0 4px 0 rgba(0,0,0,0.55), 0 0 18px rgba(0,0,0,0.35)'}}>{bottom}</div>
       ) : null}
     </div>
   );
