@@ -79,7 +79,7 @@ export const renderOverlayAlpha = async (edl, output, {onProgress} = {}) => {
     composition,
     inputProps: props,
     codec: 'prores',
-    proresProfile: '4444',
+    proResProfile: '4444',
     imageFormat: 'png',
     pixelFormat: 'yuva444p10le',
     muted: true,
