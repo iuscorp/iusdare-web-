@@ -1,305 +1,948 @@
 {
  "model": "small",
  "language": "es",
- "duration": 17.216,
- "text": "Un ladrón roba un celular, corre cinco cuadras y lo atrapan. ¿Sigue siendo flagrancia si ya no estaba robando? Sí, de hecho hay tres tipos que deberías conocer. Primero, la flagrancia propia... Por ejemplo, un policía te sorprende llevándote productos sin pagar de una tienda.",
+ "duration": 46.549,
+ "text": "Un ladrón roba un celular, corre cinco cuadras y lo atrapa. Sigue siendo flagrancia si ya no estaba robando. Sí, y hay tres momentos que deberías tener en cuenta. Primero, es flagrances y te sorprenden... No sorprenden en el momento. Por ejemplo, un policía te ve sacando productos sin pagar de una tienda. Segundo, cometes el delito, huyes y te captura durante la persecución. Pueden perseguirte, terenazgo. La policía o incluso o incluso la propia víctima y te atrapan. Bueno, eso cuenta también como flagrancia. Tercero, te encuentro un poco después del delito con los objetos robados o las. O las herramientas utilizadas. Si bien no te vieron a hacerlo, la evidencia te vincula directamente. Fuera de estos tres supuestos, sin necesitar una orden judicial para tu detención. Viva Vocare Iuris para conocer aún más sobre tu derecho. Igual de este video, aunque esperamos que no tengas que necesitarlo.",
  "segments": [
   {
    "start": 0.0,
-   "end": 3.4,
-   "text": "Un ladrón roba un celular, corre cinco cuadras y lo atrapan."
+   "end": 3.28,
+   "text": "Un ladrón roba un celular, corre cinco cuadras y lo atrapa."
   },
   {
-   "start": 3.52,
-   "end": 6.04,
-   "text": "¿Sigue siendo flagrancia si ya no estaba robando?"
+   "start": 3.4,
+   "end": 6.02,
+   "text": "Sigue siendo flagrancia si ya no estaba robando."
   },
   {
-   "start": 6.18,
-   "end": 8.84,
-   "text": "Sí, de hecho hay tres tipos que deberías conocer."
+   "start": 6.14,
+   "end": 8.32,
+   "text": "Sí, y hay tres momentos que deberías tener en cuenta."
   },
   {
-   "start": 8.98,
-   "end": 10.34,
-   "text": "Primero, la flagrancia propia..."
+   "start": 8.46,
+   "end": 10.48,
+   "text": "Primero, es flagrances y te sorprenden..."
   },
   {
-   "start": 12.5,
-   "end": 16.94,
-   "text": "Por ejemplo, un policía te sorprende llevándote productos sin pagar de una tienda."
+   "start": 10.0,
+   "end": 14.26,
+   "text": "No sorprenden en el momento. Por ejemplo, un policía te ve sacando productos sin pagar"
+  },
+  {
+   "start": 14.26,
+   "end": 14.78,
+   "text": "de una tienda."
+  },
+  {
+   "start": 14.9,
+   "end": 19.62,
+   "text": "Segundo, cometes el delito, huyes y te captura durante la persecución. Pueden perseguirte,"
+  },
+  {
+   "start": 19.8,
+   "end": 20.32,
+   "text": "terenazgo."
+  },
+  {
+   "start": 20.0,
+   "end": 24.34,
+   "text": "La policía o incluso o incluso la propia víctima y te atrapan."
+  },
+  {
+   "start": 24.42,
+   "end": 26.1,
+   "text": "Bueno, eso cuenta también como flagrancia."
+  },
+  {
+   "start": 26.18,
+   "end": 30.32,
+   "text": "Tercero, te encuentro un poco después del delito con los objetos robados o las."
+  },
+  {
+   "start": 30.0,
+   "end": 31.6,
+   "text": "O las herramientas utilizadas."
+  },
+  {
+   "start": 31.68,
+   "end": 35.14,
+   "text": "Si bien no te vieron a hacerlo, la evidencia te vincula directamente."
+  },
+  {
+   "start": 35.32,
+   "end": 39.96,
+   "text": "Fuera de estos tres supuestos, sin necesitar una orden judicial para tu detención."
+  },
+  {
+   "start": 40.0,
+   "end": 43.1,
+   "text": "Viva Vocare Iuris para conocer aún más sobre tu derecho."
+  },
+  {
+   "start": 43.16,
+   "end": 46.1,
+   "text": "Igual de este video, aunque esperamos que no tengas que necesitarlo."
   }
  ],
  "words": [
   {
    "w": "Un",
    "s": 0.0,
-   "e": 0.2,
-   "p": 0.472
+   "e": 0.18,
+   "p": 0.731
   },
   {
    "w": "ladrón",
-   "s": 0.2,
-   "e": 0.56,
+   "s": 0.18,
+   "e": 0.54,
    "p": 0.997
   },
   {
    "w": "roba",
-   "s": 0.56,
-   "e": 0.92,
-   "p": 0.879
+   "s": 0.54,
+   "e": 0.9,
+   "p": 0.828
   },
   {
    "w": "un",
-   "s": 0.92,
-   "e": 0.92,
-   "p": 0.992
+   "s": 0.9,
+   "e": 0.9,
+   "p": 0.995
   },
   {
    "w": "celular,",
-   "s": 0.92,
-   "e": 1.3,
-   "p": 0.998
+   "s": 0.9,
+   "e": 1.26,
+   "p": 0.999
   },
   {
    "w": "corre",
    "s": 1.54,
-   "e": 1.88,
-   "p": 0.942
+   "e": 1.82,
+   "p": 0.975
   },
   {
    "w": "cinco",
-   "s": 1.88,
-   "e": 2.2,
-   "p": 0.471
+   "s": 1.82,
+   "e": 2.14,
+   "p": 0.594
   },
   {
    "w": "cuadras",
-   "s": 2.2,
-   "e": 2.8,
-   "p": 0.993
+   "s": 2.14,
+   "e": 2.7,
+   "p": 0.986
   },
   {
    "w": "y",
-   "s": 2.8,
-   "e": 2.92,
-   "p": 0.888
+   "s": 2.7,
+   "e": 2.82,
+   "p": 0.903
   },
   {
    "w": "lo",
-   "s": 2.92,
-   "e": 3.02,
+   "s": 2.82,
+   "e": 2.92,
    "p": 0.996
   },
   {
-   "w": "atrapan.",
-   "s": 3.02,
-   "e": 3.4,
-   "p": 0.893
+   "w": "atrapa.",
+   "s": 2.92,
+   "e": 3.28,
+   "p": 0.71
   },
   {
-   "w": "¿Sigue",
-   "s": 3.52,
-   "e": 3.7,
-   "p": 0.812
+   "w": "Sigue",
+   "s": 3.4,
+   "e": 3.66,
+   "p": 0.872
   },
   {
    "w": "siendo",
-   "s": 3.7,
-   "e": 3.96,
-   "p": 0.917
+   "s": 3.66,
+   "e": 3.9,
+   "p": 0.915
   },
   {
    "w": "flagrancia",
-   "s": 3.96,
-   "e": 4.62,
-   "p": 0.581
+   "s": 3.9,
+   "e": 4.54,
+   "p": 0.625
   },
   {
    "w": "si",
-   "s": 4.62,
-   "e": 5.04,
-   "p": 0.72
+   "s": 4.54,
+   "e": 4.98,
+   "p": 0.698
   },
   {
    "w": "ya",
-   "s": 5.04,
-   "e": 5.18,
-   "p": 0.983
+   "s": 4.98,
+   "e": 5.14,
+   "p": 0.987
   },
   {
    "w": "no",
-   "s": 5.18,
-   "e": 5.3,
-   "p": 0.994
+   "s": 5.14,
+   "e": 5.24,
+   "p": 0.986
   },
   {
    "w": "estaba",
-   "s": 5.3,
-   "e": 5.54,
-   "p": 0.93
-  },
-  {
-   "w": "robando?",
-   "s": 5.54,
-   "e": 6.04,
-   "p": 0.989
-  },
-  {
-   "w": "Sí,",
-   "s": 6.18,
-   "e": 6.3,
-   "p": 0.72
-  },
-  {
-   "w": "de",
-   "s": 6.52,
-   "e": 6.6,
-   "p": 0.985
-  },
-  {
-   "w": "hecho",
-   "s": 6.6,
-   "e": 6.82,
-   "p": 0.995
-  },
-  {
-   "w": "hay",
-   "s": 6.82,
-   "e": 7.08,
-   "p": 0.862
-  },
-  {
-   "w": "tres",
-   "s": 7.08,
-   "e": 7.44,
-   "p": 0.928
-  },
-  {
-   "w": "tipos",
-   "s": 7.44,
-   "e": 7.84,
-   "p": 0.99
-  },
-  {
-   "w": "que",
-   "s": 7.84,
-   "e": 8.06,
-   "p": 0.988
-  },
-  {
-   "w": "deberías",
-   "s": 8.06,
-   "e": 8.4,
-   "p": 0.988
-  },
-  {
-   "w": "conocer.",
-   "s": 8.4,
-   "e": 8.84,
-   "p": 0.998
-  },
-  {
-   "w": "Primero,",
-   "s": 8.98,
-   "e": 9.42,
-   "p": 0.979
-  },
-  {
-   "w": "la",
-   "s": 9.58,
-   "e": 9.64,
-   "p": 0.968
-  },
-  {
-   "w": "flagrancia",
-   "s": 9.64,
-   "e": 10.12,
+   "s": 5.24,
+   "e": 5.48,
    "p": 0.931
   },
   {
-   "w": "propia...",
-   "s": 10.12,
-   "e": 10.34,
-   "p": 0.599
+   "w": "robando.",
+   "s": 5.48,
+   "e": 6.02,
+   "p": 0.98
   },
   {
-   "w": "Por",
-   "s": 12.5,
-   "e": 13.06,
-   "p": 0.001
+   "w": "Sí,",
+   "s": 6.14,
+   "e": 6.24,
+   "p": 0.57
   },
   {
-   "w": "ejemplo,",
-   "s": 13.06,
-   "e": 13.62,
-   "p": 0.975
+   "w": "y",
+   "s": 6.4,
+   "e": 6.46,
+   "p": 0.764
   },
   {
-   "w": "un",
-   "s": 13.9,
-   "e": 14.0,
-   "p": 0.675
-  },
-  {
-   "w": "policía",
-   "s": 14.0,
-   "e": 14.42,
-   "p": 0.515
-  },
-  {
-   "w": "te",
-   "s": 14.42,
-   "e": 14.54,
-   "p": 0.989
-  },
-  {
-   "w": "sorprende",
-   "s": 14.54,
-   "e": 15.0,
-   "p": 0.948
-  },
-  {
-   "w": "llevándote",
-   "s": 15.0,
-   "e": 15.48,
-   "p": 0.618
-  },
-  {
-   "w": "productos",
-   "s": 15.48,
-   "e": 15.82,
-   "p": 0.862
-  },
-  {
-   "w": "sin",
-   "s": 15.82,
-   "e": 16.1,
-   "p": 0.975
-  },
-  {
-   "w": "pagar",
-   "s": 16.1,
-   "e": 16.34,
-   "p": 0.987
-  },
-  {
-   "w": "de",
-   "s": 16.34,
-   "e": 16.52,
-   "p": 0.987
-  },
-  {
-   "w": "una",
-   "s": 16.52,
-   "e": 16.62,
+   "w": "hay",
+   "s": 6.46,
+   "e": 6.54,
    "p": 0.993
   },
   {
+   "w": "tres",
+   "s": 6.54,
+   "e": 6.8,
+   "p": 0.965
+  },
+  {
+   "w": "momentos",
+   "s": 6.8,
+   "e": 7.2,
+   "p": 0.986
+  },
+  {
+   "w": "que",
+   "s": 7.2,
+   "e": 7.4,
+   "p": 0.978
+  },
+  {
+   "w": "deberías",
+   "s": 7.4,
+   "e": 7.74,
+   "p": 0.911
+  },
+  {
+   "w": "tener",
+   "s": 7.74,
+   "e": 7.94,
+   "p": 0.998
+  },
+  {
+   "w": "en",
+   "s": 7.94,
+   "e": 8.1,
+   "p": 0.995
+  },
+  {
+   "w": "cuenta.",
+   "s": 8.1,
+   "e": 8.32,
+   "p": 0.992
+  },
+  {
+   "w": "Primero,",
+   "s": 8.46,
+   "e": 8.88,
+   "p": 0.986
+  },
+  {
+   "w": "es",
+   "s": 9.08,
+   "e": 9.18,
+   "p": 0.96
+  },
+  {
+   "w": "flagrances",
+   "s": 9.18,
+   "e": 9.66,
+   "p": 0.878
+  },
+  {
+   "w": "y",
+   "s": 9.66,
+   "e": 9.8,
+   "p": 0.509
+  },
+  {
+   "w": "te",
+   "s": 9.8,
+   "e": 9.88,
+   "p": 0.562
+  },
+  {
+   "w": "sorprenden...",
+   "s": 9.88,
+   "e": 10.48,
+   "p": 0.804
+  },
+  {
+   "w": "en",
+   "s": 10.4,
+   "e": 10.8,
+   "p": 0.874
+  },
+  {
+   "w": "el",
+   "s": 10.8,
+   "e": 10.96,
+   "p": 0.964
+  },
+  {
+   "w": "momento.",
+   "s": 10.96,
+   "e": 11.38,
+   "p": 0.998
+  },
+  {
+   "w": "Por",
+   "s": 11.6,
+   "e": 11.62,
+   "p": 0.921
+  },
+  {
+   "w": "ejemplo,",
+   "s": 11.62,
+   "e": 11.92,
+   "p": 0.991
+  },
+  {
+   "w": "un",
+   "s": 12.16,
+   "e": 12.28,
+   "p": 0.973
+  },
+  {
+   "w": "policía",
+   "s": 12.28,
+   "e": 12.76,
+   "p": 0.928
+  },
+  {
+   "w": "te",
+   "s": 12.76,
+   "e": 12.94,
+   "p": 0.826
+  },
+  {
+   "w": "ve",
+   "s": 12.94,
+   "e": 13.06,
+   "p": 0.987
+  },
+  {
+   "w": "sacando",
+   "s": 13.06,
+   "e": 13.46,
+   "p": 0.885
+  },
+  {
+   "w": "productos",
+   "s": 13.46,
+   "e": 13.78,
+   "p": 0.621
+  },
+  {
+   "w": "sin",
+   "s": 13.78,
+   "e": 14.04,
+   "p": 0.982
+  },
+  {
+   "w": "pagar",
+   "s": 14.04,
+   "e": 14.26,
+   "p": 0.961
+  },
+  {
+   "w": "de",
+   "s": 14.26,
+   "e": 14.42,
+   "p": 0.563
+  },
+  {
+   "w": "una",
+   "s": 14.42,
+   "e": 14.52,
+   "p": 0.946
+  },
+  {
    "w": "tienda.",
-   "s": 16.62,
-   "e": 16.94,
-   "p": 0.864
+   "s": 14.52,
+   "e": 14.78,
+   "p": 0.988
+  },
+  {
+   "w": "Segundo,",
+   "s": 14.9,
+   "e": 15.26,
+   "p": 0.884
+  },
+  {
+   "w": "cometes",
+   "s": 15.42,
+   "e": 15.74,
+   "p": 0.596
+  },
+  {
+   "w": "el",
+   "s": 15.74,
+   "e": 15.84,
+   "p": 0.971
+  },
+  {
+   "w": "delito,",
+   "s": 15.84,
+   "e": 16.2,
+   "p": 0.991
+  },
+  {
+   "w": "huyes",
+   "s": 16.3,
+   "e": 16.58,
+   "p": 0.953
+  },
+  {
+   "w": "y",
+   "s": 16.58,
+   "e": 16.92,
+   "p": 0.894
+  },
+  {
+   "w": "te",
+   "s": 16.92,
+   "e": 17.02,
+   "p": 0.994
+  },
+  {
+   "w": "captura",
+   "s": 17.02,
+   "e": 17.44,
+   "p": 0.908
+  },
+  {
+   "w": "durante",
+   "s": 17.44,
+   "e": 17.86,
+   "p": 0.954
+  },
+  {
+   "w": "la",
+   "s": 17.86,
+   "e": 18.06,
+   "p": 0.994
+  },
+  {
+   "w": "persecución.",
+   "s": 18.06,
+   "e": 18.64,
+   "p": 0.99
+  },
+  {
+   "w": "Pueden",
+   "s": 18.76,
+   "e": 18.98,
+   "p": 0.843
+  },
+  {
+   "w": "perseguirte,",
+   "s": 18.98,
+   "e": 19.62,
+   "p": 0.981
+  },
+  {
+   "w": "terenazgo.",
+   "s": 19.8,
+   "e": 20.32,
+   "p": 0.671
+  },
+  {
+   "w": "policía",
+   "s": 20.62,
+   "e": 21.24,
+   "p": 0.979
+  },
+  {
+   "w": "o",
+   "s": 21.24,
+   "e": 21.42,
+   "p": 0.637
+  },
+  {
+   "w": "incluso",
+   "s": 21.42,
+   "e": 21.88,
+   "p": 0.955
+  },
+  {
+   "w": "o",
+   "s": 21.88,
+   "e": 22.14,
+   "p": 0.32
+  },
+  {
+   "w": "incluso",
+   "s": 22.14,
+   "e": 22.46,
+   "p": 0.974
+  },
+  {
+   "w": "la",
+   "s": 22.46,
+   "e": 22.7,
+   "p": 0.95
+  },
+  {
+   "w": "propia",
+   "s": 22.7,
+   "e": 23.02,
+   "p": 0.99
+  },
+  {
+   "w": "víctima",
+   "s": 23.02,
+   "e": 23.56,
+   "p": 0.986
+  },
+  {
+   "w": "y",
+   "s": 23.56,
+   "e": 23.72,
+   "p": 0.62
+  },
+  {
+   "w": "te",
+   "s": 23.72,
+   "e": 23.82,
+   "p": 0.968
+  },
+  {
+   "w": "atrapan.",
+   "s": 23.82,
+   "e": 24.34,
+   "p": 0.967
+  },
+  {
+   "w": "Bueno,",
+   "s": 24.42,
+   "e": 24.5,
+   "p": 0.821
+  },
+  {
+   "w": "eso",
+   "s": 24.64,
+   "e": 24.8,
+   "p": 0.963
+  },
+  {
+   "w": "cuenta",
+   "s": 24.8,
+   "e": 25.02,
+   "p": 0.943
+  },
+  {
+   "w": "también",
+   "s": 25.02,
+   "e": 25.32,
+   "p": 0.99
+  },
+  {
+   "w": "como",
+   "s": 25.32,
+   "e": 25.54,
+   "p": 0.985
+  },
+  {
+   "w": "flagrancia.",
+   "s": 25.54,
+   "e": 26.1,
+   "p": 0.728
+  },
+  {
+   "w": "Tercero,",
+   "s": 26.18,
+   "e": 26.7,
+   "p": 0.871
+  },
+  {
+   "w": "te",
+   "s": 26.74,
+   "e": 26.78,
+   "p": 0.188
+  },
+  {
+   "w": "encuentro",
+   "s": 26.78,
+   "e": 27.18,
+   "p": 0.593
+  },
+  {
+   "w": "un",
+   "s": 27.18,
+   "e": 27.34,
+   "p": 0.971
+  },
+  {
+   "w": "poco",
+   "s": 27.34,
+   "e": 27.54,
+   "p": 0.999
+  },
+  {
+   "w": "después",
+   "s": 27.54,
+   "e": 27.86,
+   "p": 0.972
+  },
+  {
+   "w": "del",
+   "s": 27.86,
+   "e": 28.12,
+   "p": 0.964
+  },
+  {
+   "w": "delito",
+   "s": 28.12,
+   "e": 28.5,
+   "p": 0.938
+  },
+  {
+   "w": "con",
+   "s": 28.5,
+   "e": 28.68,
+   "p": 0.265
+  },
+  {
+   "w": "los",
+   "s": 28.68,
+   "e": 28.78,
+   "p": 0.99
+  },
+  {
+   "w": "objetos",
+   "s": 28.78,
+   "e": 29.06,
+   "p": 0.987
+  },
+  {
+   "w": "robados",
+   "s": 29.06,
+   "e": 29.68,
+   "p": 0.991
+  },
+  {
+   "w": "o",
+   "s": 29.68,
+   "e": 29.94,
+   "p": 0.732
+  },
+  {
+   "w": "las.",
+   "s": 29.94,
+   "e": 30.32,
+   "p": 0.497
+  },
+  {
+   "w": "herramientas",
+   "s": 30.34,
+   "e": 30.96,
+   "p": 0.99
+  },
+  {
+   "w": "utilizadas.",
+   "s": 30.96,
+   "e": 31.6,
+   "p": 0.99
+  },
+  {
+   "w": "Si",
+   "s": 31.68,
+   "e": 31.74,
+   "p": 0.572
+  },
+  {
+   "w": "bien",
+   "s": 31.74,
+   "e": 31.98,
+   "p": 0.969
+  },
+  {
+   "w": "no",
+   "s": 31.98,
+   "e": 32.32,
+   "p": 0.908
+  },
+  {
+   "w": "te",
+   "s": 32.32,
+   "e": 32.46,
+   "p": 0.921
+  },
+  {
+   "w": "vieron",
+   "s": 32.46,
+   "e": 32.74,
+   "p": 0.624
+  },
+  {
+   "w": "a",
+   "s": 32.74,
+   "e": 32.88,
+   "p": 0.77
+  },
+  {
+   "w": "hacerlo,",
+   "s": 32.88,
+   "e": 33.2,
+   "p": 0.913
+  },
+  {
+   "w": "la",
+   "s": 33.4,
+   "e": 33.5,
+   "p": 0.943
+  },
+  {
+   "w": "evidencia",
+   "s": 33.5,
+   "e": 33.98,
+   "p": 0.997
+  },
+  {
+   "w": "te",
+   "s": 33.98,
+   "e": 34.14,
+   "p": 0.994
+  },
+  {
+   "w": "vincula",
+   "s": 34.14,
+   "e": 34.64,
+   "p": 0.974
+  },
+  {
+   "w": "directamente.",
+   "s": 34.64,
+   "e": 35.14,
+   "p": 0.971
+  },
+  {
+   "w": "Fuera",
+   "s": 35.32,
+   "e": 35.5,
+   "p": 0.559
+  },
+  {
+   "w": "de",
+   "s": 35.5,
+   "e": 35.6,
+   "p": 0.984
+  },
+  {
+   "w": "estos",
+   "s": 35.6,
+   "e": 35.74,
+   "p": 0.889
+  },
+  {
+   "w": "tres",
+   "s": 35.74,
+   "e": 35.94,
+   "p": 0.856
+  },
+  {
+   "w": "supuestos,",
+   "s": 35.94,
+   "e": 36.56,
+   "p": 0.988
+  },
+  {
+   "w": "sin",
+   "s": 36.7,
+   "e": 36.88,
+   "p": 0.776
+  },
+  {
+   "w": "necesitar",
+   "s": 36.88,
+   "e": 37.74,
+   "p": 0.715
+  },
+  {
+   "w": "una",
+   "s": 37.74,
+   "e": 38.0,
+   "p": 0.495
+  },
+  {
+   "w": "orden",
+   "s": 38.0,
+   "e": 38.26,
+   "p": 0.553
+  },
+  {
+   "w": "judicial",
+   "s": 38.26,
+   "e": 38.76,
+   "p": 0.987
+  },
+  {
+   "w": "para",
+   "s": 38.76,
+   "e": 39.24,
+   "p": 0.938
+  },
+  {
+   "w": "tu",
+   "s": 39.24,
+   "e": 39.42,
+   "p": 0.965
+  },
+  {
+   "w": "detención.",
+   "s": 39.42,
+   "e": 39.96,
+   "p": 0.953
+  },
+  {
+   "w": "Vocare",
+   "s": 40.26,
+   "e": 40.52,
+   "p": 0.039
+  },
+  {
+   "w": "Iuris",
+   "s": 40.52,
+   "e": 40.88,
+   "p": 0.625
+  },
+  {
+   "w": "para",
+   "s": 40.88,
+   "e": 41.12,
+   "p": 0.947
+  },
+  {
+   "w": "conocer",
+   "s": 41.12,
+   "e": 41.48,
+   "p": 0.972
+  },
+  {
+   "w": "aún",
+   "s": 41.48,
+   "e": 42.32,
+   "p": 0.977
+  },
+  {
+   "w": "más",
+   "s": 42.32,
+   "e": 42.56,
+   "p": 0.97
+  },
+  {
+   "w": "sobre",
+   "s": 42.56,
+   "e": 42.68,
+   "p": 0.989
+  },
+  {
+   "w": "tu",
+   "s": 42.68,
+   "e": 42.82,
+   "p": 0.55
+  },
+  {
+   "w": "derecho.",
+   "s": 42.82,
+   "e": 43.1,
+   "p": 0.987
+  },
+  {
+   "w": "Igual",
+   "s": 43.16,
+   "e": 43.36,
+   "p": 0.968
+  },
+  {
+   "w": "de",
+   "s": 43.36,
+   "e": 43.48,
+   "p": 0.447
+  },
+  {
+   "w": "este",
+   "s": 43.48,
+   "e": 43.6,
+   "p": 0.982
+  },
+  {
+   "w": "video,",
+   "s": 43.6,
+   "e": 43.88,
+   "p": 0.72
+  },
+  {
+   "w": "aunque",
+   "s": 44.1,
+   "e": 44.26,
+   "p": 0.981
+  },
+  {
+   "w": "esperamos",
+   "s": 44.26,
+   "e": 44.72,
+   "p": 0.991
+  },
+  {
+   "w": "que",
+   "s": 44.72,
+   "e": 44.92,
+   "p": 0.977
+  },
+  {
+   "w": "no",
+   "s": 44.92,
+   "e": 45.04,
+   "p": 0.969
+  },
+  {
+   "w": "tengas",
+   "s": 45.04,
+   "e": 45.36,
+   "p": 0.987
+  },
+  {
+   "w": "que",
+   "s": 45.36,
+   "e": 45.44,
+   "p": 0.995
+  },
+  {
+   "w": "necesitarlo.",
+   "s": 45.44,
+   "e": 46.1,
+   "p": 0.945
   }
  ]
 }

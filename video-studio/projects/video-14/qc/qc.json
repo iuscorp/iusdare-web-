@@ -10,7 +10,7 @@
       "name": "Bitrate de video",
       "ok": true,
       "level": "ok",
-      "detail": "9.0 Mbps"
+      "detail": "10.3 Mbps"
     },
     {
       "name": "Espacio de color",
@@ -28,7 +28,7 @@
       "name": "Duración",
       "ok": true,
       "level": "ok",
-      "detail": "17.30 s (EDL 17.20 s)"
+      "detail": "46.60 s (EDL 46.53 s)"
     },
     {
       "name": "Fotogramas negros",
@@ -46,7 +46,7 @@
       "name": "True peak",
       "ok": true,
       "level": "ok",
-      "detail": "-1.7 dBFS"
+      "detail": "-1.5 dBFS"
     },
     {
       "name": "Silencios residuales (>0.6 s)",
@@ -56,90 +56,100 @@
     },
     {
       "name": "Primera palabra en el frame 0",
-      "ok": true,
-      "level": "ok",
-      "detail": "0.01 s"
+      "ok": false,
+      "level": "warn",
+      "detail": "6.08 s"
     },
     {
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana -17 ms, p90 |60| ms, 43/54 palabras alineadas"
+      "detail": "mediana 33 ms, p90 |80| ms, 107/120 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": false,
       "level": "warn",
-      "detail": "11 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "13 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 43,
-    "total": 54,
-    "medianOffset": -0.017000000000000015,
-    "p90AbsOffset": 0.06000000000000005,
+    "matched": 107,
+    "total": 120,
+    "medianOffset": 0.03300000000000125,
+    "p90AbsOffset": 0.08000000000000007,
     "mismatches": [
       {
-        "at": 0.563,
-        "caption": "robó",
-        "heard": "ladrón roba un celular,"
+        "at": 9.103,
+        "caption": "Es flagrancia",
+        "heard": "es flagrances"
       },
       {
-        "at": 10.637,
-        "caption": "dicha",
-        "heard": "(nada)"
+        "at": 9.703,
+        "caption": "si",
+        "heard": "y te sorprenden..."
       },
       {
-        "at": 11.137,
-        "caption": "es",
-        "heard": "(nada)"
+        "at": 12.767,
+        "caption": "te ve",
+        "heard": "te ve sacando"
       },
       {
-        "at": 11.187,
-        "caption": "decir",
-        "heard": "(nada)"
+        "at": 19.8,
+        "caption": "Serenazgo",
+        "heard": "terenazgo."
       },
       {
-        "at": 11.457,
-        "caption": "te",
-        "heard": "(nada)"
+        "at": 20.59,
+        "caption": "la",
+        "heard": "policía"
       },
       {
-        "at": 11.537,
-        "caption": "sorprenden",
-        "heard": "(nada)"
+        "at": 31.727,
+        "caption": "Si bien",
+        "heard": "Si bien no"
       },
       {
-        "at": 12.057,
-        "caption": "en",
-        "heard": "Por"
+        "at": 36.65,
+        "caption": "Sí",
+        "heard": "sin necesitar"
       },
       {
-        "at": 12.237,
-        "caption": "el",
-        "heard": "Por"
+        "at": 40.083,
+        "caption": "Sigue",
+        "heard": "Vocare Iuris"
       },
       {
-        "at": 12.317,
-        "caption": "mismo",
-        "heard": "Por"
+        "at": 40.253,
+        "caption": "a",
+        "heard": "Vocare Iuris"
       },
       {
-        "at": 12.557,
-        "caption": "momento",
-        "heard": "Por"
+        "at": 42.04,
+        "caption": "aún",
+        "heard": "más"
       },
       {
-        "at": 13.1,
-        "caption": "Por",
-        "heard": "ejemplo,"
+        "at": 42.7,
+        "caption": "tus",
+        "heard": "más sobre tu derecho."
+      },
+      {
+        "at": 43.147,
+        "caption": "Y",
+        "heard": "derecho. Igual de este"
+      },
+      {
+        "at": 43.417,
+        "caption": "guarda",
+        "heard": "Igual de este video,"
       }
     ]
   },
   "loudness": {
     "integratedLufs": -14,
-    "lra": 2.7,
-    "truePeakDb": -1.7
+    "lra": 3.9,
+    "truePeakDb": -1.5
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-14/video-14-preview.mp4"
 }
