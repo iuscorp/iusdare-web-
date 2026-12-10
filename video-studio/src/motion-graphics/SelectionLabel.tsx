@@ -23,7 +23,9 @@ export const SelectionLabel: React.FC<{text: string; cursor?: boolean; x?: numbe
   const boxOpacity = interpolate(frame, [selectEnd, selectEnd + 3], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const cursorT = interpolate(frame, [0, 8], [0, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   const textIn = interpolate(frame, [2, 5], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-  const fontSize = 78;
+  // nunca más ancho que ~74 % del cuadro (zona segura de Reels)
+  const longest = Math.max(...lines.map((l) => l.length));
+  const fontSize = Math.min(78, (width * 0.74) / (longest * 0.52));
   return (
     <div style={{position: 'absolute', left: x * width, top: y * height, transform: 'translate(-50%, -50%)'}}>
       <div

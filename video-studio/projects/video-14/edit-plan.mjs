@@ -115,7 +115,7 @@ add({type: 'stepList', title: '¿Quién puede perseguirte?', steps: ['Serenazgo'
 
 // ── 4. MOMENTO 3
 const m3 = at('Tercero');
-add({type: 'selectionLabel', text: '3 · Te encuentran poco después', cursor: true, x: 0.47, y: 0.66, start: m3.start - 0.05, end: until('Con')}, 'momento 3');
+add({type: 'selectionLabel', text: '3 · Te encuentran\npoco después', cursor: true, x: 0.47, y: 0.66, start: m3.start - 0.05, end: until('Con')}, 'momento 3');
 
 // ── 5. FUERA DE ESO: orden judicial
 add({type: 'textBadge', text: 'Fuera de estos 3 casos', x: 0.47, y: 0.64, start: S('Fuera'), end: until('Si', S('supuestos')) + 0.0}, 'regla general');
