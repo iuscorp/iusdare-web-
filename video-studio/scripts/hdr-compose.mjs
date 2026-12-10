@@ -120,10 +120,11 @@ console.log('→ Componiendo y codificando…');
 const ovlConv = hdr
   ? `zscale=rangein=tv:matrixin=709:transferin=iec61966-2-1:primariesin=709:range=tv:matrix=2020_ncl:transfer=${trc}:primaries=2020:npl=203`
   : 'zscale=rangein=tv:matrixin=709:range=tv:matrix=709';
-const fc = `[0:v]format=yuv444p10le[b];[1:v]${ovlConv},format=yuva444p10le[o];[b][o]overlay=format=yuv444p10:shortest=1,format=yuv420p10le[v]`;
+// zscale descarta el canal alfa: se separa, se convierte el color y se vuelve a unir
+const fc = `[0:v]format=yuv444p10le[b];[1:v]format=yuva444p10le,split[oc][oa];[oa]alphaextract[a];[oc]${ovlConv},format=yuv444p10le[c];[c][a]alphamerge[o];[b][o]overlay=format=yuv444p10:shortest=1,format=yuv420p10le[v]`;
 const enc = hdr
   ? ['-c:v', 'libx265', '-preset', 'medium', '-crf', '16', '-tag:v', 'hvc1', '-x265-params', `colorprim=bt2020:transfer=${trc}:colormatrix=bt2020nc:range=limited`, '-color_primaries', 'bt2020', '-color_trc', trc, '-colorspace', 'bt2020nc', '-color_range', 'tv']
   : ['-c:v', 'libx264', '-preset', 'slow', '-crf', '15', '-pix_fmt', 'yuv420p'];
 run('ffmpeg', ['-v', 'error', '-y', '-i', base, '-i', ovl, '-i', preview, '-filter_complex', fc, '-map', '[v]', '-map', '2:a:0', ...enc, '-c:a', 'copy', '-shortest', '-movflags', '+faststart', out]);
-fs.rmSync(tmp, {recursive: true, force: true});
+if (!args.keep) fs.rmSync(tmp, {recursive: true, force: true});
 console.log(`✓ ${out}`);
