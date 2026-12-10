@@ -1,0 +1,61 @@
+{
+  "key": "65489575-1796247747243.2095",
+  "raw": {
+    "file": "/home/user/iusdare-web-/video-studio/footage/raw/video-13/raw.MOV",
+    "duration": 43.2,
+    "sizeMB": 65.5,
+    "bitrateKbps": 12124,
+    "video": {
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "pixFmt": "yuv420p",
+      "rotation": 0,
+      "colorTransfer": "bt709"
+    },
+    "audio": {
+      "codec": "aac",
+      "sampleRate": 44100,
+      "channels": 2
+    }
+  },
+  "proxy": {
+    "file": "/home/user/iusdare-web-/video-studio/public/footage/video-13/source.mp4",
+    "duration": 43.2,
+    "sizeMB": 65.5,
+    "bitrateKbps": 12128,
+    "video": {
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "pixFmt": "yuv420p",
+      "rotation": 0,
+      "colorTransfer": "bt709"
+    },
+    "audio": {
+      "codec": "aac",
+      "sampleRate": 44100,
+      "channels": 2
+    }
+  },
+  "audio": {
+    "integratedLufs": -26.2,
+    "lra": 5,
+    "truePeakDb": -8.5,
+    "silences": [
+      {
+        "start": 23.5102,
+        "end": 23.8123
+      }
+    ],
+    "silenceTotal": 0.3
+  },
+  "video": {
+    "blackSegments": [],
+    "lumaAvg": 133.9,
+    "saturationAvg": 9.9
+  },
+  "warnings": []
+}

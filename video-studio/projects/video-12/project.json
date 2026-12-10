@@ -1,0 +1,39 @@
+{
+  "slug": "video-12",
+  "title": "¿Eres CAS? Esto es lo que nadie te dice",
+  "createdAt": "2026-11-29T01:11:52.478Z",
+  "raw": "footage/raw/video-12/raw.MOV",
+  "proxy": "footage/video-12/source.mp4",
+  "status": "preview-renderizado",
+  "workflow": [
+    "ANÁLISIS",
+    "ESTRUCTURA NARRATIVA",
+    "CÓDIGOS NATIVOS",
+    "CANVAS VISUAL",
+    "APROBACIÓN",
+    "EDICIÓN COMPLETA",
+    "CONTROL DE CALIDAD",
+    "EXPORTACIÓN"
+  ],
+  "approval": {
+    "approved": false,
+    "approvedAt": null,
+    "notes": []
+  },
+  "editing": {
+    "minPause": 0.25,
+    "dropDb": 22,
+    "audio": {
+      "denoise": {
+        "nr": 20,
+        "nf": -38,
+        "highpass": 80
+      }
+    }
+  },
+  "lastRender": {
+    "file": "../previews/video-12/video-12-preview.mp4",
+    "at": "2026-12-02T21:21:26.209Z",
+    "preview": true
+  }
+}

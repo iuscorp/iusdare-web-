@@ -1,0 +1,43 @@
+{
+  "slug": "video-14",
+  "title": "¿Sigue siendo flagrancia si ya no estaba robando?",
+  "createdAt": "2026-12-09T23:08:37.223Z",
+  "raw": "footage/raw/video-14/raw.MOV",
+  "proxy": "footage/video-14/source.mp4",
+  "status": "borrador-edl",
+  "workflow": [
+    "ANÁLISIS",
+    "ESTRUCTURA NARRATIVA",
+    "CÓDIGOS NATIVOS",
+    "CANVAS VISUAL",
+    "APROBACIÓN",
+    "EDICIÓN COMPLETA",
+    "CONTROL DE CALIDAD",
+    "EXPORTACIÓN"
+  ],
+  "approval": {
+    "approved": false,
+    "approvedAt": null,
+    "notes": []
+  },
+  "editing": {
+    "minPause": 0.25,
+    "dropDb": 22,
+    "voice": {
+      "splitHz": 60,
+      "quietDb": -34
+    },
+    "audio": {
+      "denoise": {
+        "nr": 20,
+        "nf": -38,
+        "highpass": 80
+      }
+    }
+  },
+  "lastRender": {
+    "file": "../previews/video-14/video-14-preview.mp4",
+    "at": "2026-12-10T21:42:25.604Z",
+    "preview": true
+  }
+}
