@@ -81,17 +81,18 @@ segs.forEach((s, i) => {
 // ── 2. unión con fundidos (la duración total queda igual a la del EDL: los fundidos usan las asas)
 console.log('→ Uniendo planos con fundidos…');
 const inputs = clips.flatMap((c) => ['-i', c.file]);
-const parts = [];
-let label = '[0:v]';
+// misma base de tiempo en todas las entradas (xfade y concat la exigen)
+const parts = clips.map((_, i) => `[${i}:v]settb=AVTB,setpts=PTS-STARTPTS,fps=${fps}[n${i}]`);
+let label = '[n0]';
 let acc = clips[0].len;
 for (let i = 1; i < clips.length; i++) {
   const ov = clips[i - 1].post + clips[i].pre;
   const next = `[x${i}]`;
   if (ov > 0) {
-    parts.push(`${label}[${i}:v]xfade=transition=fade:duration=${(ov / fps).toFixed(4)}:offset=${((acc - ov) / fps).toFixed(4)}${next}`);
+    parts.push(`${label}[n${i}]xfade=transition=fade:duration=${(ov / fps).toFixed(4)}:offset=${((acc - ov) / fps).toFixed(4)}${next}`);
     acc += clips[i].len - ov;
   } else {
-    parts.push(`${label}[${i}:v]concat=n=2:v=1:a=0${next}`);
+    parts.push(`${label}[n${i}]concat=n=2:v=1:a=0,settb=AVTB,fps=${fps}${next}`);
     acc += clips[i].len;
   }
   label = next;

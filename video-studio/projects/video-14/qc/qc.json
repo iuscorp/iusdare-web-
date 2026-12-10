@@ -28,7 +28,7 @@
       "name": "Duración",
       "ok": true,
       "level": "ok",
-      "detail": "46.60 s (EDL 46.53 s)"
+      "detail": "46.10 s (EDL 46.07 s)"
     },
     {
       "name": "Fotogramas negros",
@@ -58,97 +58,107 @@
       "name": "Primera palabra en el frame 0",
       "ok": false,
       "level": "warn",
-      "detail": "6.08 s"
+      "detail": "5.62 s"
     },
     {
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 33 ms, p90 |80| ms, 107/120 palabras alineadas"
+      "detail": "mediana 33 ms, p90 |100| ms, 105/120 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": false,
       "level": "warn",
-      "detail": "13 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "15 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 107,
+    "matched": 105,
     "total": 120,
     "medianOffset": 0.03300000000000125,
-    "p90AbsOffset": 0.08000000000000007,
+    "p90AbsOffset": 0.10000000000000142,
     "mismatches": [
       {
-        "at": 9.103,
+        "at": 5.623,
+        "caption": "Sí",
+        "heard": "y hay tres"
+      },
+      {
+        "at": 8.637,
         "caption": "Es flagrancia",
-        "heard": "es flagrances"
+        "heard": "es flagranceses"
       },
       {
-        "at": 9.703,
+        "at": 9.237,
         "caption": "si",
-        "heard": "y te sorprenden..."
+        "heard": "que sorprenden"
       },
       {
-        "at": 12.767,
+        "at": 9.397,
+        "caption": "te",
+        "heard": "que sorprenden"
+      },
+      {
+        "at": 12.3,
         "caption": "te ve",
         "heard": "te ve sacando"
       },
       {
-        "at": 19.8,
+        "at": 19.333,
         "caption": "Serenazgo",
-        "heard": "terenazgo."
+        "heard": "trenazgo"
       },
       {
-        "at": 20.59,
-        "caption": "la",
-        "heard": "policía"
+        "at": 26.263,
+        "caption": "Te",
+        "heard": "se encuentra un"
       },
       {
-        "at": 31.727,
+        "at": 30.54,
+        "caption": "utilizadas",
+        "heard": "Y"
+      },
+      {
+        "at": 31.26,
         "caption": "Si bien",
-        "heard": "Si bien no"
+        "heard": "Y bien, no"
       },
       {
-        "at": 36.65,
+        "at": 36.183,
         "caption": "Sí",
         "heard": "sin necesitar"
       },
       {
-        "at": 40.083,
+        "at": 39.617,
         "caption": "Sigue",
-        "heard": "Vocare Iuris"
+        "heard": "Y a Vocare Iuris."
       },
       {
-        "at": 40.253,
-        "caption": "a",
-        "heard": "Vocare Iuris"
-      },
-      {
-        "at": 42.04,
+        "at": 41.573,
         "caption": "aún",
         "heard": "más"
       },
       {
-        "at": 42.7,
+        "at": 42.233,
         "caption": "tus",
-        "heard": "más sobre tu derecho."
+        "heard": "más sobre tu derecho igual"
       },
       {
-        "at": 43.147,
+        "at": 42.68,
         "caption": "Y",
-        "heard": "derecho. Igual de este"
+        "heard": "derecho igual a este video"
       },
       {
-        "at": 43.417,
+        "at": 42.95,
         "caption": "guarda",
-        "heard": "Igual de este video,"
+        "heard": "igual a este video"
       }
     ]
   },
   "loudness": {
     "integratedLufs": -14,
-    "lra": 3.9,
+    "lra": 3.7,
     "truePeakDb": -1.5
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-14/video-14-preview.mp4"
