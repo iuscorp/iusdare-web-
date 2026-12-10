@@ -73,6 +73,23 @@ const dropCap = (c) => {
   ig.text = 'Y';
   at('de', ig.start).text = 'guarda';
 }
+// gancho: «¿Sigue siendo flagrancia si ya no estaba robando?» (Whisper oye «Si es una fralancia») y sin «y» duplicada
+{
+  const at0 = at('atrapa');
+  const dupY = e.captions.filter((c) => norm(c.text) === 'y' && c.start < at0.start && c.start > at0.start - 0.4);
+  if (dupY.length > 1) dropCap(dupY[1]);
+  const i = e.captions.indexOf(at0) + 1;
+  const [q1, q2, q3, q4] = e.captions.slice(i, i + 4);
+  if (norm(q1.text) === 'si' && norm(q2.text) === 'es') {
+    q1.text = '¿Sigue';
+    q2.text = 'siendo';
+    q2.end = q3.end;
+    q4.text = 'flagrancia';
+    e.captions.splice(i + 2, 1);
+    at('robando').text = 'robando?';
+    e.captions[i + 3].text = 'si';
+  }
+}
 for (const c of e.captions) c.emphasis = false;
 
 const until = (w, after = 0) => S(w, after) - 0.03;
@@ -83,19 +100,13 @@ si.text = 'Sí';
 const cta = at('Sigue', S('detencion'));
 
 // ── 1. HOOK
-add({type: 'hookTitle', top: '¿Sigue siendo', main: 'FLAGRANCIA', bottom: 'si ya no estaba cometiendo\nel delito?', y: 0.215, start: 0, end: si.start - 0.03}, 'pregunta escrita desde el frame 0');
-add(
-  {type: 'chaseScene', x: 0.47, y: 0.62, times: {steal: r(S('robo') - 0.05), run: r(S('Corre')), catchAt: r(S('atrapa')), blocks: 5}, start: 0, end: si.start - 0.03},
-  'persecución: robo → 5 cuadras → patrulla → ¡atrapado!',
-);
+// (sin título ni escena de emojis: el usuario pidió sólo los motions de texto)
 add({type: 'verdictStamp', text: '¡SÍ!', tone: 'ok', x: 0.47, y: 0.6, start: si.start, end: r(S('tres', si.start) - 0.03)}, 'respuesta rápida (recompensa)');
 add({type: 'textBadge', text: '3 momentos', x: 0.47, y: 0.64, start: S('tres', si.start), end: until('Primero')}, 'promesa');
 
 // ── 2. MOMENTO 1
 const m1 = at('Primero');
 add({type: 'selectionLabel', text: '1 · Te sorprenden en el momento', cursor: true, x: 0.47, y: 0.66, start: m1.start - 0.05, end: until('Por', m1.start)}, 'momento 1');
-st('🚓', S('policia'), until('sacando'), 0.32, 'un policía');
-st('🏬', S('sacando'), until('Segundo'), 0.64, 'productos sin pagar de una tienda');
 
 // ── 3. MOMENTO 2
 const m2 = at('Segundo');
@@ -107,10 +118,6 @@ add({type: 'verdictStamp', text: 'También es flagrancia', tone: 'ok', x: 0.47, 
 // ── 4. MOMENTO 3
 const m3 = at('Tercero');
 add({type: 'selectionLabel', text: '3 · Te encuentran poco después', cursor: true, x: 0.47, y: 0.66, start: m3.start - 0.05, end: until('Con')}, 'momento 3');
-st('🎒', S('objetos'), until('herramientas'), 0.64, 'objetos robados');
-st('🔧', S('herramientas'), until('Si bien'), 0.32, 'herramientas usadas');
-st('👀', S('Si bien'), until('La', S('hacerlo')), 0.64, 'no te vieron');
-st('🔗', S('La', S('hacerlo')), until('Fuera'), 0.32, 'la evidencia te vincula');
 
 // ── 5. FUERA DE ESO: orden judicial
 add({type: 'textBadge', text: 'Fuera de estos 3 casos', x: 0.47, y: 0.64, start: S('Fuera'), end: until('Si', S('supuestos')) + 0.0}, 'regla general');
@@ -152,18 +159,13 @@ overlays.sort((a, b) => a.start - b.start);
 overlays.forEach((o, i) => {
   const next = overlays[i + 1];
   if (o.type === 'hookTitle') return;
-  if (next && next.type !== 'chaseScene' && o.end > next.start - 0.03) o.end = r(Math.max(o.start + 0.35, next.start - 0.03));
+  if (next && o.end > next.start - 0.03) o.end = r(Math.max(o.start + 0.35, next.start - 0.03));
 });
 for (const t of [S('atrapa'), si.start, m2.start, m3.start]) overlays.push({type: 'flash', opacity: 0.6, start: r(t - 0.02), end: r(t + 0.16), note: 'ruptura de patrón'});
 overlays.sort((a, b) => a.start - b.start);
 e.overlays = overlays;
 e.sfx = []; // sin SFX: el equipo los pone en su edición
 e.colorPreset = 'none';
-// durante el hook el título ya dice la pregunta y la escena cuenta la historia: sin subtítulo encima del título
-{
-  const hookEnd = si.start - 0.03;
-  e.captions = e.captions.filter((c) => c.start >= hookEnd);
-}
 fs.writeFileSync(f, JSON.stringify(e, null, 2));
 console.log(`✓ plan aplicado: ${overlays.length} recursos`);
 const bad = overlays.filter((o) => o.end <= o.start);
