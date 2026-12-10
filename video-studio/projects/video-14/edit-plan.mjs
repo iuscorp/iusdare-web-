@@ -101,7 +101,6 @@ const cta = at('Sigue', S('detencion'));
 
 // ── 1. HOOK
 // (sin título ni escena de emojis: el usuario pidió sólo los motions de texto)
-add({type: 'verdictStamp', text: '¡SÍ!', tone: 'ok', x: 0.47, y: 0.6, start: si.start, end: r(S('tres', si.start) - 0.03)}, 'respuesta rápida (recompensa)');
 add({type: 'textBadge', text: '3 momentos', x: 0.47, y: 0.64, start: S('tres', si.start), end: until('Primero')}, 'promesa');
 
 // ── 2. MOMENTO 1
@@ -113,7 +112,6 @@ const m2 = at('Segundo');
 add({type: 'selectionLabel', text: '2 · Huyes y te capturan', cursor: true, x: 0.47, y: 0.66, start: m2.start - 0.05, end: until('¿Pueden')}, 'momento 2');
 const pq = S('¿Pueden');
 add({type: 'stepList', title: '¿Quién puede perseguirte?', steps: ['Serenazgo', 'La policía', 'La propia víctima'], at: ['Serenazgo', 'policia', 'propia'].map((w) => r(S(w, pq) - pq - 0.05)), x: 0.47, y: 0.62, start: pq, end: until('Y', S('victima'))}, 'quién (cada uno cuando lo dice)');
-add({type: 'verdictStamp', text: 'También es flagrancia', tone: 'ok', x: 0.47, y: 0.6, start: S('Bueno'), end: until('Tercero')}, 'cuenta como flagrancia');
 
 // ── 4. MOMENTO 3
 const m3 = at('Tercero');

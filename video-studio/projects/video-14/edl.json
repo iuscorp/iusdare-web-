@@ -1170,16 +1170,6 @@
       "note": "ruptura de patrón"
     },
     {
-      "type": "verdictStamp",
-      "text": "¡SÍ!",
-      "tone": "ok",
-      "x": 0.47,
-      "y": 0.6,
-      "start": 5.623,
-      "end": 6.083,
-      "note": "respuesta rápida (recompensa)"
-    },
-    {
       "type": "textBadge",
       "text": "3 momentos",
       "x": 0.47,
@@ -1233,16 +1223,6 @@
       "start": 18.273,
       "end": 23.127,
       "note": "quién (cada uno cuando lo dice)"
-    },
-    {
-      "type": "verdictStamp",
-      "text": "También es flagrancia",
-      "tone": "ok",
-      "x": 0.47,
-      "y": 0.6,
-      "start": 23.987,
-      "end": 25.593,
-      "note": "cuenta como flagrancia"
     },
     {
       "type": "selectionLabel",
