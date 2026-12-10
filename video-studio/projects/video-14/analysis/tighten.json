@@ -1,42 +1,42 @@
 [
  {
-  "in": 3.7,
-  "out": 5.14,
-  "voiceIn": 3.86,
-  "voiceOut": 5.13,
-  "thrDb": -37.0,
+  "in": 134.4,
+  "out": 136,
+  "voiceIn": 134.55,
+  "voiceOut": 135.97,
+  "thrDb": -41.8,
   "pauses": []
  },
  {
-  "in": 7.3,
-  "out": 8.6,
-  "voiceIn": 7.3,
-  "voiceOut": 8.56,
-  "thrDb": -40.0,
+  "in": 137.79,
+  "out": 139.15,
+  "voiceIn": 137.79,
+  "voiceOut": 139.01,
+  "thrDb": -41.4,
   "pauses": []
  },
  {
-  "in": 9.7,
-  "out": 10.45,
-  "voiceIn": 9.82,
-  "voiceOut": 10.35,
-  "thrDb": -42.3,
+  "in": 140,
+  "out": 140.827,
+  "voiceIn": 140.15,
+  "voiceOut": 140.73,
+  "thrDb": -44.5,
   "pauses": []
  },
  {
-  "in": 14.75,
-  "out": 17.49,
-  "voiceIn": 14.81,
-  "voiceOut": 17.48,
-  "thrDb": -46.2,
+  "in": 143.8,
+  "out": 146.04,
+  "voiceIn": 143.95,
+  "voiceOut": 146.03,
+  "thrDb": -44.0,
   "pauses": []
  },
  {
-  "in": 19.05,
-  "out": 19.5,
-  "voiceIn": 19.29,
-  "voiceOut": 19.48,
-  "thrDb": -49.8,
+  "in": 147.95,
+  "out": 148.34,
+  "voiceIn": 148.13,
+  "voiceOut": 148.33,
+  "thrDb": -44.8,
   "pauses": []
  },
  {

@@ -2,42 +2,36 @@
  "model": "small",
  "language": "es",
  "duration": 344.043,
- "text": "Un ladrón robó un celular. Corre 5 cuadras y lo coge. Y lo atrapan. ¿Sigue siendo flagrancia si ya no estaba robando? Si. Sí. Y hay tres momentos que deberías tener en cuenta. Primero... Esplagrances y te sorprenden en el momento. Por ejemplo, un policía TV sacando productos sin pagar de una tienda. Segundo. Cometes el delito, huyes y te captura durante la persecución. ¿Puede perseguirte? Serenazgo, la policía. O incluso la propia víctima. Y te atrapan. Bueno, eso cuenta también como flagrancia. Tercero. Te encuentro un poco después del delito. Con los objetos robados o las herramientas utilizadas. Si bien no te vieron hacerlo. La evidencia te vincula directamente. ¿Fuera de estos tres supuestos? Si necesitan una orden judicial para tu detención. Sigue a Vocare Iuris para conocer aún más sobre tus derechos. Igual de este video. Aunque esperamos que no tengas que necesitarlo.",
+ "text": "Un ladrón robó un celular. Corre 5 cuadras y lo trae. Y lo atrapan. Si, es una fralancia. Si ya no estaba robando. Fi. Y hay tres momentos que deberías tener en cuenta. Primero... Esplagrances y te sorprenden en el momento. Por ejemplo, un policía TV sacando productos sin pagar de una tienda. Segundo. Cometes el delito, huyes y te captura durante la persecución. ¿Puede perseguirte? Serenazgo, la policía. O incluso la propia víctima. Y te atrapan. Bueno, eso cuenta también como flagrancia. Tercero. Te encuentro un poco después del delito. Con los objetos robados o las herramientas utilizadas. Si bien no te vieron hacerlo. La evidencia te vincula directamente. ¿Fuera de estos tres supuestos? Si necesitan una orden judicial para tu detención. Sigue a Vocare Iuris para conocer aún más sobre tus derechos. Igual de este video. Aunque esperamos que no tengas que necesitarlo.",
  "segments": [
   {
-   "start": 3.35,
-   "end": 5.05,
+   "start": 134.05,
+   "end": 135.91,
    "text": "Un ladrón robó un celular.",
    "take": 0
   },
   {
-   "start": 7.34,
-   "end": 9.12,
-   "text": "Corre 5 cuadras y lo coge.",
+   "start": 137.87,
+   "end": 139.45,
+   "text": "Corre 5 cuadras y lo trae.",
    "take": 1
   },
   {
-   "start": 9.1,
-   "end": 10.36,
+   "start": 139.4,
+   "end": 140.82,
    "text": "Y lo atrapan.",
    "take": 2
   },
   {
-   "start": 14.4,
-   "end": 17.4,
-   "text": "¿Sigue siendo flagrancia si ya no estaba robando?",
+   "start": 143.45,
+   "end": 145.95,
+   "text": "Si, es una fralancia. Si ya no estaba robando.",
    "take": 3
   },
   {
-   "start": 17.88,
-   "end": 18.02,
-   "text": "Si.",
-   "take": 3
-  },
-  {
-   "start": 18.45,
-   "end": 19.41,
-   "text": "Sí.",
+   "start": 147.35,
+   "end": 148.25,
+   "text": "Fi.",
    "take": 4
   },
   {
@@ -158,142 +152,156 @@
  "words": [
   {
    "w": "Un",
-   "s": 3.6,
-   "e": 3.99,
-   "p": 0.439,
+   "s": 134.3,
+   "e": 134.79,
+   "p": 0.514,
    "take": 0
   },
   {
    "w": "ladrón",
-   "s": 3.99,
-   "e": 4.37,
-   "p": 0.994,
+   "s": 134.79,
+   "e": 135.11,
+   "p": 0.996,
    "take": 0
   },
   {
    "w": "robó",
-   "s": 4.37,
-   "e": 4.71,
-   "p": 0.58,
+   "s": 135.11,
+   "e": 135.55,
+   "p": 0.6,
    "take": 0
   },
   {
    "w": "un",
-   "s": 4.71,
-   "e": 4.71,
-   "p": 0.678,
+   "s": 135.55,
+   "e": 135.55,
+   "p": 0.705,
    "take": 0
   },
   {
    "w": "celular.",
-   "s": 4.71,
-   "e": 5.05,
-   "p": 0.998,
+   "s": 135.55,
+   "e": 135.91,
+   "p": 0.999,
    "take": 0
   },
   {
    "w": "Corre",
-   "s": 7.34,
-   "e": 7.78,
-   "p": 0.74,
+   "s": 137.87,
+   "e": 138.23,
+   "p": 0.449,
    "take": 1
   },
   {
    "w": "5",
-   "s": 7.78,
-   "e": 8.0,
-   "p": 0.57,
+   "s": 138.23,
+   "e": 138.41,
+   "p": 0.421,
    "take": 1
   },
   {
    "w": "cuadras",
-   "s": 8.0,
-   "e": 8.68,
-   "p": 0.99,
+   "s": 138.41,
+   "e": 139.09,
+   "p": 0.963,
+   "take": 1
+  },
+  {
+   "w": "y",
+   "s": 139.09,
+   "e": 139.31,
+   "p": 0.651,
    "take": 1
   },
   {
    "w": "Y",
-   "s": 9.6,
-   "e": 9.88,
-   "p": 0.225,
+   "s": 139.9,
+   "e": 140.28,
+   "p": 0.148,
    "take": 2
   },
   {
    "w": "lo",
-   "s": 9.88,
-   "e": 9.98,
-   "p": 0.963,
+   "s": 140.28,
+   "e": 140.38,
+   "p": 0.755,
    "take": 2
   },
   {
    "w": "atrapan.",
-   "s": 9.98,
-   "e": 10.36,
-   "p": 0.927,
+   "s": 140.38,
+   "e": 140.82,
+   "p": 0.814,
    "take": 2
   },
   {
-   "w": "¿Sigue",
-   "s": 14.65,
-   "e": 15.06,
-   "p": 0.815,
+   "w": "Si,",
+   "s": 143.7,
+   "e": 144.01,
+   "p": 0.298,
    "take": 3
   },
   {
-   "w": "siendo",
-   "s": 15.06,
-   "e": 15.34,
-   "p": 0.948,
+   "w": "es",
+   "s": 144.11,
+   "e": 144.17,
+   "p": 0.722,
    "take": 3
   },
   {
-   "w": "flagrancia",
-   "s": 15.34,
-   "e": 15.96,
-   "p": 0.709,
+   "w": "una",
+   "s": 144.17,
+   "e": 144.29,
+   "p": 0.977,
    "take": 3
   },
   {
-   "w": "si",
-   "s": 15.96,
-   "e": 16.38,
-   "p": 0.694,
+   "w": "fralancia.",
+   "s": 144.29,
+   "e": 144.79,
+   "p": 0.626,
+   "take": 3
+  },
+  {
+   "w": "Si",
+   "s": 144.97,
+   "e": 145.09,
+   "p": 0.922,
    "take": 3
   },
   {
    "w": "ya",
-   "s": 16.38,
-   "e": 16.54,
-   "p": 0.983,
+   "s": 145.09,
+   "e": 145.21,
+   "p": 0.864,
    "take": 3
   },
   {
    "w": "no",
-   "s": 16.54,
-   "e": 16.66,
-   "p": 0.986,
+   "s": 145.21,
+   "e": 145.31,
+   "p": 0.978,
    "take": 3
   },
   {
    "w": "estaba",
-   "s": 16.66,
-   "e": 16.92,
-   "p": 0.961,
+   "s": 145.31,
+   "e": 145.53,
+   "p": 0.947,
    "take": 3
   },
   {
-   "w": "robando?",
-   "s": 16.92,
-   "e": 17.4,
-   "p": 0.983,
+   "w": "robando.",
+   "s": 145.53,
+   "e": 145.95,
+   "p": 0.966,
    "take": 3
   },
   {
-   "w": "Sí.",
-   "s": 18.95,
-   "e": 19.41,
-   "p": 0.212,
+   "w": "Fi.",
+   "s": 147.85,
+   "e": 148.25,
+   "p": 0.034,
    "take": 4
   },
   {
