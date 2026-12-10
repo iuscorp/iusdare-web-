@@ -68,6 +68,29 @@ export const renderStills = async (edl, frames, outDir, {scale = 0.5} = {}) => {
   return files;
 };
 
+/** Sólo gráficos y subtítulos con canal alfa (ProRes 4444) para componer sobre el footage original. */
+export const renderOverlayAlpha = async (edl, output, {onProgress} = {}) => {
+  const props = {...edl, overlayOnly: true, showSafeZones: false};
+  const serveUrl = await getBundle(edl.slug);
+  const composition = await selectComposition({serveUrl, id: 'VocareEdit', inputProps: props, browserExecutable: browserExecutable()});
+  fs.mkdirSync(path.dirname(output), {recursive: true});
+  await renderMedia({
+    serveUrl,
+    composition,
+    inputProps: props,
+    codec: 'prores',
+    proresProfile: '4444',
+    imageFormat: 'png',
+    pixelFormat: 'yuva444p10le',
+    muted: true,
+    outputLocation: output,
+    chromiumOptions: {gl: 'swangle'},
+    browserExecutable: browserExecutable(),
+    onProgress: ({progress}) => onProgress?.(progress),
+  });
+  return {output, durationInFrames: composition.durationInFrames, fps: composition.fps};
+};
+
 export const renderVideo = async (edl, output, {scale = 1, crf = 17, imageFormat = 'jpeg', x264Preset = 'medium', onProgress} = {}) => {
   const serveUrl = await getBundle(edl.slug);
   const composition = await selectComposition({serveUrl, id: 'VocareEdit', inputProps: edl, browserExecutable: browserExecutable()});

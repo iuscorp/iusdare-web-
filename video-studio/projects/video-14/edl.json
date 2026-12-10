@@ -13,8 +13,8 @@
   "segments": [
     {
       "id": "s01",
-      "in": 3.833,
-      "out": 5.167,
+      "in": 134.5,
+      "out": 136.033,
       "role": "hook",
       "framing": "subtleIn",
       "move": "slowPush",
@@ -22,17 +22,17 @@
     },
     {
       "id": "s02",
-      "in": 7.233,
-      "out": 8.6,
+      "in": 137.8,
+      "out": 139.067,
       "role": "context",
       "framing": "subtleIn",
       "move": "slowPush",
-      "note": "Corre 5 cuadras"
+      "note": "Corre 5 cuadras y"
     },
     {
       "id": "s03",
-      "in": 9.767,
-      "out": 10.4,
+      "in": 140.1,
+      "out": 140.8,
       "role": "context",
       "framing": "subtleIn",
       "move": "slowPush",
@@ -40,21 +40,21 @@
     },
     {
       "id": "s04",
-      "in": 14.767,
-      "out": 17.533,
-      "role": "cta",
-      "framing": "punchIn",
-      "move": "crash",
-      "note": "¿Sigue siendo flagrancia si ya no estaba robando?"
-    },
-    {
-      "id": "s05",
-      "in": 19.267,
-      "out": 19.5,
+      "in": 143.9,
+      "out": 146.033,
       "role": "context",
       "framing": "punchIn",
       "move": "crash",
-      "note": "Sí."
+      "note": "Si, es una fralancia. Si ya no estaba robando."
+    },
+    {
+      "id": "s05",
+      "in": 148.1,
+      "out": 148.333,
+      "role": "context",
+      "framing": "punchIn",
+      "move": "crash",
+      "note": "Fi."
     },
     {
       "id": "s06",
@@ -321,722 +321,722 @@
   "captions": [
     {
       "text": "Sí",
-      "start": 6.083,
-      "end": 6.333,
+      "start": 5.623,
+      "end": 5.867,
       "emphasis": false
     },
     {
       "text": "Y",
-      "start": 6.33,
-      "end": 6.45,
+      "start": 5.863,
+      "end": 5.983,
       "emphasis": false
     },
     {
       "text": "hay",
-      "start": 6.38,
-      "end": 6.58,
+      "start": 5.913,
+      "end": 6.113,
       "emphasis": false
     },
     {
       "text": "tres",
-      "start": 6.58,
-      "end": 6.82,
+      "start": 6.113,
+      "end": 6.353,
       "emphasis": false
     },
     {
       "text": "momentos",
-      "start": 6.82,
-      "end": 7.2,
+      "start": 6.353,
+      "end": 6.733,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 7.2,
-      "end": 7.44,
+      "start": 6.733,
+      "end": 6.973,
       "emphasis": false
     },
     {
       "text": "deberías",
-      "start": 7.44,
-      "end": 7.76,
+      "start": 6.973,
+      "end": 7.293,
       "emphasis": false
     },
     {
       "text": "tener",
-      "start": 7.76,
-      "end": 7.98,
+      "start": 7.293,
+      "end": 7.513,
       "emphasis": false
     },
     {
       "text": "en",
-      "start": 7.98,
-      "end": 8.14,
+      "start": 7.513,
+      "end": 7.673,
       "emphasis": false
     },
     {
       "text": "cuenta",
-      "start": 8.14,
-      "end": 8.4,
+      "start": 7.673,
+      "end": 7.933,
       "emphasis": false
     },
     {
       "text": "Primero",
-      "start": 8.463,
-      "end": 9.033,
+      "start": 7.997,
+      "end": 8.567,
       "emphasis": false
     },
     {
       "text": "Es flagrancia",
-      "start": 9.103,
-      "end": 9.703,
+      "start": 8.637,
+      "end": 9.237,
       "emphasis": false
     },
     {
       "text": "si",
-      "start": 9.703,
-      "end": 9.863,
+      "start": 9.237,
+      "end": 9.397,
       "emphasis": false
     },
     {
       "text": "te",
-      "start": 9.863,
-      "end": 9.983,
+      "start": 9.397,
+      "end": 9.517,
       "emphasis": false
     },
     {
       "text": "sorprenden",
-      "start": 9.923,
-      "end": 10.463,
+      "start": 9.457,
+      "end": 9.997,
       "emphasis": false
     },
     {
       "text": "en",
-      "start": 10.463,
-      "end": 10.843,
+      "start": 9.997,
+      "end": 10.377,
       "emphasis": false
     },
     {
       "text": "el",
-      "start": 10.843,
-      "end": 10.983,
+      "start": 10.377,
+      "end": 10.517,
       "emphasis": false
     },
     {
       "text": "momento",
-      "start": 10.983,
-      "end": 11.533,
+      "start": 10.517,
+      "end": 11.067,
       "emphasis": false
     },
     {
       "text": "Por",
-      "start": 11.517,
-      "end": 11.667,
+      "start": 11.05,
+      "end": 11.2,
       "emphasis": false
     },
     {
       "text": "ejemplo",
-      "start": 11.667,
-      "end": 12.207,
+      "start": 11.2,
+      "end": 11.74,
       "emphasis": false
     },
     {
       "text": "un",
-      "start": 12.207,
-      "end": 12.327,
+      "start": 11.74,
+      "end": 11.86,
       "emphasis": false
     },
     {
       "text": "policía",
-      "start": 12.327,
-      "end": 12.767,
+      "start": 11.86,
+      "end": 12.3,
       "emphasis": false
     },
     {
       "text": "te ve",
-      "start": 12.767,
-      "end": 13.167,
+      "start": 12.3,
+      "end": 12.7,
       "emphasis": false
     },
     {
       "text": "sacando",
-      "start": 13.163,
-      "end": 13.473,
+      "start": 12.697,
+      "end": 13.007,
       "emphasis": false
     },
     {
       "text": "productos",
-      "start": 13.473,
-      "end": 13.833,
+      "start": 13.007,
+      "end": 13.367,
       "emphasis": false
     },
     {
       "text": "sin",
-      "start": 13.833,
-      "end": 14.073,
+      "start": 13.367,
+      "end": 13.607,
       "emphasis": false
     },
     {
       "text": "pagar",
-      "start": 14.073,
-      "end": 14.293,
+      "start": 13.607,
+      "end": 13.827,
       "emphasis": false
     },
     {
       "text": "de",
-      "start": 14.293,
-      "end": 14.473,
+      "start": 13.827,
+      "end": 14.007,
       "emphasis": false
     },
     {
       "text": "una",
-      "start": 14.473,
-      "end": 14.593,
+      "start": 14.007,
+      "end": 14.127,
       "emphasis": false
     },
     {
       "text": "tienda",
-      "start": 14.533,
-      "end": 14.9,
+      "start": 14.067,
+      "end": 14.433,
       "emphasis": false
     },
     {
       "text": "Segundo",
-      "start": 14.917,
-      "end": 15.4,
+      "start": 14.45,
+      "end": 14.933,
       "emphasis": false
     },
     {
       "text": "Cometes",
-      "start": 15.393,
-      "end": 15.763,
+      "start": 14.927,
+      "end": 15.297,
       "emphasis": false
     },
     {
       "text": "el",
-      "start": 15.763,
-      "end": 15.883,
+      "start": 15.297,
+      "end": 15.417,
       "emphasis": false
     },
     {
       "text": "delito",
-      "start": 15.863,
-      "end": 16.3,
+      "start": 15.397,
+      "end": 15.833,
       "emphasis": false
     },
     {
       "text": "huyes",
-      "start": 16.343,
-      "end": 16.643,
+      "start": 15.877,
+      "end": 16.177,
       "emphasis": false
     },
     {
       "text": "y",
-      "start": 16.643,
-      "end": 16.963,
+      "start": 16.177,
+      "end": 16.497,
       "emphasis": false
     },
     {
       "text": "te",
-      "start": 16.963,
-      "end": 17.083,
+      "start": 16.497,
+      "end": 16.617,
       "emphasis": false
     },
     {
       "text": "capturan",
-      "start": 17.063,
-      "end": 17.463,
+      "start": 16.597,
+      "end": 16.997,
       "emphasis": false
     },
     {
       "text": "durante",
-      "start": 17.463,
-      "end": 17.943,
+      "start": 16.997,
+      "end": 17.477,
       "emphasis": false
     },
     {
       "text": "la",
-      "start": 17.943,
-      "end": 18.083,
+      "start": 17.477,
+      "end": 17.617,
       "emphasis": false
     },
     {
       "text": "persecución",
-      "start": 18.083,
-      "end": 18.733,
+      "start": 17.617,
+      "end": 18.267,
       "emphasis": false
     },
     {
       "text": "¿Pueden",
-      "start": 18.74,
-      "end": 19.01,
+      "start": 18.273,
+      "end": 18.543,
       "emphasis": false
     },
     {
       "text": "perseguirte",
-      "start": 19.01,
-      "end": 19.8,
+      "start": 18.543,
+      "end": 19.333,
       "emphasis": false
     },
     {
       "text": "Serenazgo",
-      "start": 19.8,
-      "end": 20.59,
+      "start": 19.333,
+      "end": 20.123,
       "emphasis": false
     },
     {
       "text": "la",
-      "start": 20.59,
-      "end": 20.71,
+      "start": 20.123,
+      "end": 20.243,
       "emphasis": false
     },
     {
       "text": "policía",
-      "start": 20.67,
-      "end": 21.3,
+      "start": 20.203,
+      "end": 20.833,
       "emphasis": false
     },
     {
       "text": "O",
-      "start": 21.287,
-      "end": 21.437,
+      "start": 20.82,
+      "end": 20.97,
       "emphasis": false
     },
     {
       "text": "incluso",
-      "start": 21.437,
-      "end": 22.067,
+      "start": 20.97,
+      "end": 21.6,
       "emphasis": false
     },
     {
       "text": "la",
-      "start": 22.07,
-      "end": 22.717,
+      "start": 21.603,
+      "end": 22.25,
       "emphasis": false
     },
     {
       "text": "propia",
-      "start": 22.717,
-      "end": 23.017,
+      "start": 22.25,
+      "end": 22.55,
       "emphasis": false
     },
     {
       "text": "víctima",
-      "start": 23.017,
-      "end": 23.633,
+      "start": 22.55,
+      "end": 23.167,
       "emphasis": false
     },
     {
       "text": "Y",
-      "start": 23.623,
-      "end": 23.743,
+      "start": 23.157,
+      "end": 23.277,
       "emphasis": false
     },
     {
       "text": "te",
-      "start": 23.713,
-      "end": 23.873,
+      "start": 23.247,
+      "end": 23.407,
       "emphasis": false
     },
     {
       "text": "atrapan",
-      "start": 23.873,
-      "end": 24.367,
+      "start": 23.407,
+      "end": 23.9,
       "emphasis": false
     },
     {
       "text": "Bueno",
-      "start": 24.453,
-      "end": 24.633,
+      "start": 23.987,
+      "end": 24.167,
       "emphasis": false
     },
     {
       "text": "eso",
-      "start": 24.68,
-      "end": 24.82,
+      "start": 24.213,
+      "end": 24.353,
       "emphasis": false
     },
     {
       "text": "cuenta",
-      "start": 24.82,
-      "end": 25.06,
+      "start": 24.353,
+      "end": 24.593,
       "emphasis": false
     },
     {
       "text": "también",
-      "start": 25.06,
-      "end": 25.36,
+      "start": 24.593,
+      "end": 24.893,
       "emphasis": false
     },
     {
       "text": "como",
-      "start": 25.36,
-      "end": 25.58,
+      "start": 24.893,
+      "end": 25.113,
       "emphasis": false
     },
     {
       "text": "flagrancia",
-      "start": 25.58,
-      "end": 26.133,
+      "start": 25.113,
+      "end": 25.667,
       "emphasis": false
     },
     {
       "text": "Tercero",
-      "start": 26.14,
-      "end": 26.733,
+      "start": 25.673,
+      "end": 26.267,
       "emphasis": false
     },
     {
       "text": "Te",
-      "start": 26.73,
-      "end": 26.85,
+      "start": 26.263,
+      "end": 26.383,
       "emphasis": false
     },
     {
       "text": "encuentran",
-      "start": 26.8,
-      "end": 27.38,
+      "start": 26.333,
+      "end": 26.913,
       "emphasis": false
     },
     {
       "text": "poco",
-      "start": 27.38,
-      "end": 27.56,
+      "start": 26.913,
+      "end": 27.093,
       "emphasis": false
     },
     {
       "text": "después",
-      "start": 27.56,
-      "end": 27.96,
+      "start": 27.093,
+      "end": 27.493,
       "emphasis": false
     },
     {
       "text": "del",
-      "start": 27.96,
-      "end": 28.16,
+      "start": 27.493,
+      "end": 27.693,
       "emphasis": false
     },
     {
       "text": "delito",
-      "start": 28.16,
-      "end": 28.6,
+      "start": 27.693,
+      "end": 28.133,
       "emphasis": false
     },
     {
       "text": "Con",
-      "start": 28.592,
-      "end": 28.712,
+      "start": 28.126,
+      "end": 28.246,
       "emphasis": false
     },
     {
       "text": "los",
-      "start": 28.633,
-      "end": 28.813,
+      "start": 28.167,
+      "end": 28.347,
       "emphasis": false
     },
     {
       "text": "objetos",
-      "start": 28.813,
-      "end": 29.093,
+      "start": 28.347,
+      "end": 28.627,
       "emphasis": false
     },
     {
       "text": "robados",
-      "start": 29.093,
-      "end": 29.8,
+      "start": 28.627,
+      "end": 29.333,
       "emphasis": false
     },
     {
       "text": "o",
-      "start": 29.802,
-      "end": 30.133,
+      "start": 29.336,
+      "end": 29.667,
       "emphasis": false
     },
     {
       "text": "las",
-      "start": 30.145,
-      "end": 30.367,
+      "start": 29.678,
+      "end": 29.9,
       "emphasis": false
     },
     {
       "text": "herramientas",
-      "start": 30.367,
-      "end": 31.007,
+      "start": 29.9,
+      "end": 30.54,
       "emphasis": false
     },
     {
       "text": "utilizadas",
-      "start": 31.007,
-      "end": 31.667,
+      "start": 30.54,
+      "end": 31.2,
       "emphasis": false
     },
     {
       "text": "Si bien",
-      "start": 31.727,
-      "end": 32.027,
+      "start": 31.26,
+      "end": 31.56,
       "emphasis": false
     },
     {
       "text": "no",
-      "start": 32.027,
-      "end": 32.347,
+      "start": 31.56,
+      "end": 31.88,
       "emphasis": false
     },
     {
       "text": "te",
-      "start": 32.347,
-      "end": 32.507,
+      "start": 31.88,
+      "end": 32.04,
       "emphasis": false
     },
     {
       "text": "vieron",
-      "start": 32.507,
-      "end": 32.787,
+      "start": 32.04,
+      "end": 32.32,
       "emphasis": false
     },
     {
       "text": "hacerlo",
-      "start": 32.787,
-      "end": 33.367,
+      "start": 32.32,
+      "end": 32.9,
       "emphasis": false
     },
     {
       "text": "La",
-      "start": 33.373,
-      "end": 33.533,
+      "start": 32.907,
+      "end": 33.067,
       "emphasis": false
     },
     {
       "text": "evidencia",
-      "start": 33.533,
-      "end": 34.013,
+      "start": 33.067,
+      "end": 33.547,
       "emphasis": false
     },
     {
       "text": "te",
-      "start": 34.013,
-      "end": 34.173,
+      "start": 33.547,
+      "end": 33.707,
       "emphasis": false
     },
     {
       "text": "vincula",
-      "start": 34.173,
-      "end": 34.673,
+      "start": 33.707,
+      "end": 34.207,
       "emphasis": false
     },
     {
       "text": "directamente",
-      "start": 34.673,
-      "end": 35.3,
+      "start": 34.207,
+      "end": 34.833,
       "emphasis": false
     },
     {
       "text": "Fuera",
-      "start": 35.287,
-      "end": 35.537,
+      "start": 34.82,
+      "end": 35.07,
       "emphasis": false
     },
     {
       "text": "de",
-      "start": 35.537,
-      "end": 35.657,
+      "start": 35.07,
+      "end": 35.19,
       "emphasis": false
     },
     {
       "text": "estos",
-      "start": 35.617,
-      "end": 35.757,
+      "start": 35.15,
+      "end": 35.29,
       "emphasis": false
     },
     {
       "text": "tres",
-      "start": 35.757,
-      "end": 35.957,
+      "start": 35.29,
+      "end": 35.49,
       "emphasis": false
     },
     {
       "text": "supuestos",
-      "start": 35.957,
-      "end": 36.667,
+      "start": 35.49,
+      "end": 36.2,
       "emphasis": false
     },
     {
       "text": "Sí",
-      "start": 36.65,
-      "end": 37.167,
+      "start": 36.183,
+      "end": 36.7,
       "emphasis": false
     },
     {
       "text": "necesitan",
-      "start": 37.171,
-      "end": 37.8,
+      "start": 36.704,
+      "end": 37.333,
       "emphasis": false
     },
     {
       "text": "una",
-      "start": 37.8,
-      "end": 38.04,
+      "start": 37.333,
+      "end": 37.573,
       "emphasis": false
     },
     {
       "text": "orden",
-      "start": 38.04,
-      "end": 38.3,
+      "start": 37.573,
+      "end": 37.833,
       "emphasis": false
     },
     {
       "text": "judicial",
-      "start": 38.3,
-      "end": 38.78,
+      "start": 37.833,
+      "end": 38.313,
       "emphasis": false
     },
     {
       "text": "para",
-      "start": 38.78,
-      "end": 39.26,
+      "start": 38.313,
+      "end": 38.793,
       "emphasis": false
     },
     {
       "text": "tu",
-      "start": 39.26,
-      "end": 39.46,
+      "start": 38.793,
+      "end": 38.993,
       "emphasis": false
     },
     {
       "text": "detención",
-      "start": 39.46,
-      "end": 40.1,
+      "start": 38.993,
+      "end": 39.633,
       "emphasis": false
     },
     {
       "text": "Sigue",
-      "start": 40.083,
-      "end": 40.253,
+      "start": 39.617,
+      "end": 39.787,
       "emphasis": false
     },
     {
       "text": "a",
-      "start": 40.253,
-      "end": 40.373,
+      "start": 39.787,
+      "end": 39.907,
       "emphasis": false
     },
     {
       "text": "Vocare",
-      "start": 40.333,
-      "end": 40.553,
+      "start": 39.867,
+      "end": 40.087,
       "emphasis": false
     },
     {
       "text": "Iuris",
-      "start": 40.553,
-      "end": 40.953,
+      "start": 40.087,
+      "end": 40.487,
       "emphasis": false
     },
     {
       "text": "para",
-      "start": 40.953,
-      "end": 41.153,
+      "start": 40.487,
+      "end": 40.687,
       "emphasis": false
     },
     {
       "text": "conocer",
-      "start": 41.153,
-      "end": 41.9,
+      "start": 40.687,
+      "end": 41.433,
       "emphasis": false
     },
     {
       "text": "aún",
-      "start": 42.04,
-      "end": 42.36,
+      "start": 41.573,
+      "end": 41.893,
       "emphasis": false
     },
     {
       "text": "más",
-      "start": 42.36,
-      "end": 42.58,
+      "start": 41.893,
+      "end": 42.113,
       "emphasis": false
     },
     {
       "text": "sobre",
-      "start": 42.58,
-      "end": 42.7,
+      "start": 42.113,
+      "end": 42.233,
       "emphasis": false
     },
     {
       "text": "tus",
-      "start": 42.7,
-      "end": 42.86,
+      "start": 42.233,
+      "end": 42.393,
       "emphasis": false
     },
     {
       "text": "derechos",
-      "start": 42.86,
-      "end": 43.133,
+      "start": 42.393,
+      "end": 42.667,
       "emphasis": false
     },
     {
       "text": "Y",
-      "start": 43.147,
-      "end": 43.417,
+      "start": 42.68,
+      "end": 42.95,
       "emphasis": false
     },
     {
       "text": "guarda",
-      "start": 43.417,
-      "end": 43.537,
+      "start": 42.95,
+      "end": 43.07,
       "emphasis": false
     },
     {
       "text": "este",
-      "start": 43.517,
-      "end": 43.637,
+      "start": 43.05,
+      "end": 43.17,
       "emphasis": false
     },
     {
       "text": "video",
-      "start": 43.637,
-      "end": 44.1,
+      "start": 43.17,
+      "end": 43.633,
       "emphasis": false
     },
     {
       "text": "Aunque",
-      "start": 44.09,
-      "end": 44.31,
+      "start": 43.623,
+      "end": 43.843,
       "emphasis": false
     },
     {
       "text": "esperamos",
-      "start": 44.31,
-      "end": 44.77,
+      "start": 43.843,
+      "end": 44.303,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 44.77,
-      "end": 44.95,
+      "start": 44.303,
+      "end": 44.483,
       "emphasis": false
     },
     {
       "text": "no",
-      "start": 44.95,
-      "end": 45.09,
+      "start": 44.483,
+      "end": 44.623,
       "emphasis": false
     },
     {
       "text": "tengas",
-      "start": 45.09,
-      "end": 45.39,
+      "start": 44.623,
+      "end": 44.923,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 45.39,
-      "end": 45.51,
+      "start": 44.923,
+      "end": 45.043,
       "emphasis": false
     },
     {
       "text": "necesitarlo",
-      "start": 45.49,
-      "end": 46.233,
+      "start": 45.023,
+      "end": 45.767,
       "emphasis": false
     }
   ],
@@ -1048,7 +1048,7 @@
       "bottom": "si ya no estaba cometiendo\nel delito?",
       "y": 0.215,
       "start": 0,
-      "end": 6.053,
+      "end": 5.593,
       "note": "pregunta escrita desde el frame 0"
     },
     {
@@ -1056,27 +1056,27 @@
       "x": 0.47,
       "y": 0.62,
       "times": {
-        "steal": 0.487,
-        "run": 1.44,
-        "catchAt": 2.913,
+        "steal": 0.56,
+        "run": 1.603,
+        "catchAt": 3.08,
         "blocks": 5
       },
       "start": 0,
-      "end": 6.053,
+      "end": 5.593,
       "note": "persecución: robo → 5 cuadras → patrulla → ¡atrapado!"
     },
     {
       "type": "flash",
       "opacity": 0.6,
-      "start": 2.893,
-      "end": 3.073,
+      "start": 3.06,
+      "end": 3.24,
       "note": "ruptura de patrón"
     },
     {
       "type": "flash",
       "opacity": 0.6,
-      "start": 6.063,
-      "end": 6.243,
+      "start": 5.603,
+      "end": 5.783,
       "note": "ruptura de patrón"
     },
     {
@@ -1085,8 +1085,8 @@
       "tone": "ok",
       "x": 0.47,
       "y": 0.6,
-      "start": 6.083,
-      "end": 6.55,
+      "start": 5.623,
+      "end": 6.083,
       "note": "respuesta rápida (recompensa)"
     },
     {
@@ -1094,8 +1094,8 @@
       "text": "3 momentos",
       "x": 0.47,
       "y": 0.64,
-      "start": 6.58,
-      "end": 8.383,
+      "start": 6.113,
+      "end": 7.917,
       "note": "promesa"
     },
     {
@@ -1104,8 +1104,8 @@
       "cursor": true,
       "x": 0.47,
       "y": 0.66,
-      "start": 8.413,
-      "end": 11.487,
+      "start": 7.947,
+      "end": 11.02,
       "note": "momento 1"
     },
     {
@@ -1114,8 +1114,8 @@
       "size": 175,
       "x": 0.32,
       "y": 0.6,
-      "start": 12.327,
-      "end": 13.133,
+      "start": 11.86,
+      "end": 12.667,
       "note": "un policía"
     },
     {
@@ -1124,8 +1124,8 @@
       "size": 175,
       "x": 0.64,
       "y": 0.6,
-      "start": 13.163,
-      "end": 14.837,
+      "start": 12.697,
+      "end": 14.37,
       "note": "productos sin pagar de una tienda"
     },
     {
@@ -1134,15 +1134,15 @@
       "cursor": true,
       "x": 0.47,
       "y": 0.66,
-      "start": 14.867,
-      "end": 18.71,
+      "start": 14.4,
+      "end": 18.243,
       "note": "momento 2"
     },
     {
       "type": "flash",
       "opacity": 0.6,
-      "start": 14.897,
-      "end": 15.077,
+      "start": 14.43,
+      "end": 14.61,
       "note": "ruptura de patrón"
     },
     {
@@ -1160,8 +1160,8 @@
       ],
       "x": 0.47,
       "y": 0.62,
-      "start": 18.74,
-      "end": 23.593,
+      "start": 18.273,
+      "end": 23.127,
       "note": "quién (cada uno cuando lo dice)"
     },
     {
@@ -1170,8 +1170,8 @@
       "tone": "ok",
       "x": 0.47,
       "y": 0.6,
-      "start": 24.453,
-      "end": 26.06,
+      "start": 23.987,
+      "end": 25.593,
       "note": "cuenta como flagrancia"
     },
     {
@@ -1180,15 +1180,15 @@
       "cursor": true,
       "x": 0.47,
       "y": 0.66,
-      "start": 26.09,
-      "end": 28.562,
+      "start": 25.623,
+      "end": 28.096,
       "note": "momento 3"
     },
     {
       "type": "flash",
       "opacity": 0.6,
-      "start": 26.12,
-      "end": 26.3,
+      "start": 25.653,
+      "end": 25.833,
       "note": "ruptura de patrón"
     },
     {
@@ -1197,8 +1197,8 @@
       "size": 175,
       "x": 0.64,
       "y": 0.6,
-      "start": 28.813,
-      "end": 30.337,
+      "start": 28.347,
+      "end": 29.87,
       "note": "objetos robados"
     },
     {
@@ -1207,8 +1207,8 @@
       "size": 175,
       "x": 0.32,
       "y": 0.6,
-      "start": 30.367,
-      "end": 31.697,
+      "start": 29.9,
+      "end": 31.23,
       "note": "herramientas usadas"
     },
     {
@@ -1217,8 +1217,8 @@
       "size": 175,
       "x": 0.64,
       "y": 0.6,
-      "start": 31.727,
-      "end": 33.343,
+      "start": 31.26,
+      "end": 32.877,
       "note": "no te vieron"
     },
     {
@@ -1227,8 +1227,8 @@
       "size": 175,
       "x": 0.32,
       "y": 0.6,
-      "start": 33.373,
-      "end": 35.257,
+      "start": 32.907,
+      "end": 34.79,
       "note": "la evidencia te vincula"
     },
     {
@@ -1236,8 +1236,8 @@
       "text": "Fuera de estos 3 casos",
       "x": 0.47,
       "y": 0.64,
-      "start": 35.287,
-      "end": 36.62,
+      "start": 34.82,
+      "end": 36.153,
       "note": "regla general"
     },
     {
@@ -1247,8 +1247,8 @@
       "color": "yellow",
       "x": 0.47,
       "y": 0.66,
-      "start": 36.65,
-      "end": 40.033,
+      "start": 36.183,
+      "end": 39.567,
       "note": "sin flagrancia: mandato judicial (verificar cita)"
     }
   ],

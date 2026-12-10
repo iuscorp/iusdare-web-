@@ -77,7 +77,9 @@ for (const c of e.captions) c.emphasis = false;
 
 const until = (w, after = 0) => S(w, after) - 0.03;
 const st = (emoji, t, end, x, note) => sticker(emoji, t, end - t, x, 0.6, note);
-const si = at('Si', S('robando'));
+// «Sí» = la palabra justo antes de «y hay tres momentos» (la transcripción a veces la oye «Fi»)
+const si = e.captions[e.captions.indexOf(at('hay')) - (norm(e.captions[e.captions.indexOf(at('hay')) - 1].text) === 'y' ? 2 : 1)];
+si.text = 'Sí';
 const cta = at('Sigue', S('detencion'));
 
 // ── 1. HOOK

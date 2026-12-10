@@ -34,7 +34,8 @@ export const VocareEdit: React.FC<Edl> = (edl) => {
   const src = staticFile(edl.source.graded ?? edl.source.file);
 
   return (
-    <AbsoluteFill style={{backgroundColor: 'black'}}>
+    <AbsoluteFill style={{backgroundColor: edl.overlayOnly ? 'transparent' : 'black'}}>
+      {edl.overlayOnly ? null : (
       <ColorLook enabled={edl.colorPreset !== 'none' && !edl.colorAppliedInSource && !edl.source.graded}>
         <Series>
           {edl.segments.map((seg, i) => (
@@ -44,10 +45,11 @@ export const VocareEdit: React.FC<Edl> = (edl) => {
           ))}
         </Series>
       </ColorLook>
+      )}
 
       <OverlayLayer overlays={edl.overlays} layer="back" />
       <OverlayLayer overlays={edl.overlays} layer="behind" />
-      {edl.personMatte ? <PersonLayer edl={edl} starts={starts} segFrames={segFrames} /> : null}
+      {edl.personMatte && !edl.overlayOnly ? <PersonLayer edl={edl} starts={starts} segFrames={segFrames} /> : null}
       <OverlayLayer overlays={edl.overlays} layer="front" />
 
       {edl.captions.map((c, i) => {

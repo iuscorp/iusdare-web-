@@ -190,6 +190,8 @@ export const edlSchema = z.object({
   /** efectos de voz por tramo (tiempo final): cambio de tono (semitonos) y eco/reverb; se aplican al mezclar en render */
   voiceFx: z.array(z.object({start: z.number(), end: z.number(), semitones: z.number().default(0), echo: z.number().optional(), note: z.string().optional()})).optional(),
   showSafeZones: z.boolean().default(false),
+  /** sólo gráficos + subtítulos sobre fondo transparente (para componer sobre el original HDR) */
+  overlayOnly: z.boolean().optional(),
   /**
    * Trayectoria de la cabeza del presentador en tiempo FUENTE (scripts/track-head.py).
    * cx = centro horizontal, top = borde superior del pelo; normalizados 0–1.

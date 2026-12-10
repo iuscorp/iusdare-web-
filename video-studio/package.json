@@ -21,7 +21,8 @@
     "sfx:import": "node scripts/import-sfx.mjs",
     "library:render": "remotion render src/index.ts ComponentLibrary previews/component-library.mp4",
     "postinstall": "node scripts/postinstall.mjs",
-    "plain-cut": "node scripts/plain-cut.mjs"
+    "plain-cut": "node scripts/plain-cut.mjs",
+    "render:hdr": "node scripts/hdr-compose.mjs"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "5.2.6",
