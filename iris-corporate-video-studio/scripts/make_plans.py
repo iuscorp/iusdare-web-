@@ -176,6 +176,8 @@ def build(kind, fmt):
     for v in vo:
         ws = VO1_WORDS if "vo1" in v["file"] else CTA_WORDS if "cta" in v["file"] else VO2_WORDS
         v["words"] = [{"text": " " + t, "startMs": round(a * 1000), "endMs": round(b * 1000)} for t, a, b in ws]
+    # Sin locución (Jaritza la graba aparte): se conservan los tiempos de las tarjetas para su voz en off
+    vo = []
     plan = {
         "slug": "", "format": fmt, "fps": FPS, "sources": sources, "segments": segs, "overlays": ov,
         "subtitles": {"enabled": True, "mute": mute},

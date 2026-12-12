@@ -109,7 +109,7 @@ export const UrlBar: React.FC<{ text: string; typeFrom: number; typeTo: number; 
   const w = Math.min(width - 160 * u, 860 * u);
   return (
     <div style={{ position: "absolute", left: (width - w) / 2, top: y ?? height * 0.52, width: w, opacity: o, transform: `scale(${press})`, fontFamily: FONT }}>
-      <div style={{ display: "flex", alignItems: "center", gap: 18 * u, background: "#fff", border: `2px solid ${f >= enterAt ? C.accent : C.line}`, borderRadius: 18 * u, padding: `${24 * u}px ${30 * u}px`, boxShadow: "0 18px 50px rgba(13,13,13,0.12)" }}>
+      <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 18 * u, background: "#fff", border: `2px solid ${f >= enterAt ? C.accent : C.line}`, borderRadius: 18 * u, padding: `${24 * u}px ${30 * u}px`, boxShadow: "0 18px 50px rgba(13,13,13,0.12)" }}>
         <svg width={34 * u} height={34 * u} viewBox="0 0 24 24" fill="none" stroke={C.ink2} strokeWidth={2.2}>
           <circle cx="11" cy="11" r="7" />
           <path d="M20 20l-4-4" />
@@ -139,7 +139,7 @@ export const EndCard: React.FC<{ headline: string; cta?: string; url?: string }>
       <div style={{ opacity: ho, transform: `translateY(${(1 - ho) * 12}px)`, fontSize: 44 * u, fontWeight: 600, color: C.ink, letterSpacing: "-0.02em", textAlign: "center", padding: `0 ${80 * u}px` }}>{headline}</div>
       {cta ? (
         <div style={{ opacity: co, transform: `translateY(${(1 - co) * 12}px)`, display: "flex", flexDirection: "column", alignItems: "center", gap: 18 * u }}>
-          <div style={{ background: C.accent, color: "#fff", fontSize: 38 * u, fontWeight: 650, padding: `${22 * u}px ${42 * u}px`, borderRadius: 999 }}>{cta}</div>
+          <div style={{ background: C.accent, color: "#fff", fontSize: 38 * u, fontWeight: 650, padding: `${22 * u}px ${42 * u}px`, borderRadius: 10 * u }}>{cta}</div>
           {url ? <div style={{ fontSize: 36 * u, fontWeight: 600, color: C.ink2 }}>{url}</div> : null}
         </div>
       ) : url ? (
