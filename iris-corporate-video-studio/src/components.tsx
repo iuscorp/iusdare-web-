@@ -52,7 +52,7 @@ export const Kinetic: React.FC<{ lines: Array<{ text: string; accent?: string[] 
   const u = unit(width, height);
   let idx = 0;
   return (
-    <div style={{ position: "absolute", left: 0, right: 0, top: y ?? height * 0.4, padding: `0 ${90 * u}px`, textAlign: "center", fontFamily: FONT, fontWeight: 650, fontSize: size * u, lineHeight: 1.12, letterSpacing: "-0.03em", color: dark ? "#fff" : C.ink }}>
+    <div style={{ position: "absolute", left: 0, right: 0, top: y ?? (width > height ? height / 2 : height * 0.4), transform: y === undefined && width > height ? "translateY(-50%)" : undefined, padding: `0 ${90 * u}px`, textAlign: "center", fontFamily: FONT, fontWeight: 650, fontSize: size * u, lineHeight: 1.12, letterSpacing: "-0.03em", color: dark ? "#fff" : C.ink }}>
       {lines.map((l, li) => (
         <div key={li}>
           {l.text.split(" ").map((w, wi) => {
