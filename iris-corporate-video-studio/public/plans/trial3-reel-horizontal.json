@@ -574,16 +574,16 @@
    "props": {
     "lines": [
      {
-      "text": "Si tu cliente te llama"
+      "text": "Si tu cliente llama"
      },
      {
       "text": "para consultar"
      },
      {
-      "text": "por tu caso…"
+      "text": "por su caso…"
      },
      {
-      "text": "¿qué haces?",
+      "text": "¿Qué haces?",
       "accent": [
        "haces?"
       ]

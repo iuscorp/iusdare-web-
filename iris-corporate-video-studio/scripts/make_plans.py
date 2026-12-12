@@ -116,7 +116,7 @@ def build(kind, fmt):
         ov.append({"type": "kinetic", "seg": "S06", "at": 0, "until": 1.9, "props": {"lines": [{"text": "La misma llamada."}, {"text": "Ahora, con Iris.", "accent": ["Iris."]}], "size": 80}})
     else:
         segs.append({"id": "S00", "kind": "card", "duration": 4.4, "tone": "white"})
-        ov.append({"type": "hook", "seg": "S00", "at": 0, "until": 4.4, "props": {"lines": [{"text": "Si tu cliente te llama"}, {"text": "para consultar"}, {"text": "por tu caso…"}, {"text": "¿qué haces?", "accent": ["haces?"]}], "size": 80, "instant": True}})
+        ov.append({"type": "hook", "seg": "S00", "at": 0, "until": 4.4, "props": {"lines": [{"text": "Si tu cliente llama"}, {"text": "para consultar"}, {"text": "por su caso…"}, {"text": "¿Qué haces?", "accent": ["haces?"]}], "size": 80, "instant": True}})
         vo.append({"file": "voice/vo1-si-tu-cliente-te-llama.wav", "at": 0.1, "gain": 1.0})
         twist = [{"id": "S06", "kind": "card", "duration": 2.3, "tone": "white"}, {"id": "S06b", "kind": "card", "duration": 1.9, "tone": "white"}]
         ov.append({"type": "kinetic", "seg": "S06", "at": 0, "until": 2.3, "props": {"lines": [{"text": "Eso no pasaría"}, {"text": "si tuvieras Iris.", "accent": ["Iris."]}], "size": 80}})
