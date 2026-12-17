@@ -63,7 +63,7 @@ export const renderOverlay = (o: Overlay, durationInFrames: number) => {
     case 'cutout':
       return <Cutout image={o.image} w={o.w} rotate={o.rotate} label={o.label} {...clean(pos)} />;
     case 'lawPage':
-      return <LawPage source={o.source} heading={o.heading} body={o.body} highlightAt={o.highlightAt} rotate={o.rotate} {...clean(pos)} />;
+      return <LawPage source={o.source} heading={o.heading} body={o.body} highlightAt={o.highlightAt} rotate={o.rotate} scale={o.scale} {...clean(pos)} />;
     case 'backgroundPlate':
       return <BackgroundPlate image={o.image} />;
     case 'bigLetter':
@@ -79,7 +79,7 @@ export const renderOverlay = (o: Overlay, durationInFrames: number) => {
     case 'verdictStamp':
       return <VerdictStamp text={o.text} tone={o.tone} {...clean(pos)} />;
     case 'stepList':
-      return <StepList title={o.title} steps={o.steps} at={o.at} durationInFrames={durationInFrames} {...clean(pos)} />;
+      return <StepList title={o.title} steps={o.steps} at={o.at} scale={o.scale} fit={o.fit} durationInFrames={durationInFrames} {...clean(pos)} />;
     case 'comparison':
       return <Comparison left={o.left} right={o.right} y={o.y} />;
     case 'emojiEquation':

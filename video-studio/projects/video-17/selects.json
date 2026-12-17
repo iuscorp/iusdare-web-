@@ -32,7 +32,8 @@
  {
   "in": 80.6,
   "out": 81.6,
-  "note": "cualquier signo que"
+  "note": "cualquier signo que",
+  "forceIn": 80.56
  },
  {
   "in": 84.8,
@@ -128,11 +129,6 @@
   "in": 253.6,
   "out": 254.85,
   "note": "transferencias,"
- },
- {
-  "in": 339.6,
-  "out": 341.2,
-  "note": "sponsorships"
  },
  {
   "in": 377.3,

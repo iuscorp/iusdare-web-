@@ -121,6 +121,13 @@ const plan = cleanup(source, {silences: silences(proxy, -40, 0.3), deepSilences:
       if (sel !== undefined) lastOf.set(sel, k);
     });
     for (const [sel, k] of lastOf) if (selects[sel]?.forceOut) plan.ranges[k].out = selects[sel].forceOut; // corte exacto
+    // forceIn: inicio exacto (p. ej. quitar una palabra repetida pegada al comienzo de la toma)
+    const firstOf = new Map();
+    plan.ranges.forEach((r, k) => {
+      const sel = r.words?.[0]?.sel;
+      if (sel !== undefined && !firstOf.has(sel)) firstOf.set(sel, k);
+    });
+    for (const [sel, k] of firstOf) if (selects[sel]?.forceIn) plan.ranges[k].in = selects[sel].forceIn;
   }
   console.log('  ' + er.stdout.trim());
   plan.stats.outputDuration = Math.round(plan.ranges.reduce((a, r) => a + r.out - r.in, 0) * 1000) / 1000;

@@ -70,7 +70,7 @@ export const ValueScale: React.FC<{times?: {tip?: number}; x?: number; y?: numbe
     </div>
   );
   return (
-    <div style={{position: 'absolute', left: x * width, top: y * height, opacity: out * Math.min(1, inP * 1.5), transform: `scale(${1.22 * (0.6 + 0.4 * inP)})`}}>
+    <div style={{position: 'absolute', left: x * width, top: y * height, opacity: out * Math.min(1, inP * 1.5), transform: `scale(${1.04 * (0.6 + 0.4 * inP)})`}}>
       {/* poste */}
       <div style={{position: 'absolute', left: -9, top: 0, width: 18, height: 230, background: 'linear-gradient(90deg,#8D949C,#C9CED5,#8D949C)', borderRadius: 9}} />
       <div style={{position: 'absolute', left: -70, top: 222, width: 140, height: 22, borderRadius: 11, background: '#8D949C', boxShadow: shadow}} />
@@ -210,23 +210,14 @@ export const SoundImage: React.FC<{times?: {sonido?: number; imagen?: number; re
         </div>
       </Card>
       <Card p={pop(T.imagen)} label="¿Esta imagen?" w={300}>
-        <div
-          style={{
-            width: 150,
-            height: 110,
-            borderRadius: 18,
-            background: `linear-gradient(135deg, #0B4EA2, #3A86FF)`,
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            fontFamily: FONTS.card,
-            fontWeight: 800,
-            fontSize: 80,
-            color: '#fff',
-            transform: `rotateY(${rec * 360}deg)`,
-          }}
-        >
-          {rec > 0.5 ? '✓' : '?'}
+        {/* imagen de marca reconocible: el corazón rojo de Ty */}
+        <div style={{transform: `scale(${1 + 0.08 * rec * Math.sin(frame / 3)})`}}>
+          <svg width={150} height={130} viewBox="0 0 150 130">
+            <path d="M75 124 C30 92 4 66 4 38 C4 16 21 4 40 4 C56 4 68 13 75 25 C82 13 94 4 110 4 C129 4 146 16 146 38 C146 66 120 92 75 124 Z" fill="#E1261C" stroke="#F2C230" strokeWidth={7} />
+            <text x={75} y={78} textAnchor="middle" fontFamily="'VI Card', Poppins, sans-serif" fontWeight={800} fontSize={62} fill="#fff" letterSpacing={-2}>
+              ty
+            </text>
+          </svg>
         </div>
       </Card>
     </div>

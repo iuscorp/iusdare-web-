@@ -54,20 +54,12 @@ const shiftAfter = (t0, d) => {
   at('imagen', S('¿O')).text = 'imagen?';
   at('que', S('sabes')).text = 'qué';
   at('Y', S('sonido?')).text = 'y';
-  // «Sponsor shifts» → una sola palabra
-  const sp = at('Sponsor');
-  const sh = e.captions[e.captions.indexOf(sp) + 1];
-  sp.text = 'sponsorships';
-  if (sh) {
-    sp.end = sh.end;
-    e.captions.splice(e.captions.indexOf(sh), 1);
-  }
   // «y esta contrato de merchant» → «y hasta contratos de merchandising»
-  const y = at('Y', S('sponsorships'));
+  const y = at('Y', S('transferencias'));
   y.text = 'y';
   const nx = e.captions[e.captions.indexOf(y) + 1];
   if (nx && ['esta', 'este'].includes(norm(nx.text))) nx.text = 'hasta';
-  const ct = at('contrato', S('sponsorships'));
+  const ct = at('contrato', S('transferencias'));
   ct.text = 'contratos';
   const mc = at('Merchant');
   const md = e.captions[e.captions.indexOf(mc) + 1];
@@ -80,14 +72,14 @@ const shiftAfter = (t0, d) => {
 for (const c of e.captions) c.emphasis = false;
 
 // ── 1. HOOK: la balanza se inclina hacia tu marca
-add({type: 'valueScale', x: 0.47, y: 0.57, times: {tip: r(S('más') - 0.1)}, start: 0, end: until('Tu', 2.8)}, 'tu marca pesa más que tus productos');
+add({type: 'valueScale', x: 0.485, y: 0.645, times: {tip: r(S('más') - 0.1)}, start: 0, end: until('Tu', 2.8)}, 'tu marca pesa más que tus productos');
 
 // ── 2. Revelación: activo con valor jurídico y económico
-add({type: 'textBadge', text: 'Un activo de tu negocio', x: 0.47, y: 0.64, start: S('activos') - 0.3, end: until('Tiene')}, 'activo');
-add({type: 'comparison', left: {label: 'Valor jurídico'}, right: {label: 'Valor económico'}, x: 0.47, y: 0.64, start: S('Tiene'), end: until('El')}, 'doble valor');
+add({type: 'textBadge', text: 'Un activo de tu negocio', x: 0.47, y: 0.66, start: S('activos') - 0.3, end: until('Tiene')}, 'activo');
+add({type: 'textBadge', text: 'Valor jurídico\ny económico', x: 0.47, y: 0.66, start: S('Tiene'), end: until('El')}, 'doble valor');
 
 // ── 3. Base legal (texto exacto del art. 134, Decisión 486)
-add({type: 'lawCard', title: 'Decisión 486 · Comunidad Andina', subtitle: 'Artículo 134', color: 'yellow', x: 0.47, y: 0.64, start: S('El'), end: until('Establece')}, 'norma citada');
+add({type: 'lawCard', title: 'Decisión 486 · Comunidad Andina', subtitle: 'Artículo 134', color: 'yellow', x: 0.47, y: 0.66, start: S('El'), end: until('Establece')}, 'norma citada');
 add(
   {
     type: 'lawPage',
@@ -96,7 +88,8 @@ add(
     body: 'A efectos de este régimen constituirá marca **cualquier signo que sea apto para distinguir productos o servicios en el mercado**.',
     highlightAt: r(S('cualquier') - S('Establece')),
     x: 0.47,
-    y: 0.64,
+    y: 0.668,
+    scale: 0.9,
     start: S('Establece'),
     end: until('Y', S('mercado')),
   },
@@ -109,7 +102,7 @@ add(
   {
     type: 'signTypes',
     x: 0.47,
-    y: 0.63,
+    y: 0.665,
     times: {palabra: r(S('palabra') - st), imagen: r(S('imagen') - st), sonido: r(S('sonidos') - st), requisitos: r(S('requisitos') - st)},
     start: st,
     end: until('Por'),
@@ -119,16 +112,16 @@ add(
 
 // ── 5. Ejemplos
 const ej = S('Por');
-add({type: 'soundImage', x: 0.47, y: 0.63, times: {sonido: r(S('¿Recuerdas') - ej), imagen: r(S('¿O') - ej), reconoce: r(S('Ya') - ej)}, start: ej, end: until('Es', S('refiere'))}, '¿este sonido? ¿esta imagen?');
+add({type: 'soundImage', x: 0.47, y: 0.665, times: {sonido: r(S('¿Recuerdas') - ej), imagen: r(S('¿O') - ej), reconoce: r(S('Ya') - ej)}, start: ej, end: until('Es', S('refiere'))}, '¿este sonido? ¿esta imagen?');
 
 // ── 6. Qué te da tu marca
 const id = S('Es', S('refiere'));
 add(
-  {type: 'stepList', title: 'Tu marca es…', steps: ['Identidad', 'Reputación', 'Reconocimiento', 'Confianza en el mercado'], at: [S('identidad'), S('reputacion'), S('Reconocimiento'), S('confianza')].map((t) => r(t - id - 0.05)), x: 0.47, y: 0.62, start: id, end: until('Pero', id)},
+  {type: 'stepList', title: 'Tu marca es…', steps: ['Identidad', 'Reputación', 'Reconocimiento', 'Confianza en el mercado'], at: [S('identidad'), S('reputacion'), S('Reconocimiento'), S('confianza')].map((t) => r(t - id - 0.05)), x: 0.47, y: 0.668, scale: 0.82, fit: true, start: id, end: until('Pero', id)},
   'valor jurídico',
 );
-add({type: 'textBadge', text: 'Valor económico', x: 0.47, y: 0.64, start: S('Pero', id), end: until('Ya', S('Pero', id))}, 'giro');
-add({type: 'lawCard', title: 'Registro de marca', subtitle: 'La usas en tus productos y servicios', color: 'white', x: 0.47, y: 0.64, start: S('Ya', S('Pero', id)), end: until('Pero', S('registro'))}, 'uso de la marca');
+add({type: 'textBadge', text: 'Valor económico', x: 0.47, y: 0.66, start: S('Pero', id), end: until('Ya', S('Pero', id))}, 'giro');
+add({type: 'lawCard', title: 'Registro de marca', subtitle: 'La usas en tus productos y servicios', color: 'white', x: 0.47, y: 0.66, start: S('Ya', S('Pero', id)), end: until('Pero', S('registro'))}, 'uso de la marca');
 
 // ── 7. Cómo monetizarla
 const au = S('Pero', S('registro'));
@@ -136,10 +129,12 @@ add(
   {
     type: 'stepList',
     title: 'Autoriza a terceros',
-    steps: ['Licencia', 'Cesión', 'Transferencia', 'Sponsorship', 'Merchandising'],
-    at: [S('licencia'), S('cesiones'), S('transferencias'), S('sponsorships'), S('merchandising')].map((t) => r(t - au - 0.05)),
+    steps: ['Licencia', 'Cesión', 'Transferencia', 'Merchandising'],
+    at: [S('licencia'), S('cesiones'), S('transferencias'), S('merchandising')].map((t) => r(t - au - 0.05)),
     x: 0.47,
-    y: 0.6,
+    y: 0.668,
+    scale: 0.82,
+    fit: true,
     start: au,
     end: until('Así'),
   },

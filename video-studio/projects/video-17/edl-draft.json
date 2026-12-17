@@ -85,7 +85,7 @@
     },
     {
       "id": "s09",
-      "in": 80.292,
+      "in": 80.542,
       "out": 81.625,
       "role": "context",
       "framing": "base",
@@ -301,46 +301,37 @@
     },
     {
       "id": "s33",
-      "in": 340.292,
-      "out": 341.208,
-      "role": "context",
-      "framing": "base",
-      "move": "none",
-      "note": "Sponsor shifts."
-    },
-    {
-      "id": "s34",
       "in": 377.292,
       "out": 377.5,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "Y"
     },
     {
-      "id": "s35",
+      "id": "s34",
       "in": 377.708,
       "out": 379.292,
       "role": "recap",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "esta contrato de Merchant Isis."
     },
     {
-      "id": "s36",
+      "id": "s35",
       "in": 452.042,
       "out": 454.875,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "Así que, si quieres conocer cómo comercializar tu marca."
     },
     {
-      "id": "s37",
+      "id": "s36",
       "in": 460.333,
       "out": 461.333,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "Siga Vocare Iuris."
     }
@@ -624,662 +615,650 @@
     },
     {
       "text": "Cualquier",
-      "start": 15.89,
-      "end": 16.21,
+      "start": 15.64,
+      "end": 15.96,
       "emphasis": false
     },
     {
       "text": "signo",
-      "start": 16.21,
-      "end": 16.63,
+      "start": 15.96,
+      "end": 16.38,
       "emphasis": false
     },
     {
       "text": "qué",
-      "start": 16.63,
-      "end": 16.875,
+      "start": 16.38,
+      "end": 16.625,
       "emphasis": false
     },
     {
       "text": "Puede",
-      "start": 16.887,
-      "end": 17.177,
+      "start": 16.637,
+      "end": 16.927,
       "emphasis": false
     },
     {
       "text": "distinguir",
-      "start": 17.177,
-      "end": 17.717,
+      "start": 16.927,
+      "end": 17.467,
       "emphasis": false
     },
     {
       "text": "productos",
-      "start": 17.717,
-      "end": 18.077,
+      "start": 17.467,
+      "end": 17.827,
       "emphasis": false
     },
     {
       "text": "y",
-      "start": 18.077,
-      "end": 18.377,
+      "start": 17.827,
+      "end": 18.127,
       "emphasis": false
     },
     {
       "text": "servicios",
-      "start": 18.377,
-      "end": 18.777,
+      "start": 18.127,
+      "end": 18.527,
       "emphasis": false
     },
     {
       "text": "en",
-      "start": 18.777,
-      "end": 18.977,
+      "start": 18.527,
+      "end": 18.727,
       "emphasis": false
     },
     {
       "text": "el",
-      "start": 18.977,
-      "end": 19.097,
+      "start": 18.727,
+      "end": 18.847,
       "emphasis": false
     },
     {
       "text": "mercado",
-      "start": 19.057,
-      "end": 19.5,
+      "start": 18.807,
+      "end": 19.25,
       "emphasis": false
     },
     {
       "text": "Y",
-      "start": 19.511,
-      "end": 19.631,
+      "start": 19.261,
+      "end": 19.381,
       "emphasis": false
     },
     {
       "text": "puede",
-      "start": 19.61,
-      "end": 19.81,
+      "start": 19.36,
+      "end": 19.56,
       "emphasis": false
     },
     {
       "text": "tratarse",
-      "start": 19.81,
-      "end": 20.33,
+      "start": 19.56,
+      "end": 20.08,
       "emphasis": false
     },
     {
       "text": "de",
-      "start": 20.33,
-      "end": 20.45,
+      "start": 20.08,
+      "end": 20.2,
       "emphasis": false
     },
     {
       "text": "una",
-      "start": 20.45,
-      "end": 20.57,
+      "start": 20.2,
+      "end": 20.32,
       "emphasis": false
     },
     {
       "text": "palabra",
-      "start": 20.57,
-      "end": 21.208,
+      "start": 20.32,
+      "end": 20.958,
       "emphasis": false
     },
     {
       "text": "Una",
-      "start": 21.193,
-      "end": 21.357,
+      "start": 20.943,
+      "end": 21.107,
       "emphasis": false
     },
     {
       "text": "imagen",
-      "start": 21.357,
-      "end": 21.917,
+      "start": 21.107,
+      "end": 21.667,
       "emphasis": false
     },
     {
       "text": "Incluso",
-      "start": 21.903,
-      "end": 22.383,
+      "start": 21.653,
+      "end": 22.133,
       "emphasis": false
     },
     {
       "text": "sonidos",
-      "start": 22.383,
-      "end": 22.743,
+      "start": 22.133,
+      "end": 22.493,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 22.743,
-      "end": 22.923,
+      "start": 22.493,
+      "end": 22.673,
       "emphasis": false
     },
     {
       "text": "permitan",
-      "start": 22.923,
-      "end": 23.343,
+      "start": 22.673,
+      "end": 23.093,
       "emphasis": false
     },
     {
       "text": "reconocer",
-      "start": 23.343,
-      "end": 23.943,
+      "start": 23.093,
+      "end": 23.693,
       "emphasis": false
     },
     {
       "text": "tu",
-      "start": 23.943,
-      "end": 24.103,
+      "start": 23.693,
+      "end": 23.853,
       "emphasis": false
     },
     {
       "text": "marca",
-      "start": 24.103,
-      "end": 24.458,
+      "start": 23.853,
+      "end": 24.208,
       "emphasis": false
     },
     {
       "text": "Siempre",
-      "start": 24.476,
-      "end": 24.743,
+      "start": 24.226,
+      "end": 24.493,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 24.743,
-      "end": 24.863,
+      "start": 24.493,
+      "end": 24.613,
       "emphasis": false
     },
     {
       "text": "cumplan",
-      "start": 24.863,
-      "end": 25.243,
+      "start": 24.613,
+      "end": 24.993,
       "emphasis": false
     },
     {
       "text": "con",
-      "start": 25.243,
-      "end": 25.423,
+      "start": 24.993,
+      "end": 25.173,
       "emphasis": false
     },
     {
       "text": "los",
-      "start": 25.423,
-      "end": 25.543,
+      "start": 25.173,
+      "end": 25.293,
       "emphasis": false
     },
     {
       "text": "requisitos",
-      "start": 25.543,
-      "end": 26.003,
+      "start": 25.293,
+      "end": 25.753,
       "emphasis": false
     },
     {
       "text": "legales",
-      "start": 26.003,
-      "end": 26.5,
+      "start": 25.753,
+      "end": 26.25,
       "emphasis": false
     },
     {
       "text": "Por",
-      "start": 26.512,
-      "end": 26.632,
+      "start": 26.262,
+      "end": 26.382,
       "emphasis": false
     },
     {
       "text": "ejemplo",
-      "start": 26.573,
-      "end": 27.083,
+      "start": 26.323,
+      "end": 26.833,
       "emphasis": false
     },
     {
       "text": "Recuerdas",
-      "start": 27.08,
-      "end": 27.708,
+      "start": 26.83,
+      "end": 27.458,
       "emphasis": false
     },
     {
       "text": "este",
-      "start": 27.717,
-      "end": 27.907,
+      "start": 27.467,
+      "end": 27.657,
       "emphasis": false
     },
     {
       "text": "sonido",
-      "start": 27.907,
-      "end": 28.417,
+      "start": 27.657,
+      "end": 28.167,
       "emphasis": false
     },
     {
       "text": "O",
-      "start": 28.41,
-      "end": 28.53,
+      "start": 28.16,
+      "end": 28.28,
       "emphasis": false
     },
     {
       "text": "esta",
-      "start": 28.52,
-      "end": 28.74,
+      "start": 28.27,
+      "end": 28.49,
       "emphasis": false
     },
     {
       "text": "imagen",
-      "start": 28.74,
-      "end": 29.375,
+      "start": 28.49,
+      "end": 29.125,
       "emphasis": false
     },
     {
       "text": "Ya",
-      "start": 29.355,
-      "end": 29.525,
+      "start": 29.105,
+      "end": 29.275,
       "emphasis": false
     },
     {
       "text": "sabes",
-      "start": 29.525,
-      "end": 29.865,
+      "start": 29.275,
+      "end": 29.615,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 29.865,
-      "end": 30.085,
+      "start": 29.615,
+      "end": 29.835,
       "emphasis": false
     },
     {
       "text": "vendí",
-      "start": 30.085,
-      "end": 30.542,
+      "start": 29.835,
+      "end": 30.292,
       "emphasis": false
     },
     {
       "text": "Y",
-      "start": 30.543,
-      "end": 30.663,
+      "start": 30.293,
+      "end": 30.413,
       "emphasis": false
     },
     {
       "text": "a",
-      "start": 30.643,
-      "end": 30.783,
+      "start": 30.393,
+      "end": 30.533,
       "emphasis": false
     },
     {
       "text": "quién",
-      "start": 30.783,
-      "end": 30.943,
+      "start": 30.533,
+      "end": 30.693,
       "emphasis": false
     },
     {
       "text": "se",
-      "start": 30.943,
-      "end": 31.143,
+      "start": 30.693,
+      "end": 30.893,
       "emphasis": false
     },
     {
       "text": "refiere",
-      "start": 31.143,
-      "end": 31.75,
+      "start": 30.893,
+      "end": 31.5,
       "emphasis": false
     },
     {
       "text": "Es",
-      "start": 31.765,
-      "end": 31.945,
+      "start": 31.515,
+      "end": 31.695,
       "emphasis": false
     },
     {
       "text": "identidad",
-      "start": 31.945,
-      "end": 32.565,
+      "start": 31.695,
+      "end": 32.315,
       "emphasis": false
     },
     {
       "text": "genera",
-      "start": 32.565,
-      "end": 32.985,
+      "start": 32.315,
+      "end": 32.735,
       "emphasis": false
     },
     {
       "text": "reputación",
-      "start": 32.985,
-      "end": 33.75,
+      "start": 32.735,
+      "end": 33.5,
       "emphasis": false
     },
     {
       "text": "Reconocimiento",
-      "start": 33.759,
-      "end": 34.75,
+      "start": 33.509,
+      "end": 34.5,
       "emphasis": false
     },
     {
       "text": "Y",
-      "start": 34.736,
-      "end": 34.856,
+      "start": 34.486,
+      "end": 34.606,
       "emphasis": false
     },
     {
       "text": "confíense",
-      "start": 34.802,
-      "end": 35.362,
+      "start": 34.552,
+      "end": 35.112,
       "emphasis": false
     },
     {
       "text": "en",
-      "start": 35.362,
-      "end": 35.482,
+      "start": 35.112,
+      "end": 35.232,
       "emphasis": false
     },
     {
       "text": "el",
-      "start": 35.442,
-      "end": 35.562,
+      "start": 35.192,
+      "end": 35.312,
       "emphasis": false
     },
     {
       "text": "mercado",
-      "start": 35.542,
-      "end": 36,
+      "start": 35.292,
+      "end": 35.75,
       "emphasis": false
     },
     {
       "text": "Pero",
-      "start": 36.002,
-      "end": 36.172,
+      "start": 35.752,
+      "end": 35.922,
       "emphasis": false
     },
     {
       "text": "también",
-      "start": 36.172,
-      "end": 36.552,
+      "start": 35.922,
+      "end": 36.302,
       "emphasis": false
     },
     {
       "text": "un",
-      "start": 36.552,
-      "end": 36.708,
+      "start": 36.302,
+      "end": 36.458,
       "emphasis": false
     },
     {
       "text": "valor",
-      "start": 36.828,
-      "end": 37.028,
+      "start": 36.578,
+      "end": 36.778,
       "emphasis": false
     },
     {
       "text": "económico",
-      "start": 37.028,
-      "end": 37.708,
+      "start": 36.778,
+      "end": 37.458,
       "emphasis": false
     },
     {
       "text": "Ya",
-      "start": 37.695,
-      "end": 37.925,
+      "start": 37.445,
+      "end": 37.675,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 37.925,
-      "end": 38.045,
+      "start": 37.675,
+      "end": 37.795,
       "emphasis": false
     },
     {
       "text": "el",
-      "start": 38.045,
-      "end": 38.165,
+      "start": 37.795,
+      "end": 37.915,
       "emphasis": false
     },
     {
       "text": "registro",
-      "start": 38.165,
-      "end": 38.545,
+      "start": 37.915,
+      "end": 38.295,
       "emphasis": false
     },
     {
       "text": "de",
-      "start": 38.545,
-      "end": 38.665,
+      "start": 38.295,
+      "end": 38.415,
       "emphasis": false
     },
     {
       "text": "marca",
-      "start": 38.665,
-      "end": 38.885,
+      "start": 38.415,
+      "end": 38.635,
       "emphasis": false
     },
     {
       "text": "te",
-      "start": 38.885,
-      "end": 39.125,
+      "start": 38.635,
+      "end": 38.875,
       "emphasis": false
     },
     {
       "text": "permite",
-      "start": 39.125,
-      "end": 39.445,
+      "start": 38.875,
+      "end": 39.195,
       "emphasis": false
     },
     {
       "text": "utilizarlo",
-      "start": 39.445,
-      "end": 40.125,
+      "start": 39.195,
+      "end": 39.875,
       "emphasis": false
     },
     {
       "text": "en",
-      "start": 40.125,
-      "end": 40.25,
+      "start": 39.875,
+      "end": 40,
       "emphasis": false
     },
     {
       "text": "productos",
-      "start": 40.265,
-      "end": 40.605,
+      "start": 40.015,
+      "end": 40.355,
       "emphasis": false
     },
     {
       "text": "y",
-      "start": 40.605,
-      "end": 40.875,
+      "start": 40.355,
+      "end": 40.625,
       "emphasis": false
     },
     {
       "text": "servicios",
-      "start": 40.865,
-      "end": 41.375,
+      "start": 40.615,
+      "end": 41.125,
       "emphasis": false
     },
     {
       "text": "Pero",
-      "start": 41.372,
-      "end": 41.522,
+      "start": 41.122,
+      "end": 41.272,
       "emphasis": false
     },
     {
       "text": "también",
-      "start": 41.522,
-      "end": 41.862,
+      "start": 41.272,
+      "end": 41.612,
       "emphasis": false
     },
     {
       "text": "puedes",
-      "start": 41.862,
-      "end": 42.202,
+      "start": 41.612,
+      "end": 41.952,
       "emphasis": false
     },
     {
       "text": "autorizar",
-      "start": 42.202,
-      "end": 42.782,
+      "start": 41.952,
+      "end": 42.532,
       "emphasis": false
     },
     {
       "text": "a",
-      "start": 42.782,
-      "end": 42.902,
+      "start": 42.532,
+      "end": 42.652,
       "emphasis": false
     },
     {
       "text": "terceros",
-      "start": 42.902,
-      "end": 43.125,
+      "start": 42.652,
+      "end": 42.875,
       "emphasis": false
     },
     {
       "text": "Mediente",
-      "start": 43.158,
-      "end": 43.462,
+      "start": 42.908,
+      "end": 43.212,
       "emphasis": false
     },
     {
       "text": "Controtos",
-      "start": 43.462,
-      "end": 43.962,
+      "start": 43.212,
+      "end": 43.712,
       "emphasis": false
     },
     {
       "text": "de",
-      "start": 43.962,
-      "end": 44.082,
+      "start": 43.712,
+      "end": 43.832,
       "emphasis": false
     },
     {
       "text": "Licencia",
-      "start": 44.022,
-      "end": 44.75,
+      "start": 43.772,
+      "end": 44.5,
       "emphasis": false
     },
     {
       "text": "Sessiones",
-      "start": 44.753,
-      "end": 45.5,
+      "start": 44.503,
+      "end": 45.25,
       "emphasis": false
     },
     {
       "text": "Transparencias",
-      "start": 45.519,
-      "end": 46.458,
-      "emphasis": false
-    },
-    {
-      "text": "Sponsor",
-      "start": 46.444,
-      "end": 46.957,
-      "emphasis": false
-    },
-    {
-      "text": "shifts",
-      "start": 46.957,
-      "end": 47.375,
+      "start": 45.269,
+      "end": 46.208,
       "emphasis": false
     },
     {
       "text": "Y",
-      "start": 47.383,
-      "end": 47.583,
+      "start": 46.217,
+      "end": 46.417,
       "emphasis": false
     },
     {
       "text": "esta",
-      "start": 47.665,
-      "end": 47.845,
+      "start": 46.498,
+      "end": 46.678,
       "emphasis": false
     },
     {
       "text": "contrato",
-      "start": 47.845,
-      "end": 48.305,
+      "start": 46.678,
+      "end": 47.138,
       "emphasis": false
     },
     {
       "text": "de",
-      "start": 48.305,
-      "end": 48.445,
+      "start": 47.138,
+      "end": 47.278,
       "emphasis": false
     },
     {
       "text": "Merchant",
-      "start": 48.445,
-      "end": 48.785,
+      "start": 47.278,
+      "end": 47.618,
       "emphasis": false
     },
     {
       "text": "Isis",
-      "start": 48.785,
-      "end": 49.167,
+      "start": 47.618,
+      "end": 48,
       "emphasis": false
     },
     {
       "text": "Así",
-      "start": 49.175,
-      "end": 49.375,
+      "start": 48.008,
+      "end": 48.208,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 49.375,
-      "end": 49.575,
+      "start": 48.208,
+      "end": 48.408,
       "emphasis": false
     },
     {
       "text": "si",
-      "start": 49.575,
-      "end": 49.695,
+      "start": 48.408,
+      "end": 48.528,
       "emphasis": false
     },
     {
       "text": "quieres",
-      "start": 49.655,
-      "end": 49.895,
+      "start": 48.488,
+      "end": 48.728,
       "emphasis": false
     },
     {
       "text": "conocer",
-      "start": 49.895,
-      "end": 50.295,
+      "start": 48.728,
+      "end": 49.128,
       "emphasis": false
     },
     {
       "text": "cómo",
-      "start": 50.295,
-      "end": 50.695,
+      "start": 49.128,
+      "end": 49.528,
       "emphasis": false
     },
     {
       "text": "comercializar",
-      "start": 50.695,
-      "end": 51.375,
+      "start": 49.528,
+      "end": 50.208,
       "emphasis": false
     },
     {
       "text": "tu",
-      "start": 51.375,
-      "end": 51.575,
+      "start": 50.208,
+      "end": 50.408,
       "emphasis": false
     },
     {
       "text": "marca",
-      "start": 51.575,
-      "end": 52,
+      "start": 50.408,
+      "end": 50.833,
       "emphasis": false
     },
     {
       "text": "Siga",
-      "start": 52.017,
-      "end": 52.227,
+      "start": 50.85,
+      "end": 51.06,
       "emphasis": false
     },
     {
       "text": "Vocare",
-      "start": 52.227,
-      "end": 52.547,
+      "start": 51.06,
+      "end": 51.38,
       "emphasis": false
     },
     {
       "text": "Iuris",
-      "start": 52.547,
-      "end": 53,
+      "start": 51.38,
+      "end": 51.833,
       "emphasis": false
     }
   ],
@@ -1296,8 +1275,8 @@
       "type": "sticker",
       "emoji": "🧾",
       "size": 170,
-      "start": 47.683,
-      "end": 49.767,
+      "start": 46.517,
+      "end": 48.6,
       "auto": true
     }
   ],

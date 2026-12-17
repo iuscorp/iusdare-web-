@@ -10,7 +10,7 @@
       "name": "Bitrate de video",
       "ok": true,
       "level": "ok",
-      "detail": "7.3 Mbps"
+      "detail": "7.4 Mbps"
     },
     {
       "name": "Espacio de color",
@@ -28,7 +28,7 @@
       "name": "Duración",
       "ok": true,
       "level": "ok",
-      "detail": "53.20 s (EDL 53.13 s)"
+      "detail": "52.00 s (EDL 51.96 s)"
     },
     {
       "name": "Fotogramas negros",
@@ -46,7 +46,7 @@
       "name": "True peak",
       "ok": true,
       "level": "ok",
-      "detail": "-1.5 dBFS"
+      "detail": "-1.4 dBFS"
     },
     {
       "name": "Silencios residuales (>0.6 s)",
@@ -64,163 +64,158 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 2 ms, p90 |76| ms, 125/154 palabras alineadas"
+      "detail": "mediana 0 ms, p90 |86| ms, 125/153 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": false,
       "level": "warn",
-      "detail": "29 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "28 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
     "matched": 125,
-    "total": 154,
-    "medianOffset": 0.0020000000000024443,
-    "p90AbsOffset": 0.07600000000000051,
+    "total": 153,
+    "medianOffset": 0,
+    "p90AbsOffset": 0.08599999999999852,
     "mismatches": [
       {
-        "at": 31.89,
+        "at": 31.64,
         "caption": "Es",
         "heard": "Esa identidad"
       },
       {
-        "at": 40.25,
-        "caption": "en",
-        "heard": "(nada)"
-      },
-      {
-        "at": 40.39,
-        "caption": "productos",
-        "heard": "(nada)"
-      },
-      {
-        "at": 40.73,
+        "at": 40.48,
         "caption": "y",
-        "heard": "(nada)"
+        "heard": "producto."
       },
       {
-        "at": 40.99,
+        "at": 40.74,
         "caption": "servicios",
         "heard": "(nada)"
       },
       {
-        "at": 41.497,
+        "at": 41.247,
         "caption": "Pero",
         "heard": "(nada)"
       },
       {
-        "at": 41.647,
+        "at": 41.397,
         "caption": "también",
         "heard": "(nada)"
       },
       {
-        "at": 41.987,
+        "at": 41.737,
         "caption": "puedes",
         "heard": "(nada)"
       },
       {
-        "at": 42.327,
+        "at": 42.077,
         "caption": "autorizar",
         "heard": "(nada)"
       },
       {
-        "at": 42.907,
+        "at": 42.657,
         "caption": "a",
         "heard": "(nada)"
       },
       {
-        "at": 43.027,
+        "at": 42.777,
         "caption": "terceros",
         "heard": "(nada)"
       },
       {
-        "at": 43.283,
+        "at": 43.033,
         "caption": "mediante",
         "heard": "(nada)"
       },
       {
-        "at": 43.587,
+        "at": 43.337,
         "caption": "contratos",
         "heard": "(nada)"
       },
       {
-        "at": 44.087,
+        "at": 43.837,
         "caption": "de",
         "heard": "(nada)"
       },
       {
-        "at": 44.147,
+        "at": 43.897,
         "caption": "licencia",
         "heard": "(nada)"
       },
       {
-        "at": 44.878,
+        "at": 44.628,
         "caption": "cesiones",
         "heard": "(nada)"
       },
       {
-        "at": 45.644,
+        "at": 45.394,
         "caption": "transferencias",
         "heard": "(nada)"
       },
       {
-        "at": 46.569,
-        "caption": "sponsorships",
-        "heard": "(nada)"
-      },
-      {
-        "at": 47.508,
+        "at": 46.342,
         "caption": "y",
         "heard": "(nada)"
       },
       {
-        "at": 47.79,
+        "at": 46.623,
         "caption": "hasta",
         "heard": "(nada)"
       },
       {
-        "at": 47.97,
+        "at": 46.803,
         "caption": "contratos",
         "heard": "(nada)"
       },
       {
-        "at": 48.43,
+        "at": 47.263,
         "caption": "de",
         "heard": "(nada)"
       },
       {
-        "at": 48.57,
+        "at": 47.403,
         "caption": "merchandising",
         "heard": "(nada)"
       },
       {
-        "at": 49.3,
+        "at": 48.133,
         "caption": "Así",
         "heard": "(nada)"
       },
       {
-        "at": 49.5,
+        "at": 48.333,
         "caption": "que",
-        "heard": "Vocare"
+        "heard": "(nada)"
       },
       {
-        "at": 49.7,
+        "at": 48.533,
         "caption": "si",
-        "heard": "Vocare"
+        "heard": "(nada)"
       },
       {
-        "at": 49.78,
+        "at": 48.613,
         "caption": "quieres",
-        "heard": "Vocare"
+        "heard": "(nada)"
       },
       {
-        "at": 50.02,
+        "at": 48.853,
         "caption": "conocer",
-        "heard": "Vocare cómo"
+        "heard": "(nada)"
       },
       {
-        "at": 52.142,
+        "at": 49.253,
+        "caption": "cómo",
+        "heard": "(nada)"
+      },
+      {
+        "at": 49.653,
+        "caption": "comercializar",
+        "heard": "(nada)"
+      },
+      {
+        "at": 50.975,
         "caption": "sigue",
         "heard": "siga Vocare"
       }
@@ -228,8 +223,8 @@
   },
   "loudness": {
     "integratedLufs": -14,
-    "lra": 4.5,
-    "truePeakDb": -1.5
+    "lra": 4.3,
+    "truePeakDb": -1.4
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-17/video-17-preview.mp4"
 }

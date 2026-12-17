@@ -79,12 +79,14 @@ export const VerdictStamp: React.FC<{text: string; tone?: 'deny' | 'ok'; x?: num
  * presente en las referencias. Cada paso aparece con su número; sin fondo de diapositiva,
  * tarjeta compacta semitransparente para no tapar al presentador.
  */
-export const StepList: React.FC<{title?: string; steps: string[]; at?: number[]; x?: number; y?: number; durationInFrames: number}> = ({
+export const StepList: React.FC<{title?: string; steps: string[]; at?: number[]; x?: number; y?: number; scale?: number; fit?: boolean; durationInFrames: number}> = ({
   title,
   steps,
   at,
   x = 0.5,
   y = 0.7,
+  scale = 1,
+  fit = false,
   durationInFrames,
 }) => {
   const frame = useCurrentFrame();
@@ -96,13 +98,14 @@ export const StepList: React.FC<{title?: string; steps: string[]; at?: number[];
         position: 'absolute',
         left: x * width,
         top: y * height,
-        transform: 'translate(-50%, -50%)',
-        width: width * 0.78,
+        transform: `translate(-50%, -50%) scale(${scale})`,
+        // fit: la caja se ajusta al texto y queda centrada (no pegada a un costado)
+        width: fit ? 'max-content' : width * 0.78,
         fontFamily: FONTS.card,
         color: COLORS.white,
       }}
     >
-      {title ? <div style={{fontSize: 52, fontWeight: 800, marginBottom: 12, textShadow: '0 3px 0 rgba(0,0,0,0.5)'}}>{title}</div> : null}
+      {title ? <div style={{textAlign: fit ? 'center' : undefined, fontSize: 52, fontWeight: 800, marginBottom: 12, textShadow: '0 3px 0 rgba(0,0,0,0.5)'}}>{title}</div> : null}
       {steps.map((s, i) => {
         // cada ítem aparece cuando se dice (at = segundos desde el inicio del recurso)
         const p = popIn(frame - (at?.[i] !== undefined ? Math.round(at[i] * fps) : i * per), fps);

@@ -16,7 +16,8 @@ export const LawPage: React.FC<{
   x?: number;
   y?: number;
   rotate?: number;
-}> = ({source, heading, body, highlightAt = 0.35, x = 0.5, y = 0.6, rotate = -2.5}) => {
+  scale?: number;
+}> = ({source, heading, body, highlightAt = 0.35, x = 0.5, y = 0.6, rotate = -2.5, scale = 1}) => {
   const frame = useCurrentFrame();
   const {fps, width, height} = useVideoConfig();
   const enter = spring({frame, fps, config: {damping: 14, stiffness: 180, mass: 0.7}, durationInFrames: 12});
@@ -31,7 +32,7 @@ export const LawPage: React.FC<{
         left: x * width,
         top: y * height,
         width: 700,
-        transform: `translate(-50%, -50%) translateY(${interpolate(enter, [0, 1], [380, 0])}px) rotate(${interpolate(enter, [0, 1], [8, rotate])}deg) scale(${push})`,
+        transform: `translate(-50%, -50%) translateY(${interpolate(enter, [0, 1], [380, 0])}px) rotate(${interpolate(enter, [0, 1], [8, rotate])}deg) scale(${push * scale})`,
         opacity: interpolate(enter, [0, 0.3], [0, 1], {extrapolateRight: 'clamp'}),
         background: 'linear-gradient(160deg, #fffdf6 0%, #f6f1e3 60%, #efe8d6 100%)',
         borderRadius: 6,

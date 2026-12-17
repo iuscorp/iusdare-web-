@@ -122,6 +122,7 @@ export const overlaySchema = z.discriminatedUnion('type', [
     body: z.string(),
     highlightAt: z.union([z.number(), z.array(z.number())]).optional(),
     rotate: z.number().optional(),
+    scale: z.number().optional(),
   }),
   z.object({...base, type: z.literal('backgroundPlate'), image: z.string()}),
   z.object({...base, type: z.literal('bigLetter'), text: z.string()}),
@@ -139,7 +140,7 @@ export const overlaySchema = z.discriminatedUnion('type', [
   z.object({...base, type: z.literal('textBadge'), text: z.string()}),
   z.object({...base, type: z.literal('denyMark')}),
   z.object({...base, type: z.literal('verdictStamp'), text: z.string(), tone: z.enum(['deny', 'ok']).default('deny')}),
-  z.object({...base, type: z.literal('stepList'), title: z.string().optional(), steps: z.array(z.string()), at: z.array(z.number()).optional()}),
+  z.object({...base, type: z.literal('stepList'), title: z.string().optional(), steps: z.array(z.string()), at: z.array(z.number()).optional(), scale: z.number().optional(), fit: z.boolean().optional()}),
   /** persecución animada con emojis (ladrón → patrulla → ¡atrapado!) */
   /** intro de serie «Manual de supervivencia… ¡o no!, me toca tributar» */
   z.object({...base, type: z.literal('seriesIntro'), times: z.record(z.string(), z.number()).optional()}),

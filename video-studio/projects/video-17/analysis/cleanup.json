@@ -517,7 +517,7 @@
       "text": "Establece que una marca es..."
     },
     {
-      "in": 80.31,
+      "in": 80.56,
       "out": 81.61,
       "words": [
         {
@@ -1578,33 +1578,6 @@
       "text": "Transparencias."
     },
     {
-      "in": 340.28,
-      "out": 341.21,
-      "words": [
-        {
-          "w": "Sponsor",
-          "s": 340.277,
-          "e": 340.79,
-          "p": 0.616,
-          "take": 26,
-          "s0": 339.5,
-          "sel": 26,
-          "i": 136
-        },
-        {
-          "w": "shifts.",
-          "s": 340.79,
-          "e": 341.05,
-          "p": 0.414,
-          "take": 26,
-          "s0": 340.79,
-          "sel": 26,
-          "i": 137
-        }
-      ],
-      "text": "Sponsor shifts."
-    },
-    {
       "in": 377.3,
       "out": 377.52,
       "words": [
@@ -1613,10 +1586,10 @@
           "s": 377.3,
           "e": 377.43199999999996,
           "p": 0.093,
-          "take": 27,
+          "take": 26,
           "s0": 377.2,
-          "sel": 27,
-          "i": 138
+          "sel": 26,
+          "i": 136
         }
       ],
       "text": "Y"
@@ -1630,50 +1603,50 @@
           "s": 377.79,
           "e": 377.97,
           "p": 0.239,
-          "take": 27,
+          "take": 26,
           "s0": 377.79,
-          "sel": 27,
-          "i": 139
+          "sel": 26,
+          "i": 137
         },
         {
           "w": "contrato",
           "s": 377.97,
           "e": 378.43,
           "p": 0.841,
-          "take": 27,
+          "take": 26,
           "s0": 377.97,
-          "sel": 27,
-          "i": 140
+          "sel": 26,
+          "i": 138
         },
         {
           "w": "de",
           "s": 378.43,
           "e": 378.57,
           "p": 0.914,
-          "take": 27,
+          "take": 26,
           "s0": 378.43,
-          "sel": 27,
-          "i": 141
+          "sel": 26,
+          "i": 139
         },
         {
           "w": "Merchant",
           "s": 378.57,
           "e": 378.91,
           "p": 0.564,
-          "take": 27,
+          "take": 26,
           "s0": 378.57,
-          "sel": 27,
-          "i": 142
+          "sel": 26,
+          "i": 140
         },
         {
           "w": "Isis.",
           "s": 378.91,
           "e": 379.2,
           "p": 0.721,
-          "take": 27,
+          "take": 26,
           "s0": 378.91,
-          "sel": 27,
-          "i": 143
+          "sel": 26,
+          "i": 141
         }
       ],
       "text": "esta contrato de Merchant Isis."
@@ -1687,90 +1660,90 @@
           "s": 452.05,
           "e": 452.25,
           "p": 0.596,
-          "take": 28,
+          "take": 27,
           "s0": 451.7,
-          "sel": 28,
-          "i": 144
+          "sel": 27,
+          "i": 142
         },
         {
           "w": "que,",
           "s": 452.25,
           "e": 452.43,
           "p": 0.992,
-          "take": 28,
+          "take": 27,
           "s0": 452.25,
-          "sel": 28,
-          "i": 145
+          "sel": 27,
+          "i": 143
         },
         {
           "w": "si",
           "s": 452.45,
           "e": 452.53,
           "p": 0.953,
-          "take": 28,
+          "take": 27,
           "s0": 452.45,
-          "sel": 28,
-          "i": 146
+          "sel": 27,
+          "i": 144
         },
         {
           "w": "quieres",
           "s": 452.53,
           "e": 452.77,
           "p": 0.996,
-          "take": 28,
+          "take": 27,
           "s0": 452.53,
-          "sel": 28,
-          "i": 147
+          "sel": 27,
+          "i": 145
         },
         {
           "w": "conocer",
           "s": 452.77,
           "e": 453.17,
           "p": 0.995,
-          "take": 28,
+          "take": 27,
           "s0": 452.77,
-          "sel": 28,
-          "i": 148
+          "sel": 27,
+          "i": 146
         },
         {
           "w": "cómo",
           "s": 453.17,
           "e": 453.57,
           "p": 0.893,
-          "take": 28,
+          "take": 27,
           "s0": 453.17,
-          "sel": 28,
-          "i": 149
+          "sel": 27,
+          "i": 147
         },
         {
           "w": "comercializar",
           "s": 453.57,
           "e": 454.25,
           "p": 0.965,
-          "take": 28,
+          "take": 27,
           "s0": 453.57,
-          "sel": 28,
-          "i": 150
+          "sel": 27,
+          "i": 148
         },
         {
           "w": "tu",
           "s": 454.25,
           "e": 454.45,
           "p": 0.99,
-          "take": 28,
+          "take": 27,
           "s0": 454.25,
-          "sel": 28,
-          "i": 151
+          "sel": 27,
+          "i": 149
         },
         {
           "w": "marca.",
           "s": 454.45,
           "e": 454.67,
           "p": 0.995,
-          "take": 28,
+          "take": 27,
           "s0": 454.45,
-          "sel": 28,
-          "i": 152
+          "sel": 27,
+          "i": 150
         }
       ],
       "text": "Así que, si quieres conocer cómo comercializar tu marca."
@@ -1784,30 +1757,30 @@
           "s": 460.35,
           "e": 460.56,
           "p": 0.34,
-          "take": 29,
+          "take": 28,
           "s0": 460,
-          "sel": 29,
-          "i": 153
+          "sel": 28,
+          "i": 151
         },
         {
           "w": "Vocare",
           "s": 460.56,
           "e": 460.88,
           "p": 0.068,
-          "take": 29,
+          "take": 28,
           "s0": 460.56,
-          "sel": 29,
-          "i": 154
+          "sel": 28,
+          "i": 152
         },
         {
           "w": "Iuris.",
           "s": 460.88,
           "e": 461.32,
           "p": 0.458,
-          "take": 29,
+          "take": 28,
           "s0": 460.88,
-          "sel": 29,
-          "i": 155
+          "sel": 28,
+          "i": 153
         }
       ],
       "text": "Siga Vocare Iuris."
@@ -1943,13 +1916,6 @@
     },
     {
       "kind": "low-confidence",
-      "at": 340.79,
-      "text": "shifts.",
-      "p": 0.414,
-      "note": "Verificar ortografía/término en subtítulo."
-    },
-    {
-      "kind": "low-confidence",
       "at": 377.2,
       "text": "Y",
       "p": 0.093,
@@ -1987,11 +1953,11 @@
   "stats": {
     "sourceDuration": 499.307,
     "sourceSpeechSpan": 446.85,
-    "outputDuration": 52.98,
-    "savedSeconds": 440.964,
-    "words": 156,
-    "wordsPerSecond": 2.674,
-    "acousticAirRemoved": 7.333
+    "outputDuration": 51.8,
+    "savedSeconds": 442.377,
+    "words": 154,
+    "wordsPerSecond": 2.705,
+    "acousticAirRemoved": 6.73
   },
   "speaker": [
     {
@@ -2051,10 +2017,10 @@
       "offCamera": 0
     },
     {
-      "in": 80.31,
+      "in": 80.56,
       "out": 81.61,
       "text": "¿Cualquier signo qué?",
-      "timeline": "NNNNNNNNNNNNN.",
+      "timeline": "NNNNNNNNNNN",
       "offCamera": 0
     },
     {
@@ -2208,13 +2174,6 @@
       "in": 253.87,
       "out": 254.85,
       "text": "Transparencias.",
-      "timeline": "NNNNNNNNNN",
-      "offCamera": 0
-    },
-    {
-      "in": 340.28,
-      "out": 341.21,
-      "text": "Sponsor shifts.",
       "timeline": "NNNNNNNNNN",
       "offCamera": 0
     },
