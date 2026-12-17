@@ -141,6 +141,12 @@ export const overlaySchema = z.discriminatedUnion('type', [
   z.object({...base, type: z.literal('verdictStamp'), text: z.string(), tone: z.enum(['deny', 'ok']).default('deny')}),
   z.object({...base, type: z.literal('stepList'), title: z.string().optional(), steps: z.array(z.string()), at: z.array(z.number()).optional()}),
   /** persecución animada con emojis (ladrón → patrulla → ¡atrapado!) */
+  /** intro de serie «Manual de supervivencia… ¡o no!, me toca tributar» */
+  z.object({...base, type: z.literal('seriesIntro'), times: z.object({edicion: z.number().optional(), ono: z.number().optional()}).optional()}),
+  /** video (grabación de pantalla) como holograma flotante */
+  z.object({...base, type: z.literal('holoScreen'), src: z.string(), w: z.number().optional(), startFrom: z.number().optional(), playbackRate: z.number().optional()}),
+  /** recorrido animado del Formulario Virtual 709 */
+  z.object({...base, type: z.literal('form709'), w: z.number().optional(), times: z.record(z.string(), z.number()).optional()}),
   z.object({...base, type: z.literal('chaseScene'), scale: z.number().optional(), times: z.object({steal: z.number().optional(), run: z.number().optional(), catchAt: z.number().optional(), blocks: z.number().optional()}).optional()}),
   /** título-gancho arriba desde el frame 0 (pregunta / bucle abierto) */
   z.object({...base, type: z.literal('hookTitle'), top: z.string(), main: z.string(), bottom: z.string().optional()}),
