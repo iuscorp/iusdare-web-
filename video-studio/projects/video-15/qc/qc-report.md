@@ -1,10 +1,10 @@
 # QC — Devolución del saldo a favor (parte 1)
-Archivo: `previews/video-15/video-15-preview.mp4` · 2026-12-17T15:19:32.424Z
+Archivo: `previews/video-15/video-15-preview.mp4` · 2026-12-17T15:25:48.824Z
 
 | Verificación | Estado | Detalle |
 |---|---|---|
 | Resolución | ✅ | 1080x1920 (revisión) |
-| Bitrate de video | ✅ | 7.7 Mbps |
+| Bitrate de video | ✅ | 6.5 Mbps |
 | Espacio de color | ✅ | yuv420p · bt709 · rango tv (esperado bt709/tv como el original) |
 | FPS | ✅ | 30 (footage 30) |
 | Duración | ✅ | 42.90 s (EDL 42.83 s) |

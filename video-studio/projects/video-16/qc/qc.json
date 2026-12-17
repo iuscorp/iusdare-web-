@@ -1,0 +1,110 @@
+{
+  "checks": [
+    {
+      "name": "Resolución",
+      "ok": true,
+      "level": "ok",
+      "detail": "1080x1920 (revisión)"
+    },
+    {
+      "name": "Bitrate de video",
+      "ok": true,
+      "level": "ok",
+      "detail": "6.8 Mbps"
+    },
+    {
+      "name": "Espacio de color",
+      "ok": true,
+      "level": "ok",
+      "detail": "yuv420p · bt709 · rango tv (esperado bt709/tv como el original)"
+    },
+    {
+      "name": "FPS",
+      "ok": true,
+      "level": "ok",
+      "detail": "30 (footage 30)"
+    },
+    {
+      "name": "Duración",
+      "ok": true,
+      "level": "ok",
+      "detail": "26.20 s (EDL 26.13 s)"
+    },
+    {
+      "name": "Fotogramas negros",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Loudness",
+      "ok": true,
+      "level": "ok",
+      "detail": "-13.9 LUFS (objetivo −14 ±1)"
+    },
+    {
+      "name": "True peak",
+      "ok": true,
+      "level": "ok",
+      "detail": "-1.5 dBFS"
+    },
+    {
+      "name": "Silencios residuales (>0.6 s)",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Primera palabra en el frame 0",
+      "ok": false,
+      "level": "warn",
+      "detail": "5.55 s"
+    },
+    {
+      "name": "Sincronía de subtítulos",
+      "ok": true,
+      "level": "ok",
+      "detail": "mediana -23 ms, p90 |57| ms, 84/88 palabras alineadas"
+    },
+    {
+      "name": "Ortografía / términos",
+      "ok": true,
+      "level": "ok",
+      "detail": "4 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+    }
+  ],
+  "sync": {
+    "matched": 84,
+    "total": 88,
+    "medianOffset": -0.023000000000001464,
+    "p90AbsOffset": 0.05699999999999861,
+    "mismatches": [
+      {
+        "at": 8.81,
+        "caption": "la",
+        "heard": "en las solicitudes"
+      },
+      {
+        "at": 10.97,
+        "caption": "monto",
+        "heard": "abone el mundo en soles"
+      },
+      {
+        "at": 21.537,
+        "caption": "DNI",
+        "heard": "tu DNA y"
+      },
+      {
+        "at": 24.397,
+        "caption": "sigue",
+        "heard": "siga Vocare Iuris"
+      }
+    ]
+  },
+  "loudness": {
+    "integratedLufs": -13.9,
+    "lra": 2.4,
+    "truePeakDb": -1.5
+  },
+  "file": "/home/user/iusdare-web-/video-studio/previews/video-16/video-16-preview.mp4"
+}

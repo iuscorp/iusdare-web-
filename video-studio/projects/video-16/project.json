@@ -4,7 +4,7 @@
   "createdAt": "2026-12-17T15:03:30.580Z",
   "raw": "footage/raw/video-15/raw.mov",
   "proxy": "footage/video-16/source.mp4",
-  "status": "borrador-edl",
+  "status": "preview-renderizado",
   "workflow": [
     "ANÁLISIS",
     "ESTRUCTURA NARRATIVA",
@@ -34,5 +34,10 @@
         "highpass": 80
       }
     }
+  },
+  "lastRender": {
+    "file": "../previews/video-16/video-16-preview.mp4",
+    "at": "2026-12-17T15:28:05.548Z",
+    "preview": true
   }
 }
