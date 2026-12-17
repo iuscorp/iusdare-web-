@@ -1,10 +1,10 @@
 {
   "slug": "video-16",
   "title": "Devolución del saldo a favor (parte 2)",
-  "createdAt": "2026-12-17T14:23:49.171Z",
-  "raw": "footage/raw/video-15/raw.mp4",
+  "createdAt": "2026-12-17T15:03:30.580Z",
+  "raw": "footage/raw/video-15/raw.mov",
   "proxy": "footage/video-16/source.mp4",
-  "status": "nuevo",
+  "status": "borrador-edl",
   "workflow": [
     "ANÁLISIS",
     "ESTRUCTURA NARRATIVA",

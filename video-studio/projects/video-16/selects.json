@@ -1,72 +1,17 @@
 [
  {
   "in": 0.0,
-  "out": 4.75,
-  "note": "Hoy, en una nueva edición de Manual de supervivencia para adultos chiquitos, edición:"
+  "out": 6.55,
+  "note": "Intro"
  },
  {
-  "in": 5.1,
-  "out": 6.75,
-  "note": "¡o no!, me toca tributar."
+  "in": 45.08,
+  "out": 63.7,
+  "note": "Y por si te lo preguntas … número de orden de la solicitud."
  },
  {
-  "in": 127.35,
-  "out": 131.4,
-  "note": "Y por si te lo preguntas, ¿puedo solicitar la devolución a mi cuenta?"
- },
- {
-  "in": 134.5,
-  "out": 135.15,
-  "note": "Claro."
- },
- {
-  "in": 147.9,
-  "out": 151.4,
-  "note": "En la solicitud debes indicar que se abone el monto en soles en tu cuenta."
- },
- {
-  "in": 152.05,
-  "out": 152.75,
-  "note": "Ojo,"
- },
- {
-  "in": 155.0,
-  "out": 156.3,
-  "note": "no deben cobrar una comisión."
- },
- {
-  "in": 159.1,
-  "out": 160.15,
-  "note": "¿Y si no quieres en tu cuenta?"
- },
- {
-  "in": 169.3,
-  "out": 171.35,
-  "note": "Pues emitirá una orden de pago financiero"
- },
- {
-  "in": 173.2,
-  "out": 174.45,
-  "note": "con el cual podrás cobrar"
- },
- {
-  "in": 176.65,
-  "out": 179.45,
-  "note": "la devolución en los agentes del Banco de la Nación,"
- },
- {
-  "in": 180.8,
-  "out": 182.25,
-  "note": "presentando tu DNI"
- },
- {
-  "in": 184.45,
-  "out": 186.05,
-  "note": "y el número de orden de la solicitud."
- },
- {
-  "in": 200.0,
-  "out": 203.2,
-  "note": "Así que ya sabes, sigue a Vocare Iuris para más tips tributarios."
+  "in": 63.7,
+  "out": 66.45,
+  "note": "CTA"
  }
 ]

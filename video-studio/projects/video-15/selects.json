@@ -1,132 +1,17 @@
 [
  {
   "in": 0.0,
-  "out": 4.75,
-  "note": "Hoy, en una nueva edición de Manual de supervivencia para adultos chiquitos, edición:"
+  "out": 6.55,
+  "note": "Intro: Hoy, en una nueva edición de Manual de supervivencia para adultos chiquitos, edición: ¡o no!, me toca tributar."
  },
  {
-  "in": 5.1,
-  "out": 6.75,
-  "note": "¡o no!, me toca tributar."
+  "in": 6.58,
+  "out": 45.0,
+  "note": "¿Hiciste la declaración anual? … con tu Clave SOL."
  },
  {
-  "in": 12.45,
-  "out": 14.0,
-  "note": "¿Hiciste la declaración anual?"
- },
- {
-  "in": 15.75,
-  "out": 16.8,
-  "note": "¿Y te diste cuenta"
- },
- {
-  "in": 19.8,
-  "out": 21.75,
-  "note": "que el monto de impuesto es menor al que pagaste?"
- },
- {
-  "in": 22.8,
-  "out": 23.6,
-  "note": "No te preocupes."
- },
- {
-  "in": 26.25,
-  "out": 28.15,
-  "note": "Puedes solicitar la devolución del saldo a favor."
- },
- {
-  "in": 37.9,
-  "out": 38.6,
-  "note": "Primero,"
- },
- {
-  "in": 42.0,
-  "out": 43.6,
-  "note": "debes ingresar al formulario virtual"
- },
- {
-  "in": 45.55,
-  "out": 46.25,
-  "note": "709"
- },
- {
-  "in": 49.9,
-  "out": 51.95,
-  "note": "que se encuentra en la página de la SUNAT"
- },
- {
-  "in": 53.55,
-  "out": 55.6,
-  "note": "y solicitar la devolución del saldo a favor."
- },
- {
-  "in": 60.25,
-  "out": 61.95,
-  "note": "Una vez que presentes la declaración,"
- },
- {
-  "in": 70.6,
-  "out": 71.9,
-  "note": "haz clic en el enlace"
- },
- {
-  "in": 74.3,
-  "out": 76.3,
-  "note": "que sale en la constancia para pedir la devolución,"
- },
- {
-  "in": 78.4,
-  "out": 80.1,
-  "note": "ya sea de primera o segunda categoría."
- },
- {
-  "in": 85.0,
-  "out": 89.6,
-  "note": "Luego de eso, el sistema genera una constancia de tu solicitud,"
- },
- {
-  "in": 93.1,
-  "out": 97.2,
-  "note": "la cual deberás guardar por si acaso."
- },
- {
-  "in": 97.45,
-  "out": 99.4,
-  "note": "Pero, ¿qué más pasa? ¿Eso es todo?"
- },
- {
-  "in": 101.0,
-  "out": 101.6,
-  "note": "No."
- },
- {
-  "in": 105.6,
-  "out": 107.5,
-  "note": "Luego de la evaluación de tu solicitud,"
- },
- {
-  "in": 110.5,
-  "out": 112.3,
-  "note": "la SUNAT notificará a tu buzón electrónico"
- },
- {
-  "in": 112.55,
-  "out": 114.9,
-  "note": "lo que resuelva sobre tu solicitud."
- },
- {
-  "in": 117.6,
-  "out": 118.1,
-  "note": "Pero"
- },
- {
-  "in": 118.45,
-  "out": 123.0,
-  "note": "no te olvides de estar siempre pendiente a la SUNAT Operaciones en Línea con tu Clave SOL."
- },
- {
-  "in": 188.2,
-  "out": 192.45,
+  "in": 63.7,
+  "out": 66.45,
   "note": "Así que ya sabes, sigue a Vocare Iuris para más tips tributarios."
  }
 ]

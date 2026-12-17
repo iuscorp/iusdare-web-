@@ -220,7 +220,7 @@ export const Form709: React.FC<{times?: F709Times; x?: number; y?: number; w?: n
   if (screen === 1 && step === 1) cursor = {x: 300, y: 395, p: tap('form', 14)};
   if (screen === 1 && step === 2) cursor = {x: 235, y: 610, p: tap('presentar', 8)};
   if (screen === 2) cursor = {x: 235, y: 545, p: tap('link', 12)};
-  if (screen === 3) cursor = {x: 70, y: 470 + (since('categoria') > 20 ? 56 : 0), p: Math.max(tap('categoria', 10), tap('categoria', 26))};
+  if (screen === 3) cursor = {x: 70, y: 470 + (since('categoria') > 14 ? 56 : 0), p: Math.max(tap('categoria', 10), tap('categoria', 18))};
   if (screen === 4 && step === 6) cursor = {x: 235, y: 640, p: tap('guardar', 8)};
 
   const body = () => {
@@ -286,7 +286,7 @@ export const Form709: React.FC<{times?: F709Times; x?: number; y?: number; w?: n
             <div style={{fontSize: 20, color: '#5A6472', marginBottom: 30}}>Elige la categoría</div>
             <div style={{marginTop: 30}}>
               <Check on={pr('categoria', 10, 16)} label="Primera categoría" />
-              <Check on={pr('categoria', 26, 32)} label="Segunda categoría" />
+              <Check on={pr('categoria', 18, 24)} label="Segunda categoría" />
             </div>
           </>
         );
