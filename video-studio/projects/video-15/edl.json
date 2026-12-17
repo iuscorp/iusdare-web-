@@ -1177,15 +1177,22 @@
       "note": "la idea clave"
     },
     {
-      "type": "holoScreen",
-      "src": "footage/video-15/screen.mp4",
-      "x": 0.25,
-      "y": 0.56,
-      "w": 0.38,
-      "playbackRate": 0.857,
+      "type": "form709",
+      "x": 0.27,
+      "y": 0.6,
+      "w": 0.4,
+      "times": {
+        "login": 0.38,
+        "form": 1.98,
+        "presentar": 6.773,
+        "link": 8.607,
+        "categoria": 11.253,
+        "constancia": 14.34,
+        "guardar": 15.98
+      },
       "start": 12.27,
       "end": 28.963,
-      "note": "grabación de pantalla (sin datos personales) como holograma"
+      "note": "recorrido animado del Formulario Virtual 709"
     },
     {
       "type": "flash",

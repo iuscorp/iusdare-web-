@@ -230,7 +230,7 @@ export const Form709: React.FC<{times?: F709Times; x?: number; y?: number; w?: n
           <>
             <div style={{fontSize: 34, fontWeight: 800, color: BLUE, marginBottom: 6}}>Bienvenido</div>
             <div style={{fontSize: 22, color: '#3A4555', marginBottom: 30}}>Ingresa con tu Clave SOL</div>
-            <Field label="DNI / RUC" value={'•'.repeat(Math.min(8, Math.floor(since('login') / 2)))} active={since('login') < 16} />
+            <Field label="DNI / RUC" value={'•'.repeat(Math.max(0, Math.min(8, Math.floor(since('login') / 2))))} active={since('login') < 16} />
             <Field label="Contraseña" value={'•'.repeat(Math.max(0, Math.min(8, Math.floor((since('login') - 12) / 1.5))))} active={since('login') >= 16} />
             <div style={{height: 20}} />
             <Btn text="Ingresar" pressed={tap('login', 22)} />
