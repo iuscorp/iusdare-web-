@@ -18,7 +18,7 @@
       "role": "hook",
       "framing": "subtleIn",
       "move": "settle",
-      "note": "Hoy en una nueva edición de Manual de Supervencia"
+      "note": "Hoy, en una nueva edición de Manual de Supervencia"
     },
     {
       "id": "s02",
@@ -32,33 +32,69 @@
     {
       "id": "s03",
       "in": 4,
-      "out": 4.833,
+      "out": 4.9,
       "role": "context",
       "framing": "base",
       "move": "none",
-      "note": "edición,"
+      "note": "edición o"
     },
     {
       "id": "s04",
-      "in": 5.3,
-      "out": 6.533,
+      "in": 5.333,
+      "out": 6.6,
       "role": "context",
       "framing": "subtleIn",
       "move": "none",
-      "note": "o no, me toca atributar"
+      "note": "no, me toca atributar,"
     },
     {
       "id": "s05",
-      "in": 45.167,
-      "out": 47.8,
+      "in": 6.6,
+      "out": 8.833,
       "role": "context",
       "framing": "base",
       "move": "none",
-      "note": "Y por si te lo preguntas, ¿puedo solicitar la devolución a mi cuenta?"
+      "note": "hiciste la declaración anual y te diste cuenta que"
     },
     {
       "id": "s06",
-      "in": 47.8,
+      "in": 9.167,
+      "out": 11.1,
+      "role": "context",
+      "framing": "subtleIn",
+      "move": "none",
+      "note": "el monto de impuesto es menor al que pagaste,"
+    },
+    {
+      "id": "s07",
+      "in": 11.367,
+      "out": 13.867,
+      "role": "context",
+      "framing": "base",
+      "move": "none",
+      "note": "no te preocupes, puedes solicitar la devolución del saldo a favor."
+    },
+    {
+      "id": "s08",
+      "in": 40.7,
+      "out": 41.067,
+      "role": "twist",
+      "framing": "punchIn",
+      "move": "none",
+      "note": "pero"
+    },
+    {
+      "id": "s09",
+      "in": 46.233,
+      "out": 47.767,
+      "role": "context",
+      "framing": "base",
+      "move": "none",
+      "note": "¿Puedo solicitar la devolución a mi cuenta?"
+    },
+    {
+      "id": "s10",
+      "in": 47.767,
       "out": 50.4,
       "role": "context",
       "framing": "subtleIn",
@@ -66,35 +102,35 @@
       "note": "Claro, en la solicitud debes indicar que se abone"
     },
     {
-      "id": "s07",
+      "id": "s11",
       "in": 50.4,
-      "out": 51.7,
+      "out": 51.733,
       "role": "context",
       "framing": "base",
       "move": "none",
       "note": "el monto en soles en tu cuenta."
     },
     {
-      "id": "s08",
+      "id": "s12",
       "in": 51.967,
-      "out": 53.867,
+      "out": 53.9,
       "role": "twist",
       "framing": "punchIn",
       "move": "none",
-      "note": "Ojo, no deben de cobrar de comisión."
+      "note": "Ojo, no deben de cobrar de condición."
     },
     {
-      "id": "s09",
+      "id": "s13",
       "in": 54.133,
-      "out": 57.2,
+      "out": 57.3,
       "role": "context",
       "framing": "base",
       "move": "none",
-      "note": "Y si no quieres en tu cuenta, pues emitirá una orden de pago financiero"
+      "note": "Y si no quieres en tu cuenta, pues emitirá una orden de pago financiero,"
     },
     {
-      "id": "s10",
-      "in": 57.2,
+      "id": "s14",
+      "in": 57.3,
       "out": 59.967,
       "role": "context",
       "framing": "subtleIn",
@@ -102,7 +138,7 @@
       "note": "con el cual podrás cobrar la devolución de los agentes"
     },
     {
-      "id": "s11",
+      "id": "s15",
       "in": 59.967,
       "out": 62.533,
       "role": "recap",
@@ -111,7 +147,7 @@
       "note": "en el Banco de la Nación presentando tu DNA y el número"
     },
     {
-      "id": "s12",
+      "id": "s16",
       "in": 62.533,
       "out": 63.7,
       "role": "context",
@@ -120,7 +156,7 @@
       "note": "de orden de la solicitud."
     },
     {
-      "id": "s13",
+      "id": "s17",
       "in": 63.7,
       "out": 66.267,
       "role": "context",
@@ -133,24 +169,24 @@
     {
       "text": "Hoy",
       "start": 0.007,
-      "end": 0.207,
+      "end": 0.307,
       "emphasis": false
     },
     {
       "text": "en",
-      "start": 0.207,
-      "end": 0.407,
+      "start": 0.307,
+      "end": 0.427,
       "emphasis": false
     },
     {
       "text": "una",
       "start": 0.407,
-      "end": 0.587,
+      "end": 0.567,
       "emphasis": false
     },
     {
       "text": "nueva",
-      "start": 0.587,
+      "start": 0.567,
       "end": 0.787,
       "emphasis": false
     },
@@ -187,609 +223,745 @@
     {
       "text": "para",
       "start": 2.527,
-      "end": 2.707,
+      "end": 2.727,
       "emphasis": false
     },
     {
       "text": "adultos",
-      "start": 2.707,
-      "end": 3.087,
+      "start": 2.727,
+      "end": 3.047,
       "emphasis": false
     },
     {
       "text": "chiquitos",
-      "start": 3.087,
+      "start": 3.047,
       "end": 3.5,
       "emphasis": false
     },
     {
       "text": "edición",
-      "start": 3.54,
-      "end": 4.333,
+      "start": 3.56,
+      "end": 4.2,
       "emphasis": false
     },
     {
       "text": "o",
-      "start": 4.319,
-      "end": 4.453,
+      "start": 4.2,
+      "end": 4.4,
       "emphasis": false
     },
     {
       "text": "no",
-      "start": 4.453,
-      "end": 4.813,
+      "start": 4.467,
+      "end": 4.867,
       "emphasis": false
     },
     {
       "text": "me",
-      "start": 4.813,
-      "end": 4.933,
+      "start": 4.867,
+      "end": 4.987,
       "emphasis": false
     },
     {
       "text": "toca",
-      "start": 4.893,
-      "end": 5.013,
+      "start": 4.927,
+      "end": 5.047,
       "emphasis": false
     },
     {
       "text": "atributar",
-      "start": 5.013,
-      "end": 5.567,
+      "start": 5.027,
+      "end": 5.667,
       "emphasis": false
     },
     {
-      "text": "Y",
-      "start": 5.55,
-      "end": 5.67,
-      "emphasis": false
-    },
-    {
-      "text": "por",
-      "start": 5.59,
-      "end": 5.77,
-      "emphasis": false
-    },
-    {
-      "text": "si",
-      "start": 5.77,
-      "end": 5.89,
-      "emphasis": false
-    },
-    {
-      "text": "te",
-      "start": 5.89,
-      "end": 6.01,
-      "emphasis": false
-    },
-    {
-      "text": "lo",
-      "start": 5.97,
-      "end": 6.09,
-      "emphasis": false
-    },
-    {
-      "text": "preguntas",
-      "start": 6.05,
-      "end": 6.63,
-      "emphasis": false
-    },
-    {
-      "text": "puedo",
-      "start": 6.63,
-      "end": 6.79,
-      "emphasis": false
-    },
-    {
-      "text": "solicitar",
-      "start": 6.79,
-      "end": 7.17,
+      "text": "hiciste",
+      "start": 5.727,
+      "end": 5.927,
       "emphasis": false
     },
     {
       "text": "la",
-      "start": 7.17,
-      "end": 7.29,
+      "start": 5.927,
+      "end": 6.047,
       "emphasis": false
     },
     {
-      "text": "devolución",
-      "start": 7.27,
-      "end": 7.63,
+      "text": "declaración",
+      "start": 6.047,
+      "end": 6.427,
       "emphasis": false
     },
     {
-      "text": "a",
-      "start": 7.63,
-      "end": 7.75,
-      "emphasis": false
-    },
-    {
-      "text": "mi",
-      "start": 7.75,
-      "end": 7.87,
-      "emphasis": false
-    },
-    {
-      "text": "cuenta",
-      "start": 7.81,
-      "end": 8.2,
-      "emphasis": false
-    },
-    {
-      "text": "Claro",
-      "start": 8.31,
-      "end": 8.75,
-      "emphasis": false
-    },
-    {
-      "text": "en",
-      "start": 8.75,
-      "end": 8.87,
-      "emphasis": false
-    },
-    {
-      "text": "la",
-      "start": 8.81,
-      "end": 8.93,
-      "emphasis": false
-    },
-    {
-      "text": "solicitud",
-      "start": 8.89,
-      "end": 9.41,
-      "emphasis": false
-    },
-    {
-      "text": "debes",
-      "start": 9.41,
-      "end": 9.83,
-      "emphasis": false
-    },
-    {
-      "text": "indicar",
-      "start": 9.83,
-      "end": 10.25,
-      "emphasis": false
-    },
-    {
-      "text": "que",
-      "start": 10.25,
-      "end": 10.37,
-      "emphasis": false
-    },
-    {
-      "text": "se",
-      "start": 10.37,
-      "end": 10.53,
-      "emphasis": false
-    },
-    {
-      "text": "abone",
-      "start": 10.53,
-      "end": 10.8,
-      "emphasis": false
-    },
-    {
-      "text": "el",
-      "start": 10.81,
-      "end": 10.97,
-      "emphasis": false
-    },
-    {
-      "text": "monto",
-      "start": 10.97,
-      "end": 11.21,
-      "emphasis": false
-    },
-    {
-      "text": "en",
-      "start": 11.21,
-      "end": 11.33,
-      "emphasis": false
-    },
-    {
-      "text": "soles",
-      "start": 11.31,
-      "end": 11.61,
-      "emphasis": false
-    },
-    {
-      "text": "en",
-      "start": 11.61,
-      "end": 11.79,
-      "emphasis": false
-    },
-    {
-      "text": "tu",
-      "start": 11.79,
-      "end": 11.91,
-      "emphasis": false
-    },
-    {
-      "text": "cuenta",
-      "start": 11.89,
-      "end": 12.1,
-      "emphasis": false
-    },
-    {
-      "text": "Ojo",
-      "start": 12.163,
-      "end": 12.683,
-      "emphasis": false
-    },
-    {
-      "text": "no",
-      "start": 12.683,
-      "end": 12.883,
-      "emphasis": false
-    },
-    {
-      "text": "deben",
-      "start": 12.883,
-      "end": 13.083,
-      "emphasis": false
-    },
-    {
-      "text": "de",
-      "start": 13.083,
-      "end": 13.243,
-      "emphasis": false
-    },
-    {
-      "text": "cobrar",
-      "start": 13.243,
-      "end": 13.443,
-      "emphasis": false
-    },
-    {
-      "text": "de",
-      "start": 13.443,
-      "end": 13.563,
-      "emphasis": false
-    },
-    {
-      "text": "comisión",
-      "start": 13.543,
-      "end": 14,
-      "emphasis": false
-    },
-    {
-      "text": "Y",
-      "start": 14.017,
-      "end": 14.137,
-      "emphasis": false
-    },
-    {
-      "text": "si",
-      "start": 14.117,
-      "end": 14.237,
-      "emphasis": false
-    },
-    {
-      "text": "no",
-      "start": 14.197,
-      "end": 14.317,
-      "emphasis": false
-    },
-    {
-      "text": "quieres",
-      "start": 14.277,
-      "end": 14.457,
-      "emphasis": false
-    },
-    {
-      "text": "en",
-      "start": 14.457,
-      "end": 14.637,
-      "emphasis": false
-    },
-    {
-      "text": "tu",
-      "start": 14.637,
-      "end": 14.757,
-      "emphasis": false
-    },
-    {
-      "text": "cuenta",
-      "start": 14.697,
-      "end": 15.057,
-      "emphasis": false
-    },
-    {
-      "text": "pues",
-      "start": 15.057,
-      "end": 15.177,
-      "emphasis": false
-    },
-    {
-      "text": "emitirá",
-      "start": 15.117,
-      "end": 15.637,
-      "emphasis": false
-    },
-    {
-      "text": "una",
-      "start": 15.637,
-      "end": 15.837,
-      "emphasis": false
-    },
-    {
-      "text": "orden",
-      "start": 15.837,
-      "end": 16.077,
-      "emphasis": false
-    },
-    {
-      "text": "de",
-      "start": 16.077,
-      "end": 16.217,
-      "emphasis": false
-    },
-    {
-      "text": "pago",
-      "start": 16.217,
-      "end": 16.437,
-      "emphasis": false
-    },
-    {
-      "text": "financiero",
-      "start": 16.437,
-      "end": 17.067,
-      "emphasis": false
-    },
-    {
-      "text": "con",
-      "start": 17.057,
-      "end": 17.357,
-      "emphasis": false
-    },
-    {
-      "text": "el",
-      "start": 17.357,
-      "end": 17.477,
-      "emphasis": false
-    },
-    {
-      "text": "cual",
-      "start": 17.477,
-      "end": 17.597,
-      "emphasis": false
-    },
-    {
-      "text": "podrás",
-      "start": 17.597,
-      "end": 18.017,
-      "emphasis": false
-    },
-    {
-      "text": "cobrar",
-      "start": 18.017,
-      "end": 18.357,
-      "emphasis": false
-    },
-    {
-      "text": "la",
-      "start": 18.357,
-      "end": 18.697,
-      "emphasis": false
-    },
-    {
-      "text": "devolución",
-      "start": 18.697,
-      "end": 19.217,
-      "emphasis": false
-    },
-    {
-      "text": "de",
-      "start": 19.217,
-      "end": 19.337,
-      "emphasis": false
-    },
-    {
-      "text": "los",
-      "start": 19.337,
-      "end": 19.457,
-      "emphasis": false
-    },
-    {
-      "text": "agentes",
-      "start": 19.457,
-      "end": 19.833,
-      "emphasis": false
-    },
-    {
-      "text": "en",
-      "start": 19.837,
-      "end": 20.037,
-      "emphasis": false
-    },
-    {
-      "text": "el",
-      "start": 20.037,
-      "end": 20.157,
-      "emphasis": false
-    },
-    {
-      "text": "Banco",
-      "start": 20.137,
-      "end": 20.317,
-      "emphasis": false
-    },
-    {
-      "text": "de",
-      "start": 20.317,
-      "end": 20.437,
-      "emphasis": false
-    },
-    {
-      "text": "la",
-      "start": 20.377,
-      "end": 20.497,
-      "emphasis": false
-    },
-    {
-      "text": "Nación",
-      "start": 20.457,
-      "end": 20.777,
-      "emphasis": false
-    },
-    {
-      "text": "presentando",
-      "start": 20.777,
-      "end": 21.357,
-      "emphasis": false
-    },
-    {
-      "text": "tu",
-      "start": 21.357,
-      "end": 21.537,
-      "emphasis": false
-    },
-    {
-      "text": "DNA",
-      "start": 21.537,
-      "end": 21.737,
+      "text": "anual",
+      "start": 6.427,
+      "end": 6.807,
       "emphasis": false
     },
     {
       "text": "y",
-      "start": 21.737,
-      "end": 22.157,
+      "start": 6.807,
+      "end": 7.107,
       "emphasis": false
     },
     {
-      "text": "el",
-      "start": 22.157,
-      "end": 22.277,
+      "text": "te",
+      "start": 7.107,
+      "end": 7.227,
       "emphasis": false
     },
     {
-      "text": "número",
-      "start": 22.257,
-      "end": 22.4,
+      "text": "diste",
+      "start": 7.227,
+      "end": 7.487,
       "emphasis": false
     },
     {
-      "text": "de",
-      "start": 22.397,
-      "end": 22.637,
-      "emphasis": false
-    },
-    {
-      "text": "orden",
-      "start": 22.637,
-      "end": 22.837,
-      "emphasis": false
-    },
-    {
-      "text": "de",
-      "start": 22.837,
-      "end": 22.957,
-      "emphasis": false
-    },
-    {
-      "text": "la",
-      "start": 22.957,
-      "end": 23.077,
-      "emphasis": false
-    },
-    {
-      "text": "solicitud",
-      "start": 23.037,
-      "end": 23.567,
-      "emphasis": false
-    },
-    {
-      "text": "Así",
-      "start": 23.577,
-      "end": 23.697,
+      "text": "cuenta",
+      "start": 7.487,
+      "end": 7.747,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 23.697,
-      "end": 23.837,
+      "start": 7.747,
+      "end": 7.9,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "start": 7.933,
+      "end": 8.053,
+      "emphasis": false
+    },
+    {
+      "text": "monto",
+      "start": 8.033,
+      "end": 8.213,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "start": 8.213,
+      "end": 8.333,
+      "emphasis": false
+    },
+    {
+      "text": "impuesto",
+      "start": 8.313,
+      "end": 8.613,
+      "emphasis": false
+    },
+    {
+      "text": "es",
+      "start": 8.613,
+      "end": 8.773,
+      "emphasis": false
+    },
+    {
+      "text": "menor",
+      "start": 8.773,
+      "end": 9.053,
+      "emphasis": false
+    },
+    {
+      "text": "al",
+      "start": 9.053,
+      "end": 9.193,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "start": 9.193,
+      "end": 9.313,
+      "emphasis": false
+    },
+    {
+      "text": "pagaste",
+      "start": 9.273,
+      "end": 9.833,
+      "emphasis": false
+    },
+    {
+      "text": "no",
+      "start": 9.867,
+      "end": 9.987,
+      "emphasis": false
+    },
+    {
+      "text": "te",
+      "start": 9.947,
+      "end": 10.067,
+      "emphasis": false
+    },
+    {
+      "text": "preocupes",
+      "start": 10.047,
+      "end": 10.547,
+      "emphasis": false
+    },
+    {
+      "text": "puedes",
+      "start": 10.547,
+      "end": 10.687,
+      "emphasis": false
+    },
+    {
+      "text": "solicitar",
+      "start": 10.687,
+      "end": 11.107,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "start": 11.107,
+      "end": 11.227,
+      "emphasis": false
+    },
+    {
+      "text": "devolución",
+      "start": 11.207,
+      "end": 11.627,
+      "emphasis": false
+    },
+    {
+      "text": "del",
+      "start": 11.627,
+      "end": 11.787,
+      "emphasis": false
+    },
+    {
+      "text": "saldo",
+      "start": 11.787,
+      "end": 12.007,
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "start": 12.007,
+      "end": 12.127,
+      "emphasis": false
+    },
+    {
+      "text": "favor",
+      "start": 12.057,
+      "end": 12.333,
+      "emphasis": false
+    },
+    {
+      "text": "pero",
+      "start": 12.343,
+      "end": 12.7,
+      "emphasis": false
+    },
+    {
+      "text": "Puedo",
+      "start": 12.697,
+      "end": 12.857,
+      "emphasis": false
+    },
+    {
+      "text": "solicitar",
+      "start": 12.857,
+      "end": 13.257,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "start": 13.257,
+      "end": 13.377,
+      "emphasis": false
+    },
+    {
+      "text": "devolución",
+      "start": 13.337,
+      "end": 13.697,
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "start": 13.697,
+      "end": 13.817,
+      "emphasis": false
+    },
+    {
+      "text": "mi",
+      "start": 13.817,
+      "end": 13.937,
+      "emphasis": false
+    },
+    {
+      "text": "cuenta",
+      "start": 13.877,
+      "end": 14.233,
+      "emphasis": false
+    },
+    {
+      "text": "Claro",
+      "start": 14.357,
+      "end": 14.817,
+      "emphasis": false
+    },
+    {
+      "text": "en",
+      "start": 14.817,
+      "end": 14.937,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "start": 14.877,
+      "end": 14.997,
+      "emphasis": false
+    },
+    {
+      "text": "solicitud",
+      "start": 14.957,
+      "end": 15.477,
+      "emphasis": false
+    },
+    {
+      "text": "debes",
+      "start": 15.477,
+      "end": 15.897,
+      "emphasis": false
+    },
+    {
+      "text": "indicar",
+      "start": 15.897,
+      "end": 16.317,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "start": 16.317,
+      "end": 16.437,
+      "emphasis": false
+    },
+    {
+      "text": "se",
+      "start": 16.437,
+      "end": 16.597,
+      "emphasis": false
+    },
+    {
+      "text": "abone",
+      "start": 16.597,
+      "end": 16.867,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "start": 16.877,
+      "end": 17.037,
+      "emphasis": false
+    },
+    {
+      "text": "monto",
+      "start": 17.037,
+      "end": 17.277,
+      "emphasis": false
+    },
+    {
+      "text": "en",
+      "start": 17.277,
+      "end": 17.397,
+      "emphasis": false
+    },
+    {
+      "text": "soles",
+      "start": 17.377,
+      "end": 17.697,
+      "emphasis": false
+    },
+    {
+      "text": "en",
+      "start": 17.697,
+      "end": 17.857,
+      "emphasis": false
+    },
+    {
+      "text": "tu",
+      "start": 17.857,
+      "end": 17.977,
+      "emphasis": false
+    },
+    {
+      "text": "cuenta",
+      "start": 17.957,
+      "end": 18.2,
+      "emphasis": false
+    },
+    {
+      "text": "Ojo",
+      "start": 18.263,
+      "end": 18.783,
+      "emphasis": false
+    },
+    {
+      "text": "no",
+      "start": 18.783,
+      "end": 18.983,
+      "emphasis": false
+    },
+    {
+      "text": "deben",
+      "start": 18.983,
+      "end": 19.183,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "start": 19.183,
+      "end": 19.343,
+      "emphasis": false
+    },
+    {
+      "text": "cobrar",
+      "start": 19.343,
+      "end": 19.543,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "start": 19.543,
+      "end": 19.663,
+      "emphasis": false
+    },
+    {
+      "text": "condición",
+      "start": 19.643,
+      "end": 20.133,
+      "emphasis": false
+    },
+    {
+      "text": "Y",
+      "start": 20.17,
+      "end": 20.29,
+      "emphasis": false
+    },
+    {
+      "text": "si",
+      "start": 20.25,
+      "end": 20.37,
+      "emphasis": false
+    },
+    {
+      "text": "no",
+      "start": 20.33,
+      "end": 20.45,
+      "emphasis": false
+    },
+    {
+      "text": "quieres",
+      "start": 20.41,
+      "end": 20.59,
+      "emphasis": false
+    },
+    {
+      "text": "en",
+      "start": 20.59,
+      "end": 20.77,
+      "emphasis": false
+    },
+    {
+      "text": "tu",
+      "start": 20.77,
+      "end": 20.89,
+      "emphasis": false
+    },
+    {
+      "text": "cuenta",
+      "start": 20.83,
+      "end": 21.19,
+      "emphasis": false
+    },
+    {
+      "text": "pues",
+      "start": 21.19,
+      "end": 21.31,
+      "emphasis": false
+    },
+    {
+      "text": "emitirá",
+      "start": 21.25,
+      "end": 21.77,
+      "emphasis": false
+    },
+    {
+      "text": "una",
+      "start": 21.77,
+      "end": 21.97,
+      "emphasis": false
+    },
+    {
+      "text": "orden",
+      "start": 21.97,
+      "end": 22.21,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "start": 22.21,
+      "end": 22.35,
+      "emphasis": false
+    },
+    {
+      "text": "pago",
+      "start": 22.35,
+      "end": 22.57,
+      "emphasis": false
+    },
+    {
+      "text": "financiero",
+      "start": 22.57,
+      "end": 23.3,
+      "emphasis": false
+    },
+    {
+      "text": "con",
+      "start": 23.39,
+      "end": 23.51,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "start": 23.49,
+      "end": 23.61,
+      "emphasis": false
+    },
+    {
+      "text": "cual",
+      "start": 23.61,
+      "end": 23.73,
+      "emphasis": false
+    },
+    {
+      "text": "podrás",
+      "start": 23.73,
+      "end": 24.15,
+      "emphasis": false
+    },
+    {
+      "text": "cobrar",
+      "start": 24.15,
+      "end": 24.47,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "start": 24.47,
+      "end": 24.83,
+      "emphasis": false
+    },
+    {
+      "text": "devolución",
+      "start": 24.83,
+      "end": 25.35,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "start": 25.35,
+      "end": 25.47,
+      "emphasis": false
+    },
+    {
+      "text": "los",
+      "start": 25.47,
+      "end": 25.59,
+      "emphasis": false
+    },
+    {
+      "text": "agentes",
+      "start": 25.59,
+      "end": 25.967,
+      "emphasis": false
+    },
+    {
+      "text": "en",
+      "start": 25.97,
+      "end": 26.17,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "start": 26.17,
+      "end": 26.29,
+      "emphasis": false
+    },
+    {
+      "text": "Banco",
+      "start": 26.25,
+      "end": 26.47,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "start": 26.47,
+      "end": 26.59,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "start": 26.52,
+      "end": 26.64,
+      "emphasis": false
+    },
+    {
+      "text": "Nación",
+      "start": 26.59,
+      "end": 26.89,
+      "emphasis": false
+    },
+    {
+      "text": "presentando",
+      "start": 26.89,
+      "end": 27.51,
+      "emphasis": false
+    },
+    {
+      "text": "tu",
+      "start": 27.51,
+      "end": 27.67,
+      "emphasis": false
+    },
+    {
+      "text": "DNA",
+      "start": 27.67,
+      "end": 27.87,
+      "emphasis": false
+    },
+    {
+      "text": "y",
+      "start": 27.87,
+      "end": 28.29,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "start": 28.29,
+      "end": 28.41,
+      "emphasis": false
+    },
+    {
+      "text": "número",
+      "start": 28.39,
+      "end": 28.533,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "start": 28.53,
+      "end": 28.77,
+      "emphasis": false
+    },
+    {
+      "text": "orden",
+      "start": 28.77,
+      "end": 28.97,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "start": 28.97,
+      "end": 29.09,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "start": 29.09,
+      "end": 29.21,
+      "emphasis": false
+    },
+    {
+      "text": "solicitud",
+      "start": 29.17,
+      "end": 29.7,
+      "emphasis": false
+    },
+    {
+      "text": "Así",
+      "start": 29.71,
+      "end": 29.83,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "start": 29.83,
+      "end": 29.97,
       "emphasis": false
     },
     {
       "text": "ya",
-      "start": 23.837,
-      "end": 23.957,
+      "start": 29.97,
+      "end": 30.09,
       "emphasis": false
     },
     {
       "text": "sabes",
-      "start": 23.917,
-      "end": 24.397,
+      "start": 30.05,
+      "end": 30.53,
       "emphasis": false
     },
     {
       "text": "siga",
-      "start": 24.397,
-      "end": 24.537,
+      "start": 30.53,
+      "end": 30.67,
       "emphasis": false
     },
     {
       "text": "Vocare",
-      "start": 24.537,
-      "end": 24.797,
+      "start": 30.67,
+      "end": 30.93,
       "emphasis": false
     },
     {
       "text": "Iuris",
-      "start": 24.797,
-      "end": 25.077,
+      "start": 30.93,
+      "end": 31.21,
       "emphasis": false
     },
     {
       "text": "para",
-      "start": 25.077,
-      "end": 25.257,
+      "start": 31.21,
+      "end": 31.39,
       "emphasis": false
     },
     {
       "text": "más",
-      "start": 25.257,
-      "end": 25.417,
+      "start": 31.39,
+      "end": 31.55,
       "emphasis": false
     },
     {
       "text": "tips",
-      "start": 25.417,
-      "end": 25.577,
+      "start": 31.55,
+      "end": 31.71,
       "emphasis": false
     },
     {
       "text": "tributarios",
-      "start": 25.577,
-      "end": 26.133,
+      "start": 31.71,
+      "end": 32.267,
       "emphasis": false
     }
   ],
   "overlays": [
     {
       "type": "sticker",
-      "emoji": "🤔",
+      "emoji": "💼",
       "size": 170,
-      "start": 5.667,
-      "end": 7.767,
-      "auto": true
-    },
-    {
-      "type": "sticker",
-      "emoji": "💸",
-      "size": 170,
-      "start": 12.2,
-      "end": 14.3,
+      "start": 8,
+      "end": 10.100000000000001,
       "auto": true
     },
     {
       "type": "sticker",
       "emoji": "🏦",
       "size": 170,
-      "start": 19.933,
-      "end": 22.032999999999998,
+      "start": 26.067,
+      "end": 28.166999999999998,
       "auto": true
     }
   ],

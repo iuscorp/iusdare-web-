@@ -8,9 +8,9 @@
     },
     {
       "name": "Bitrate de video",
-      "ok": true,
-      "level": "ok",
-      "detail": "6.5 Mbps"
+      "ok": false,
+      "level": "warn",
+      "detail": "4.8 Mbps"
     },
     {
       "name": "Espacio de color",

@@ -10,7 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 
-const variant = process.argv[2] ?? 'holo';
+const variant = process.argv[2] ?? 'form';
 const dir = path.dirname(fileURLToPath(import.meta.url));
 const slug = path.basename(dir);
 const e = JSON.parse(fs.readFileSync(path.join(dir, 'edl-draft.json'), 'utf8'));
@@ -55,9 +55,17 @@ const add = (o, note) => overlays.push({...o, start: r(o.start), end: r(o.end), 
 for (const c of e.captions) c.emphasis = false;
 const until = (w, after = 0) => S(w, after) - 0.03;
 
-// ── 1. INTRO de serie con motions (la intro dice el texto: sin subtítulo encima)
+// ── 1. INTRO de serie (estilo del reel: rotulador + cursiva en arco + logo SUNAT); la intro dice el texto: sin subtítulo encima
 const introEnd = S('Hiciste la') - 0.03;
-add({type: 'seriesIntro', y: 0.5, times: {edicion: r(S('edicion', 3)), ono: r(S('o', 4))}, start: 0, end: introEnd}, 'intro de la serie');
+add(
+  {
+    type: 'seriesIntro',
+    times: {manual: r(S('Manual')), sup: r(S('supervivencia')), para: r(S('para')), chiq: r(S('chiquitos')), edicion: r(S('edicion', 3)), ono: r(S('o', 4)), tributar: r(S('tributar'))},
+    start: 0,
+    end: introEnd,
+  },
+  'intro de la serie',
+);
 e.captions = e.captions.filter((c) => c.start >= introEnd);
 
 // ── 2. Planteamiento
@@ -69,14 +77,13 @@ const pasosFin = S('Pero', S('acaso')) - 0.05;
 if (variant === 'holo') {
   add({type: 'holoScreen', src: 'footage/video-15/screen.mp4', x: 0.25, y: 0.56, w: 0.38, playbackRate: r(Math.min(1.2, 14.3 / (pasosFin - pasosIni))), start: pasosIni, end: pasosFin}, 'grabación de pantalla (sin datos personales) como holograma');
 } else {
+  // transición a pantalla completa sobre el fondo de la serie mientras sigue la narración
   add(
     {
-      type: 'form709',
-      x: 0.27,
-      y: 0.6,
-      w: 0.4,
+      type: 'tramite709',
+      bg: 'footage/video-15/bg.jpg',
+      title: 'Paso a paso',
       times: {
-        login: r(S('debes') - pasosIni),
         form: r(S('709') - pasosIni),
         presentar: r(S('presentes') - pasosIni),
         link: r(S('enlace') - pasosIni),
@@ -87,8 +94,10 @@ if (variant === 'holo') {
       start: pasosIni,
       end: pasosFin,
     },
-    'recorrido animado del Formulario Virtual 709',
+    'oficina SUNAT → Formulario Virtual 709 a pantalla completa',
   );
+  // subtítulos abajo, fijos, mientras no se ve a la presentadora
+  for (const c of e.captions) if (c.start >= pasosIni && c.start < pasosFin) c.y = 0.77;
 }
 
 // ── 4. Giro: ¿eso es todo? → NO
@@ -101,7 +110,7 @@ add({type: 'stepList', title: 'Después de tu solicitud', steps: ['SUNAT la eval
 add({type: 'lawCard', title: 'SUNAT Operaciones en Línea', subtitle: 'Revísalo siempre con tu Clave SOL', color: 'yellow', x: 0.47, y: 0.66, start: S('olvides') - 0.2, end: until('Asi')}, 'estar pendiente');
 
 // ── flashes de transición
-for (const t of [introEnd + 0.03, pasosIni + 0.05, S('¿Eso', S('acaso')), lu]) overlays.push({type: 'flash', opacity: 0.5, start: r(t - 0.02), end: r(t + 0.14), note: 'transición'});
+for (const t of [introEnd + 0.03, lu]) overlays.push({type: 'flash', opacity: 0.5, start: r(t - 0.02), end: r(t + 0.14), note: 'transición'});
 
 // ── encuadres: slowPush continuo; cambio suave cada ~3 planos; CTA en base
 const looks = ['base', 'subtleIn'];

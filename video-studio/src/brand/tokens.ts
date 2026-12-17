@@ -48,6 +48,10 @@ export const FONTS = {
   reveal: "'VI Reveal', 'Playfair Display', Georgia, serif",
   /** texto de normas impresas (lawPage) */
   serif: "'VI Serif', 'Playfair Display', Georgia, serif",
+  /** serie «Manual de supervivencia»: rotulador, pincel y cursiva a mano */
+  marker: "'VI Marker', 'Permanent Marker', cursive",
+  brush: "'VI Brush', 'Caveat Brush', cursive",
+  script: "'VI Script', 'Kaushan Script', cursive",
 } as const;
 
 export const CAPTION = {

@@ -2,91 +2,97 @@
  "model": "small",
  "language": "es",
  "duration": 66.456,
- "text": "Hoy en una nueva edición de Manual de Supervencia para adultos chiquitos, edición, o no, me toca atributar y si está... Y por si te lo preguntas, ¿puedo solicitar la devolución a mi cuenta? Claro, en la solicitud debes indicar que se abone el monto en soles en tu cuenta. Ojo, no deben de cobrar de comisión. Y si no quieres en tu cuenta, pues emitirá una orden de pago financiero con el cual podrás cobrar la devolución de los agentes en el Banco de la Nación presentando tu DNA y el número de orden de la solicitud. Así que ya sabes, siga Vocare Iuris para más tips tributarios.",
+ "text": "Hoy, en una nueva edición de Manual de Supervencia para adultos chiquitos, edición o no, me toca atributar, hiciste la declaración anual y te diste cuenta que el monto de impuesto es menor al que pagaste, no te preocupes, puedes solicitar la devolución del saldo a favor. No lo solicito, pero no te olvides. ¿Puedo solicitar la devolución a mi cuenta? Claro, en la solicitud debes indicar que se abone el monto en soles en tu cuenta. Ojo, no deben de cobrar de condición. Y si no quieres en tu cuenta, pues emitirá una orden de pago financiero, con el cual podrás cobrar la devolución de los agentes en el Banco de la Nación presentando tu DNA y el número de orden de la solicitud. Así que ya sabes, siga Vocare Iuris para más tips tributarios.",
  "segments": [
   {
    "start": 0.0,
-   "end": 6.86,
-   "text": "Hoy en una nueva edición de Manual de Supervencia para adultos chiquitos, edición, o no, me toca atributar y si está...",
+   "end": 13.8,
+   "text": "Hoy, en una nueva edición de Manual de Supervencia para adultos chiquitos, edición o no, me toca atributar, hiciste la declaración anual y te diste cuenta que el monto de impuesto es menor al que pagaste, no te preocupes, puedes solicitar la devolución del saldo a favor.",
    "take": 0
   },
   {
-   "start": 44.73,
-   "end": 47.69,
-   "text": "Y por si te lo preguntas, ¿puedo solicitar la devolución a mi cuenta?",
+   "start": 40.0,
+   "end": 41.56,
+   "text": "No lo solicito, pero no te olvides.",
    "take": 1
   },
   {
-   "start": 47.91,
+   "start": 45.85,
+   "end": 47.65,
+   "text": "¿Puedo solicitar la devolución a mi cuenta?",
+   "take": 2
+  },
+  {
+   "start": 47.89,
    "end": 51.71,
    "text": "Claro, en la solicitud debes indicar que se abone el monto en soles en tu cuenta.",
-   "take": 1
+   "take": 2
   },
   {
    "start": 52.03,
-   "end": 53.77,
-   "text": "Ojo, no deben de cobrar de comisión.",
-   "take": 1
+   "end": 53.81,
+   "text": "Ojo, no deben de cobrar de condición.",
+   "take": 2
   },
   {
-   "start": 54.15,
-   "end": 57.19,
-   "text": "Y si no quieres en tu cuenta, pues emitirá una orden de pago financiero",
-   "take": 1
+   "start": 54.17,
+   "end": 57.21,
+   "text": "Y si no quieres en tu cuenta, pues emitirá una orden de pago financiero,",
+   "take": 2
   },
   {
-   "start": 57.19,
-   "end": 60.91,
+   "start": 57.39,
+   "end": 60.89,
    "text": "con el cual podrás cobrar la devolución de los agentes en el Banco de la Nación",
-   "take": 1
+   "take": 2
   },
   {
-   "start": 60.91,
+   "start": 60.89,
    "end": 63.67,
    "text": "presentando tu DNA y el número de orden de la solicitud.",
-   "take": 1
+   "take": 2
   },
   {
    "start": 63.35,
    "end": 66.19,
    "text": "Así que ya sabes, siga Vocare Iuris para más tips tributarios.",
-   "take": 2
+   "take": 3
   }
  ],
  "words": [
   {
-   "w": "Hoy",
+   "w": "Hoy,",
    "s": 0.0,
    "e": 0.44,
-   "p": 0.616,
+   "p": 0.724,
    "take": 0
   },
   {
    "w": "en",
-   "s": 0.44,
+   "s": 0.54,
    "e": 0.64,
-   "p": 0.681,
+   "p": 0.977,
    "take": 0
   },
   {
    "w": "una",
    "s": 0.64,
-   "e": 0.82,
-   "p": 0.966,
+   "e": 0.8,
+   "p": 0.986,
    "take": 0
   },
   {
    "w": "nueva",
-   "s": 0.82,
+   "s": 0.8,
    "e": 1.02,
-   "p": 0.978,
+   "p": 0.801,
    "take": 0
   },
   {
    "w": "edición",
    "s": 1.02,
    "e": 1.38,
-   "p": 0.992,
+   "p": 0.99,
    "take": 0
   },
   {
@@ -100,701 +106,869 @@
    "w": "Manual",
    "s": 1.62,
    "e": 2.0,
-   "p": 0.24,
+   "p": 0.314,
    "take": 0
   },
   {
    "w": "de",
    "s": 2.0,
    "e": 2.18,
-   "p": 0.957,
+   "p": 0.987,
    "take": 0
   },
   {
    "w": "Supervencia",
    "s": 2.18,
    "e": 2.76,
-   "p": 0.781,
+   "p": 0.878,
    "take": 0
   },
   {
    "w": "para",
    "s": 2.76,
-   "e": 2.94,
-   "p": 0.966,
+   "e": 2.96,
+   "p": 0.969,
    "take": 0
   },
   {
    "w": "adultos",
-   "s": 2.94,
-   "e": 3.32,
-   "p": 0.779,
+   "s": 2.96,
+   "e": 3.28,
+   "p": 0.714,
    "take": 0
   },
   {
    "w": "chiquitos,",
-   "s": 3.32,
-   "e": 3.76,
-   "p": 0.887,
+   "s": 3.28,
+   "e": 3.74,
+   "p": 0.891,
    "take": 0
   },
   {
-   "w": "edición,",
-   "s": 4.04,
+   "w": "edición",
+   "s": 4.06,
    "e": 4.7,
-   "p": 0.905,
+   "p": 0.846,
    "take": 0
   },
   {
    "w": "o",
-   "s": 5.16,
-   "e": 5.42,
-   "p": 0.848,
+   "s": 4.7,
+   "e": 5.4,
+   "p": 0.436,
    "take": 0
   },
   {
    "w": "no,",
-   "s": 5.42,
+   "s": 5.4,
    "e": 5.56,
-   "p": 0.98,
+   "p": 0.95,
    "take": 0
   },
   {
    "w": "me",
-   "s": 5.78,
+   "s": 5.8,
    "e": 5.86,
-   "p": 0.984,
+   "p": 0.97,
    "take": 0
   },
   {
    "w": "toca",
    "s": 5.86,
-   "e": 5.98,
+   "e": 5.96,
+   "p": 0.994,
+   "take": 0
+  },
+  {
+   "w": "atributar,",
+   "s": 5.96,
+   "e": 6.54,
+   "p": 0.87,
+   "take": 0
+  },
+  {
+   "w": "hiciste",
+   "s": 6.66,
+   "e": 6.86,
+   "p": 0.992,
+   "take": 0
+  },
+  {
+   "w": "la",
+   "s": 6.86,
+   "e": 6.98,
+   "p": 0.989,
+   "take": 0
+  },
+  {
+   "w": "declaración",
+   "s": 6.98,
+   "e": 7.36,
+   "p": 0.987,
+   "take": 0
+  },
+  {
+   "w": "anual",
+   "s": 7.36,
+   "e": 7.74,
    "p": 0.995,
    "take": 0
   },
   {
-   "w": "atributar",
-   "s": 5.98,
-   "e": 6.54,
+   "w": "y",
+   "s": 7.74,
+   "e": 8.04,
+   "p": 0.875,
+   "take": 0
+  },
+  {
+   "w": "te",
+   "s": 8.04,
+   "e": 8.16,
+   "p": 0.969,
+   "take": 0
+  },
+  {
+   "w": "diste",
+   "s": 8.16,
+   "e": 8.42,
    "p": 0.804,
    "take": 0
   },
   {
-   "w": "Y",
-   "s": 44.98,
-   "e": 45.19,
-   "p": 0.054,
-   "take": 1
+   "w": "cuenta",
+   "s": 8.42,
+   "e": 8.68,
+   "p": 0.99,
+   "take": 0
   },
   {
-   "w": "por",
-   "s": 45.19,
-   "e": 45.37,
-   "p": 0.827,
-   "take": 1
+   "w": "que",
+   "s": 8.68,
+   "e": 9.2,
+   "p": 0.739,
+   "take": 0
   },
   {
-   "w": "si",
-   "s": 45.37,
-   "e": 45.49,
-   "p": 0.962,
-   "take": 1
+   "w": "el",
+   "s": 9.2,
+   "e": 9.3,
+   "p": 0.958,
+   "take": 0
+  },
+  {
+   "w": "monto",
+   "s": 9.3,
+   "e": 9.48,
+   "p": 0.859,
+   "take": 0
+  },
+  {
+   "w": "de",
+   "s": 9.48,
+   "e": 9.58,
+   "p": 0.992,
+   "take": 0
+  },
+  {
+   "w": "impuesto",
+   "s": 9.58,
+   "e": 9.88,
+   "p": 0.986,
+   "take": 0
+  },
+  {
+   "w": "es",
+   "s": 9.88,
+   "e": 10.04,
+   "p": 0.98,
+   "take": 0
+  },
+  {
+   "w": "menor",
+   "s": 10.04,
+   "e": 10.32,
+   "p": 1.0,
+   "take": 0
+  },
+  {
+   "w": "al",
+   "s": 10.32,
+   "e": 10.46,
+   "p": 0.952,
+   "take": 0
+  },
+  {
+   "w": "que",
+   "s": 10.46,
+   "e": 10.54,
+   "p": 0.994,
+   "take": 0
+  },
+  {
+   "w": "pagaste,",
+   "s": 10.54,
+   "e": 11.02,
+   "p": 0.99,
+   "take": 0
+  },
+  {
+   "w": "no",
+   "s": 11.4,
+   "e": 11.48,
+   "p": 0.956,
+   "take": 0
   },
   {
    "w": "te",
-   "s": 45.49,
-   "e": 45.57,
-   "p": 0.984,
+   "s": 11.48,
+   "e": 11.58,
+   "p": 0.997,
+   "take": 0
+  },
+  {
+   "w": "preocupes,",
+   "s": 11.58,
+   "e": 12.0,
+   "p": 0.997,
+   "take": 0
+  },
+  {
+   "w": "puedes",
+   "s": 12.08,
+   "e": 12.22,
+   "p": 0.875,
+   "take": 0
+  },
+  {
+   "w": "solicitar",
+   "s": 12.22,
+   "e": 12.64,
+   "p": 0.994,
+   "take": 0
+  },
+  {
+   "w": "la",
+   "s": 12.64,
+   "e": 12.74,
+   "p": 0.994,
+   "take": 0
+  },
+  {
+   "w": "devolución",
+   "s": 12.74,
+   "e": 13.16,
+   "p": 0.979,
+   "take": 0
+  },
+  {
+   "w": "del",
+   "s": 13.16,
+   "e": 13.32,
+   "p": 0.945,
+   "take": 0
+  },
+  {
+   "w": "saldo",
+   "s": 13.32,
+   "e": 13.54,
+   "p": 0.985,
+   "take": 0
+  },
+  {
+   "w": "a",
+   "s": 13.54,
+   "e": 13.56,
+   "p": 0.925,
+   "take": 0
+  },
+  {
+   "w": "favor.",
+   "s": 13.56,
+   "e": 13.8,
+   "p": 0.999,
+   "take": 0
+  },
+  {
+   "w": "pero",
+   "s": 40.7,
+   "e": 40.96,
+   "p": 0.907,
    "take": 1
   },
   {
-   "w": "lo",
-   "s": 45.57,
-   "e": 45.65,
-   "p": 0.966,
-   "take": 1
-  },
-  {
-   "w": "preguntas,",
-   "s": 45.65,
-   "e": 46.05,
-   "p": 0.969,
-   "take": 1
-  },
-  {
-   "w": "¿puedo",
-   "s": 46.23,
+   "w": "¿Puedo",
+   "s": 46.1,
    "e": 46.39,
-   "p": 0.817,
-   "take": 1
+   "p": 0.569,
+   "take": 2
   },
   {
    "w": "solicitar",
    "s": 46.39,
-   "e": 46.77,
-   "p": 0.997,
-   "take": 1
+   "e": 46.79,
+   "p": 0.993,
+   "take": 2
   },
   {
    "w": "la",
-   "s": 46.77,
+   "s": 46.79,
    "e": 46.87,
-   "p": 0.988,
-   "take": 1
+   "p": 0.984,
+   "take": 2
   },
   {
    "w": "devolución",
    "s": 46.87,
    "e": 47.23,
-   "p": 0.979,
-   "take": 1
+   "p": 0.97,
+   "take": 2
   },
   {
    "w": "a",
    "s": 47.23,
    "e": 47.35,
-   "p": 0.97,
-   "take": 1
+   "p": 0.945,
+   "take": 2
   },
   {
    "w": "mi",
    "s": 47.35,
    "e": 47.41,
-   "p": 0.989,
-   "take": 1
+   "p": 0.99,
+   "take": 2
   },
   {
    "w": "cuenta?",
    "s": 47.41,
-   "e": 47.69,
-   "p": 0.997,
-   "take": 1
+   "e": 47.65,
+   "p": 0.998,
+   "take": 2
   },
   {
    "w": "Claro,",
-   "s": 47.91,
+   "s": 47.89,
    "e": 48.07,
-   "p": 0.688,
-   "take": 1
+   "p": 0.568,
+   "take": 2
   },
   {
    "w": "en",
    "s": 48.35,
    "e": 48.41,
-   "p": 0.976,
-   "take": 1
+   "p": 0.974,
+   "take": 2
   },
   {
    "w": "la",
    "s": 48.41,
    "e": 48.49,
-   "p": 0.809,
-   "take": 1
+   "p": 0.878,
+   "take": 2
   },
   {
    "w": "solicitud",
    "s": 48.49,
    "e": 49.01,
    "p": 0.992,
-   "take": 1
+   "take": 2
   },
   {
    "w": "debes",
    "s": 49.01,
    "e": 49.43,
-   "p": 0.959,
-   "take": 1
+   "p": 0.952,
+   "take": 2
   },
   {
    "w": "indicar",
    "s": 49.43,
    "e": 49.85,
-   "p": 0.981,
-   "take": 1
+   "p": 0.978,
+   "take": 2
   },
   {
    "w": "que",
    "s": 49.85,
    "e": 49.97,
-   "p": 0.986,
-   "take": 1
+   "p": 0.982,
+   "take": 2
   },
   {
    "w": "se",
    "s": 49.97,
    "e": 50.13,
-   "p": 0.928,
-   "take": 1
+   "p": 0.955,
+   "take": 2
   },
   {
    "w": "abone",
    "s": 50.13,
    "e": 50.41,
-   "p": 0.962,
-   "take": 1
+   "p": 0.915,
+   "take": 2
   },
   {
    "w": "el",
    "s": 50.41,
    "e": 50.57,
-   "p": 0.988,
-   "take": 1
+   "p": 0.989,
+   "take": 2
   },
   {
    "w": "monto",
    "s": 50.57,
    "e": 50.81,
-   "p": 0.664,
-   "take": 1
+   "p": 0.804,
+   "take": 2
   },
   {
    "w": "en",
    "s": 50.81,
    "e": 50.91,
-   "p": 0.982,
-   "take": 1
+   "p": 0.981,
+   "take": 2
   },
   {
    "w": "soles",
    "s": 50.91,
-   "e": 51.21,
-   "p": 0.584,
-   "take": 1
+   "e": 51.23,
+   "p": 0.62,
+   "take": 2
   },
   {
    "w": "en",
-   "s": 51.21,
+   "s": 51.23,
    "e": 51.39,
-   "p": 0.975,
-   "take": 1
+   "p": 0.959,
+   "take": 2
   },
   {
    "w": "tu",
    "s": 51.39,
    "e": 51.49,
    "p": 0.991,
-   "take": 1
+   "take": 2
   },
   {
    "w": "cuenta.",
    "s": 51.49,
    "e": 51.71,
-   "p": 0.997,
-   "take": 1
+   "p": 0.998,
+   "take": 2
   },
   {
    "w": "Ojo,",
    "s": 52.03,
    "e": 52.31,
-   "p": 0.804,
-   "take": 1
+   "p": 0.768,
+   "take": 2
   },
   {
    "w": "no",
    "s": 52.55,
    "e": 52.75,
-   "p": 0.985,
-   "take": 1
+   "p": 0.989,
+   "take": 2
   },
   {
    "w": "deben",
    "s": 52.75,
    "e": 52.95,
-   "p": 0.89,
-   "take": 1
+   "p": 0.897,
+   "take": 2
   },
   {
    "w": "de",
    "s": 52.95,
    "e": 53.11,
-   "p": 0.94,
-   "take": 1
+   "p": 0.905,
+   "take": 2
   },
   {
    "w": "cobrar",
    "s": 53.11,
    "e": 53.31,
-   "p": 0.91,
-   "take": 1
+   "p": 0.898,
+   "take": 2
   },
   {
    "w": "de",
    "s": 53.31,
    "e": 53.41,
-   "p": 0.847,
-   "take": 1
+   "p": 0.789,
+   "take": 2
   },
   {
-   "w": "comisión.",
+   "w": "condición.",
    "s": 53.41,
-   "e": 53.77,
-   "p": 0.667,
-   "take": 1
+   "e": 53.81,
+   "p": 0.728,
+   "take": 2
   },
   {
    "w": "Y",
-   "s": 54.15,
+   "s": 54.17,
    "e": 54.25,
-   "p": 0.923,
-   "take": 1
+   "p": 0.878,
+   "take": 2
   },
   {
    "w": "si",
    "s": 54.25,
    "e": 54.33,
-   "p": 0.952,
-   "take": 1
+   "p": 0.953,
+   "take": 2
   },
   {
    "w": "no",
    "s": 54.33,
    "e": 54.41,
    "p": 0.997,
-   "take": 1
+   "take": 2
   },
   {
    "w": "quieres",
    "s": 54.41,
    "e": 54.59,
-   "p": 0.988,
-   "take": 1
+   "p": 0.991,
+   "take": 2
   },
   {
    "w": "en",
    "s": 54.59,
    "e": 54.77,
-   "p": 0.955,
-   "take": 1
+   "p": 0.939,
+   "take": 2
   },
   {
    "w": "tu",
    "s": 54.77,
    "e": 54.83,
    "p": 0.993,
-   "take": 1
+   "take": 2
   },
   {
    "w": "cuenta,",
    "s": 54.83,
    "e": 55.09,
    "p": 0.999,
-   "take": 1
+   "take": 2
   },
   {
    "w": "pues",
    "s": 55.19,
    "e": 55.25,
-   "p": 0.914,
-   "take": 1
+   "p": 0.884,
+   "take": 2
   },
   {
    "w": "emitirá",
    "s": 55.25,
    "e": 55.77,
-   "p": 0.932,
-   "take": 1
+   "p": 0.902,
+   "take": 2
   },
   {
    "w": "una",
    "s": 55.77,
    "e": 55.97,
-   "p": 0.874,
-   "take": 1
+   "p": 0.789,
+   "take": 2
   },
   {
    "w": "orden",
    "s": 55.97,
    "e": 56.21,
-   "p": 0.983,
-   "take": 1
+   "p": 0.977,
+   "take": 2
   },
   {
    "w": "de",
    "s": 56.21,
    "e": 56.35,
-   "p": 0.997,
-   "take": 1
+   "p": 0.996,
+   "take": 2
   },
   {
    "w": "pago",
    "s": 56.35,
    "e": 56.57,
-   "p": 0.948,
-   "take": 1
+   "p": 0.929,
+   "take": 2
   },
   {
-   "w": "financiero",
+   "w": "financiero,",
    "s": 56.57,
-   "e": 57.19,
-   "p": 0.989,
-   "take": 1
+   "e": 57.21,
+   "p": 0.985,
+   "take": 2
   },
   {
    "w": "con",
-   "s": 57.19,
+   "s": 57.39,
    "e": 57.49,
-   "p": 0.668,
-   "take": 1
+   "p": 0.99,
+   "take": 2
   },
   {
    "w": "el",
    "s": 57.49,
    "e": 57.61,
-   "p": 0.996,
-   "take": 1
+   "p": 0.994,
+   "take": 2
   },
   {
    "w": "cual",
    "s": 57.61,
    "e": 57.73,
-   "p": 0.971,
-   "take": 1
+   "p": 0.978,
+   "take": 2
   },
   {
    "w": "podrás",
    "s": 57.73,
    "e": 58.15,
-   "p": 0.991,
-   "take": 1
+   "p": 0.99,
+   "take": 2
   },
   {
    "w": "cobrar",
    "s": 58.15,
-   "e": 58.49,
-   "p": 0.992,
-   "take": 1
+   "e": 58.47,
+   "p": 0.988,
+   "take": 2
   },
   {
    "w": "la",
-   "s": 58.49,
+   "s": 58.47,
    "e": 58.83,
-   "p": 0.897,
-   "take": 1
+   "p": 0.65,
+   "take": 2
   },
   {
    "w": "devolución",
    "s": 58.83,
    "e": 59.35,
-   "p": 0.972,
-   "take": 1
+   "p": 0.989,
+   "take": 2
   },
   {
    "w": "de",
    "s": 59.35,
    "e": 59.47,
-   "p": 0.995,
-   "take": 1
+   "p": 0.994,
+   "take": 2
   },
   {
    "w": "los",
    "s": 59.47,
    "e": 59.59,
-   "p": 0.991,
-   "take": 1
+   "p": 0.99,
+   "take": 2
   },
   {
    "w": "agentes",
    "s": 59.59,
    "e": 59.97,
    "p": 0.997,
-   "take": 1
+   "take": 2
   },
   {
    "w": "en",
    "s": 59.97,
    "e": 60.17,
-   "p": 0.992,
-   "take": 1
+   "p": 0.986,
+   "take": 2
   },
   {
    "w": "el",
    "s": 60.17,
-   "e": 60.27,
+   "e": 60.25,
    "p": 0.988,
-   "take": 1
+   "take": 2
   },
   {
    "w": "Banco",
-   "s": 60.27,
-   "e": 60.45,
-   "p": 0.94,
-   "take": 1
+   "s": 60.25,
+   "e": 60.47,
+   "p": 0.941,
+   "take": 2
   },
   {
    "w": "de",
-   "s": 60.45,
+   "s": 60.47,
    "e": 60.51,
    "p": 0.997,
-   "take": 1
+   "take": 2
   },
   {
    "w": "la",
    "s": 60.51,
    "e": 60.59,
    "p": 0.99,
-   "take": 1
+   "take": 2
   },
   {
    "w": "Nación",
    "s": 60.59,
-   "e": 60.91,
-   "p": 0.985,
-   "take": 1
+   "e": 60.89,
+   "p": 0.988,
+   "take": 2
   },
   {
    "w": "presentando",
-   "s": 60.91,
-   "e": 61.49,
-   "p": 0.757,
-   "take": 1
+   "s": 60.89,
+   "e": 61.51,
+   "p": 0.633,
+   "take": 2
   },
   {
    "w": "tu",
-   "s": 61.49,
+   "s": 61.51,
    "e": 61.67,
-   "p": 0.979,
-   "take": 1
+   "p": 0.983,
+   "take": 2
   },
   {
    "w": "DNA",
    "s": 61.67,
    "e": 61.87,
-   "p": 0.442,
-   "take": 1
+   "p": 0.497,
+   "take": 2
   },
   {
    "w": "y",
    "s": 61.87,
    "e": 62.29,
-   "p": 0.972,
-   "take": 1
+   "p": 0.969,
+   "take": 2
   },
   {
    "w": "el",
    "s": 62.29,
    "e": 62.39,
-   "p": 0.981,
-   "take": 1
+   "p": 0.989,
+   "take": 2
   },
   {
    "w": "número",
    "s": 62.39,
    "e": 62.53,
-   "p": 0.979,
-   "take": 1
+   "p": 0.968,
+   "take": 2
   },
   {
    "w": "de",
    "s": 62.53,
    "e": 62.77,
-   "p": 0.992,
-   "take": 1
+   "p": 0.994,
+   "take": 2
   },
   {
    "w": "orden",
    "s": 62.77,
    "e": 62.97,
-   "p": 0.992,
-   "take": 1
+   "p": 0.994,
+   "take": 2
   },
   {
    "w": "de",
    "s": 62.97,
    "e": 63.09,
-   "p": 0.984,
-   "take": 1
+   "p": 0.983,
+   "take": 2
   },
   {
    "w": "la",
    "s": 63.09,
    "e": 63.17,
-   "p": 0.989,
-   "take": 1
+   "p": 0.995,
+   "take": 2
   },
   {
    "w": "solicitud.",
    "s": 63.17,
    "e": 63.67,
-   "p": 0.997,
-   "take": 1
+   "p": 0.998,
+   "take": 2
   },
   {
    "w": "Así",
    "s": 63.6,
    "e": 63.83,
    "p": 0.13,
-   "take": 2
+   "take": 3
   },
   {
    "w": "que",
    "s": 63.83,
    "e": 63.97,
    "p": 0.995,
-   "take": 2
+   "take": 3
   },
   {
    "w": "ya",
    "s": 63.97,
    "e": 64.05,
    "p": 0.935,
-   "take": 2
+   "take": 3
   },
   {
    "w": "sabes,",
    "s": 64.05,
    "e": 64.33,
    "p": 0.796,
-   "take": 2
+   "take": 3
   },
   {
    "w": "siga",
    "s": 64.53,
    "e": 64.67,
    "p": 0.908,
-   "take": 2
+   "take": 3
   },
   {
    "w": "Vocare",
    "s": 64.67,
    "e": 64.93,
    "p": 0.104,
-   "take": 2
+   "take": 3
   },
   {
    "w": "Iuris",
    "s": 64.93,
    "e": 65.21,
    "p": 0.63,
-   "take": 2
+   "take": 3
   },
   {
    "w": "para",
    "s": 65.21,
    "e": 65.39,
    "p": 0.956,
-   "take": 2
+   "take": 3
   },
   {
    "w": "más",
    "s": 65.39,
    "e": 65.55,
    "p": 0.847,
-   "take": 2
+   "take": 3
   },
   {
    "w": "tips",
    "s": 65.55,
    "e": 65.71,
    "p": 0.785,
-   "take": 2
+   "take": 3
   },
   {
    "w": "tributarios.",
    "s": 65.71,
    "e": 66.19,
    "p": 0.934,
-   "take": 2
+   "take": 3
   }
  ]
 }

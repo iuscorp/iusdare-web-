@@ -1,89 +1,298 @@
 import React from 'react';
-import {Easing, OffthreadVideo, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {Easing, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {emojiFile} from './anim';
 import {COLORS, FONTS} from '../brand/tokens';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
+/* ───────────── Serie «Manual de supervivencia para adultos chiquitos» ───────────── */
+
+const YELLOW = '#F4C20D';
+const ORANGE = '#E2560B';
+const INK = '#3A302C';
+
+/** Logo SUNAT (rombo rojo/azul con la S blanca + palabra SUNAT). mono = versión blanca para el letrero. */
+export const SunatLogo: React.FC<{size?: number; mono?: boolean; word?: boolean; color?: string}> = ({size = 120, mono = false, word = true, color = '#1D5EAD'}) => {
+  const red = mono ? '#fff' : '#A3123A';
+  const blue = mono ? '#fff' : '#1D5EAD';
+  const band = mono ? color : '#fff';
+  const id = mono ? 'sunat-d-m' : 'sunat-d';
+  return (
+    <div style={{display: 'flex', alignItems: 'center', gap: size * 0.1}}>
+      <svg width={size} height={size} viewBox="0 0 100 100" style={{overflow: 'visible'}}>
+        <defs>
+          <clipPath id={id}>
+            <path d="M50 3 L97 50 L50 97 L3 50 Z" />
+          </clipPath>
+        </defs>
+        <g clipPath={`url(#${id})`}>
+          <rect x="0" y="0" width="100" height="100" fill={blue} />
+          <path d="M0 0 H100 V40 C78 36 62 46 50 52 C36 59 20 66 0 60 Z" fill={red} />
+          <path d="M-2 62 C20 68 36 60 50 53 C64 46 80 37 102 42" stroke={band} strokeWidth={13} fill="none" />
+        </g>
+      </svg>
+      {word ? (
+        <div style={{fontFamily: FONTS.card, fontWeight: 800, fontSize: size * 0.82, color: mono ? '#fff' : '#1D5EAD', letterSpacing: '0.02em', lineHeight: 1}}>SUNAT</div>
+      ) : null}
+    </div>
+  );
+};
+
+/** Texto escrito a mano con sombra desplazada oscura (como el reel de referencia). */
+const Hand: React.FC<{text: string; font: string; size: number; color: string; shadow?: number; style?: React.CSSProperties}> = ({text, font, size, color, shadow = 0.05, style}) => (
+  <div style={{position: 'relative', fontFamily: font, fontSize: size, lineHeight: 1, whiteSpace: 'nowrap', ...style}}>
+    <span style={{position: 'absolute', left: size * shadow, top: size * shadow, color: INK}}>{text}</span>
+    <span style={{position: 'relative', color}}>{text}</span>
+  </div>
+);
+
+/** Texto en arco (SVG textPath) con sombra y revelado de izquierda a derecha, como se escribe. */
+const ArcText: React.FC<{id: string; d: string; text: string; font: string; size: number; color: string; reveal: number; w: number; h: number}> = ({id, d, text, font, size, color, reveal, w, h}) => (
+  <g>
+    <defs>
+      <path id={id} d={d} />
+      <clipPath id={`${id}-c`}>
+        <rect x={0} y={0} width={w * reveal} height={h} />
+      </clipPath>
+    </defs>
+    <g clipPath={`url(#${id}-c)`}>
+      <text fontFamily={font} fontSize={size} fill={INK} transform={`translate(${size * 0.06} ${size * 0.06})`}>
+        <textPath href={`#${id}`} startOffset="50%" textAnchor="middle">
+          {text}
+        </textPath>
+      </text>
+      <text fontFamily={font} fontSize={size} fill={color}>
+        <textPath href={`#${id}`} startOffset="50%" textAnchor="middle">
+          {text}
+        </textPath>
+      </text>
+    </g>
+  </g>
+);
+
+type IntroTimes = {manual?: number; sup?: number; para?: number; chiq?: number; edicion?: number; ono?: number; tributar?: number};
+
 /**
- * Intro de serie «Manual de supervivencia para adultos chiquitos — edición: ¡o no!, me toca tributar».
- * Todo en tipografía animada (sin emojis), en el tercio superior dentro de la zona segura.
+ * Intro de serie, estilo del reel de Vocare Iuris:
+ * 1) «Manual» (rotulador amarillo) / «de supervivencia» (amarillo) / «para adultos chiquitos» (naranja) + 🤏 sobre el torso
+ * 2) «Edición…» y «Ups me toca tributar» en cursiva y en arco arriba
+ * 3) logo de SUNAT al centro al decir «tributar».
  */
-export const SeriesIntro: React.FC<{times?: {edicion?: number; ono?: number}; y?: number}> = ({times = {}, y = 0.2}) => {
+export const SeriesIntro: React.FC<{times?: IntroTimes; durationInFrames: number}> = ({times = {}, durationInFrames}) => {
   const frame = useCurrentFrame();
   const {fps, width, height} = useVideoConfig();
   const t = frame / fps;
-  const words = ['Manual', 'de', 'supervivencia'];
-  const pop = (start: number) => spring({frame: frame - start * fps, fps, config: {damping: 13, stiffness: 190}});
-  const edicionT = times.edicion ?? 2.6;
-  const onoT = times.ono ?? 3.4;
-  const ono = pop(onoT);
-  const shake = t >= onoT && t < onoT + 0.25 ? Math.sin(frame * 2.7) * 7 : 0;
-  const lineStyle: React.CSSProperties = {fontFamily: FONTS.card, fontWeight: 800, color: COLORS.white, textShadow: '0 5px 0 rgba(0,0,0,0.45), 0 0 24px rgba(0,0,0,0.25)'};
-  return (
-    <div style={{position: 'absolute', left: width * 0.47, top: height * y, transform: `translate(-50%, 0) translateX(${shake}px)`, width: width * 0.76, textAlign: 'center'}}>
-      <div style={{...lineStyle, fontSize: 64, lineHeight: 1.05}}>
-        {words.map((w, i) => {
-          const p = pop(i * 0.12);
-          return (
-            <span key={w} style={{display: 'inline-block', margin: '0 10px', opacity: p, transform: `translateY(${(1 - p) * 40}px) scale(${0.7 + 0.3 * p})`}}>
-              {w}
-            </span>
-          );
-        })}
-      </div>
+  const T = {manual: 1.3, sup: 1.7, para: 2.5, chiq: 3.0, edicion: 3.5, ono: 4.3, tributar: 5.0, ...times};
+  const pop = (s: number, cfg = {damping: 12, stiffness: 210}) => spring({frame: frame - s * fps, fps, config: cfg});
+  // «hervor» del trazo a mano: micro-giro que cambia cada 4 frames
+  const boil = (seed: number) => (((Math.floor(frame / 4) * 7 + seed * 13) % 5) - 2) * 0.5;
+  const out1 = interpolate(t, [T.edicion - 0.05, T.edicion + 0.2], [1, 0], {...clamp, easing: Easing.in(Easing.cubic)});
+  const endF = durationInFrames;
+  const outAll = interpolate(frame, [endF - 6, endF], [1, 0], clamp);
+  const cx = width * 0.47;
+
+  const word = (s: number, seed: number, node: React.ReactNode, top: number, extra: React.CSSProperties = {}) => {
+    const p = pop(s);
+    if (t < s - 0.02) return null;
+    return (
       <div
         style={{
-          fontFamily: FONTS.wide,
-          fontSize: 56,
-          color: COLORS.captionYellow,
-          marginTop: 8,
-          letterSpacing: '0.01em',
-          textTransform: 'uppercase',
-          opacity: pop(0.45),
-          transform: `scale(${0.6 + 0.4 * pop(0.45)})`,
-          textShadow: '0 5px 0 rgba(60,40,0,0.55)',
+          position: 'absolute',
+          left: cx,
+          top: height * top,
+          transform: `translate(-50%, -50%) translateY(${(1 - out1) * -60}px) scale(${(0.4 + 0.6 * p) * (0.7 + 0.3 * out1)}) rotate(${boil(seed) + (1 - p) * -8}deg)`,
+          opacity: Math.min(1, p * 1.4) * out1,
+          ...extra,
         }}
       >
-        para adultos chiquitos
+        {node}
       </div>
-      <div style={{marginTop: 26, height: 190, position: 'relative'}}>
-        <div
+    );
+  };
+
+  // fase 2: arcos arriba
+  const W = width;
+  const H = 560;
+  const r1 = interpolate(t, [T.edicion, T.edicion + 0.5], [0, 1], {...clamp, easing: Easing.out(Easing.quad)});
+  const r2 = interpolate(t, [T.ono, T.ono + 0.6], [0, 1], {...clamp, easing: Easing.out(Easing.quad)});
+  const logo = pop(T.tributar, {damping: 10, stiffness: 230});
+  const pinch = pop(T.chiq + 0.08, {damping: 9, stiffness: 200});
+  const pinchClose = t > T.chiq + 0.35 ? Math.abs(Math.sin((t - T.chiq) * 9)) * 8 : 0;
+
+  return (
+    <div style={{position: 'absolute', inset: 0, opacity: outAll}}>
+      {word(T.manual, 1, <Hand text="Manual" font={FONTS.brush} size={230} color={YELLOW} shadow={0.045} style={{WebkitTextStroke: `3px ${YELLOW}`}} />, 0.51)}
+      {word(T.sup, 2, <Hand text="de supervivencia" font={FONTS.brush} size={92} color={YELLOW} shadow={0.04} />, 0.578)}
+      {word(T.para, 3, <Hand text="para adultos" font={FONTS.brush} size={92} color={ORANGE} shadow={0.04} />, 0.628, {left: cx + 40})}
+      {word(T.chiq, 4, <Hand text="Chiquitos" font={FONTS.brush} size={108} color={ORANGE} shadow={0.04} />, 0.683, {left: cx + 60})}
+      {t >= T.chiq && out1 > 0 ? (
+        <Img
+          src={staticFile(emojiFile('🤏'))}
           style={{
-            display: 'inline-block',
-            padding: '6px 22px',
-            borderRadius: 14,
-            background: 'rgba(20,20,24,0.82)',
-            fontFamily: FONTS.card,
-            fontWeight: 700,
-            fontSize: 44,
-            color: COLORS.white,
-            opacity: pop(edicionT),
-            transform: `translateY(${(1 - pop(edicionT)) * 30}px)`,
+            position: 'absolute',
+            left: width * 0.2,
+            top: height * 0.665,
+            width: 150,
+            height: 150,
+            transform: `translate(-50%, -50%) scale(${pinch * out1}) rotate(${-12 + pinchClose}deg)`,
           }}
-        >
-          Edición:
-        </div>
+        />
+      ) : null}
+      {t >= T.edicion ? (
+        <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', left: 0, top: height * 0.455, filter: 'drop-shadow(0 0 10px rgba(255,255,255,0.55))'}}>
+          <ArcText id="arc-ed" d="M 90 230 Q 470 0 880 200" text="Edición…" font={FONTS.script} size={140} color={YELLOW} reveal={r1} w={W} h={H} />
+          {t >= T.ono ? <ArcText id="arc-ups" d="M 70 400 Q 500 170 950 380" text="Ups me toca tributar" font={FONTS.script} size={92} color={ORANGE} reveal={r2} w={W} h={H} /> : null}
+        </svg>
+      ) : null}
+      {t >= T.tributar ? (
         <div
           style={{
             position: 'absolute',
-            left: '50%',
-            top: 74,
-            transform: `translateX(-50%) rotate(-4deg) scale(${interpolate(ono, [0, 1], [2.3, 1])})`,
-            opacity: interpolate(ono, [0, 0.2], [0, 1], clamp),
-            whiteSpace: 'nowrap',
-            fontFamily: FONTS.wide,
-            fontSize: 54,
-            textTransform: 'uppercase',
-            color: '#fff',
-            background: '#E0312B',
-            padding: '8px 26px',
-            borderRadius: 12,
-            boxShadow: '0 10px 26px rgba(0,0,0,0.35)',
+            left: cx,
+            top: height * 0.715,
+            transform: `translate(-50%, -50%) scale(${logo}) rotate(${(1 - logo) * -10}deg)`,
+            filter: 'drop-shadow(0 0 14px rgba(255,255,255,0.75))',
           }}
         >
-          ¡O no! me toca tributar
+          <SunatLogo size={130} />
+        </div>
+      ) : null}
+    </div>
+  );
+};
+
+/* ───────────── Transición a pantalla completa: oficina SUNAT → Formulario 709 ───────────── */
+
+/** Fachada ilustrada de un Centro de Servicios al Contribuyente de SUNAT (letrero azul con logo, puertas de vidrio que se abren). */
+export const SunatOffice: React.FC<{open: number; glow: number}> = ({open, glow}) => {
+  const W = 820;
+  const H = 700;
+  const door = 120 * open;
+  return (
+    <div style={{position: 'relative', width: W, height: H}}>
+      <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0}}>
+        {/* sombra en el piso */}
+        <ellipse cx={410} cy={662} rx={400} ry={26} fill="rgba(60,45,35,0.16)" />
+        {/* volumen gris */}
+        <rect x={30} y={150} width={560} height={500} rx={6} fill="#C9CDD3" />
+        {/* lamas superiores */}
+        {Array.from({length: 7}).map((_, i) => (
+          <rect key={i} x={30} y={60 + i * 14} width={420} height={8} fill="#E4E7EB" />
+        ))}
+        <rect x={30} y={150} width={560} height={12} fill="#B3B8BF" />
+        {/* marco azul a la derecha */}
+        <rect x={560} y={40} width={230} height={610} rx={6} fill="#1B4DA0" />
+        <rect x={600} y={90} width={150} height={560} fill="#9FC3E6" />
+        {Array.from({length: 6}).map((_, i) => (
+          <rect key={i} x={600} y={90 + i * 93} width={150} height={4} fill="#7AA8D6" />
+        ))}
+        {/* ventanas */}
+        {[70, 175].map((x) => (
+          <g key={x}>
+            <rect x={x} y={360} width={80} height={90} fill="#EDEFF2" stroke="#8D949C" strokeWidth={4} />
+            {Array.from({length: 6}).map((_, i) => (
+              <rect key={i} x={x + 4} y={366 + i * 14} width={72} height={6} fill="#C9CED5" />
+            ))}
+          </g>
+        ))}
+        {/* puertas de vidrio */}
+        <rect x={290} y={420} width={250} height={230} fill="#2E3A48" />
+        <rect x={296} y={426} width={238} height={224} fill="#F5E7C8" opacity={0.75 + 0.25 * open} />
+        <rect x={296 - door} y={426} width={119} height={224} fill="rgba(170,205,235,0.85)" stroke="#5E6E80" strokeWidth={4} />
+        <rect x={415 + door} y={426} width={119} height={224} fill="rgba(170,205,235,0.85)" stroke="#5E6E80" strokeWidth={4} />
+        <rect x={290} y={414} width={250} height={10} fill="#5E6E80" />
+        {/* lámparas */}
+        {[255, 560].map((x) => (
+          <g key={x}>
+            <rect x={x - 4} y={380} width={8} height={26} fill="#3B3F45" />
+            <circle cx={x} cy={372} r={16} fill={`rgba(255,240,190,${0.6 + 0.4 * glow})`} stroke="#8D949C" strokeWidth={3} />
+          </g>
+        ))}
+        {/* vereda */}
+        <rect x={0} y={648} width={W} height={16} rx={4} fill="#B9AFA6" />
+      </svg>
+      {/* letrero azul con el logo */}
+      <div
+        style={{
+          position: 'absolute',
+          left: 60,
+          top: 182,
+          width: 470,
+          height: 132,
+          borderRadius: 8,
+          background: '#1D4FB0',
+          boxShadow: `0 0 ${30 * glow}px rgba(80,150,255,${0.7 * glow}), 0 8px 18px rgba(0,0,0,0.25)`,
+          display: 'flex',
+          alignItems: 'center',
+          padding: '0 22px',
+          gap: 16,
+        }}
+      >
+        <SunatLogo size={66} mono color="#1D4FB0" />
+        <div style={{marginLeft: 'auto', fontFamily: FONTS.card, fontWeight: 700, fontSize: 17, color: '#fff', lineHeight: 1.2, textAlign: 'right', whiteSpace: 'nowrap'}}>
+          CENTRO DE SERVICIOS
+          <br />
+          AL CONTRIBUYENTE
         </div>
       </div>
+    </div>
+  );
+};
+
+/**
+ * Transición a pantalla completa sobre el fondo crema de la serie mientras sigue la narración:
+ * la oficina de SUNAT entra, se abren las puertas, la cámara entra y aparece el teléfono con el Formulario 709.
+ * times: relativos al inicio de la escena (form/presentar/link/categoria/constancia/guardar como Form709).
+ */
+export const Tramite709Scene: React.FC<{bg: string; times: F709Times & {phone?: number}; durationInFrames: number; title?: string}> = ({bg, times, durationInFrames, title = 'Paso a paso'}) => {
+  const frame = useCurrentFrame();
+  const {fps, width, height} = useVideoConfig();
+  const t = frame / fps;
+  const phoneT = times.phone ?? Math.max(0.9, (times.form ?? 2) - 0.6);
+  // entrada/salida en iris circular
+  const R = Math.hypot(width, height) / 2;
+  const inP = interpolate(frame, [0, 12], [0, 1], {...clamp, easing: Easing.inOut(Easing.cubic)});
+  const outP = interpolate(frame, [durationInFrames - 11, durationInFrames], [1, 0], {...clamp, easing: Easing.inOut(Easing.cubic)});
+  const rad = R * Math.min(inP, outP);
+  // oficina
+  const officeIn = spring({frame: frame - 4, fps, config: {damping: 15, stiffness: 140}});
+  const open = interpolate(t, [phoneT - 0.75, phoneT - 0.35], [0, 1], {...clamp, easing: Easing.inOut(Easing.cubic)});
+  const dive = interpolate(t, [phoneT - 0.4, phoneT + 0.15], [0, 1], {...clamp, easing: Easing.in(Easing.cubic)});
+  const glow = 0.5 + 0.5 * Math.sin(frame / 6);
+  const titleP = spring({frame: frame - 8, fps, config: {damping: 12, stiffness: 180}});
+  const rel = (k: keyof F709Times) => (times[k] ?? 0) - phoneT;
+  return (
+    <div style={{position: 'absolute', inset: 0, clipPath: `circle(${rad}px at 50% 46%)`}}>
+      <Img src={staticFile(bg)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover'}} />
+      {/* título manuscrito de la serie */}
+      <div style={{position: 'absolute', left: width * 0.47, top: height * 0.15, transform: `translate(-50%, -50%) scale(${titleP}) rotate(-3deg)`}}>
+        <Hand text={title} font={FONTS.script} size={78} color={ORANGE} shadow={0.05} />
+      </div>
+      {dive < 1 ? (
+        <div
+          style={{
+            position: 'absolute',
+            left: width * 0.47,
+            top: height * 0.44,
+            // la «cámara» entra por las puertas (centro de las puertas ≈ 50 % / 77 % del dibujo)
+            transform: `translate(-50%, -50%) translateY(${(1 - officeIn) * 500}px) scale(${0.98 * (1 + dive * 5)})`,
+            transformOrigin: '50.6% 77%',
+            opacity: officeIn * (1 - interpolate(dive, [0.6, 1], [0, 1], clamp)),
+          }}
+        >
+          <SunatOffice open={open} glow={glow} />
+        </div>
+      ) : null}
+      {t >= phoneT - 0.1 ? (
+        <Sequence from={Math.round(phoneT * fps)} layout="none">
+          <Form709
+            x={0.47}
+            y={0.455}
+            w={0.49}
+            times={{login: -0.4, form: rel('form'), presentar: rel('presentar'), link: rel('link'), categoria: rel('categoria'), constancia: rel('constancia'), guardar: rel('guardar')}}
+          />
+        </Sequence>
+      ) : null}
     </div>
   );
 };

@@ -31,6 +31,10 @@ const FACES: Face[] = [
   {family: 'VI Reveal', file: 'fonts/playfair-display-latin-900-normal.woff2', weight: '900'},
   {family: 'VI Serif', file: 'fonts/playfair-display-latin-400-normal.woff2', weight: '400'},
   {family: 'VI Serif', file: 'fonts/playfair-display-latin-700-normal.woff2', weight: '700'},
+  // serie «Manual de supervivencia» (rotulador / cursiva a mano)
+  {family: 'VI Marker', file: 'fonts/permanent-marker-latin-400-normal.woff2', weight: '400'},
+  {family: 'VI Brush', file: 'fonts/caveat-brush-latin-400-normal.woff2', weight: '400'},
+  {family: 'VI Script', file: 'fonts/kaushan-script-latin-400-normal.woff2', weight: '400'},
   ...DRUK_WIDE_FILES.map((file) => ({family: 'VI Wide', file, weight: '700 900', optional: true})),
 ];
 

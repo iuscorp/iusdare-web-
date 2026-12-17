@@ -142,7 +142,9 @@ export const overlaySchema = z.discriminatedUnion('type', [
   z.object({...base, type: z.literal('stepList'), title: z.string().optional(), steps: z.array(z.string()), at: z.array(z.number()).optional()}),
   /** persecución animada con emojis (ladrón → patrulla → ¡atrapado!) */
   /** intro de serie «Manual de supervivencia… ¡o no!, me toca tributar» */
-  z.object({...base, type: z.literal('seriesIntro'), times: z.object({edicion: z.number().optional(), ono: z.number().optional()}).optional()}),
+  z.object({...base, type: z.literal('seriesIntro'), times: z.record(z.string(), z.number()).optional()}),
+  /** transición a pantalla completa (fondo de la serie): oficina SUNAT → teléfono con el Formulario 709 */
+  z.object({...base, type: z.literal('tramite709'), bg: z.string(), title: z.string().optional(), times: z.record(z.string(), z.number())}),
   /** video (grabación de pantalla) como holograma flotante */
   z.object({...base, type: z.literal('holoScreen'), src: z.string(), w: z.number().optional(), startFrom: z.number().optional(), playbackRate: z.number().optional()}),
   /** recorrido animado del Formulario Virtual 709 */
