@@ -1,0 +1,275 @@
+[
+ {
+  "in": 14.45,
+  "out": 17.76,
+  "voiceIn": 14.8,
+  "voiceOut": 17.76,
+  "thrDb": -42.9,
+  "pauses": []
+ },
+ {
+  "in": 20.8,
+  "out": 22.85,
+  "voiceIn": 21.09,
+  "voiceOut": 22.72,
+  "thrDb": -46.3,
+  "pauses": []
+ },
+ {
+  "in": 24.21,
+  "out": 25.95,
+  "voiceIn": 24.48,
+  "voiceOut": 25.95,
+  "thrDb": -50.0,
+  "pauses": []
+ },
+ {
+  "in": 28.7,
+  "out": 31.2,
+  "voiceIn": 29.0,
+  "voiceOut": 31.18,
+  "thrDb": -47.9,
+  "pauses": [
+   [
+    30.1,
+    30.24
+   ]
+  ]
+ },
+ {
+  "in": 42.5,
+  "out": 48.08,
+  "voiceIn": 42.79,
+  "voiceOut": 48.08,
+  "thrDb": -43.8,
+  "pauses": [
+   [
+    45.51,
+    45.73
+   ]
+  ]
+ },
+ {
+  "in": 60.03,
+  "out": 61.75,
+  "voiceIn": 60.13,
+  "voiceOut": 61.63,
+  "thrDb": -43.0,
+  "pauses": []
+ },
+ {
+  "in": 80.6,
+  "out": 81.59,
+  "voiceIn": 80.65,
+  "voiceOut": 81.6,
+  "thrDb": -42.5,
+  "pauses": []
+ },
+ {
+  "in": 85.21,
+  "out": 88.28,
+  "voiceIn": 85.76,
+  "voiceOut": 88.28,
+  "thrDb": -42.9,
+  "pauses": []
+ },
+ {
+  "in": 93.931,
+  "out": 95.58,
+  "voiceIn": 94.031,
+  "voiceOut": 95.581,
+  "thrDb": -41.9,
+  "pauses": []
+ },
+ {
+  "in": 99.696,
+  "out": 100.43,
+  "voiceIn": 99.816,
+  "voiceOut": 100.436,
+  "thrDb": -44.9,
+  "pauses": []
+ },
+ {
+  "in": 113.3,
+  "out": 116.08,
+  "voiceIn": 113.61,
+  "voiceOut": 115.99,
+  "thrDb": -45.1,
+  "pauses": []
+ },
+ {
+  "in": 119.973,
+  "out": 122.15,
+  "voiceIn": 120.183,
+  "voiceOut": 122.153,
+  "thrDb": -44.4,
+  "pauses": []
+ },
+ {
+  "in": 123.599,
+  "out": 124.2,
+  "voiceIn": 123.699,
+  "voiceOut": 124.209,
+  "thrDb": -45.6,
+  "pauses": []
+ },
+ {
+  "in": 131.8,
+  "out": 133.48,
+  "voiceIn": 132.12,
+  "voiceOut": 133.45,
+  "thrDb": -42.6,
+  "pauses": [
+   [
+    132.61,
+    132.84
+   ]
+  ]
+ },
+ {
+  "in": 141.6,
+  "out": 142.71,
+  "voiceIn": 141.95,
+  "voiceOut": 142.71,
+  "thrDb": -38.1,
+  "pauses": []
+ },
+ {
+  "in": 144.5,
+  "out": 145.9,
+  "voiceIn": 144.77,
+  "voiceOut": 145.83,
+  "thrDb": -40.7,
+  "pauses": []
+ },
+ {
+  "in": 148.2,
+  "out": 149.63,
+  "voiceIn": 148.5,
+  "voiceOut": 149.63,
+  "thrDb": -42.3,
+  "pauses": []
+ },
+ {
+  "in": 157.1,
+  "out": 159.28,
+  "voiceIn": 157.43,
+  "voiceOut": 159.28,
+  "thrDb": -43.0,
+  "pauses": []
+ },
+ {
+  "in": 161.429,
+  "out": 162.45,
+  "voiceIn": 161.529,
+  "voiceOut": 162.449,
+  "thrDb": -47.3,
+  "pauses": []
+ },
+ {
+  "in": 164.054,
+  "out": 165.35,
+  "voiceIn": 164.234,
+  "voiceOut": 165.354,
+  "thrDb": -46.8,
+  "pauses": []
+ },
+ {
+  "in": 167.7,
+  "out": 169.8,
+  "voiceIn": 168.0,
+  "voiceOut": 169.71,
+  "thrDb": -44.7,
+  "pauses": [
+   [
+    168.62,
+    168.78
+   ]
+  ]
+ },
+ {
+  "in": 225.5,
+  "out": 229.44,
+  "voiceIn": 225.86,
+  "voiceOut": 229.44,
+  "thrDb": -47.1,
+  "pauses": [
+   [
+    228.89,
+    229.03
+   ]
+  ]
+ },
+ {
+  "in": 242.8,
+  "out": 244.85,
+  "voiceIn": 243.12,
+  "voiceOut": 244.75,
+  "thrDb": -43.1,
+  "pauses": []
+ },
+ {
+  "in": 248.286,
+  "out": 249.9,
+  "voiceIn": 248.386,
+  "voiceOut": 249.906,
+  "thrDb": -44.4,
+  "pauses": []
+ },
+ {
+  "in": 251.1,
+  "out": 252.25,
+  "voiceIn": 251.46,
+  "voiceOut": 252.11,
+  "thrDb": -45.2,
+  "pauses": []
+ },
+ {
+  "in": 253.814,
+  "out": 254.85,
+  "voiceIn": 253.914,
+  "voiceOut": 254.814,
+  "thrDb": -43.2,
+  "pauses": []
+ },
+ {
+  "in": 339.727,
+  "out": 341.14,
+  "voiceIn": 340.317,
+  "voiceOut": 341.027,
+  "thrDb": -47.7,
+  "pauses": []
+ },
+ {
+  "in": 377.3,
+  "out": 377.522,
+  "voiceIn": 377.3,
+  "voiceOut": 377.52,
+  "thrDb": -71.3,
+  "pauses": []
+ },
+ {
+  "in": 377.71,
+  "out": 379.2,
+  "voiceIn": 377.71,
+  "voiceOut": 379.2,
+  "thrDb": -47.0,
+  "pauses": []
+ },
+ {
+  "in": 451.8,
+  "out": 454.76,
+  "voiceIn": 452.09,
+  "voiceOut": 454.76,
+  "thrDb": -44.1,
+  "pauses": []
+ },
+ {
+  "in": 460.1,
+  "out": 461.45,
+  "voiceIn": 460.39,
+  "voiceOut": 461.26,
+  "thrDb": -39.5,
+  "pauses": []
+ }
+]

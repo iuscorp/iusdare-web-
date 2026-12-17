@@ -143,6 +143,10 @@ export const overlaySchema = z.discriminatedUnion('type', [
   /** persecución animada con emojis (ladrón → patrulla → ¡atrapado!) */
   /** intro de serie «Manual de supervivencia… ¡o no!, me toca tributar» */
   z.object({...base, type: z.literal('seriesIntro'), times: z.record(z.string(), z.number()).optional()}),
+  /** balanza productos vs marca · tipos de signo · ejemplos sonido/imagen (video de marcas) */
+  z.object({...base, type: z.literal('valueScale'), times: z.record(z.string(), z.number()).optional()}),
+  z.object({...base, type: z.literal('signTypes'), times: z.record(z.string(), z.number()).optional()}),
+  z.object({...base, type: z.literal('soundImage'), times: z.record(z.string(), z.number()).optional()}),
   /** transición a pantalla completa (fondo de la serie): oficina SUNAT → teléfono con el Formulario 709 */
   z.object({...base, type: z.literal('tramite709'), bg: z.string(), title: z.string().optional(), times: z.record(z.string(), z.number())}),
   /** video (grabación de pantalla) como holograma flotante */
