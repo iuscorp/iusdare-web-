@@ -202,10 +202,10 @@
  },
  {
   "in": 242.8,
-  "out": 244.85,
+  "out": 245.15,
   "voiceIn": 243.12,
-  "voiceOut": 244.75,
-  "thrDb": -43.1,
+  "voiceOut": 244.91,
+  "thrDb": -44.0,
   "pauses": []
  },
  {
@@ -230,6 +230,14 @@
   "voiceIn": 253.914,
   "voiceOut": 254.814,
   "thrDb": -43.2,
+  "pauses": []
+ },
+ {
+  "in": 333.78,
+  "out": 334.5,
+  "voiceIn": 333.85,
+  "voiceOut": 334.4,
+  "thrDb": -47.6,
   "pauses": []
  },
  {

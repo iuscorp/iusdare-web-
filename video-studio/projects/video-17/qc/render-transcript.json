@@ -1,8 +1,8 @@
 {
  "model": "small",
  "language": "es",
- "duration": 51.968,
- "text": "¿Sabías que tu marca puede valer más que tus propios productos? Tu marca es uno de los activos más importantes de tu negocio. Tiene un valor jurídico, pero también económico. El artículo 134. 24 de la decisión 486 de la comunidad andina establece que una marca es cualquier signo que pueda distinguir productos y servicios en el mercado y puede tratarse de una. Si te dices una palabra, una imagen, e incluso sonidos que permitan reconocer tu marca. Siempre que cumplan con los requisitos legales. Por ejemplo, recuerdas este sonido o esta imagen, ya sabes que vende. Vende y a quién se refiere. Esa identidad genera reputación, reconocimiento y confianza en el mercado, pero también un valor económico, ya que el registro de marca te permite utilizarlo en producto. Vocare Si quieres realizar tu marca, siga Vocare Iuris.",
+ "duration": 52.928,
+ "text": "¿Sabías que tu marca puede valer más que tus propios productos? Tu marca es uno de los activos más importantes de tu negocio. Tiene un valor jurídico, pero también económico. El artículo 134. 24 de la decisión 486 de la comunidad andina establece que una marca es cualquier signo que pueda distinguir productos y servicios en el mercado y puede tratarse de una. Por ejemplo, recuerdas este sonido o esta imagen, ya sabes que vende. Vende. Y a quién se refiere? Esa identidad genera reputación, reconocimiento y confianza en el mercado, pero también un valor económico, ya que el registro de marca te permite utilizarlo en producto. Vocare Vocare Conocer cómo comercializar tu marca sigue a Vocare Iuris.",
  "segments": [
   {
    "start": 0.0,
@@ -20,7 +20,7 @@
    "text": "Tiene un valor jurídico, pero también económico."
   },
   {
-   "start": 8.76,
+   "start": 8.74,
    "end": 10.34,
    "text": "El artículo 134."
   },
@@ -35,44 +35,44 @@
    "text": "que pueda distinguir productos y servicios en el mercado y puede tratarse de una."
   },
   {
-   "start": 20.0,
-   "end": 24.24,
-   "text": "Si te dices una palabra, una imagen, e incluso sonidos que permitan reconocer tu marca."
-  },
-  {
-   "start": 24.38,
-   "end": 26.36,
-   "text": "Siempre que cumplan con los requisitos legales."
-  },
-  {
-   "start": 26.48,
-   "end": 30.28,
+   "start": 25.86,
+   "end": 30.3,
    "text": "Por ejemplo, recuerdas este sonido o esta imagen, ya sabes que vende."
   },
   {
    "start": 30.0,
-   "end": 35.22,
-   "text": "Vende y a quién se refiere. Esa identidad genera reputación, reconocimiento y confianza"
+   "end": 30.26,
+   "text": "Vende."
   },
   {
-   "start": 35.22,
-   "end": 40.0,
-   "text": "en el mercado, pero también un valor económico, ya que el registro de marca te permite utilizarlo"
+   "start": 30.48,
+   "end": 31.52,
+   "text": "Y a quién se refiere?"
+  },
+  {
+   "start": 31.66,
+   "end": 36.7,
+   "text": "Esa identidad genera reputación, reconocimiento y confianza en el mercado, pero también un"
+  },
+  {
+   "start": 36.7,
+   "end": 40.36,
+   "text": "valor económico, ya que el registro de marca te permite utilizarlo en producto."
   },
   {
    "start": 40.0,
    "end": 40.36,
-   "text": "en producto."
-  },
-  {
-   "start": 40.0,
-   "end": 42.42,
    "text": "Vocare"
   },
   {
    "start": 50.0,
-   "end": 51.9,
-   "text": "Si quieres realizar tu marca, siga Vocare Iuris."
+   "end": 50.32,
+   "text": "Vocare"
+  },
+  {
+   "start": 50.0,
+   "end": 52.84,
+   "text": "Conocer cómo comercializar tu marca sigue a Vocare Iuris."
   }
  ],
  "words": [
@@ -80,19 +80,19 @@
    "w": "¿Sabías",
    "s": 0.0,
    "e": 0.32,
-   "p": 0.71
+   "p": 0.697
   },
   {
    "w": "que",
    "s": 0.32,
    "e": 0.48,
-   "p": 0.981
+   "p": 0.983
   },
   {
    "w": "tu",
    "s": 0.48,
    "e": 0.6,
-   "p": 0.952
+   "p": 0.959
   },
   {
    "w": "marca",
@@ -104,49 +104,49 @@
    "w": "puede",
    "s": 0.82,
    "e": 1.2,
-   "p": 0.964
+   "p": 0.965
   },
   {
    "w": "valer",
    "s": 1.2,
    "e": 1.54,
-   "p": 0.966
+   "p": 0.962
   },
   {
    "w": "más",
    "s": 1.54,
    "e": 1.76,
-   "p": 0.913
+   "p": 0.916
   },
   {
    "w": "que",
    "s": 1.76,
    "e": 1.96,
-   "p": 0.963
+   "p": 0.961
   },
   {
    "w": "tus",
    "s": 1.96,
    "e": 2.12,
-   "p": 0.96
+   "p": 0.962
   },
   {
    "w": "propios",
    "s": 2.12,
    "e": 2.48,
-   "p": 0.974
+   "p": 0.969
   },
   {
    "w": "productos?",
    "s": 2.48,
    "e": 2.9,
-   "p": 0.987
+   "p": 0.988
   },
   {
    "w": "Tu",
    "s": 3.06,
    "e": 3.14,
-   "p": 0.887
+   "p": 0.889
   },
   {
    "w": "marca",
@@ -158,19 +158,19 @@
    "w": "es",
    "s": 3.4,
    "e": 3.78,
-   "p": 0.984
+   "p": 0.987
   },
   {
    "w": "uno",
    "s": 3.78,
    "e": 3.96,
-   "p": 0.957
+   "p": 0.955
   },
   {
    "w": "de",
    "s": 3.96,
    "e": 4.08,
-   "p": 0.999
+   "p": 0.998
   },
   {
    "w": "los",
@@ -182,25 +182,25 @@
    "w": "activos",
    "s": 4.16,
    "e": 4.76,
-   "p": 0.995
+   "p": 0.994
   },
   {
    "w": "más",
    "s": 4.76,
    "e": 5.06,
-   "p": 0.98
+   "p": 0.981
   },
   {
    "w": "importantes",
    "s": 5.06,
    "e": 5.56,
-   "p": 0.982
+   "p": 0.981
   },
   {
    "w": "de",
    "s": 5.56,
    "e": 5.78,
-   "p": 0.974
+   "p": 0.977
   },
   {
    "w": "tu",
@@ -212,25 +212,25 @@
    "w": "negocio.",
    "s": 5.88,
    "e": 6.36,
-   "p": 0.996
+   "p": 0.997
   },
   {
    "w": "Tiene",
    "s": 6.42,
    "e": 6.62,
-   "p": 0.993
+   "p": 0.992
   },
   {
    "w": "un",
    "s": 6.62,
    "e": 6.68,
-   "p": 0.993
+   "p": 0.994
   },
   {
    "w": "valor",
    "s": 6.68,
    "e": 6.86,
-   "p": 0.981
+   "p": 0.982
   },
   {
    "w": "jurídico,",
@@ -240,9 +240,9 @@
   },
   {
    "w": "pero",
-   "s": 7.74,
+   "s": 7.68,
    "e": 7.76,
-   "p": 0.955
+   "p": 0.957
   },
   {
    "w": "también",
@@ -258,87 +258,87 @@
   },
   {
    "w": "El",
-   "s": 8.76,
+   "s": 8.74,
    "e": 8.88,
-   "p": 0.838
+   "p": 0.833
   },
   {
    "w": "artículo",
    "s": 8.88,
    "e": 9.36,
-   "p": 0.983
+   "p": 0.981
   },
   {
    "w": "134.",
    "s": 9.36,
    "e": 10.34,
-   "p": 0.972
+   "p": 0.971
   },
   {
    "w": "de",
    "s": 10.48,
    "e": 10.66,
-   "p": 0.935
+   "p": 0.941
   },
   {
    "w": "la",
    "s": 10.66,
    "e": 10.76,
-   "p": 0.982
+   "p": 0.983
   },
   {
    "w": "decisión",
    "s": 10.76,
    "e": 11.46,
-   "p": 0.929
+   "p": 0.949
   },
   {
    "w": "486",
    "s": 11.46,
    "e": 12.86,
-   "p": 0.924
+   "p": 0.929
   },
   {
    "w": "de",
    "s": 12.86,
    "e": 12.98,
-   "p": 0.976
+   "p": 0.971
   },
   {
    "w": "la",
    "s": 12.98,
    "e": 13.04,
-   "p": 0.993
+   "p": 0.994
   },
   {
    "w": "comunidad",
    "s": 13.04,
    "e": 13.28,
-   "p": 0.954
+   "p": 0.956
   },
   {
    "w": "andina",
    "s": 13.28,
    "e": 13.98,
-   "p": 0.573
+   "p": 0.563
   },
   {
    "w": "establece",
    "s": 13.98,
    "e": 14.64,
-   "p": 0.874
+   "p": 0.857
   },
   {
    "w": "que",
    "s": 14.64,
    "e": 14.76,
-   "p": 0.991
+   "p": 0.993
   },
   {
    "w": "una",
    "s": 14.76,
    "e": 14.94,
-   "p": 0.99
+   "p": 0.991
   },
   {
    "w": "marca",
@@ -350,43 +350,43 @@
    "w": "es",
    "s": 15.24,
    "e": 15.62,
-   "p": 0.958
+   "p": 0.964
   },
   {
    "w": "cualquier",
    "s": 15.62,
-   "e": 15.96,
+   "e": 15.94,
    "p": 0.983
   },
   {
    "w": "signo",
-   "s": 15.96,
+   "s": 15.94,
    "e": 16.52,
-   "p": 0.969
+   "p": 0.962
   },
   {
    "w": "que",
    "s": 16.52,
    "e": 16.62,
-   "p": 0.968
+   "p": 0.964
   },
   {
    "w": "pueda",
    "s": 16.62,
    "e": 16.96,
-   "p": 0.671
+   "p": 0.657
   },
   {
    "w": "distinguir",
    "s": 16.96,
-   "e": 17.58,
-   "p": 0.958
+   "e": 17.56,
+   "p": 0.961
   },
   {
    "w": "productos",
-   "s": 17.58,
+   "s": 17.56,
    "e": 17.94,
-   "p": 0.982
+   "p": 0.984
   },
   {
    "w": "y",
@@ -398,7 +398,7 @@
    "w": "servicios",
    "s": 18.26,
    "e": 18.66,
-   "p": 0.997
+   "p": 0.996
   },
   {
    "w": "en",
@@ -410,289 +410,163 @@
    "w": "el",
    "s": 18.86,
    "e": 18.94,
-   "p": 0.996
+   "p": 0.995
   },
   {
    "w": "mercado",
    "s": 18.94,
-   "e": 19.3,
-   "p": 0.979
+   "e": 19.32,
+   "p": 0.978
   },
   {
    "w": "y",
-   "s": 19.3,
+   "s": 19.32,
    "e": 19.48,
-   "p": 0.915
+   "p": 0.931
   },
   {
    "w": "puede",
    "s": 19.48,
    "e": 19.72,
-   "p": 0.983
+   "p": 0.982
   },
   {
    "w": "tratarse",
    "s": 19.72,
    "e": 20.18,
-   "p": 0.948
+   "p": 0.949
   },
   {
    "w": "de",
    "s": 20.18,
    "e": 20.32,
-   "p": 0.985
+   "p": 0.982
   },
   {
    "w": "una.",
    "s": 20.32,
    "e": 20.48,
-   "p": 0.926
-  },
-  {
-   "w": "te",
-   "s": 20.44,
-   "e": 20.44,
-   "p": 0.115
-  },
-  {
-   "w": "dices",
-   "s": 20.44,
-   "e": 20.44,
-   "p": 0.494
-  },
-  {
-   "w": "una",
-   "s": 20.44,
-   "e": 20.44,
-   "p": 0.2
-  },
-  {
-   "w": "palabra,",
-   "s": 20.44,
-   "e": 20.86,
-   "p": 0.252
-  },
-  {
-   "w": "una",
-   "s": 21.08,
-   "e": 21.22,
-   "p": 0.909
-  },
-  {
-   "w": "imagen,",
-   "s": 21.22,
-   "e": 21.66,
-   "p": 0.954
-  },
-  {
-   "w": "e",
-   "s": 21.82,
-   "e": 21.88,
-   "p": 0.221
-  },
-  {
-   "w": "incluso",
-   "s": 21.88,
-   "e": 22.1,
-   "p": 0.993
-  },
-  {
-   "w": "sonidos",
-   "s": 22.1,
-   "e": 22.62,
-   "p": 0.975
-  },
-  {
-   "w": "que",
-   "s": 22.62,
-   "e": 22.8,
-   "p": 0.972
-  },
-  {
-   "w": "permitan",
-   "s": 22.8,
-   "e": 23.22,
-   "p": 0.903
-  },
-  {
-   "w": "reconocer",
-   "s": 23.22,
-   "e": 23.82,
-   "p": 0.98
-  },
-  {
-   "w": "tu",
-   "s": 23.82,
-   "e": 23.98,
-   "p": 0.979
-  },
-  {
-   "w": "marca.",
-   "s": 23.98,
-   "e": 24.24,
-   "p": 0.988
-  },
-  {
-   "w": "Siempre",
-   "s": 24.38,
-   "e": 24.62,
-   "p": 0.985
-  },
-  {
-   "w": "que",
-   "s": 24.62,
-   "e": 24.74,
-   "p": 0.988
-  },
-  {
-   "w": "cumplan",
-   "s": 24.74,
-   "e": 25.1,
-   "p": 0.852
-  },
-  {
-   "w": "con",
-   "s": 25.1,
-   "e": 25.3,
-   "p": 0.97
-  },
-  {
-   "w": "los",
-   "s": 25.3,
-   "e": 25.42,
-   "p": 0.951
-  },
-  {
-   "w": "requisitos",
-   "s": 25.42,
-   "e": 25.88,
-   "p": 0.994
-  },
-  {
-   "w": "legales.",
-   "s": 25.88,
-   "e": 26.36,
-   "p": 0.955
+   "p": 0.922
   },
   {
    "w": "Por",
-   "s": 26.48,
-   "e": 26.48,
-   "p": 0.971
+   "s": 25.86,
+   "e": 26.3,
+   "p": 0.002
   },
   {
    "w": "ejemplo,",
-   "s": 26.48,
-   "e": 26.8,
-   "p": 0.998
+   "s": 26.3,
+   "e": 26.74,
+   "p": 0.934
   },
   {
    "w": "recuerdas",
-   "s": 26.98,
+   "s": 26.96,
    "e": 27.56,
-   "p": 0.906
+   "p": 0.686
   },
   {
    "w": "este",
    "s": 27.56,
    "e": 27.78,
-   "p": 0.845
+   "p": 0.632
   },
   {
    "w": "sonido",
    "s": 27.78,
    "e": 28.24,
-   "p": 0.993
+   "p": 0.975
   },
   {
    "w": "o",
    "s": 28.24,
    "e": 28.42,
-   "p": 0.798
+   "p": 0.772
   },
   {
    "w": "esta",
    "s": 28.42,
    "e": 28.62,
-   "p": 0.811
+   "p": 0.752
   },
   {
    "w": "imagen,",
    "s": 28.62,
-   "e": 29.06,
-   "p": 0.997
+   "e": 29.04,
+   "p": 0.996
   },
   {
    "w": "ya",
    "s": 29.22,
    "e": 29.4,
-   "p": 0.96
+   "p": 0.955
   },
   {
    "w": "sabes",
    "s": 29.4,
    "e": 29.76,
-   "p": 0.996
+   "p": 0.995
   },
   {
    "w": "que",
    "s": 29.76,
    "e": 29.94,
-   "p": 0.978
+   "p": 0.974
   },
   {
    "w": "vende.",
    "s": 29.94,
-   "e": 30.28,
-   "p": 0.86
+   "e": 30.3,
+   "p": 0.832
   },
   {
-   "w": "y",
-   "s": 30.26,
+   "w": "Y",
+   "s": 30.48,
    "e": 30.54,
-   "p": 0.549
+   "p": 0.576
   },
   {
    "w": "a",
    "s": 30.54,
    "e": 30.66,
-   "p": 0.822
+   "p": 0.869
   },
   {
    "w": "quién",
    "s": 30.66,
    "e": 30.8,
-   "p": 0.588
+   "p": 0.676
   },
   {
    "w": "se",
    "s": 30.8,
    "e": 31.02,
-   "p": 0.976
+   "p": 0.982
   },
   {
-   "w": "refiere.",
+   "w": "refiere?",
    "s": 31.02,
    "e": 31.52,
-   "p": 0.964
+   "p": 0.956
   },
   {
    "w": "Esa",
    "s": 31.66,
    "e": 31.9,
-   "p": 0.74
+   "p": 0.774
   },
   {
    "w": "identidad",
    "s": 31.9,
    "e": 32.36,
-   "p": 0.995
+   "p": 0.994
   },
   {
    "w": "genera",
    "s": 32.36,
    "e": 32.84,
-   "p": 0.945
+   "p": 0.926
   },
   {
    "w": "reputación,",
@@ -702,21 +576,21 @@
   },
   {
    "w": "reconocimiento",
-   "s": 33.68,
-   "e": 34.5,
+   "s": 33.66,
+   "e": 34.52,
    "p": 0.995
   },
   {
    "w": "y",
-   "s": 34.5,
+   "s": 34.52,
    "e": 34.7,
-   "p": 0.936
+   "p": 0.942
   },
   {
    "w": "confianza",
    "s": 34.7,
    "e": 35.22,
-   "p": 0.963
+   "p": 0.965
   },
   {
    "w": "en",
@@ -740,19 +614,19 @@
    "w": "pero",
    "s": 35.94,
    "e": 36.04,
-   "p": 0.978
+   "p": 0.981
   },
   {
    "w": "también",
    "s": 36.04,
-   "e": 36.42,
-   "p": 0.983
+   "e": 36.44,
+   "p": 0.985
   },
   {
    "w": "un",
-   "s": 36.42,
+   "s": 36.44,
    "e": 36.7,
-   "p": 0.968
+   "p": 0.974
   },
   {
    "w": "valor",
@@ -782,13 +656,13 @@
    "w": "el",
    "s": 37.94,
    "e": 38.02,
-   "p": 0.981
+   "p": 0.982
   },
   {
    "w": "registro",
    "s": 38.02,
    "e": 38.42,
-   "p": 0.99
+   "p": 0.987
   },
   {
    "w": "de",
@@ -800,67 +674,91 @@
    "w": "marca",
    "s": 38.52,
    "e": 38.76,
-   "p": 0.803
+   "p": 0.713
   },
   {
    "w": "te",
    "s": 38.76,
    "e": 39.0,
-   "p": 0.984
+   "p": 0.988
   },
   {
    "w": "permite",
    "s": 39.0,
    "e": 39.32,
-   "p": 0.98
+   "p": 0.977
   },
   {
    "w": "utilizarlo",
    "s": 39.32,
    "e": 40.0,
-   "p": 0.786
+   "p": 0.816
   },
   {
    "w": "en",
    "s": 40.0,
    "e": 40.14,
-   "p": 0.618
+   "p": 0.656
   },
   {
    "w": "producto.",
    "s": 40.14,
    "e": 40.36,
-   "p": 0.388
-  },
-  {
-   "w": "tu",
-   "s": 50.36,
-   "e": 50.52,
-   "p": 0.989
-  },
-  {
-   "w": "marca,",
-   "s": 50.52,
-   "e": 50.78,
-   "p": 0.997
-  },
-  {
-   "w": "siga",
-   "s": 50.98,
-   "e": 51.2,
-   "p": 0.861
+   "p": 0.428
   },
   {
    "w": "Vocare",
-   "s": 51.2,
-   "e": 51.5,
-   "p": 0.023
+   "s": 49.62,
+   "e": 50.32,
+   "p": 0.35
+  },
+  {
+   "w": "cómo",
+   "s": 50.32,
+   "e": 50.62,
+   "p": 0.741
+  },
+  {
+   "w": "comercializar",
+   "s": 50.62,
+   "e": 51.32,
+   "p": 0.994
+  },
+  {
+   "w": "tu",
+   "s": 51.32,
+   "e": 51.48,
+   "p": 0.975
+  },
+  {
+   "w": "marca",
+   "s": 51.48,
+   "e": 51.76,
+   "p": 0.997
+  },
+  {
+   "w": "sigue",
+   "s": 51.76,
+   "e": 52.1,
+   "p": 0.468
+  },
+  {
+   "w": "a",
+   "s": 52.1,
+   "e": 52.2,
+   "p": 0.748
+  },
+  {
+   "w": "Vocare",
+   "s": 52.2,
+   "e": 52.48,
+   "p": 0.048
   },
   {
    "w": "Iuris.",
-   "s": 51.5,
-   "e": 51.9,
-   "p": 0.348
+   "s": 52.48,
+   "e": 52.84,
+   "p": 0.304
   }
  ]
 }

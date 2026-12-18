@@ -28,7 +28,7 @@
       "name": "Duración",
       "ok": true,
       "level": "ok",
-      "detail": "52.00 s (EDL 51.96 s)"
+      "detail": "53.00 s (EDL 52.92 s)"
     },
     {
       "name": "Fotogramas negros",
@@ -64,21 +64,111 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 0 ms, p90 |86| ms, 125/153 palabras alineadas"
+      "detail": "mediana 0 ms, p90 |88| ms, 110/154 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": false,
       "level": "warn",
-      "detail": "28 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "44 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 125,
-    "total": 153,
+    "matched": 110,
+    "total": 154,
     "medianOffset": 0,
-    "p90AbsOffset": 0.08599999999999852,
+    "p90AbsOffset": 0.08799999999999919,
     "mismatches": [
+      {
+        "at": 20.445,
+        "caption": "palabra",
+        "heard": "de una."
+      },
+      {
+        "at": 21.068,
+        "caption": "Una",
+        "heard": "(nada)"
+      },
+      {
+        "at": 21.192,
+        "caption": "imagen",
+        "heard": "(nada)"
+      },
+      {
+        "at": 21.778,
+        "caption": "Incluso",
+        "heard": "(nada)"
+      },
+      {
+        "at": 22.258,
+        "caption": "sonidos",
+        "heard": "(nada)"
+      },
+      {
+        "at": 22.618,
+        "caption": "que",
+        "heard": "(nada)"
+      },
+      {
+        "at": 22.798,
+        "caption": "permitan",
+        "heard": "(nada)"
+      },
+      {
+        "at": 23.218,
+        "caption": "reconocer",
+        "heard": "(nada)"
+      },
+      {
+        "at": 23.818,
+        "caption": "tu",
+        "heard": "(nada)"
+      },
+      {
+        "at": 23.978,
+        "caption": "marca",
+        "heard": "(nada)"
+      },
+      {
+        "at": 24.351,
+        "caption": "Siempre",
+        "heard": "(nada)"
+      },
+      {
+        "at": 24.618,
+        "caption": "que",
+        "heard": "(nada)"
+      },
+      {
+        "at": 24.738,
+        "caption": "cumplan",
+        "heard": "(nada)"
+      },
+      {
+        "at": 25.118,
+        "caption": "con",
+        "heard": "(nada)"
+      },
+      {
+        "at": 25.298,
+        "caption": "los",
+        "heard": "(nada)"
+      },
+      {
+        "at": 25.418,
+        "caption": "requisitos",
+        "heard": "Por"
+      },
+      {
+        "at": 25.878,
+        "caption": "legales",
+        "heard": "Por ejemplo,"
+      },
+      {
+        "at": 26.387,
+        "caption": "Por",
+        "heard": "ejemplo,"
+      },
       {
         "at": 31.64,
         "caption": "Es",
@@ -110,12 +200,12 @@
         "heard": "(nada)"
       },
       {
-        "at": 42.077,
+        "at": 42.097,
         "caption": "autorizar",
         "heard": "(nada)"
       },
       {
-        "at": 42.657,
+        "at": 42.677,
         "caption": "a",
         "heard": "(nada)"
       },
@@ -125,105 +215,95 @@
         "heard": "(nada)"
       },
       {
-        "at": 43.033,
+        "at": 43.324,
         "caption": "mediante",
         "heard": "(nada)"
       },
       {
-        "at": 43.337,
+        "at": 43.628,
         "caption": "contratos",
         "heard": "(nada)"
       },
       {
-        "at": 43.837,
+        "at": 44.128,
         "caption": "de",
         "heard": "(nada)"
       },
       {
-        "at": 43.897,
+        "at": 44.188,
         "caption": "licencia",
         "heard": "(nada)"
       },
       {
-        "at": 44.628,
+        "at": 44.92,
         "caption": "cesiones",
         "heard": "(nada)"
       },
       {
-        "at": 45.394,
+        "at": 45.686,
         "caption": "transferencias",
         "heard": "(nada)"
       },
       {
-        "at": 46.342,
+        "at": 46.643,
+        "caption": "sponsorships,",
+        "heard": "(nada)"
+      },
+      {
+        "at": 47.3,
         "caption": "y",
         "heard": "(nada)"
       },
       {
-        "at": 46.623,
+        "at": 47.582,
         "caption": "hasta",
         "heard": "(nada)"
       },
       {
-        "at": 46.803,
+        "at": 47.762,
         "caption": "contratos",
         "heard": "(nada)"
       },
       {
-        "at": 47.263,
+        "at": 48.222,
         "caption": "de",
         "heard": "(nada)"
       },
       {
-        "at": 47.403,
+        "at": 48.362,
         "caption": "merchandising",
         "heard": "(nada)"
       },
       {
-        "at": 48.133,
+        "at": 49.092,
         "caption": "Así",
         "heard": "(nada)"
       },
       {
-        "at": 48.333,
+        "at": 49.292,
         "caption": "que",
-        "heard": "(nada)"
+        "heard": "Vocare"
       },
       {
-        "at": 48.533,
+        "at": 49.492,
         "caption": "si",
-        "heard": "(nada)"
+        "heard": "Vocare"
       },
       {
-        "at": 48.613,
+        "at": 49.572,
         "caption": "quieres",
-        "heard": "(nada)"
+        "heard": "Vocare"
       },
       {
-        "at": 48.853,
+        "at": 49.812,
         "caption": "conocer",
-        "heard": "(nada)"
-      },
-      {
-        "at": 49.253,
-        "caption": "cómo",
-        "heard": "(nada)"
-      },
-      {
-        "at": 49.653,
-        "caption": "comercializar",
-        "heard": "(nada)"
-      },
-      {
-        "at": 50.975,
-        "caption": "sigue",
-        "heard": "siga Vocare"
+        "heard": "Vocare"
       }
     ]
   },
   "loudness": {
     "integratedLufs": -14,
-    "lra": 4.3,
+    "lra": 4.4,
     "truePeakDb": -1.4
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-17/video-17-preview.mp4"

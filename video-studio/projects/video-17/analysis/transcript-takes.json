@@ -2,7 +2,7 @@
  "model": "small",
  "language": "es",
  "duration": 499.307,
- "text": "¿Sabías que tu marca puede valer más que tus propios productos? Tu marca es uno de los activos De tu negocio. Más importantes de tu negocio. Tiene un valor jurídico, pero también económico. El artículo 134 de la decisión 486 de la Comunidad Dina. Establece que una marca es... ¿Cuál marca es? ¿Cualquier signo qué? ¿Puede distinguir productos y servicios en el mercado? Y puede tratarse de una palabra. Una imagen. Incluso sonidos que permitan reconocer tu marca. Siempre que cumplan con los requisitos legales. Por ejemplo. ¿Recuerdas este sonido? O esta imagen. Ya sabes que vendí. Y a quién se refiere. Es identidad, genera reputación. Reconocimiento. Y confíense en el mercado. Pero también un valor económico. Ya que el registro de marca te permite utilizarlo en productos y servicios. Pero también puedes autorizar a terceros. Mediente Controtos de Licencia. Sessiones. Transparencias. Y esta contrato de Merchant Isis. Así que, si quieres conocer cómo comercializar tu marca. Siga Vocare Iuris.",
+ "text": "¿Sabías que tu marca puede valer más que tus propios productos? Tu marca es uno de los activos De tu negocio. Más importantes de tu negocio. Tiene un valor jurídico, pero también económico. El artículo 134 de la decisión 486 de la Comunidad Dina. Establece que una marca es... ¿Cuál marca es? ¿Cualquier signo qué? ¿Puede distinguir productos y servicios en el mercado? Y puede tratarse de una palabra. ¿Cual es la imagen? Una imagen. Incluso sonidos que permitan reconocer tu marca. Siempre que cumplan con los requisitos legales. Por ejemplo. ¿Recuerdas este sonido? O esta imagen. Ya sabes que vendí. Y a quién se refiere. Es identidad, genera reputación. Reconocimiento. Y confíense en el mercado. Pero también un valor económico. Ya que el registro de marca te permite utilizarlo en productos y servicios. Pero también puedes autorizar a terceros. Mediente Controtos de Licencia. Sessiones. Transparencias. Sponsor chief. Y esta contrato de Merchant Isis. Así que, si quieres conocer cómo comercializar tu marca. Siga Vocare Iuris.",
  "segments": [
   {
    "start": 14.53,
@@ -67,7 +67,7 @@
   {
    "start": 99.0,
    "end": 100.34,
-   "text": "Una imagen.",
+   "text": "¿Cual es la imagen? Una imagen.",
    "take": 9
   },
   {
@@ -144,7 +144,7 @@
   },
   {
    "start": 242.45,
-   "end": 245.11,
+   "end": 245.15,
    "text": "Pero también puedes autorizar a terceros.",
    "take": 22
   },
@@ -167,22 +167,28 @@
    "take": 25
   },
   {
+   "start": 333.18,
+   "end": 334.42,
+   "text": "Sponsor chief.",
+   "take": 26
+  },
+  {
    "start": 376.95,
    "end": 379.31,
    "text": "Y esta contrato de Merchant Isis.",
-   "take": 26
+   "take": 27
   },
   {
    "start": 451.45,
    "end": 454.67,
    "text": "Así que, si quieres conocer cómo comercializar tu marca.",
-   "take": 27
+   "take": 28
   },
   {
    "start": 459.5,
    "end": 461.38,
    "text": "Siga Vocare Iuris.",
-   "take": 28
+   "take": 29
   }
  ],
  "words": [
@@ -629,16 +635,16 @@
   },
   {
    "w": "Una",
-   "s": 99.5,
-   "e": 99.94,
-   "p": 0.045,
+   "s": 99.7,
+   "e": 99.9,
+   "p": 0.828,
    "take": 9
   },
   {
    "w": "imagen.",
-   "s": 99.94,
+   "s": 99.9,
    "e": 100.34,
-   "p": 0.969,
+   "p": 0.995,
    "take": 9
   },
   {
@@ -1058,42 +1064,42 @@
    "w": "Pero",
    "s": 242.7,
    "e": 243.23,
-   "p": 0.524,
+   "p": 0.536,
    "take": 22
   },
   {
    "w": "también",
    "s": 243.23,
    "e": 243.57,
-   "p": 0.972,
+   "p": 0.975,
    "take": 22
   },
   {
    "w": "puedes",
    "s": 243.57,
-   "e": 243.91,
-   "p": 0.79,
+   "e": 243.93,
+   "p": 0.771,
    "take": 22
   },
   {
    "w": "autorizar",
-   "s": 243.91,
-   "e": 244.49,
-   "p": 0.982,
+   "s": 243.93,
+   "e": 244.51,
+   "p": 0.985,
    "take": 22
   },
   {
    "w": "a",
-   "s": 244.49,
+   "s": 244.51,
    "e": 244.61,
-   "p": 0.994,
+   "p": 0.996,
    "take": 22
   },
   {
    "w": "terceros.",
    "s": 244.61,
-   "e": 245.05,
-   "p": 0.986,
+   "e": 245.15,
+   "p": 0.989,
    "take": 22
   },
   {
@@ -1139,130 +1145,144 @@
    "take": 25
   },
   {
+   "w": "Sponsor",
+   "s": 333.68,
+   "e": 334.18,
+   "p": 0.652,
+   "take": 26
+  },
+  {
+   "w": "chief.",
+   "s": 334.18,
+   "e": 334.42,
+   "p": 0.358,
+   "take": 26
+  },
+  {
    "w": "Y",
    "s": 377.2,
    "e": 377.79,
    "p": 0.093,
-   "take": 26
+   "take": 27
   },
   {
    "w": "esta",
    "s": 377.79,
    "e": 377.97,
    "p": 0.239,
-   "take": 26
+   "take": 27
   },
   {
    "w": "contrato",
    "s": 377.97,
    "e": 378.43,
    "p": 0.841,
-   "take": 26
+   "take": 27
   },
   {
    "w": "de",
    "s": 378.43,
    "e": 378.57,
    "p": 0.914,
-   "take": 26
+   "take": 27
   },
   {
    "w": "Merchant",
    "s": 378.57,
    "e": 378.91,
    "p": 0.564,
-   "take": 26
+   "take": 27
   },
   {
    "w": "Isis.",
    "s": 378.91,
    "e": 379.31,
    "p": 0.721,
-   "take": 26
+   "take": 27
   },
   {
    "w": "Así",
    "s": 451.7,
    "e": 452.25,
    "p": 0.596,
-   "take": 27
+   "take": 28
   },
   {
    "w": "que,",
    "s": 452.25,
    "e": 452.43,
    "p": 0.992,
-   "take": 27
+   "take": 28
   },
   {
    "w": "si",
    "s": 452.45,
    "e": 452.53,
    "p": 0.953,
-   "take": 27
+   "take": 28
   },
   {
    "w": "quieres",
    "s": 452.53,
    "e": 452.77,
    "p": 0.996,
-   "take": 27
+   "take": 28
   },
   {
    "w": "conocer",
    "s": 452.77,
    "e": 453.17,
    "p": 0.995,
-   "take": 27
+   "take": 28
   },
   {
    "w": "cómo",
    "s": 453.17,
    "e": 453.57,
    "p": 0.893,
-   "take": 27
+   "take": 28
   },
   {
    "w": "comercializar",
    "s": 453.57,
    "e": 454.25,
    "p": 0.965,
-   "take": 27
+   "take": 28
   },
   {
    "w": "tu",
    "s": 454.25,
    "e": 454.45,
    "p": 0.99,
-   "take": 27
+   "take": 28
   },
   {
    "w": "marca.",
    "s": 454.45,
    "e": 454.67,
    "p": 0.995,
-   "take": 27
+   "take": 28
   },
   {
    "w": "Siga",
    "s": 460.0,
    "e": 460.56,
    "p": 0.34,
-   "take": 28
+   "take": 29
   },
   {
    "w": "Vocare",
    "s": 460.56,
    "e": 460.88,
    "p": 0.068,
-   "take": 28
+   "take": 29
   },
   {
    "w": "Iuris.",
    "s": 460.88,
    "e": 461.38,
    "p": 0.458,
-   "take": 28
+   "take": 29
   }
  ]
 }

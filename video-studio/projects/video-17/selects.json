@@ -112,8 +112,9 @@
  },
  {
   "in": 242.8,
-  "out": 244.85,
-  "note": "pero también puedes autorizar a terceros"
+  "out": 245.15,
+  "note": "pero también puedes autorizar a terceros",
+  "forceOut": 245.12
  },
  {
   "in": 248.1,
@@ -129,6 +130,13 @@
   "in": 253.6,
   "out": 254.85,
   "note": "transferencias,"
+ },
+ {
+  "in": 333.78,
+  "out": 334.5,
+  "note": "sponsorships,",
+  "forceIn": 333.79,
+  "forceOut": 334.46
  },
  {
   "in": 377.3,

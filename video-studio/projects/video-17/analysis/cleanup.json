@@ -714,20 +714,20 @@
         {
           "w": "Una",
           "s": 99.776,
-          "e": 99.94,
-          "p": 0.045,
+          "e": 99.9,
+          "p": 0.828,
           "take": 9,
-          "s0": 99.5,
+          "s0": 99.7,
           "sel": 9,
           "i": 63
         },
         {
           "w": "imagen.",
-          "s": 99.94,
+          "s": 99.9,
           "e": 100.34,
-          "p": 0.969,
+          "p": 0.995,
           "take": 9,
-          "s0": 99.94,
+          "s0": 99.9,
           "sel": 9,
           "i": 64
         }
@@ -1431,13 +1431,13 @@
     },
     {
       "in": 243.08,
-      "out": 244.82,
+      "out": 245.12,
       "words": [
         {
           "w": "Pero",
           "s": 243.08,
           "e": 243.23,
-          "p": 0.524,
+          "p": 0.536,
           "take": 22,
           "s0": 242.7,
           "sel": 22,
@@ -1447,7 +1447,7 @@
           "w": "también",
           "s": 243.23,
           "e": 243.57,
-          "p": 0.972,
+          "p": 0.975,
           "take": 22,
           "s0": 243.23,
           "sel": 22,
@@ -1456,8 +1456,8 @@
         {
           "w": "puedes",
           "s": 243.57,
-          "e": 243.91,
-          "p": 0.79,
+          "e": 243.93,
+          "p": 0.771,
           "take": 22,
           "s0": 243.57,
           "sel": 22,
@@ -1465,29 +1465,29 @@
         },
         {
           "w": "autorizar",
-          "s": 243.91,
-          "e": 244.49,
-          "p": 0.982,
+          "s": 243.93,
+          "e": 244.51,
+          "p": 0.985,
           "take": 22,
-          "s0": 243.91,
+          "s0": 243.93,
           "sel": 22,
           "i": 127
         },
         {
           "w": "a",
-          "s": 244.49,
+          "s": 244.51,
           "e": 244.61,
-          "p": 0.994,
+          "p": 0.996,
           "take": 22,
-          "s0": 244.49,
+          "s0": 244.51,
           "sel": 22,
           "i": 128
         },
         {
           "w": "terceros.",
           "s": 244.61,
-          "e": 244.81,
-          "p": 0.986,
+          "e": 244.97,
+          "p": 0.989,
           "take": 22,
           "s0": 244.61,
           "sel": 22,
@@ -1578,6 +1578,33 @@
       "text": "Transparencias."
     },
     {
+      "in": 333.79,
+      "out": 334.46,
+      "words": [
+        {
+          "w": "Sponsor",
+          "s": 333.81,
+          "e": 334.18,
+          "p": 0.652,
+          "take": 26,
+          "s0": 333.68,
+          "sel": 26,
+          "i": 136
+        },
+        {
+          "w": "chief.",
+          "s": 334.18,
+          "e": 334.42,
+          "p": 0.358,
+          "take": 26,
+          "s0": 334.18,
+          "sel": 26,
+          "i": 137
+        }
+      ],
+      "text": "Sponsor chief."
+    },
+    {
       "in": 377.3,
       "out": 377.52,
       "words": [
@@ -1586,10 +1613,10 @@
           "s": 377.3,
           "e": 377.43199999999996,
           "p": 0.093,
-          "take": 26,
+          "take": 27,
           "s0": 377.2,
-          "sel": 26,
-          "i": 136
+          "sel": 27,
+          "i": 138
         }
       ],
       "text": "Y"
@@ -1603,50 +1630,50 @@
           "s": 377.79,
           "e": 377.97,
           "p": 0.239,
-          "take": 26,
+          "take": 27,
           "s0": 377.79,
-          "sel": 26,
-          "i": 137
+          "sel": 27,
+          "i": 139
         },
         {
           "w": "contrato",
           "s": 377.97,
           "e": 378.43,
           "p": 0.841,
-          "take": 26,
+          "take": 27,
           "s0": 377.97,
-          "sel": 26,
-          "i": 138
+          "sel": 27,
+          "i": 140
         },
         {
           "w": "de",
           "s": 378.43,
           "e": 378.57,
           "p": 0.914,
-          "take": 26,
+          "take": 27,
           "s0": 378.43,
-          "sel": 26,
-          "i": 139
+          "sel": 27,
+          "i": 141
         },
         {
           "w": "Merchant",
           "s": 378.57,
           "e": 378.91,
           "p": 0.564,
-          "take": 26,
+          "take": 27,
           "s0": 378.57,
-          "sel": 26,
-          "i": 140
+          "sel": 27,
+          "i": 142
         },
         {
           "w": "Isis.",
           "s": 378.91,
           "e": 379.2,
           "p": 0.721,
-          "take": 26,
+          "take": 27,
           "s0": 378.91,
-          "sel": 26,
-          "i": 141
+          "sel": 27,
+          "i": 143
         }
       ],
       "text": "esta contrato de Merchant Isis."
@@ -1660,90 +1687,90 @@
           "s": 452.05,
           "e": 452.25,
           "p": 0.596,
-          "take": 27,
+          "take": 28,
           "s0": 451.7,
-          "sel": 27,
-          "i": 142
+          "sel": 28,
+          "i": 144
         },
         {
           "w": "que,",
           "s": 452.25,
           "e": 452.43,
           "p": 0.992,
-          "take": 27,
+          "take": 28,
           "s0": 452.25,
-          "sel": 27,
-          "i": 143
+          "sel": 28,
+          "i": 145
         },
         {
           "w": "si",
           "s": 452.45,
           "e": 452.53,
           "p": 0.953,
-          "take": 27,
+          "take": 28,
           "s0": 452.45,
-          "sel": 27,
-          "i": 144
+          "sel": 28,
+          "i": 146
         },
         {
           "w": "quieres",
           "s": 452.53,
           "e": 452.77,
           "p": 0.996,
-          "take": 27,
+          "take": 28,
           "s0": 452.53,
-          "sel": 27,
-          "i": 145
+          "sel": 28,
+          "i": 147
         },
         {
           "w": "conocer",
           "s": 452.77,
           "e": 453.17,
           "p": 0.995,
-          "take": 27,
+          "take": 28,
           "s0": 452.77,
-          "sel": 27,
-          "i": 146
+          "sel": 28,
+          "i": 148
         },
         {
           "w": "cómo",
           "s": 453.17,
           "e": 453.57,
           "p": 0.893,
-          "take": 27,
+          "take": 28,
           "s0": 453.17,
-          "sel": 27,
-          "i": 147
+          "sel": 28,
+          "i": 149
         },
         {
           "w": "comercializar",
           "s": 453.57,
           "e": 454.25,
           "p": 0.965,
-          "take": 27,
+          "take": 28,
           "s0": 453.57,
-          "sel": 27,
-          "i": 148
+          "sel": 28,
+          "i": 150
         },
         {
           "w": "tu",
           "s": 454.25,
           "e": 454.45,
           "p": 0.99,
-          "take": 27,
+          "take": 28,
           "s0": 454.25,
-          "sel": 27,
-          "i": 149
+          "sel": 28,
+          "i": 151
         },
         {
           "w": "marca.",
           "s": 454.45,
           "e": 454.67,
           "p": 0.995,
-          "take": 27,
+          "take": 28,
           "s0": 454.45,
-          "sel": 27,
-          "i": 150
+          "sel": 28,
+          "i": 152
         }
       ],
       "text": "Así que, si quieres conocer cómo comercializar tu marca."
@@ -1757,30 +1784,30 @@
           "s": 460.35,
           "e": 460.56,
           "p": 0.34,
-          "take": 28,
+          "take": 29,
           "s0": 460,
-          "sel": 28,
-          "i": 151
+          "sel": 29,
+          "i": 153
         },
         {
           "w": "Vocare",
           "s": 460.56,
           "e": 460.88,
           "p": 0.068,
-          "take": 28,
+          "take": 29,
           "s0": 460.56,
-          "sel": 28,
-          "i": 152
+          "sel": 29,
+          "i": 154
         },
         {
           "w": "Iuris.",
           "s": 460.88,
           "e": 461.32,
           "p": 0.458,
-          "take": 28,
+          "take": 29,
           "s0": 460.88,
-          "sel": 28,
-          "i": 153
+          "sel": 29,
+          "i": 155
         }
       ],
       "text": "Siga Vocare Iuris."
@@ -1829,13 +1856,6 @@
       "at": 94.01140000000001,
       "text": "Y",
       "p": 0.349,
-      "note": "Verificar ortografía/término en subtítulo."
-    },
-    {
-      "kind": "low-confidence",
-      "at": 99.77590000000001,
-      "text": "Una",
-      "p": 0.045,
       "note": "Verificar ortografía/término en subtítulo."
     },
     {
@@ -1890,7 +1910,7 @@
       "kind": "low-confidence",
       "at": 242.7,
       "text": "Pero",
-      "p": 0.524,
+      "p": 0.536,
       "note": "Verificar ortografía/término en subtítulo."
     },
     {
@@ -1912,6 +1932,13 @@
       "at": 251,
       "text": "Sessiones.",
       "p": 0.488,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 334.18,
+      "text": "chief.",
+      "p": 0.358,
       "note": "Verificar ortografía/término en subtítulo."
     },
     {
@@ -1953,11 +1980,11 @@
   "stats": {
     "sourceDuration": 499.307,
     "sourceSpeechSpan": 446.85,
-    "outputDuration": 51.8,
-    "savedSeconds": 442.377,
-    "words": 154,
-    "wordsPerSecond": 2.705,
-    "acousticAirRemoved": 6.73
+    "outputDuration": 52.77,
+    "savedSeconds": 441.357,
+    "words": 156,
+    "wordsPerSecond": 2.692,
+    "acousticAirRemoved": 6.94
   },
   "speaker": [
     {
@@ -2151,9 +2178,9 @@
     },
     {
       "in": 243.08,
-      "out": 244.82,
+      "out": 245.12,
       "text": "Pero también puedes autorizar a terceros.",
-      "timeline": "NNNNNNNNNNNNNNNNNN",
+      "timeline": "NNNNNNNNNNNNNNNNNNNN.",
       "offCamera": 0
     },
     {
@@ -2175,6 +2202,13 @@
       "out": 254.85,
       "text": "Transparencias.",
       "timeline": "NNNNNNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 333.79,
+      "out": 334.46,
+      "text": "Sponsor chief.",
+      "timeline": "NNNNNNN",
       "offCamera": 0
     },
     {

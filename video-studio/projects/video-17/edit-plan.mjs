@@ -54,8 +54,20 @@ const shiftAfter = (t0, d) => {
   at('imagen', S('¿O')).text = 'imagen?';
   at('que', S('sabes')).text = 'qué';
   at('Y', S('sonido?')).text = 'y';
+  // entre «transferencias» y «y hasta…» va una sola palabra: «sponsorships,»
+  {
+    const tr = at('transferencias');
+    const i0 = e.captions.indexOf(tr) + 1;
+    let i1 = i0;
+    while (i1 < e.captions.length && norm(e.captions[i1].text) !== 'y') i1++;
+    const sp = e.captions[i0];
+    if (!sp || i1 === i0) throw new Error('falta la toma de sponsorships');
+    sp.text = 'sponsorships,';
+    sp.end = e.captions[i1 - 1].end;
+    e.captions.splice(i0 + 1, i1 - i0 - 1);
+  }
   // «y esta contrato de merchant» → «y hasta contratos de merchandising»
-  const y = at('Y', S('transferencias'));
+  const y = at('Y', S('sponsorships'));
   y.text = 'y';
   const nx = e.captions[e.captions.indexOf(y) + 1];
   if (nx && ['esta', 'este'].includes(norm(nx.text))) nx.text = 'hasta';
@@ -129,11 +141,11 @@ add(
   {
     type: 'stepList',
     title: 'Autoriza a terceros',
-    steps: ['Licencia', 'Cesión', 'Transferencia', 'Merchandising'],
-    at: [S('licencia'), S('cesiones'), S('transferencias'), S('merchandising')].map((t) => r(t - au - 0.05)),
+    steps: ['Licencia', 'Cesión', 'Transferencia', 'Sponsorship', 'Merchandising'],
+    at: [S('licencia'), S('cesiones'), S('transferencias'), S('sponsorships'), S('merchandising')].map((t) => r(t - au - 0.05)),
     x: 0.47,
-    y: 0.668,
-    scale: 0.82,
+    y: 0.666,
+    scale: 0.74,
     fit: true,
     start: au,
     end: until('Así'),

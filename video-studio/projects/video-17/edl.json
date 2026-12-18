@@ -257,7 +257,7 @@
     {
       "id": "s29",
       "in": 243.083,
-      "out": 244.833,
+      "out": 245.125,
       "role": "twist",
       "framing": "subtleIn",
       "move": "slowPush",
@@ -292,6 +292,15 @@
     },
     {
       "id": "s33",
+      "in": 333.792,
+      "out": 334.458,
+      "role": "context",
+      "framing": "base",
+      "move": "slowPush",
+      "note": "Sponsor chief."
+    },
+    {
+      "id": "s34",
       "in": 377.292,
       "out": 377.5,
       "role": "context",
@@ -300,16 +309,16 @@
       "note": "Y"
     },
     {
-      "id": "s34",
+      "id": "s35",
       "in": 377.708,
       "out": 379.292,
       "role": "recap",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "slowPush",
       "note": "esta contrato de Merchant Isis."
     },
     {
-      "id": "s35",
+      "id": "s36",
       "in": 452.042,
       "out": 454.875,
       "role": "context",
@@ -318,7 +327,7 @@
       "note": "Así que, si quieres conocer cómo comercializar tu marca."
     },
     {
-      "id": "s36",
+      "id": "s37",
       "in": 460.333,
       "out": 461.333,
       "role": "context",
@@ -709,12 +718,12 @@
     {
       "text": "Una",
       "start": 21.068,
-      "end": 21.232,
+      "end": 21.192,
       "emphasis": false
     },
     {
       "text": "imagen",
-      "start": 21.232,
+      "start": 21.192,
       "end": 21.792,
       "emphasis": false
     },
@@ -1087,163 +1096,169 @@
     {
       "text": "puedes",
       "start": 41.737,
-      "end": 42.077,
+      "end": 42.097,
       "emphasis": false
     },
     {
       "text": "autorizar",
-      "start": 42.077,
-      "end": 42.657,
+      "start": 42.097,
+      "end": 42.677,
       "emphasis": false
     },
     {
       "text": "a",
-      "start": 42.657,
-      "end": 42.777,
+      "start": 42.677,
+      "end": 42.797,
       "emphasis": false
     },
     {
       "text": "terceros",
       "start": 42.777,
-      "end": 43,
+      "end": 43.292,
       "emphasis": false
     },
     {
       "text": "mediante",
-      "start": 43.033,
-      "end": 43.337,
+      "start": 43.324,
+      "end": 43.628,
       "emphasis": false
     },
     {
       "text": "contratos",
-      "start": 43.337,
-      "end": 43.837,
+      "start": 43.628,
+      "end": 44.128,
       "emphasis": false
     },
     {
       "text": "de",
-      "start": 43.837,
-      "end": 43.957,
+      "start": 44.128,
+      "end": 44.248,
       "emphasis": false
     },
     {
       "text": "licencia",
-      "start": 43.897,
-      "end": 44.625,
+      "start": 44.188,
+      "end": 44.917,
       "emphasis": false
     },
     {
       "text": "cesiones",
-      "start": 44.628,
-      "end": 45.375,
+      "start": 44.92,
+      "end": 45.667,
       "emphasis": false
     },
     {
       "text": "transferencias",
-      "start": 45.394,
-      "end": 46.333,
+      "start": 45.686,
+      "end": 46.625,
+      "emphasis": false
+    },
+    {
+      "text": "sponsorships,",
+      "start": 46.643,
+      "end": 47.292,
       "emphasis": false
     },
     {
       "text": "y",
-      "start": 46.342,
-      "end": 46.542,
+      "start": 47.3,
+      "end": 47.5,
       "emphasis": false
     },
     {
       "text": "hasta",
-      "start": 46.623,
-      "end": 46.803,
+      "start": 47.582,
+      "end": 47.762,
       "emphasis": false
     },
     {
       "text": "contratos",
-      "start": 46.803,
-      "end": 47.263,
+      "start": 47.762,
+      "end": 48.222,
       "emphasis": false
     },
     {
       "text": "de",
-      "start": 47.263,
-      "end": 47.403,
+      "start": 48.222,
+      "end": 48.362,
       "emphasis": false
     },
     {
       "text": "merchandising",
-      "start": 47.403,
-      "end": 48.125,
+      "start": 48.362,
+      "end": 49.083,
       "emphasis": false
     },
     {
       "text": "Así",
-      "start": 48.133,
-      "end": 48.333,
+      "start": 49.092,
+      "end": 49.292,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 48.333,
-      "end": 48.533,
+      "start": 49.292,
+      "end": 49.492,
       "emphasis": false
     },
     {
       "text": "si",
-      "start": 48.533,
-      "end": 48.653,
+      "start": 49.492,
+      "end": 49.612,
       "emphasis": false
     },
     {
       "text": "quieres",
-      "start": 48.613,
-      "end": 48.853,
+      "start": 49.572,
+      "end": 49.812,
       "emphasis": false
     },
     {
       "text": "conocer",
-      "start": 48.853,
-      "end": 49.253,
+      "start": 49.812,
+      "end": 50.212,
       "emphasis": false
     },
     {
       "text": "cómo",
-      "start": 49.253,
-      "end": 49.653,
+      "start": 50.212,
+      "end": 50.612,
       "emphasis": false
     },
     {
       "text": "comercializar",
-      "start": 49.653,
-      "end": 50.333,
+      "start": 50.612,
+      "end": 51.292,
       "emphasis": false
     },
     {
       "text": "tu",
-      "start": 50.333,
-      "end": 50.533,
+      "start": 51.292,
+      "end": 51.492,
       "emphasis": false
     },
     {
       "text": "marca",
-      "start": 50.533,
-      "end": 50.958,
+      "start": 51.492,
+      "end": 51.917,
       "emphasis": false
     },
     {
       "text": "sigue",
-      "start": 50.975,
-      "end": 51.185,
+      "start": 51.933,
+      "end": 52.143,
       "emphasis": false
     },
     {
       "text": "Vocare",
-      "start": 51.185,
-      "end": 51.505,
+      "start": 52.143,
+      "end": 52.463,
       "emphasis": false
     },
     {
       "text": "Iuris",
-      "start": 51.505,
-      "end": 51.958,
+      "start": 52.463,
+      "end": 52.917,
       "emphasis": false
     }
   ],
@@ -1328,7 +1343,7 @@
       "y": 0.665,
       "times": {
         "palabra": 1.059,
-        "imagen": 1.846,
+        "imagen": 1.806,
         "sonido": 2.872,
         "requisitos": 6.032
       },
@@ -1413,20 +1428,22 @@
         "Licencia",
         "Cesión",
         "Transferencia",
+        "Sponsorship",
         "Merchandising"
       ],
       "at": [
-        2.6,
-        3.331,
-        4.097,
-        6.106
+        2.891,
+        3.623,
+        4.389,
+        5.346,
+        7.065
       ],
       "x": 0.47,
-      "y": 0.668,
-      "scale": 0.82,
+      "y": 0.666,
+      "scale": 0.74,
       "fit": true,
       "start": 41.247,
-      "end": 48.103,
+      "end": 49.062,
       "note": "contratos sobre la marca"
     }
   ],
