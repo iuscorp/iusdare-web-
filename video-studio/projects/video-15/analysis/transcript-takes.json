@@ -1,0 +1,1285 @@
+{
+ "model": "small",
+ "language": "es",
+ "duration": 66.456,
+ "text": "Hoy en una nueva edición de Manual de Supervencia para adultos chiquitos, edición, o no, me toca atributar y si está... La declaración anual y te diste cuenta que el monto de impuesto es menor al que pagaste? No te preocupes. Puedes solicitar la devolución del saldo favor. Primero debes ingresar al formulario virtual 709 que se encuentra en la página de las UNAT y solicitar la devolución del saldo favor. Una vez que presentes la declaración, haz clic en el enlace que sale en la constancia para pedir la devolución ya sea de primera o segunda categoría. Luego de eso el sistema genera una constancia a tu solicito, la cual deberás de guardar por si acaso. Pero ¿qué más pasa? ¿Eso es todo? No. Luego de la evaluación de tu solicitud, la zonata notificará a tu bosón electrónico lo que resuelva sobre tu solicitud. Pero, no te olvides de estar siempre teniente a la zonata en operaciones en línea con tu clavezol. Así que ya sabes, siga Vocare Iuris para más tips tributarios.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 6.86,
+   "text": "Hoy en una nueva edición de Manual de Supervencia para adultos chiquitos, edición, o no, me toca atributar y si está...",
+   "take": 0
+  },
+  {
+   "start": 6.23,
+   "end": 11.01,
+   "text": "La declaración anual y te diste cuenta que el monto de impuesto es menor al que pagaste?",
+   "take": 1
+  },
+  {
+   "start": 11.43,
+   "end": 13.71,
+   "text": "No te preocupes. Puedes solicitar la devolución del saldo favor.",
+   "take": 1
+  },
+  {
+   "start": 14.01,
+   "end": 18.67,
+   "text": "Primero debes ingresar al formulario virtual 709 que se encuentra en la página de las UNAT",
+   "take": 1
+  },
+  {
+   "start": 18.67,
+   "end": 20.61,
+   "text": "y solicitar la devolución del saldo favor.",
+   "take": 1
+  },
+  {
+   "start": 20.77,
+   "end": 26.07,
+   "text": "Una vez que presentes la declaración, haz clic en el enlace que sale en la constancia para pedir la devolución",
+   "take": 1
+  },
+  {
+   "start": 26.07,
+   "end": 28.19,
+   "text": "ya sea de primera o segunda categoría.",
+   "take": 1
+  },
+  {
+   "start": 28.45,
+   "end": 32.73,
+   "text": "Luego de eso el sistema genera una constancia a tu solicito, la cual deberás de guardar por si acaso.",
+   "take": 1
+  },
+  {
+   "start": 32.91,
+   "end": 34.29,
+   "text": "Pero ¿qué más pasa? ¿Eso es todo?",
+   "take": 1
+  },
+  {
+   "start": 34.29,
+   "end": 38.59,
+   "text": "No. Luego de la evaluación de tu solicitud, la zonata notificará a tu bosón electrónico",
+   "take": 1
+  },
+  {
+   "start": 38.59,
+   "end": 42.91,
+   "text": "lo que resuelva sobre tu solicitud. Pero, no te olvides de estar siempre teniente a",
+   "take": 1
+  },
+  {
+   "start": 42.91,
+   "end": 45.01,
+   "text": "la zonata en operaciones en línea con tu clavezol.",
+   "take": 1
+  },
+  {
+   "start": 63.35,
+   "end": 66.19,
+   "text": "Así que ya sabes, siga Vocare Iuris para más tips tributarios.",
+   "take": 2
+  }
+ ],
+ "words": [
+  {
+   "w": "Hoy",
+   "s": 0.0,
+   "e": 0.44,
+   "p": 0.616,
+   "take": 0
+  },
+  {
+   "w": "en",
+   "s": 0.44,
+   "e": 0.64,
+   "p": 0.681,
+   "take": 0
+  },
+  {
+   "w": "una",
+   "s": 0.64,
+   "e": 0.82,
+   "p": 0.966,
+   "take": 0
+  },
+  {
+   "w": "nueva",
+   "s": 0.82,
+   "e": 1.02,
+   "p": 0.978,
+   "take": 0
+  },
+  {
+   "w": "edición",
+   "s": 1.02,
+   "e": 1.38,
+   "p": 0.992,
+   "take": 0
+  },
+  {
+   "w": "de",
+   "s": 1.38,
+   "e": 1.62,
+   "p": 0.985,
+   "take": 0
+  },
+  {
+   "w": "Manual",
+   "s": 1.62,
+   "e": 2.0,
+   "p": 0.24,
+   "take": 0
+  },
+  {
+   "w": "de",
+   "s": 2.0,
+   "e": 2.18,
+   "p": 0.957,
+   "take": 0
+  },
+  {
+   "w": "Supervencia",
+   "s": 2.18,
+   "e": 2.76,
+   "p": 0.781,
+   "take": 0
+  },
+  {
+   "w": "para",
+   "s": 2.76,
+   "e": 2.94,
+   "p": 0.966,
+   "take": 0
+  },
+  {
+   "w": "adultos",
+   "s": 2.94,
+   "e": 3.32,
+   "p": 0.779,
+   "take": 0
+  },
+  {
+   "w": "chiquitos,",
+   "s": 3.32,
+   "e": 3.76,
+   "p": 0.887,
+   "take": 0
+  },
+  {
+   "w": "edición,",
+   "s": 4.04,
+   "e": 4.7,
+   "p": 0.905,
+   "take": 0
+  },
+  {
+   "w": "o",
+   "s": 5.16,
+   "e": 5.42,
+   "p": 0.848,
+   "take": 0
+  },
+  {
+   "w": "no,",
+   "s": 5.42,
+   "e": 5.56,
+   "p": 0.98,
+   "take": 0
+  },
+  {
+   "w": "me",
+   "s": 5.78,
+   "e": 5.86,
+   "p": 0.984,
+   "take": 0
+  },
+  {
+   "w": "toca",
+   "s": 5.86,
+   "e": 5.98,
+   "p": 0.995,
+   "take": 0
+  },
+  {
+   "w": "atributar",
+   "s": 5.98,
+   "e": 6.54,
+   "p": 0.804,
+   "take": 0
+  },
+  {
+   "w": "La",
+   "s": 6.48,
+   "e": 6.97,
+   "p": 0.008,
+   "take": 1
+  },
+  {
+   "w": "declaración",
+   "s": 6.97,
+   "e": 7.33,
+   "p": 0.592,
+   "take": 1
+  },
+  {
+   "w": "anual",
+   "s": 7.33,
+   "e": 7.67,
+   "p": 0.741,
+   "take": 1
+  },
+  {
+   "w": "y",
+   "s": 7.67,
+   "e": 8.03,
+   "p": 0.196,
+   "take": 1
+  },
+  {
+   "w": "te",
+   "s": 8.03,
+   "e": 8.15,
+   "p": 0.477,
+   "take": 1
+  },
+  {
+   "w": "diste",
+   "s": 8.15,
+   "e": 8.39,
+   "p": 0.762,
+   "take": 1
+  },
+  {
+   "w": "cuenta",
+   "s": 8.39,
+   "e": 8.65,
+   "p": 0.992,
+   "take": 1
+  },
+  {
+   "w": "que",
+   "s": 8.65,
+   "e": 9.21,
+   "p": 0.753,
+   "take": 1
+  },
+  {
+   "w": "el",
+   "s": 9.21,
+   "e": 9.31,
+   "p": 0.886,
+   "take": 1
+  },
+  {
+   "w": "monto",
+   "s": 9.31,
+   "e": 9.47,
+   "p": 0.768,
+   "take": 1
+  },
+  {
+   "w": "de",
+   "s": 9.47,
+   "e": 9.61,
+   "p": 0.979,
+   "take": 1
+  },
+  {
+   "w": "impuesto",
+   "s": 9.61,
+   "e": 9.85,
+   "p": 0.981,
+   "take": 1
+  },
+  {
+   "w": "es",
+   "s": 9.85,
+   "e": 10.05,
+   "p": 0.967,
+   "take": 1
+  },
+  {
+   "w": "menor",
+   "s": 10.05,
+   "e": 10.33,
+   "p": 1.0,
+   "take": 1
+  },
+  {
+   "w": "al",
+   "s": 10.33,
+   "e": 10.47,
+   "p": 0.931,
+   "take": 1
+  },
+  {
+   "w": "que",
+   "s": 10.47,
+   "e": 10.55,
+   "p": 0.973,
+   "take": 1
+  },
+  {
+   "w": "pagaste?",
+   "s": 10.55,
+   "e": 11.01,
+   "p": 0.978,
+   "take": 1
+  },
+  {
+   "w": "No",
+   "s": 11.43,
+   "e": 11.49,
+   "p": 0.818,
+   "take": 1
+  },
+  {
+   "w": "te",
+   "s": 11.49,
+   "e": 11.59,
+   "p": 0.992,
+   "take": 1
+  },
+  {
+   "w": "preocupes.",
+   "s": 11.59,
+   "e": 11.99,
+   "p": 0.977,
+   "take": 1
+  },
+  {
+   "w": "Puedes",
+   "s": 12.13,
+   "e": 12.25,
+   "p": 0.929,
+   "take": 1
+  },
+  {
+   "w": "solicitar",
+   "s": 12.25,
+   "e": 12.61,
+   "p": 0.996,
+   "take": 1
+  },
+  {
+   "w": "la",
+   "s": 12.61,
+   "e": 12.75,
+   "p": 0.993,
+   "take": 1
+  },
+  {
+   "w": "devolución",
+   "s": 12.75,
+   "e": 13.13,
+   "p": 0.975,
+   "take": 1
+  },
+  {
+   "w": "del",
+   "s": 13.13,
+   "e": 13.33,
+   "p": 0.962,
+   "take": 1
+  },
+  {
+   "w": "saldo",
+   "s": 13.33,
+   "e": 13.53,
+   "p": 0.976,
+   "take": 1
+  },
+  {
+   "w": "favor.",
+   "s": 13.53,
+   "e": 13.71,
+   "p": 0.566,
+   "take": 1
+  },
+  {
+   "w": "Primero",
+   "s": 14.01,
+   "e": 14.35,
+   "p": 0.984,
+   "take": 1
+  },
+  {
+   "w": "debes",
+   "s": 14.35,
+   "e": 14.77,
+   "p": 0.864,
+   "take": 1
+  },
+  {
+   "w": "ingresar",
+   "s": 14.77,
+   "e": 15.05,
+   "p": 0.755,
+   "take": 1
+  },
+  {
+   "w": "al",
+   "s": 15.05,
+   "e": 15.19,
+   "p": 0.939,
+   "take": 1
+  },
+  {
+   "w": "formulario",
+   "s": 15.19,
+   "e": 15.61,
+   "p": 0.971,
+   "take": 1
+  },
+  {
+   "w": "virtual",
+   "s": 15.61,
+   "e": 15.95,
+   "p": 0.966,
+   "take": 1
+  },
+  {
+   "w": "709",
+   "s": 15.95,
+   "e": 16.85,
+   "p": 0.964,
+   "take": 1
+  },
+  {
+   "w": "que",
+   "s": 16.85,
+   "e": 17.21,
+   "p": 0.674,
+   "take": 1
+  },
+  {
+   "w": "se",
+   "s": 17.21,
+   "e": 17.31,
+   "p": 0.937,
+   "take": 1
+  },
+  {
+   "w": "encuentra",
+   "s": 17.31,
+   "e": 17.57,
+   "p": 0.731,
+   "take": 1
+  },
+  {
+   "w": "en",
+   "s": 17.57,
+   "e": 17.81,
+   "p": 0.99,
+   "take": 1
+  },
+  {
+   "w": "la",
+   "s": 17.81,
+   "e": 17.87,
+   "p": 0.99,
+   "take": 1
+  },
+  {
+   "w": "página",
+   "s": 17.87,
+   "e": 18.11,
+   "p": 0.937,
+   "take": 1
+  },
+  {
+   "w": "de",
+   "s": 18.11,
+   "e": 18.27,
+   "p": 0.846,
+   "take": 1
+  },
+  {
+   "w": "las",
+   "s": 18.27,
+   "e": 18.37,
+   "p": 0.349,
+   "take": 1
+  },
+  {
+   "w": "UNAT",
+   "s": 18.37,
+   "e": 18.67,
+   "p": 0.298,
+   "take": 1
+  },
+  {
+   "w": "y",
+   "s": 18.67,
+   "e": 18.93,
+   "p": 0.504,
+   "take": 1
+  },
+  {
+   "w": "solicitar",
+   "s": 18.93,
+   "e": 19.33,
+   "p": 0.998,
+   "take": 1
+  },
+  {
+   "w": "la",
+   "s": 19.33,
+   "e": 19.49,
+   "p": 0.499,
+   "take": 1
+  },
+  {
+   "w": "devolución",
+   "s": 19.49,
+   "e": 19.89,
+   "p": 0.995,
+   "take": 1
+  },
+  {
+   "w": "del",
+   "s": 19.89,
+   "e": 20.09,
+   "p": 0.992,
+   "take": 1
+  },
+  {
+   "w": "saldo",
+   "s": 20.09,
+   "e": 20.33,
+   "p": 0.991,
+   "take": 1
+  },
+  {
+   "w": "favor.",
+   "s": 20.33,
+   "e": 20.61,
+   "p": 0.996,
+   "take": 1
+  },
+  {
+   "w": "Una",
+   "s": 20.77,
+   "e": 21.03,
+   "p": 0.987,
+   "take": 1
+  },
+  {
+   "w": "vez",
+   "s": 21.03,
+   "e": 21.19,
+   "p": 0.999,
+   "take": 1
+  },
+  {
+   "w": "que",
+   "s": 21.19,
+   "e": 21.31,
+   "p": 0.986,
+   "take": 1
+  },
+  {
+   "w": "presentes",
+   "s": 21.31,
+   "e": 21.69,
+   "p": 0.924,
+   "take": 1
+  },
+  {
+   "w": "la",
+   "s": 21.69,
+   "e": 21.81,
+   "p": 0.995,
+   "take": 1
+  },
+  {
+   "w": "declaración,",
+   "s": 21.81,
+   "e": 22.37,
+   "p": 0.998,
+   "take": 1
+  },
+  {
+   "w": "haz",
+   "s": 22.85,
+   "e": 23.01,
+   "p": 0.829,
+   "take": 1
+  },
+  {
+   "w": "clic",
+   "s": 23.01,
+   "e": 23.21,
+   "p": 0.944,
+   "take": 1
+  },
+  {
+   "w": "en",
+   "s": 23.21,
+   "e": 23.37,
+   "p": 0.942,
+   "take": 1
+  },
+  {
+   "w": "el",
+   "s": 23.37,
+   "e": 23.51,
+   "p": 0.984,
+   "take": 1
+  },
+  {
+   "w": "enlace",
+   "s": 23.51,
+   "e": 23.81,
+   "p": 0.996,
+   "take": 1
+  },
+  {
+   "w": "que",
+   "s": 23.81,
+   "e": 24.29,
+   "p": 0.911,
+   "take": 1
+  },
+  {
+   "w": "sale",
+   "s": 24.29,
+   "e": 24.41,
+   "p": 0.642,
+   "take": 1
+  },
+  {
+   "w": "en",
+   "s": 24.41,
+   "e": 24.57,
+   "p": 0.605,
+   "take": 1
+  },
+  {
+   "w": "la",
+   "s": 24.57,
+   "e": 24.59,
+   "p": 0.99,
+   "take": 1
+  },
+  {
+   "w": "constancia",
+   "s": 24.59,
+   "e": 24.99,
+   "p": 0.974,
+   "take": 1
+  },
+  {
+   "w": "para",
+   "s": 24.99,
+   "e": 25.21,
+   "p": 0.984,
+   "take": 1
+  },
+  {
+   "w": "pedir",
+   "s": 25.21,
+   "e": 25.43,
+   "p": 0.998,
+   "take": 1
+  },
+  {
+   "w": "la",
+   "s": 25.43,
+   "e": 25.59,
+   "p": 0.945,
+   "take": 1
+  },
+  {
+   "w": "devolución",
+   "s": 25.59,
+   "e": 26.07,
+   "p": 0.996,
+   "take": 1
+  },
+  {
+   "w": "ya",
+   "s": 26.07,
+   "e": 26.61,
+   "p": 0.263,
+   "take": 1
+  },
+  {
+   "w": "sea",
+   "s": 26.61,
+   "e": 26.75,
+   "p": 0.969,
+   "take": 1
+  },
+  {
+   "w": "de",
+   "s": 26.75,
+   "e": 26.89,
+   "p": 0.984,
+   "take": 1
+  },
+  {
+   "w": "primera",
+   "s": 26.89,
+   "e": 27.15,
+   "p": 0.988,
+   "take": 1
+  },
+  {
+   "w": "o",
+   "s": 27.15,
+   "e": 27.43,
+   "p": 0.957,
+   "take": 1
+  },
+  {
+   "w": "segunda",
+   "s": 27.43,
+   "e": 27.69,
+   "p": 0.979,
+   "take": 1
+  },
+  {
+   "w": "categoría.",
+   "s": 27.69,
+   "e": 28.19,
+   "p": 0.987,
+   "take": 1
+  },
+  {
+   "w": "Luego",
+   "s": 28.45,
+   "e": 28.59,
+   "p": 0.985,
+   "take": 1
+  },
+  {
+   "w": "de",
+   "s": 28.59,
+   "e": 28.75,
+   "p": 0.98,
+   "take": 1
+  },
+  {
+   "w": "eso",
+   "s": 28.75,
+   "e": 28.97,
+   "p": 0.991,
+   "take": 1
+  },
+  {
+   "w": "el",
+   "s": 28.97,
+   "e": 29.19,
+   "p": 0.744,
+   "take": 1
+  },
+  {
+   "w": "sistema",
+   "s": 29.19,
+   "e": 29.47,
+   "p": 0.985,
+   "take": 1
+  },
+  {
+   "w": "genera",
+   "s": 29.47,
+   "e": 29.89,
+   "p": 0.973,
+   "take": 1
+  },
+  {
+   "w": "una",
+   "s": 29.89,
+   "e": 30.01,
+   "p": 0.992,
+   "take": 1
+  },
+  {
+   "w": "constancia",
+   "s": 30.01,
+   "e": 30.53,
+   "p": 0.994,
+   "take": 1
+  },
+  {
+   "w": "a",
+   "s": 30.53,
+   "e": 30.69,
+   "p": 0.835,
+   "take": 1
+  },
+  {
+   "w": "tu",
+   "s": 30.69,
+   "e": 30.69,
+   "p": 0.982,
+   "take": 1
+  },
+  {
+   "w": "solicito,",
+   "s": 30.69,
+   "e": 31.15,
+   "p": 0.832,
+   "take": 1
+  },
+  {
+   "w": "la",
+   "s": 31.31,
+   "e": 31.35,
+   "p": 0.829,
+   "take": 1
+  },
+  {
+   "w": "cual",
+   "s": 31.35,
+   "e": 31.47,
+   "p": 0.995,
+   "take": 1
+  },
+  {
+   "w": "deberás",
+   "s": 31.47,
+   "e": 31.81,
+   "p": 0.979,
+   "take": 1
+  },
+  {
+   "w": "de",
+   "s": 31.81,
+   "e": 31.95,
+   "p": 0.819,
+   "take": 1
+  },
+  {
+   "w": "guardar",
+   "s": 31.95,
+   "e": 32.19,
+   "p": 0.991,
+   "take": 1
+  },
+  {
+   "w": "por",
+   "s": 32.19,
+   "e": 32.33,
+   "p": 0.993,
+   "take": 1
+  },
+  {
+   "w": "si",
+   "s": 32.33,
+   "e": 32.45,
+   "p": 0.896,
+   "take": 1
+  },
+  {
+   "w": "acaso.",
+   "s": 32.45,
+   "e": 32.73,
+   "p": 0.996,
+   "take": 1
+  },
+  {
+   "w": "Pero",
+   "s": 32.91,
+   "e": 33.15,
+   "p": 0.835,
+   "take": 1
+  },
+  {
+   "w": "¿qué",
+   "s": 33.15,
+   "e": 33.35,
+   "p": 0.575,
+   "take": 1
+  },
+  {
+   "w": "más",
+   "s": 33.35,
+   "e": 33.49,
+   "p": 0.988,
+   "take": 1
+  },
+  {
+   "w": "pasa?",
+   "s": 33.49,
+   "e": 33.75,
+   "p": 0.995,
+   "take": 1
+  },
+  {
+   "w": "¿Eso",
+   "s": 33.93,
+   "e": 34.01,
+   "p": 0.819,
+   "take": 1
+  },
+  {
+   "w": "es",
+   "s": 34.01,
+   "e": 34.17,
+   "p": 0.998,
+   "take": 1
+  },
+  {
+   "w": "todo?",
+   "s": 34.17,
+   "e": 34.29,
+   "p": 0.996,
+   "take": 1
+  },
+  {
+   "w": "No.",
+   "s": 34.29,
+   "e": 34.71,
+   "p": 0.26,
+   "take": 1
+  },
+  {
+   "w": "Luego",
+   "s": 35.09,
+   "e": 35.09,
+   "p": 0.867,
+   "take": 1
+  },
+  {
+   "w": "de",
+   "s": 35.09,
+   "e": 35.23,
+   "p": 0.961,
+   "take": 1
+  },
+  {
+   "w": "la",
+   "s": 35.23,
+   "e": 35.31,
+   "p": 0.965,
+   "take": 1
+  },
+  {
+   "w": "evaluación",
+   "s": 35.31,
+   "e": 35.65,
+   "p": 0.863,
+   "take": 1
+  },
+  {
+   "w": "de",
+   "s": 35.65,
+   "e": 35.75,
+   "p": 0.986,
+   "take": 1
+  },
+  {
+   "w": "tu",
+   "s": 35.75,
+   "e": 35.85,
+   "p": 0.947,
+   "take": 1
+  },
+  {
+   "w": "solicitud,",
+   "s": 35.85,
+   "e": 36.41,
+   "p": 0.99,
+   "take": 1
+  },
+  {
+   "w": "la",
+   "s": 36.61,
+   "e": 36.63,
+   "p": 0.66,
+   "take": 1
+  },
+  {
+   "w": "zonata",
+   "s": 36.63,
+   "e": 36.89,
+   "p": 0.487,
+   "take": 1
+  },
+  {
+   "w": "notificará",
+   "s": 36.89,
+   "e": 37.45,
+   "p": 0.703,
+   "take": 1
+  },
+  {
+   "w": "a",
+   "s": 37.45,
+   "e": 37.59,
+   "p": 0.965,
+   "take": 1
+  },
+  {
+   "w": "tu",
+   "s": 37.59,
+   "e": 37.71,
+   "p": 0.992,
+   "take": 1
+  },
+  {
+   "w": "bosón",
+   "s": 37.71,
+   "e": 37.95,
+   "p": 0.646,
+   "take": 1
+  },
+  {
+   "w": "electrónico",
+   "s": 37.95,
+   "e": 38.59,
+   "p": 0.997,
+   "take": 1
+  },
+  {
+   "w": "lo",
+   "s": 38.59,
+   "e": 39.03,
+   "p": 0.771,
+   "take": 1
+  },
+  {
+   "w": "que",
+   "s": 39.03,
+   "e": 39.15,
+   "p": 0.998,
+   "take": 1
+  },
+  {
+   "w": "resuelva",
+   "s": 39.15,
+   "e": 39.59,
+   "p": 0.964,
+   "take": 1
+  },
+  {
+   "w": "sobre",
+   "s": 39.59,
+   "e": 39.81,
+   "p": 0.995,
+   "take": 1
+  },
+  {
+   "w": "tu",
+   "s": 39.81,
+   "e": 39.97,
+   "p": 0.973,
+   "take": 1
+  },
+  {
+   "w": "solicitud.",
+   "s": 39.97,
+   "e": 40.47,
+   "p": 0.998,
+   "take": 1
+  },
+  {
+   "w": "Pero,",
+   "s": 40.69,
+   "e": 40.93,
+   "p": 0.933,
+   "take": 1
+  },
+  {
+   "w": "no",
+   "s": 41.21,
+   "e": 41.37,
+   "p": 0.992,
+   "take": 1
+  },
+  {
+   "w": "te",
+   "s": 41.37,
+   "e": 41.45,
+   "p": 0.992,
+   "take": 1
+  },
+  {
+   "w": "olvides",
+   "s": 41.45,
+   "e": 41.71,
+   "p": 0.984,
+   "take": 1
+  },
+  {
+   "w": "de",
+   "s": 41.71,
+   "e": 41.79,
+   "p": 0.805,
+   "take": 1
+  },
+  {
+   "w": "estar",
+   "s": 41.79,
+   "e": 41.93,
+   "p": 0.96,
+   "take": 1
+  },
+  {
+   "w": "siempre",
+   "s": 41.93,
+   "e": 42.13,
+   "p": 0.95,
+   "take": 1
+  },
+  {
+   "w": "teniente",
+   "s": 42.13,
+   "e": 42.61,
+   "p": 0.753,
+   "take": 1
+  },
+  {
+   "w": "a",
+   "s": 42.61,
+   "e": 42.91,
+   "p": 0.72,
+   "take": 1
+  },
+  {
+   "w": "la",
+   "s": 42.91,
+   "e": 42.99,
+   "p": 0.946,
+   "take": 1
+  },
+  {
+   "w": "zonata",
+   "s": 42.99,
+   "e": 43.31,
+   "p": 0.964,
+   "take": 1
+  },
+  {
+   "w": "en",
+   "s": 43.31,
+   "e": 43.45,
+   "p": 0.976,
+   "take": 1
+  },
+  {
+   "w": "operaciones",
+   "s": 43.45,
+   "e": 43.89,
+   "p": 0.965,
+   "take": 1
+  },
+  {
+   "w": "en",
+   "s": 43.89,
+   "e": 44.07,
+   "p": 0.972,
+   "take": 1
+  },
+  {
+   "w": "línea",
+   "s": 44.07,
+   "e": 44.29,
+   "p": 0.988,
+   "take": 1
+  },
+  {
+   "w": "con",
+   "s": 44.29,
+   "e": 44.47,
+   "p": 0.966,
+   "take": 1
+  },
+  {
+   "w": "tu",
+   "s": 44.47,
+   "e": 44.57,
+   "p": 0.983,
+   "take": 1
+  },
+  {
+   "w": "clavezol.",
+   "s": 44.57,
+   "e": 45.01,
+   "p": 0.763,
+   "take": 1
+  },
+  {
+   "w": "Así",
+   "s": 63.6,
+   "e": 63.83,
+   "p": 0.13,
+   "take": 2
+  },
+  {
+   "w": "que",
+   "s": 63.83,
+   "e": 63.97,
+   "p": 0.995,
+   "take": 2
+  },
+  {
+   "w": "ya",
+   "s": 63.97,
+   "e": 64.05,
+   "p": 0.935,
+   "take": 2
+  },
+  {
+   "w": "sabes,",
+   "s": 64.05,
+   "e": 64.33,
+   "p": 0.796,
+   "take": 2
+  },
+  {
+   "w": "siga",
+   "s": 64.53,
+   "e": 64.67,
+   "p": 0.908,
+   "take": 2
+  },
+  {
+   "w": "Vocare",
+   "s": 64.67,
+   "e": 64.93,
+   "p": 0.104,
+   "take": 2
+  },
+  {
+   "w": "Iuris",
+   "s": 64.93,
+   "e": 65.21,
+   "p": 0.63,
+   "take": 2
+  },
+  {
+   "w": "para",
+   "s": 65.21,
+   "e": 65.39,
+   "p": 0.956,
+   "take": 2
+  },
+  {
+   "w": "más",
+   "s": 65.39,
+   "e": 65.55,
+   "p": 0.847,
+   "take": 2
+  },
+  {
+   "w": "tips",
+   "s": 65.55,
+   "e": 65.71,
+   "p": 0.785,
+   "take": 2
+  },
+  {
+   "w": "tributarios.",
+   "s": 65.71,
+   "e": 66.19,
+   "p": 0.934,
+   "take": 2
+  }
+ ]
+}

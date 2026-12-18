@@ -1,0 +1,170 @@
+{
+  "checks": [
+    {
+      "name": "Resolución",
+      "ok": true,
+      "level": "ok",
+      "detail": "1080x1920 (revisión)"
+    },
+    {
+      "name": "Bitrate de video",
+      "ok": false,
+      "level": "warn",
+      "detail": "4.8 Mbps"
+    },
+    {
+      "name": "Espacio de color",
+      "ok": true,
+      "level": "ok",
+      "detail": "yuv420p · bt709 · rango tv (esperado bt709/tv como el original)"
+    },
+    {
+      "name": "FPS",
+      "ok": true,
+      "level": "ok",
+      "detail": "30 (footage 30)"
+    },
+    {
+      "name": "Duración",
+      "ok": true,
+      "level": "ok",
+      "detail": "42.90 s (EDL 42.83 s)"
+    },
+    {
+      "name": "Fotogramas negros",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Loudness",
+      "ok": true,
+      "level": "ok",
+      "detail": "-14 LUFS (objetivo −14 ±1)"
+    },
+    {
+      "name": "True peak",
+      "ok": true,
+      "level": "ok",
+      "detail": "-1.5 dBFS"
+    },
+    {
+      "name": "Silencios residuales (>0.6 s)",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Primera palabra en el frame 0",
+      "ok": false,
+      "level": "warn",
+      "detail": "5.56 s"
+    },
+    {
+      "name": "Sincronía de subtítulos",
+      "ok": false,
+      "level": "warn",
+      "detail": "mediana -90 ms, p90 |130| ms, 137/153 palabras alineadas"
+    },
+    {
+      "name": "Ortografía / términos",
+      "ok": false,
+      "level": "warn",
+      "detail": "16 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+    }
+  ],
+  "sync": {
+    "matched": 137,
+    "total": 153,
+    "medianOffset": -0.08999999999999986,
+    "p90AbsOffset": 0.13000000000000078,
+    "mismatches": [
+      {
+        "at": 7.117,
+        "caption": "diste",
+        "heard": "y te hice cuenta"
+      },
+      {
+        "at": 11.997,
+        "caption": "a favor",
+        "heard": "del saldo favor."
+      },
+      {
+        "at": 13.07,
+        "caption": "ingresar",
+        "heard": "debes regresar al"
+      },
+      {
+        "at": 16.21,
+        "caption": "de",
+        "heard": "en la página del azunat"
+      },
+      {
+        "at": 16.47,
+        "caption": "SUNAT",
+        "heard": "página del azunat y"
+      },
+      {
+        "at": 18.297,
+        "caption": "a favor",
+        "heard": "del saldo favor. Una"
+      },
+      {
+        "at": 28.63,
+        "caption": "si",
+        "heard": "de guardar por su casa."
+      },
+      {
+        "at": 28.75,
+        "caption": "acaso",
+        "heard": "guardar por su casa. Pero,"
+      },
+      {
+        "at": 32.477,
+        "caption": "la",
+        "heard": "el asunat te notificará"
+      },
+      {
+        "at": 32.527,
+        "caption": "SUNAT",
+        "heard": "el asunat te notificará"
+      },
+      {
+        "at": 33.577,
+        "caption": "buzón",
+        "heard": "a tu bossón electrónico"
+      },
+      {
+        "at": 37.81,
+        "caption": "a",
+        "heard": "pendiente al asunat"
+      },
+      {
+        "at": 38.11,
+        "caption": "la",
+        "heard": "al asunat"
+      },
+      {
+        "at": 38.19,
+        "caption": "SUNAT",
+        "heard": "al asunat en"
+      },
+      {
+        "at": 40.21,
+        "caption": "Así",
+        "heard": "clave sol. que ya sabes,"
+      },
+      {
+        "at": 41.03,
+        "caption": "sigue",
+        "heard": "sabes, siga Vocare"
+      }
+    ]
+  },
+  "loudness": {
+    "integratedLufs": -14,
+    "lra": 2.1,
+    "truePeakDb": -1.5
+  },
+  "file": "/home/user/iusdare-web-/video-studio/previews/video-15/video-15-preview.mp4"
+}

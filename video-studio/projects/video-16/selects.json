@@ -1,0 +1,6 @@
+[
+ {"in": 0.0, "out": 13.9, "note": "Intro + contexto: ¿Hiciste la declaración anual…? No te preocupes, puedes solicitar la devolución del saldo a favor."},
+ {"in": 40.6, "out": 40.98, "note": "«Pero,» (enlaza directo con la pregunta)"},
+ {"in": 46.2, "out": 63.7, "note": "¿puedo solicitar la devolución a mi cuenta? … número de orden de la solicitud."},
+ {"in": 63.7, "out": 66.45, "note": "CTA"}
+]

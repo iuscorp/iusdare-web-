@@ -1,0 +1,28 @@
+{
+  "slug": "video-17",
+  "title": "Video 17 (Esther)",
+  "createdAt": "2026-12-17T17:04:36.232Z",
+  "raw": "footage/raw/video-17/raw.mov",
+  "proxy": "footage/video-17/source.mp4",
+  "status": "preview-renderizado",
+  "workflow": [
+    "ANÁLISIS",
+    "ESTRUCTURA NARRATIVA",
+    "CÓDIGOS NATIVOS",
+    "CANVAS VISUAL",
+    "APROBACIÓN",
+    "EDICIÓN COMPLETA",
+    "CONTROL DE CALIDAD",
+    "EXPORTACIÓN"
+  ],
+  "approval": {
+    "approved": false,
+    "approvedAt": null,
+    "notes": []
+  },
+  "lastRender": {
+    "file": "../previews/video-17/video-17-preview.mp4",
+    "at": "2026-12-18T14:47:01.268Z",
+    "preview": true
+  }
+}

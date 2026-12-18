@@ -1,0 +1,17 @@
+{
+ "_info": "video-12 régimen CAS",
+ "corrections": [
+  {
+   "match": "cas",
+   "replace": [
+    "CAS"
+   ]
+  },
+  {
+   "match": "tc",
+   "replace": [
+    "TC"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+  "checks": [
+    {
+      "name": "Resolución",
+      "ok": true,
+      "level": "ok",
+      "detail": "1080x1920 (revisión)"
+    },
+    {
+      "name": "Bitrate de video",
+      "ok": true,
+      "level": "ok",
+      "detail": "7.4 Mbps"
+    },
+    {
+      "name": "Espacio de color",
+      "ok": true,
+      "level": "ok",
+      "detail": "yuv420p · bt709 · rango tv (esperado bt709/tv como el original)"
+    },
+    {
+      "name": "FPS",
+      "ok": true,
+      "level": "ok",
+      "detail": "24 (footage 24)"
+    },
+    {
+      "name": "Duración",
+      "ok": true,
+      "level": "ok",
+      "detail": "53.00 s (EDL 52.92 s)"
+    },
+    {
+      "name": "Fotogramas negros",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Loudness",
+      "ok": true,
+      "level": "ok",
+      "detail": "-14 LUFS (objetivo −14 ±1)"
+    },
+    {
+      "name": "True peak",
+      "ok": true,
+      "level": "ok",
+      "detail": "-1.4 dBFS"
+    },
+    {
+      "name": "Silencios residuales (>0.6 s)",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Primera palabra en el frame 0",
+      "ok": true,
+      "level": "ok",
+      "detail": "0.01 s"
+    },
+    {
+      "name": "Sincronía de subtítulos",
+      "ok": true,
+      "level": "ok",
+      "detail": "mediana 0 ms, p90 |88| ms, 110/154 palabras alineadas"
+    },
+    {
+      "name": "Ortografía / términos",
+      "ok": false,
+      "level": "warn",
+      "detail": "44 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+    }
+  ],
+  "sync": {
+    "matched": 110,
+    "total": 154,
+    "medianOffset": 0,
+    "p90AbsOffset": 0.08799999999999919,
+    "mismatches": [
+      {
+        "at": 20.445,
+        "caption": "palabra",
+        "heard": "de una."
+      },
+      {
+        "at": 21.068,
+        "caption": "Una",
+        "heard": "(nada)"
+      },
+      {
+        "at": 21.192,
+        "caption": "imagen",
+        "heard": "(nada)"
+      },
+      {
+        "at": 21.778,
+        "caption": "Incluso",
+        "heard": "(nada)"
+      },
+      {
+        "at": 22.258,
+        "caption": "sonidos",
+        "heard": "(nada)"
+      },
+      {
+        "at": 22.618,
+        "caption": "que",
+        "heard": "(nada)"
+      },
+      {
+        "at": 22.798,
+        "caption": "permitan",
+        "heard": "(nada)"
+      },
+      {
+        "at": 23.218,
+        "caption": "reconocer",
+        "heard": "(nada)"
+      },
+      {
+        "at": 23.818,
+        "caption": "tu",
+        "heard": "(nada)"
+      },
+      {
+        "at": 23.978,
+        "caption": "marca",
+        "heard": "(nada)"
+      },
+      {
+        "at": 24.351,
+        "caption": "Siempre",
+        "heard": "(nada)"
+      },
+      {
+        "at": 24.618,
+        "caption": "que",
+        "heard": "(nada)"
+      },
+      {
+        "at": 24.738,
+        "caption": "cumplan",
+        "heard": "(nada)"
+      },
+      {
+        "at": 25.118,
+        "caption": "con",
+        "heard": "(nada)"
+      },
+      {
+        "at": 25.298,
+        "caption": "los",
+        "heard": "(nada)"
+      },
+      {
+        "at": 25.418,
+        "caption": "requisitos",
+        "heard": "Por"
+      },
+      {
+        "at": 25.878,
+        "caption": "legales",
+        "heard": "Por ejemplo,"
+      },
+      {
+        "at": 26.387,
+        "caption": "Por",
+        "heard": "ejemplo,"
+      },
+      {
+        "at": 31.64,
+        "caption": "Es",
+        "heard": "Esa identidad"
+      },
+      {
+        "at": 40.48,
+        "caption": "y",
+        "heard": "producto."
+      },
+      {
+        "at": 40.74,
+        "caption": "servicios",
+        "heard": "(nada)"
+      },
+      {
+        "at": 41.247,
+        "caption": "Pero",
+        "heard": "(nada)"
+      },
+      {
+        "at": 41.397,
+        "caption": "también",
+        "heard": "(nada)"
+      },
+      {
+        "at": 41.737,
+        "caption": "puedes",
+        "heard": "(nada)"
+      },
+      {
+        "at": 42.097,
+        "caption": "autorizar",
+        "heard": "(nada)"
+      },
+      {
+        "at": 42.677,
+        "caption": "a",
+        "heard": "(nada)"
+      },
+      {
+        "at": 42.777,
+        "caption": "terceros",
+        "heard": "(nada)"
+      },
+      {
+        "at": 43.324,
+        "caption": "mediante",
+        "heard": "(nada)"
+      },
+      {
+        "at": 43.628,
+        "caption": "contratos",
+        "heard": "(nada)"
+      },
+      {
+        "at": 44.128,
+        "caption": "de",
+        "heard": "(nada)"
+      },
+      {
+        "at": 44.188,
+        "caption": "licencia",
+        "heard": "(nada)"
+      },
+      {
+        "at": 44.92,
+        "caption": "cesiones",
+        "heard": "(nada)"
+      },
+      {
+        "at": 45.686,
+        "caption": "transferencias",
+        "heard": "(nada)"
+      },
+      {
+        "at": 46.643,
+        "caption": "sponsorships,",
+        "heard": "(nada)"
+      },
+      {
+        "at": 47.3,
+        "caption": "y",
+        "heard": "(nada)"
+      },
+      {
+        "at": 47.582,
+        "caption": "hasta",
+        "heard": "(nada)"
+      },
+      {
+        "at": 47.762,
+        "caption": "contratos",
+        "heard": "(nada)"
+      },
+      {
+        "at": 48.222,
+        "caption": "de",
+        "heard": "(nada)"
+      },
+      {
+        "at": 48.362,
+        "caption": "merchandising",
+        "heard": "(nada)"
+      },
+      {
+        "at": 49.092,
+        "caption": "Así",
+        "heard": "(nada)"
+      },
+      {
+        "at": 49.292,
+        "caption": "que",
+        "heard": "Vocare"
+      },
+      {
+        "at": 49.492,
+        "caption": "si",
+        "heard": "Vocare"
+      },
+      {
+        "at": 49.572,
+        "caption": "quieres",
+        "heard": "Vocare"
+      },
+      {
+        "at": 49.812,
+        "caption": "conocer",
+        "heard": "Vocare"
+      }
+    ]
+  },
+  "loudness": {
+    "integratedLufs": -14,
+    "lra": 4.4,
+    "truePeakDb": -1.4
+  },
+  "file": "/home/user/iusdare-web-/video-studio/previews/video-17/video-17-preview.mp4"
+}

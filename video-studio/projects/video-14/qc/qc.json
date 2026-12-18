@@ -1,0 +1,165 @@
+{
+  "checks": [
+    {
+      "name": "Resolución",
+      "ok": true,
+      "level": "ok",
+      "detail": "1080x1920 (revisión)"
+    },
+    {
+      "name": "Bitrate de video",
+      "ok": true,
+      "level": "ok",
+      "detail": "10.3 Mbps"
+    },
+    {
+      "name": "Espacio de color",
+      "ok": true,
+      "level": "ok",
+      "detail": "yuv420p · bt709 · rango tv (esperado bt709/tv como el original)"
+    },
+    {
+      "name": "FPS",
+      "ok": true,
+      "level": "ok",
+      "detail": "30 (footage 30)"
+    },
+    {
+      "name": "Duración",
+      "ok": true,
+      "level": "ok",
+      "detail": "46.10 s (EDL 46.07 s)"
+    },
+    {
+      "name": "Fotogramas negros",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Loudness",
+      "ok": true,
+      "level": "ok",
+      "detail": "-14 LUFS (objetivo −14 ±1)"
+    },
+    {
+      "name": "True peak",
+      "ok": true,
+      "level": "ok",
+      "detail": "-1.5 dBFS"
+    },
+    {
+      "name": "Silencios residuales (>0.6 s)",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Primera palabra en el frame 0",
+      "ok": false,
+      "level": "warn",
+      "detail": "5.62 s"
+    },
+    {
+      "name": "Sincronía de subtítulos",
+      "ok": true,
+      "level": "ok",
+      "detail": "mediana 33 ms, p90 |100| ms, 105/120 palabras alineadas"
+    },
+    {
+      "name": "Ortografía / términos",
+      "ok": false,
+      "level": "warn",
+      "detail": "15 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+    }
+  ],
+  "sync": {
+    "matched": 105,
+    "total": 120,
+    "medianOffset": 0.03300000000000125,
+    "p90AbsOffset": 0.10000000000000142,
+    "mismatches": [
+      {
+        "at": 5.623,
+        "caption": "Sí",
+        "heard": "y hay tres"
+      },
+      {
+        "at": 8.637,
+        "caption": "Es flagrancia",
+        "heard": "es flagranceses"
+      },
+      {
+        "at": 9.237,
+        "caption": "si",
+        "heard": "que sorprenden"
+      },
+      {
+        "at": 9.397,
+        "caption": "te",
+        "heard": "que sorprenden"
+      },
+      {
+        "at": 12.3,
+        "caption": "te ve",
+        "heard": "te ve sacando"
+      },
+      {
+        "at": 19.333,
+        "caption": "Serenazgo",
+        "heard": "trenazgo"
+      },
+      {
+        "at": 26.263,
+        "caption": "Te",
+        "heard": "se encuentra un"
+      },
+      {
+        "at": 30.54,
+        "caption": "utilizadas",
+        "heard": "Y"
+      },
+      {
+        "at": 31.26,
+        "caption": "Si bien",
+        "heard": "Y bien, no"
+      },
+      {
+        "at": 36.183,
+        "caption": "Sí",
+        "heard": "sin necesitar"
+      },
+      {
+        "at": 39.617,
+        "caption": "Sigue",
+        "heard": "Y a Vocare Iuris."
+      },
+      {
+        "at": 41.573,
+        "caption": "aún",
+        "heard": "más"
+      },
+      {
+        "at": 42.233,
+        "caption": "tus",
+        "heard": "más sobre tu derecho igual"
+      },
+      {
+        "at": 42.68,
+        "caption": "Y",
+        "heard": "derecho igual a este video"
+      },
+      {
+        "at": 42.95,
+        "caption": "guarda",
+        "heard": "igual a este video"
+      }
+    ]
+  },
+  "loudness": {
+    "integratedLufs": -14,
+    "lra": 3.7,
+    "truePeakDb": -1.5
+  },
+  "file": "/home/user/iusdare-web-/video-studio/previews/video-14/video-14-preview.mp4"
+}
