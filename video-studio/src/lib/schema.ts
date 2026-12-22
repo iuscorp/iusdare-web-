@@ -147,6 +147,8 @@ export const overlaySchema = z.discriminatedUnion('type', [
   /** balanza productos vs marca · tipos de signo · ejemplos sonido/imagen (video de marcas) */
   z.object({...base, type: z.literal('valueScale'), times: z.record(z.string(), z.number()).optional()}),
   z.object({...base, type: z.literal('signTypes'), times: z.record(z.string(), z.number()).optional()}),
+  z.object({...base, type: z.literal('timeline'), points: z.array(z.object({label: z.string(), sub: z.string().optional()})), at: z.array(z.number()).optional(), span: z.object({from: z.number(), to: z.number(), label: z.string(), at: z.number().optional()}).optional(), scale: z.number().optional()}),
+  z.object({...base, type: z.literal('signRefusal'), title: z.string().optional(), left: z.string().optional(), right: z.string().optional(), refuseLabel: z.string().optional(), times: z.record(z.string(), z.number()).optional(), scale: z.number().optional()}),
   z.object({...base, type: z.literal('soundImage'), times: z.record(z.string(), z.number()).optional()}),
   /** transición a pantalla completa (fondo de la serie): oficina SUNAT → teléfono con el Formulario 709 */
   z.object({...base, type: z.literal('tramite709'), bg: z.string(), title: z.string().optional(), times: z.record(z.string(), z.number())}),

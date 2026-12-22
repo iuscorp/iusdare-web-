@@ -7,6 +7,7 @@ import {CarScene} from './CarScene';
 import {ChaseScene, HookTitle} from './ChaseScene';
 import {Form709, HoloScreen, SeriesIntro, Tramite709Scene} from './Tributar';
 import {SignTypes, SoundImage, ValueScale} from './Marca';
+import {SignRefusal, Timeline} from './Divorce';
 import {BrushPaint, LedSign, RubberStamp} from './PaintFx';
 import {LawCard} from './LawCard';
 import {LawPage} from './LawPage';
@@ -40,6 +41,10 @@ export const renderOverlay = (o: Overlay, durationInFrames: number) => {
       return <SeriesIntro times={o.times} durationInFrames={durationInFrames} />;
     case 'valueScale':
       return <ValueScale times={o.times} durationInFrames={durationInFrames} {...clean(pos)} />;
+    case 'timeline':
+      return <Timeline points={o.points} at={o.at} span={o.span} scale={o.scale} durationInFrames={durationInFrames} {...clean(pos)} />;
+    case 'signRefusal':
+      return <SignRefusal title={o.title} left={o.left} right={o.right} refuseLabel={o.refuseLabel} times={o.times} scale={o.scale} durationInFrames={durationInFrames} {...clean(pos)} />;
     case 'signTypes':
       return <SignTypes times={o.times} durationInFrames={durationInFrames} {...clean(pos)} />;
     case 'soundImage':

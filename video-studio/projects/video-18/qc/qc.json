@@ -1,0 +1,135 @@
+{
+  "checks": [
+    {
+      "name": "Resolución",
+      "ok": true,
+      "level": "ok",
+      "detail": "1080x1920 (revisión)"
+    },
+    {
+      "name": "Bitrate de video",
+      "ok": true,
+      "level": "ok",
+      "detail": "8.0 Mbps"
+    },
+    {
+      "name": "Espacio de color",
+      "ok": true,
+      "level": "ok",
+      "detail": "yuv420p · bt709 · rango tv (esperado bt709/tv como el original)"
+    },
+    {
+      "name": "FPS",
+      "ok": true,
+      "level": "ok",
+      "detail": "30 (footage 30)"
+    },
+    {
+      "name": "Duración",
+      "ok": true,
+      "level": "ok",
+      "detail": "44.80 s (EDL 44.73 s)"
+    },
+    {
+      "name": "Fotogramas negros",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Loudness",
+      "ok": true,
+      "level": "ok",
+      "detail": "-14 LUFS (objetivo −14 ±1)"
+    },
+    {
+      "name": "True peak",
+      "ok": true,
+      "level": "ok",
+      "detail": "-1.4 dBFS"
+    },
+    {
+      "name": "Silencios residuales (>0.6 s)",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Primera palabra en el frame 0",
+      "ok": true,
+      "level": "ok",
+      "detail": "0.03 s"
+    },
+    {
+      "name": "Sincronía de subtítulos",
+      "ok": true,
+      "level": "ok",
+      "detail": "mediana -3 ms, p90 |73| ms, 129/138 palabras alineadas"
+    },
+    {
+      "name": "Ortografía / términos",
+      "ok": true,
+      "level": "ok",
+      "detail": "9 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+    }
+  ],
+  "sync": {
+    "matched": 129,
+    "total": 138,
+    "medianOffset": -0.0030000000000001137,
+    "p90AbsOffset": 0.0730000000000004,
+    "mismatches": [
+      {
+        "at": 9.11,
+        "caption": "se niega",
+        "heard": "Brad Pitt tenía a"
+      },
+      {
+        "at": 10.093,
+        "caption": "En",
+        "heard": "legislación,"
+      },
+      {
+        "at": 10.25,
+        "caption": "nuestra",
+        "heard": "legislación,"
+      },
+      {
+        "at": 12.323,
+        "caption": "cónyuges",
+        "heard": "uno de los conjugues"
+      },
+      {
+        "at": 20.744,
+        "caption": "Por",
+        "heard": "ejemplo,"
+      },
+      {
+        "at": 20.83,
+        "caption": "ejemplo",
+        "heard": "(nada)"
+      },
+      {
+        "at": 30.844,
+        "caption": "y",
+        "heard": "peleas"
+      },
+      {
+        "at": 38.037,
+        "caption": "esté",
+        "heard": "aunque no sea de acuerdo."
+      },
+      {
+        "at": 39.47,
+        "caption": "seis",
+        "heard": "tenían 6"
+      }
+    ]
+  },
+  "loudness": {
+    "integratedLufs": -14,
+    "lra": 3.7,
+    "truePeakDb": -1.4
+  },
+  "file": "/home/user/iusdare-web-/video-studio/previews/video-18/video-18-preview.mp4"
+}
