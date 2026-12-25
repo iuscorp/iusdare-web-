@@ -1,6 +1,6 @@
 /** Validación ligera del EDL en Node (el esquema completo zod se aplica en Remotion). */
 const TYPES = ['sticker', 'lawCard', 'selectionLabel', 'documentCover', 'logoBadge', 'photoCard', 'cutout', 'bottles', 'carScene', 'chaseScene', 'hookTitle', 'seriesIntro', 'holoScreen', 'form709', 'tramite709', 'valueScale', 'signTypes', 'timeline', 'signRefusal', 'soundImage', 'brushPaint', 'rubberStamp', 'ledSign', 'flash', 'lawPage', 'backgroundPlate', 'bigLetter', 'denyMark', 'verdictStamp', 'stepList', 'comparison', 'emojiEquation', 'kineticWord', 'revealTitle', 'textBadge'];
-const SFX = ['pop', 'click', 'poi', 'kiran', 'fahhh', 'riser', 'stamp', 'whoosh', 'type', 'ding', 'boom', 'swish', 'snap', 'hit', 'drop', 'scratch', 'shutter'];
+const SFX = ['pop', 'click', 'poi', 'kiran', 'fahhh', 'riser', 'stamp', 'whoosh', 'type', 'ding', 'boom', 'swish', 'snap', 'hit', 'drop', 'scratch', 'shutter', 'gear', 'tap', 'flicker', 'flash', 'digital', 'charge', 'charge-taps', 'shutter-clicks', 'swoosh-x2', 'click-soft', 'ui-tone', 'notification', 'taco-bell', 'undertaker', 'bruh', 'crowd-shocked', 'spongebob-sad', 'wrong-buzzer', 'bonk', 'door-knock'];
 
 export const edlSchemaCheck = (edl) => {
   const errs = [];

@@ -58,19 +58,24 @@ Cualquier recurso con `"behindPerson": true` se dibuja entre el fondo y el prese
 MediaPipe selfie_multiclass, ~5 min por 30 s de video en CPU) y lo registran en `edl.personMatte`.
 
 ## SFX — paleta Vocare Iuris (`public/sfx/`)
+Sonidos **originales** elegidos por el equipo (packs de TikTok, extraídos y normalizados; marcados `.custom`).
+Usar primero estos; los sintetizados (`pop`, `ding`, `stamp`, `poi`, `kiran`, `riser`, `snap`, `hit`, `drop`, `scratch`) quedan de reserva.
+
 | Sonido | Uso en la edición |
 |---|---|
-| `pop` | aparición de stickers |
-| `click` | etiquetas seleccionadas / cursor |
-| `poi` | negaciones (❌), rebotes cómicos |
-| `kiran` | revelación positiva, palabra clave (p. ej. «VOLUNTARIO») |
-| `riser` | sube la tensión ~1.5 s y desemboca en el veredicto |
-| `stamp` | golpe del sello «ESO ES ILEGAL» |
-| `fahhh` | reacción tras el veredicto o un dato indignante |
-| `whoosh`, `swish`, `type`, `ding`, `boom` | secundarios, usar con moderación |
+| `whoosh` (swoosh suave), `swish` (swoosh corto), `swoosh-x2` | transiciones, entrada de recursos |
+| `charge` (carga + swoosh), `charge-taps` | antes de una revelación o un bloque nuevo |
+| `click` (select moderno), `click-soft`, `tap` | ítems de lista, etiquetas, textos |
+| `gear` | mecanismo, «paso a paso», procedimiento |
+| `shutter` (clic de cámara), `shutter-clicks`, `flash`, `flicker` | documentos, normas, capturas, «evidencia» |
+| `digital`, `ui-tone`, `notification` | datos, respuesta, aviso |
+| `type` (tecleo) | texto que se escribe en pantalla |
+| `boom` (explosión) | golpe fuerte, con moderación |
+| `taco-bell` (bong) | remate seco, dato contundente |
+| `undertaker` (campana) | algo grave, sanción |
+| `fahhh`, `bruh`, `bonk`, `wrong-buzzer`, `crowd-shocked`, `spongebob-sad`, `door-knock` | memes: humor puntual (máx. 1–2 por video) |
 
-Los archivos son **aproximaciones sintetizadas**. Para usar los originales de Vocare Iuris:
-`npm run sfx:import -- ruta/al/fahhh.mp3 fahhh` (convierte, normaliza y protege de `npm run sfx`).
+Para añadir otro original: `npm run sfx:import -- ruta/al/archivo.mp3 <nombre>`.
 
 ## Tipografías
 | Uso | Fuente | Familia CSS |

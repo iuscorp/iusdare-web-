@@ -177,7 +177,7 @@ export const overlaySchema = z.discriminatedUnion('type', [
 ]);
 
 export const sfxSchema = z.object({
-  name: z.enum(['pop', 'click', 'poi', 'kiran', 'fahhh', 'riser', 'stamp', 'whoosh', 'type', 'ding', 'boom', 'swish', 'snap', 'hit', 'drop', 'scratch', 'shutter']),
+  name: z.enum(['pop', 'click', 'poi', 'kiran', 'fahhh', 'riser', 'stamp', 'whoosh', 'type', 'ding', 'boom', 'swish', 'snap', 'hit', 'drop', 'scratch', 'shutter', 'gear', 'tap', 'flicker', 'flash', 'digital', 'charge', 'charge-taps', 'shutter-clicks', 'swoosh-x2', 'click-soft', 'ui-tone', 'notification', 'taco-bell', 'undertaker', 'bruh', 'crowd-shocked', 'spongebob-sad', 'wrong-buzzer', 'bonk', 'door-knock']),
   at: z.number(),
   volumeDb: z.number().default(-14),
 });

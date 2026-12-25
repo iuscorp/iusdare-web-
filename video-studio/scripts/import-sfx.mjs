@@ -11,7 +11,7 @@ import path from 'node:path';
 import {run} from './lib/ff.mjs';
 import {PUBLIC_DIR, parseArgs} from './lib/paths.mjs';
 
-const NAMES = ['pop', 'click', 'poi', 'kiran', 'fahhh', 'riser', 'stamp', 'whoosh', 'swish', 'type', 'ding', 'boom'];
+const NAMES = ['pop', 'click', 'poi', 'kiran', 'fahhh', 'riser', 'stamp', 'whoosh', 'swish', 'type', 'ding', 'boom', 'snap', 'hit', 'drop', 'scratch', 'shutter', 'gear', 'tap', 'flicker', 'flash', 'digital', 'charge', 'charge-taps', 'shutter-clicks', 'swoosh-x2', 'click-soft', 'ui-tone', 'notification', 'taco-bell', 'undertaker', 'bruh', 'crowd-shocked', 'spongebob-sad', 'wrong-buzzer', 'bonk', 'door-knock'];
 const [src, name] = parseArgs()._;
 if (!src || !NAMES.includes(name)) {
   console.error(`Uso: npm run sfx:import -- <archivo> <${NAMES.join('|')}>`);

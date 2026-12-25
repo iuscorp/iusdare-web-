@@ -129,24 +129,25 @@ e.segments.forEach((s, i) => {
 e.segments[e.segments.length - 1].move = 'none';
 overlays.sort((a, b) => a.start - b.start);
 e.overlays = overlays;
-// efectos de sonido: PEDIDOS por el usuario para este video (excepción a la regla general sin SFX)
+// efectos de sonido: paleta ORIGINAL (packs elegidos por el equipo)
 {
   const fx = [];
   const add = (name, at, volumeDb) => fx.push({name, at: r(at), volumeDb});
   const ov = e.overlays.filter((o) => o.type !== 'flash');
-  e.overlays.filter((o) => o.type === 'flash').forEach((o) => add('whoosh', o.start, -19));
+  e.overlays.filter((o) => o.type === 'flash').forEach((o) => add('whoosh', o.start - 0.08, -20));
   ov.forEach((o) => {
-    if (o.type === 'stepList') (o.at ?? []).forEach((t) => add('pop', (o.start > 0 ? o.start : 0) + t, -17));
-    if (o.type === 'lawCard' || o.type === 'lawPage') add('swish', o.start, -19);
-    if (o.type === 'textBadge') add('click', o.start, -16);
+    if (o.type === 'stepList') (o.at ?? []).forEach((t) => add('click', (o.start > 0 ? o.start : 0) + t, -12));
+    if (o.type === 'lawCard') add('shutter', o.start + 0.05, -20);
+    if (o.type === 'lawPage') add('flash', o.start, -13);
+    if (o.type === 'textBadge') add('tap', o.start, -9);
   });
-  add('hit', S('negarse') + 0.05, -21);
-  add('ding', S('nada', S('sencilla')), -20);
-  add('boom', S('grave'), -20);
-  add('pop', S('Vocare'), -17);
-  // si un recurso entra junto a un whoosh, no se dobla con swish
-  e.sfx = fx.filter((x) => !(x.name === 'swish' && fx.some((y) => y.name === 'whoosh' && Math.abs(y.at - x.at) < 0.15))).sort((a, b) => a.at - b.at);
+  add('taco-bell', S('negarse') + 0.05, -24);
+  add('ui-tone', S('nada', S('sencilla')), -22);
+  add('undertaker', S('grave'), -24);
+  add('gear', S('paso'), -13);
+  e.sfx = fx.sort((a, b) => a.at - b.at);
 }
+
 e.colorPreset = 'none';
 fs.writeFileSync(path.join(dir, 'edl.json'), JSON.stringify(e, null, 2));
 console.log(`✓ plan: ${overlays.length} recursos`);

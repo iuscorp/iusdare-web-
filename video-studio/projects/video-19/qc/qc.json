@@ -46,7 +46,7 @@
       "name": "True peak",
       "ok": true,
       "level": "ok",
-      "detail": "-1.5 dBFS"
+      "detail": "-1.4 dBFS"
     },
     {
       "name": "Silencios residuales (>0.6 s)",
@@ -64,70 +64,45 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 0 ms, p90 |150| ms, 166/189 palabras alineadas"
+      "detail": "mediana 3 ms, p90 |150| ms, 158/189 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": false,
       "level": "warn",
-      "detail": "23 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "31 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 166,
+    "matched": 158,
     "total": 189,
-    "medianOffset": 0,
+    "medianOffset": 0.0030000000000001137,
     "p90AbsOffset": 0.14999999999999858,
     "mismatches": [
       {
         "at": 1.977,
         "caption": "gana",
-        "heard": "cuánto ganate alcalde"
+        "heard": "cuánto ganate alcalde?"
       },
       {
         "at": 2.207,
         "caption": "tu",
-        "heard": "ganate alcalde en"
+        "heard": "ganate alcalde?"
       },
       {
         "at": 3.21,
         "caption": "gasta",
-        "heard": "que diga hasta tu municipalidad"
+        "heard": "qué vengas a tu municipalidad?"
       },
       {
         "at": 3.737,
         "caption": "municipalidad",
-        "heard": "o quien"
+        "heard": "¿O quién"
       },
       {
-        "at": 4.287,
-        "caption": "ganó",
-        "heard": "o quien gana una licitación"
-      },
-      {
-        "at": 6.68,
-        "caption": "tú,",
-        "heard": "Sí, sí, sí, sin"
-      },
-      {
-        "at": 9.997,
-        "caption": "El",
-        "heard": "(nada)"
-      },
-      {
-        "at": 10.227,
-        "caption": "artículo",
-        "heard": "2,"
-      },
-      {
-        "at": 12.117,
-        "caption": "nos",
-        "heard": "No siente que toda"
-      },
-      {
-        "at": 12.207,
-        "caption": "dice",
-        "heard": "No siente que toda persona"
+        "at": 8.133,
+        "caption": "periodista",
+        "heard": "sin ser pedoísta"
       },
       {
         "at": 15.695,
@@ -142,22 +117,82 @@
       {
         "at": 20.05,
         "caption": "presupuestos",
+        "heard": "lo supues..."
+      },
+      {
+        "at": 21.11,
+        "caption": "resoluciones",
+        "heard": "(nada)"
+      },
+      {
+        "at": 21.933,
+        "caption": "informes",
+        "heard": "(nada)"
+      },
+      {
+        "at": 22.667,
+        "caption": "y",
+        "heard": "(nada)"
+      },
+      {
+        "at": 22.777,
+        "caption": "hasta",
+        "heard": "(nada)"
+      },
+      {
+        "at": 22.877,
+        "caption": "incluso",
+        "heard": "(nada)"
+      },
+      {
+        "at": 23.097,
+        "caption": "correos",
         "heard": "(nada)"
       },
       {
         "at": 23.615,
         "caption": "institucionales",
-        "heard": "insincusionales,"
+        "heard": "(nada)"
+      },
+      {
+        "at": 24.577,
+        "caption": "que",
+        "heard": "(nada)"
       },
       {
         "at": 24.798,
         "caption": "sean",
-        "heard": "parte de acciones"
+        "heard": "(nada)"
+      },
+      {
+        "at": 25.018,
+        "caption": "parte",
+        "heard": "La"
+      },
+      {
+        "at": 25.239,
+        "caption": "de",
+        "heard": "La"
       },
       {
         "at": 25.459,
         "caption": "actuaciones",
-        "heard": "acciones oficiales."
+        "heard": "La regla"
+      },
+      {
+        "at": 25.679,
+        "caption": "oficiales",
+        "heard": "La regla"
+      },
+      {
+        "at": 25.937,
+        "caption": "La",
+        "heard": "regla es"
+      },
+      {
+        "at": 26.963,
+        "caption": "la",
+        "heard": "toda información del"
       },
       {
         "at": 30.517,
@@ -172,34 +207,39 @@
       {
         "at": 30.737,
         "caption": "la",
-        "heard": "(nada)"
+        "heard": "¿Y"
       },
       {
         "at": 30.837,
         "caption": "regla.",
-        "heard": "(nada)"
+        "heard": "¿Y"
       },
       {
-        "at": 31.233,
-        "caption": "¿Y",
-        "heard": "¿Cuánto"
+        "at": 32.39,
+        "caption": "La",
+        "heard": "eso? Las respuestas sencillas."
       },
       {
-        "at": 39.025,
-        "caption": "hacer",
-        "heard": "¿Y qué es eso si se niegan?"
+        "at": 32.72,
+        "caption": "es",
+        "heard": "Las respuestas sencillas."
+      },
+      {
+        "at": 33.637,
+        "caption": "Aunque",
+        "heard": "Nada. Bueno, si"
       },
       {
         "at": 40.613,
         "caption": "grave",
-        "heard": "una... significa una falta grada,"
+        "heard": "una... significa una falta de grade,"
       }
     ]
   },
   "loudness": {
     "integratedLufs": -14,
-    "lra": 2.9,
-    "truePeakDb": -1.5
+    "lra": 2.8,
+    "truePeakDb": -1.4
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-19/video-19-preview.mp4"
 }
