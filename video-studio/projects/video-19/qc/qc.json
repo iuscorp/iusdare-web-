@@ -1,0 +1,145 @@
+{
+  "checks": [
+    {
+      "name": "Resolución",
+      "ok": true,
+      "level": "ok",
+      "detail": "1080x1920 (revisión)"
+    },
+    {
+      "name": "Bitrate de video",
+      "ok": true,
+      "level": "ok",
+      "detail": "9.9 Mbps"
+    },
+    {
+      "name": "Espacio de color",
+      "ok": true,
+      "level": "ok",
+      "detail": "yuv420p · bt709 · rango tv (esperado bt709/tv como el original)"
+    },
+    {
+      "name": "FPS",
+      "ok": true,
+      "level": "ok",
+      "detail": "30 (footage 30)"
+    },
+    {
+      "name": "Duración",
+      "ok": true,
+      "level": "ok",
+      "detail": "50.60 s (EDL 50.50 s)"
+    },
+    {
+      "name": "Fotogramas negros",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Loudness",
+      "ok": true,
+      "level": "ok",
+      "detail": "-14 LUFS (objetivo −14 ±1)"
+    },
+    {
+      "name": "True peak",
+      "ok": true,
+      "level": "ok",
+      "detail": "-1.5 dBFS"
+    },
+    {
+      "name": "Silencios residuales (>0.6 s)",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Primera palabra en el frame 0",
+      "ok": true,
+      "level": "ok",
+      "detail": "0.00 s"
+    },
+    {
+      "name": "Sincronía de subtítulos",
+      "ok": true,
+      "level": "ok",
+      "detail": "mediana 7 ms, p90 |147| ms, 178/189 palabras alineadas"
+    },
+    {
+      "name": "Ortografía / términos",
+      "ok": true,
+      "level": "ok",
+      "detail": "11 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+    }
+  ],
+  "sync": {
+    "matched": 178,
+    "total": 189,
+    "medianOffset": 0.006999999999997897,
+    "p90AbsOffset": 0.14700000000000024,
+    "mismatches": [
+      {
+        "at": 1.977,
+        "caption": "gana",
+        "heard": "cuánto ganate alcalde,"
+      },
+      {
+        "at": 2.207,
+        "caption": "tu",
+        "heard": "ganate alcalde,"
+      },
+      {
+        "at": 3.21,
+        "caption": "gasta",
+        "heard": "que diga hasta tu municipalidad"
+      },
+      {
+        "at": 3.737,
+        "caption": "municipalidad",
+        "heard": "o quien"
+      },
+      {
+        "at": 8.133,
+        "caption": "periodista",
+        "heard": "sin ser pedodista"
+      },
+      {
+        "at": 14.687,
+        "caption": "entidad",
+        "heard": "cualquier diapública,"
+      },
+      {
+        "at": 15.007,
+        "caption": "pública",
+        "heard": "diapública,"
+      },
+      {
+        "at": 17.129,
+        "caption": "que",
+        "heard": "sin tener cada explicación"
+      },
+      {
+        "at": 17.305,
+        "caption": "dar",
+        "heard": "tener cada explicación alguna."
+      },
+      {
+        "at": 26.892,
+        "caption": "actuaciones",
+        "heard": "acciones oficiales."
+      },
+      {
+        "at": 42.047,
+        "caption": "grave",
+        "heard": "una falta grada,"
+      }
+    ]
+  },
+  "loudness": {
+    "integratedLufs": -14,
+    "lra": 3.8,
+    "truePeakDb": -1.5
+  },
+  "file": "/home/user/iusdare-web-/video-studio/previews/video-19/video-19-preview.mp4"
+}
