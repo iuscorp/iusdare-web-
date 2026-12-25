@@ -10,7 +10,7 @@
       "name": "Bitrate de video",
       "ok": true,
       "level": "ok",
-      "detail": "9.9 Mbps"
+      "detail": "10.0 Mbps"
     },
     {
       "name": "Espacio de color",
@@ -28,7 +28,7 @@
       "name": "Duración",
       "ok": true,
       "level": "ok",
-      "detail": "50.60 s (EDL 50.50 s)"
+      "detail": "48.90 s (EDL 48.83 s)"
     },
     {
       "name": "Fotogramas negros",
@@ -64,20 +64,20 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 7 ms, p90 |147| ms, 178/189 palabras alineadas"
+      "detail": "mediana 3 ms, p90 |137| ms, 162/189 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
-      "ok": true,
-      "level": "ok",
-      "detail": "11 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "ok": false,
+      "level": "warn",
+      "detail": "27 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 178,
+    "matched": 162,
     "total": 189,
-    "medianOffset": 0.006999999999997897,
-    "p90AbsOffset": 0.14700000000000024,
+    "medianOffset": 0.0030000000000001137,
+    "p90AbsOffset": 0.13700000000000045,
     "mismatches": [
       {
         "at": 1.977,
@@ -92,53 +92,133 @@
       {
         "at": 3.21,
         "caption": "gasta",
-        "heard": "que diga hasta tu municipalidad"
+        "heard": "qué vengas a tu municipalidad"
       },
       {
         "at": 3.737,
         "caption": "municipalidad",
-        "heard": "o quien"
+        "heard": "o quién"
       },
       {
-        "at": 8.133,
-        "caption": "periodista",
-        "heard": "sin ser pedodista"
+        "at": 4.287,
+        "caption": "ganó",
+        "heard": "o quién gana una licitación"
       },
       {
-        "at": 14.687,
-        "caption": "entidad",
-        "heard": "cualquier diapública,"
+        "at": 9.997,
+        "caption": "El",
+        "heard": "(nada)"
       },
       {
-        "at": 15.007,
-        "caption": "pública",
-        "heard": "diapública,"
+        "at": 10.227,
+        "caption": "artículo",
+        "heard": "2,"
       },
       {
-        "at": 17.129,
+        "at": 15.462,
         "caption": "que",
-        "heard": "sin tener cada explicación"
+        "heard": "tener cada explicación"
       },
       {
-        "at": 17.305,
+        "at": 15.638,
         "caption": "dar",
         "heard": "tener cada explicación alguna."
       },
       {
-        "at": 26.892,
-        "caption": "actuaciones",
-        "heard": "acciones oficiales."
+        "at": 20.877,
+        "caption": "resoluciones",
+        "heard": "(nada)"
       },
       {
-        "at": 42.047,
-        "caption": "grave",
-        "heard": "una falta grada,"
+        "at": 21.7,
+        "caption": "informes",
+        "heard": "(nada)"
+      },
+      {
+        "at": 22.433,
+        "caption": "y",
+        "heard": "(nada)"
+      },
+      {
+        "at": 22.543,
+        "caption": "hasta",
+        "heard": "(nada)"
+      },
+      {
+        "at": 22.643,
+        "caption": "incluso",
+        "heard": "(nada)"
+      },
+      {
+        "at": 22.863,
+        "caption": "correos",
+        "heard": "(nada)"
+      },
+      {
+        "at": 23.382,
+        "caption": "institucionales",
+        "heard": "(nada)"
+      },
+      {
+        "at": 24.343,
+        "caption": "que",
+        "heard": "(nada)"
+      },
+      {
+        "at": 24.564,
+        "caption": "sean",
+        "heard": "(nada)"
+      },
+      {
+        "at": 24.784,
+        "caption": "parte",
+        "heard": "La"
+      },
+      {
+        "at": 25.005,
+        "caption": "de",
+        "heard": "La"
+      },
+      {
+        "at": 25.226,
+        "caption": "actuaciones",
+        "heard": "La regla"
+      },
+      {
+        "at": 25.446,
+        "caption": "oficiales",
+        "heard": "La regla"
+      },
+      {
+        "at": 25.703,
+        "caption": "La",
+        "heard": "regla es"
+      },
+      {
+        "at": 26.73,
+        "caption": "la",
+        "heard": "Toda información del"
+      },
+      {
+        "at": 30.503,
+        "caption": "la",
+        "heard": "y no... ¿Y"
+      },
+      {
+        "at": 30.603,
+        "caption": "regla.",
+        "heard": "y no... ¿Y"
+      },
+      {
+        "at": 41.797,
+        "caption": "vulnerando",
+        "heard": "estaría moldenado de tus"
       }
     ]
   },
   "loudness": {
     "integratedLufs": -14,
-    "lra": 3.8,
+    "lra": 3,
     "truePeakDb": -1.5
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-19/video-19-preview.mp4"

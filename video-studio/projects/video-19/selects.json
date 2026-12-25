@@ -26,8 +26,16 @@
  },
  {
   "in": 109.95,
-  "out": 114.7,
-  "note": "nos dice que toda persona puede solicitar información ante cualquier entidad pública"
+  "out": 111.73,
+  "forceOut": 111.72,
+  "note": "nos dice que toda persona puede solicitar información"
+ },
+ {
+  "in": 113.5,
+  "out": 114.75,
+  "forceIn": 113.52,
+  "forceOut": 114.72,
+  "note": "ante cualquier entidad pública"
  },
  {
   "in": 116.05,

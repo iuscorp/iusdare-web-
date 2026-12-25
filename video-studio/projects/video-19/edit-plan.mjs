@@ -44,8 +44,8 @@ const replaceRun = (first, n, words) => {
   at('tú', 5).text = 'tú,';
   replaceRun(at('dos'), 5, ['2,', 'inciso', '5']);
   at('constitución').text = 'Constitución';
-  replaceRun(at('No', 10), 5, ['nos', 'dice', 'que']);
-  replaceRun(at('día'), 1, ['entidad']);
+  at('Nos').text = 'nos';
+  replaceRun(at('Antecolquencia'), 1, ['ante', 'cualquier', 'entidad']);
   replaceRun(at('Sin', 15), 4, ['sin', 'tener', 'que', 'dar', 'explicación']);
   replaceRun(at('Y', S('justificar')), 4, ['¿Y', 'qué', 'puedes', 'pedir?']);
   at('Informes').text = 'informes';

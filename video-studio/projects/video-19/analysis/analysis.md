@@ -18,11 +18,11 @@
 > ¿Sabías que le puedes pedir al Estado que te diga cuánto gana tu alcalde? ¿En qué gasto tu municipalidad? ¿En qué gastas las municipalidades? ¿O quién ganó una licitación? ¿En qué gastas tu municipalidad? ¿O quién ganó una licitación? ¿Y no puede negarse? ¿Y no puede negarse? Creo que fue muy cerca, ¿no? ¿Y no puede negarse? Y no pueden negarse. Si, tú, sin ser abogado, sin ser periodista y sin tener que dar explicación. Si, tú, sin ser abogado, sin ser periodista y sin tener que dar explicación. sin tener que dar explicaciones. El artículo 2, inciso 5 en la construcción. El artículo 2, inciso 5 en la constitución. No dice que toda persona puede solicitar información ante cualquier entidad pública. No dice que toda persona puede solicitar información ante cualquier entidad pública. Sin dar explicación a alguna. ¿Cómo era? No dice que toda persona puede solicitar información ante cualquier entidad pública sin dar explicación a alguna. Nos dice que toda persona puede solicitar información ante cualquier diapubblica sin dar explicación a alguna. O sea, no tienes que justificar nada. ¿Y qué puedes pedir? ¿Y qué puedes pedir? Contratos, presupuestos, resoluciones, informes, hasta correos institucionales. Y hasta incluso correos institucionales. Que sean parte de actuaciones oficiales. La regla es simple. Toda información del Estado se presume pública. La regla es simple. Toda la información del Estado se presume que es pública. El secreto es la excepción, no la regue. El secreto vendría a ser la excepción y no la regla. El secreto es la excepción, no la regla. El secreto es la excepción. Está bien, está bien. ¿Cuánto cuesta eso? ¿Y cuánto cuesta eso? Nada. ¿La respuesta es sencilla? Nada. Aunque bueno, si pides copias, estas sí tienen un precio. Aunque bueno, si quieres algunas copias, eso sí tiene un precio. Si quieres algunas copias físicas. Pero bueno, si quieres algunas copias físicas, eso sí tiene un precio. Pero en general, la información pública no tiene precio. Pero en general, la información pública no tiene ningún precio. ¿Y si se niegan? ¿Y qué hacer si se niegan? Es una falta grave. ¿Esto significa una falta grave? Dilo no. ¿Esto significa una falta grave? Porque sería vulnerado tu derecho fundamental. Porque estarían vulnerando tus derechos fundamentales. Si quieres saber cómo ejercer estos derechos paso a paso. Si quieres saber cómo ejercer estos derechos paso a paso. Sigue a vocar a Yuris. Guarde el video. Pero no sabes cuándo podrás acceder. Porque no sabes cuándo podrás necesitarlo. Vito en el último decorridor. ¿Cómo es? Si quieres saber más sobre este contexto. como no no no no no. Si quieres saber cómo hacer estos derechos paso a paso. Si quieres saber cómo hacer estos derechos paso a paso. Si quieres saber cómo hacer estos derechos paso a paso. Si quieres saber cómo hacer estos derechos paso a paso. Si quieres saber cómo hacer estos derechos paso a paso. Si quieres saber cómo hacer estos derechos paso a paso. Si quieres saber cómo hacer estos derechos paso a paso. No olvides. Si quieres saber cómo hacer estos derechos paso a paso. Si quieres saber como hacer estos derechos paso a paso. Si quieres saber como hacer estos derechos paso a paso. Si quieres saber como hacer estos derechos paso a paso. Si quieres saber cómo hacer estos derechos paso a paso. Si quieres saber cómo hacer estos derechos paso a paso. Si quieres saber cómo hacer estos derechos paso a paso. Si quieres saber cómo hacer estos derechos paso a paso. Si quieres saber cómo hacer estos derechos derechos paso a paso. Si quieres saber cómo hacer estos derechos derechos paso a paso. Si quieres saber cómo hacer estos derechos derechos paso a paso. Si quieres saber cómo hacer estos derechos paso a paso.
 
 ## Limpieza propuesta
-- Duración original: 258.80 s → editada: **50.63 s** (−207.16 s).
-- Ritmo resultante: **3.738 palabras/s** (referencias: 3.2–3.6).
+- Duración original: 258.80 s → editada: **48.97 s** (−208.94 s).
+- Ritmo resultante: **3.791 palabras/s** (referencias: 3.2–3.6).
 - Eliminado: 3 elementos (3 silencios, 0 muletillas, 0 tomas repetidas, 0 tartamudeos).
 - Pausas conservadas con función: 1.
-- Para revisar: 43 (muletillas blandas / palabras de baja confianza).
+- Para revisar: 40 (muletillas blandas / palabras de baja confianza).
 
 - `129.17–129.51` **silence** 0.34 s → 0.17 s
 - `147.85–148.17` **silence** 0.32 s → 0.17 s
@@ -37,10 +37,7 @@
 - `79.82` low-confidence: “El” — Verificar ortografía/término en subtítulo.
 - `80.58` low-confidence: “y” — Verificar ortografía/término en subtítulo.
 - `80.72` low-confidence: “sí,” — Verificar ortografía/término en subtítulo.
-- `109.85` low-confidence: “No” — Verificar ortografía/término en subtítulo.
-- `110.04` low-confidence: “sé” — Verificar ortografía/término en subtítulo.
-- `110.20` low-confidence: “es” — Verificar ortografía/término en subtítulo.
-- `111.78` low-confidence: “ante” — Verificar ortografía/término en subtítulo.
+- `109.85` low-confidence: “Nos” — Verificar ortografía/término en subtítulo.
 - `115.95` low-confidence: “Sin” — Verificar ortografía/término en subtítulo.
 - `116.53` low-confidence: “cada” — Verificar ortografía/término en subtítulo.
 - `120.53` low-confidence: “tienes” — Verificar ortografía/término en subtítulo.
