@@ -64,30 +64,30 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 0 ms, p90 |166| ms, 162/189 palabras alineadas"
+      "detail": "mediana 0 ms, p90 |150| ms, 166/189 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": false,
       "level": "warn",
-      "detail": "27 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "23 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 162,
+    "matched": 166,
     "total": 189,
     "medianOffset": 0,
-    "p90AbsOffset": 0.16600000000000037,
+    "p90AbsOffset": 0.14999999999999858,
     "mismatches": [
       {
         "at": 1.977,
         "caption": "gana",
-        "heard": "cuánto ganate alcalde,"
+        "heard": "cuánto ganate alcalde"
       },
       {
         "at": 2.207,
         "caption": "tu",
-        "heard": "ganate alcalde,"
+        "heard": "ganate alcalde en"
       },
       {
         "at": 3.21,
@@ -105,9 +105,29 @@
         "heard": "o quien gana una licitación"
       },
       {
-        "at": 8.133,
-        "caption": "periodista",
-        "heard": "sin ser pedoísta"
+        "at": 6.68,
+        "caption": "tú,",
+        "heard": "Sí, sí, sí, sin"
+      },
+      {
+        "at": 9.997,
+        "caption": "El",
+        "heard": "(nada)"
+      },
+      {
+        "at": 10.227,
+        "caption": "artículo",
+        "heard": "2,"
+      },
+      {
+        "at": 12.117,
+        "caption": "nos",
+        "heard": "No siente que toda"
+      },
+      {
+        "at": 12.207,
+        "caption": "dice",
+        "heard": "No siente que toda persona"
       },
       {
         "at": 15.695,
@@ -120,89 +140,49 @@
         "heard": "tener cada explicación alguna."
       },
       {
-        "at": 21.11,
-        "caption": "resoluciones",
-        "heard": "(nada)"
-      },
-      {
-        "at": 21.933,
-        "caption": "informes",
-        "heard": "(nada)"
-      },
-      {
-        "at": 22.667,
-        "caption": "y",
-        "heard": "(nada)"
-      },
-      {
-        "at": 22.777,
-        "caption": "hasta",
-        "heard": "(nada)"
-      },
-      {
-        "at": 22.877,
-        "caption": "incluso",
-        "heard": "(nada)"
-      },
-      {
-        "at": 23.097,
-        "caption": "correos",
+        "at": 20.05,
+        "caption": "presupuestos",
         "heard": "(nada)"
       },
       {
         "at": 23.615,
         "caption": "institucionales",
-        "heard": "(nada)"
-      },
-      {
-        "at": 24.577,
-        "caption": "que",
-        "heard": "(nada)"
+        "heard": "insincusionales,"
       },
       {
         "at": 24.798,
         "caption": "sean",
-        "heard": "(nada)"
-      },
-      {
-        "at": 25.018,
-        "caption": "parte",
-        "heard": "La"
-      },
-      {
-        "at": 25.239,
-        "caption": "de",
-        "heard": "La"
+        "heard": "parte de acciones"
       },
       {
         "at": 25.459,
         "caption": "actuaciones",
-        "heard": "La regla"
+        "heard": "acciones oficiales."
       },
       {
-        "at": 25.679,
-        "caption": "oficiales",
-        "heard": "La regla"
+        "at": 30.517,
+        "caption": "y",
+        "heard": "excepción."
       },
       {
-        "at": 25.937,
-        "caption": "La",
-        "heard": "regla es"
+        "at": 30.657,
+        "caption": "no",
+        "heard": "(nada)"
+      },
+      {
+        "at": 30.737,
+        "caption": "la",
+        "heard": "(nada)"
       },
       {
         "at": 30.837,
         "caption": "regla.",
-        "heard": "y no la arregla."
+        "heard": "(nada)"
       },
       {
-        "at": 32.39,
-        "caption": "La",
-        "heard": "eso? Las respuestas sencillas."
-      },
-      {
-        "at": 32.72,
-        "caption": "es",
-        "heard": "Las respuestas sencillas."
+        "at": 31.233,
+        "caption": "¿Y",
+        "heard": "¿Cuánto"
       },
       {
         "at": 39.025,
@@ -212,13 +192,13 @@
       {
         "at": 40.613,
         "caption": "grave",
-        "heard": "una p - una falta grada,"
+        "heard": "una... significa una falta grada,"
       }
     ]
   },
   "loudness": {
     "integratedLufs": -14,
-    "lra": 3.1,
+    "lra": 2.9,
     "truePeakDb": -1.5
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-19/video-19-preview.mp4"

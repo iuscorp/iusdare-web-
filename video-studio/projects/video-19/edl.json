@@ -1694,7 +1694,138 @@
       "note": "falta grave"
     }
   ],
-  "sfx": [],
+  "sfx": [
+    {
+      "name": "pop",
+      "at": 1.607,
+      "volumeDb": -17
+    },
+    {
+      "name": "pop",
+      "at": 3.16,
+      "volumeDb": -17
+    },
+    {
+      "name": "pop",
+      "at": 4.057,
+      "volumeDb": -17
+    },
+    {
+      "name": "hit",
+      "at": 5.93,
+      "volumeDb": -21
+    },
+    {
+      "name": "whoosh",
+      "at": 6.303,
+      "volumeDb": -19
+    },
+    {
+      "name": "pop",
+      "at": 6.993,
+      "volumeDb": -17
+    },
+    {
+      "name": "pop",
+      "at": 7.833,
+      "volumeDb": -17
+    },
+    {
+      "name": "pop",
+      "at": 9.1,
+      "volumeDb": -17
+    },
+    {
+      "name": "whoosh",
+      "at": 9.977,
+      "volumeDb": -19
+    },
+    {
+      "name": "swish",
+      "at": 12.117,
+      "volumeDb": -19
+    },
+    {
+      "name": "click",
+      "at": 16.62,
+      "volumeDb": -16
+    },
+    {
+      "name": "whoosh",
+      "at": 18.333,
+      "volumeDb": -19
+    },
+    {
+      "name": "pop",
+      "at": 19.2,
+      "volumeDb": -17
+    },
+    {
+      "name": "pop",
+      "at": 20,
+      "volumeDb": -17
+    },
+    {
+      "name": "pop",
+      "at": 21.06,
+      "volumeDb": -17
+    },
+    {
+      "name": "pop",
+      "at": 21.883,
+      "volumeDb": -17
+    },
+    {
+      "name": "pop",
+      "at": 23.047,
+      "volumeDb": -17
+    },
+    {
+      "name": "whoosh",
+      "at": 25.917,
+      "volumeDb": -19
+    },
+    {
+      "name": "whoosh",
+      "at": 31.213,
+      "volumeDb": -19
+    },
+    {
+      "name": "click",
+      "at": 31.233,
+      "volumeDb": -16
+    },
+    {
+      "name": "ding",
+      "at": 33.29,
+      "volumeDb": -20
+    },
+    {
+      "name": "swish",
+      "at": 33.637,
+      "volumeDb": -19
+    },
+    {
+      "name": "click",
+      "at": 36.31,
+      "volumeDb": -16
+    },
+    {
+      "name": "whoosh",
+      "at": 38.667,
+      "volumeDb": -19
+    },
+    {
+      "name": "boom",
+      "at": 40.613,
+      "volumeDb": -20
+    },
+    {
+      "name": "pop",
+      "at": 45.613,
+      "volumeDb": -17
+    }
+  ],
   "showSafeZones": false,
   "headTrack": {
     "fps": 30,

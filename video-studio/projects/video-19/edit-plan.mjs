@@ -129,7 +129,24 @@ e.segments.forEach((s, i) => {
 e.segments[e.segments.length - 1].move = 'none';
 overlays.sort((a, b) => a.start - b.start);
 e.overlays = overlays;
-e.sfx = [];
+// efectos de sonido: PEDIDOS por el usuario para este video (excepción a la regla general sin SFX)
+{
+  const fx = [];
+  const add = (name, at, volumeDb) => fx.push({name, at: r(at), volumeDb});
+  const ov = e.overlays.filter((o) => o.type !== 'flash');
+  e.overlays.filter((o) => o.type === 'flash').forEach((o) => add('whoosh', o.start, -19));
+  ov.forEach((o) => {
+    if (o.type === 'stepList') (o.at ?? []).forEach((t) => add('pop', (o.start > 0 ? o.start : 0) + t, -17));
+    if (o.type === 'lawCard' || o.type === 'lawPage') add('swish', o.start, -19);
+    if (o.type === 'textBadge') add('click', o.start, -16);
+  });
+  add('hit', S('negarse') + 0.05, -21);
+  add('ding', S('nada', S('sencilla')), -20);
+  add('boom', S('grave'), -20);
+  add('pop', S('Vocare'), -17);
+  // si un recurso entra junto a un whoosh, no se dobla con swish
+  e.sfx = fx.filter((x) => !(x.name === 'swish' && fx.some((y) => y.name === 'whoosh' && Math.abs(y.at - x.at) < 0.15))).sort((a, b) => a.at - b.at);
+}
 e.colorPreset = 'none';
 fs.writeFileSync(path.join(dir, 'edl.json'), JSON.stringify(e, null, 2));
 console.log(`✓ plan: ${overlays.length} recursos`);
