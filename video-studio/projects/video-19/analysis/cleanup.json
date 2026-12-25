@@ -575,13 +575,13 @@
     },
     {
       "in": 109.95,
-      "out": 111.72,
+      "out": 111.96,
       "words": [
         {
           "w": "Nos",
           "s": 109.95,
           "e": 110.04,
-          "p": 0.265,
+          "p": 0.189,
           "take": 5,
           "s0": 109.85,
           "sel": 5,
@@ -591,7 +591,7 @@
           "w": "dice",
           "s": 110.04,
           "e": 110.18,
-          "p": 0.822,
+          "p": 0.777,
           "take": 5,
           "s0": 110.04,
           "sel": 5,
@@ -601,7 +601,7 @@
           "w": "que",
           "s": 110.18,
           "e": 110.34,
-          "p": 0.996,
+          "p": 0.994,
           "take": 5,
           "s0": 110.18,
           "sel": 5,
@@ -611,7 +611,7 @@
           "w": "toda",
           "s": 110.34,
           "e": 110.48,
-          "p": 0.804,
+          "p": 0.701,
           "take": 5,
           "s0": 110.34,
           "sel": 5,
@@ -621,7 +621,7 @@
           "w": "persona",
           "s": 110.48,
           "e": 110.74,
-          "p": 0.736,
+          "p": 0.748,
           "take": 5,
           "s0": 110.48,
           "sel": 5,
@@ -631,7 +631,7 @@
           "w": "puede",
           "s": 110.74,
           "e": 111,
-          "p": 0.975,
+          "p": 0.972,
           "take": 5,
           "s0": 110.74,
           "sel": 5,
@@ -650,8 +650,8 @@
         {
           "w": "información.",
           "s": 111.4,
-          "e": 111.62,
-          "p": 0.952,
+          "e": 111.72,
+          "p": 0.941,
           "take": 5,
           "s0": 111.4,
           "sel": 5,
@@ -1353,47 +1353,47 @@
       "out": 165.07,
       "words": [
         {
-          "w": "Y,",
+          "w": "¡Bueno!",
           "s": 163.9,
-          "e": 164.04,
-          "p": 0.223,
+          "e": 164.06,
+          "p": 0.292,
           "take": 16,
-          "s0": 163.84,
+          "s0": 163.8,
           "sel": 16,
           "i": 118
         },
         {
-          "w": "¿cuánto",
-          "s": 164.28,
-          "e": 164.56,
-          "p": 0.613,
+          "w": "Y...",
+          "s": 164.06,
+          "e": 164.3,
+          "p": 0.084,
           "take": 16,
-          "s0": 164.28,
+          "s0": 164.06,
           "sel": 16,
           "i": 119
         },
         {
-          "w": "costa",
-          "s": 164.56,
-          "e": 164.8,
-          "p": 0.246,
+          "w": "¿Cuántos",
+          "s": 164.3,
+          "e": 164.58,
+          "p": 0.474,
           "take": 16,
-          "s0": 164.56,
+          "s0": 164.3,
           "sel": 16,
           "i": 120
         },
         {
-          "w": "eso?",
-          "s": 164.8,
-          "e": 164.9,
-          "p": 0.851,
+          "w": "coces?",
+          "s": 164.58,
+          "e": 164.74,
+          "p": 0.275,
           "take": 16,
-          "s0": 164.8,
+          "s0": 164.58,
           "sel": 16,
           "i": 121
         }
       ],
-      "text": "Y, ¿cuánto costa eso?"
+      "text": "¡Bueno! Y... ¿Cuántos coces?"
     },
     {
       "in": 166.49,
@@ -1808,7 +1808,7 @@
       "text": "Esto significa una falta grave."
     },
     {
-      "in": 208.2,
+      "in": 208.72,
       "out": 210.54,
       "words": [
         {
@@ -1875,108 +1875,125 @@
       "text": "Porque estarían vulnerando tus derechos fundamentales."
     },
     {
-      "in": 240.35,
+      "in": 239.68,
+      "out": 240.16,
+      "words": [
+        {
+          "w": "¿Sigues?",
+          "s": 239.73,
+          "e": 240.06,
+          "p": 0.331,
+          "take": 23,
+          "s0": 239.58,
+          "sel": 23,
+          "i": 165
+        }
+      ],
+      "text": "¿Sigues?"
+    },
+    {
+      "in": 240.74,
       "out": 242.7,
       "words": [
         {
           "w": "Si",
-          "s": 240.37,
-          "e": 240.77,
-          "p": 0.537,
-          "take": 23,
-          "s0": 240.37,
-          "sel": 23,
-          "i": 165
+          "s": 240.72,
+          "e": 240.79,
+          "p": 0.645,
+          "take": 24,
+          "s0": 240.62,
+          "sel": 24,
+          "i": 166
         },
         {
           "w": "quieres",
-          "s": 240.77,
+          "s": 240.79,
           "e": 240.97,
-          "p": 0.858,
-          "take": 23,
-          "s0": 240.77,
-          "sel": 23,
-          "i": 166
+          "p": 0.807,
+          "take": 24,
+          "s0": 240.79,
+          "sel": 24,
+          "i": 167
         },
         {
           "w": "saber",
           "s": 240.97,
           "e": 241.19,
-          "p": 0.919,
-          "take": 23,
+          "p": 0.897,
+          "take": 24,
           "s0": 240.97,
-          "sel": 23,
-          "i": 167
+          "sel": 24,
+          "i": 168
         },
         {
           "w": "cómo",
           "s": 241.19,
           "e": 241.39,
-          "p": 0.55,
-          "take": 23,
+          "p": 0.668,
+          "take": 24,
           "s0": 241.19,
-          "sel": 23,
-          "i": 168
+          "sel": 24,
+          "i": 169
         },
         {
           "w": "ejercer",
           "s": 241.39,
-          "e": 241.65,
-          "p": 0.828,
-          "take": 23,
+          "e": 241.67,
+          "p": 0.89,
+          "take": 24,
           "s0": 241.39,
-          "sel": 23,
-          "i": 169
+          "sel": 24,
+          "i": 170
         },
         {
           "w": "estos",
-          "s": 241.65,
+          "s": 241.67,
           "e": 241.77,
-          "p": 0.724,
-          "take": 23,
-          "s0": 241.65,
-          "sel": 23,
-          "i": 170
+          "p": 0.682,
+          "take": 24,
+          "s0": 241.67,
+          "sel": 24,
+          "i": 171
         },
         {
           "w": "derechos,",
           "s": 241.77,
-          "e": 241.99,
-          "p": 0.997,
-          "take": 23,
+          "e": 242.01,
+          "p": 0.996,
+          "take": 24,
           "s0": 241.77,
-          "sel": 23,
-          "i": 171
-        },
-        {
-          "w": "paso",
-          "s": 242.11,
-          "e": 242.31,
-          "p": 0.984,
-          "take": 23,
-          "s0": 242.11,
-          "sel": 23,
+          "sel": 24,
           "i": 172
         },
         {
-          "w": "a",
-          "s": 242.31,
-          "e": 242.45,
-          "p": 0.989,
-          "take": 23,
-          "s0": 242.31,
-          "sel": 23,
+          "w": "paso",
+          "s": 242.13,
+          "e": 242.33,
+          "p": 0.985,
+          "take": 24,
+          "s0": 242.13,
+          "sel": 24,
           "i": 173
+        },
+        {
+          "w": "a",
+          "s": 242.33,
+          "e": 242.45,
+          "p": 0.992,
+          "take": 24,
+          "s0": 242.33,
+          "sel": 24,
+          "i": 174
         },
         {
           "w": "paso.",
           "s": 242.45,
           "e": 242.63,
-          "p": 0.998,
-          "take": 23,
+          "p": 0.999,
+          "take": 24,
           "s0": 242.45,
-          "sel": 23,
-          "i": 174
+          "sel": 24,
+          "i": 175
         }
       ],
       "text": "Si quieres saber cómo ejercer estos derechos, paso a paso."
@@ -1990,40 +2007,40 @@
           "s": 243.23,
           "e": 243.38,
           "p": 0.509,
-          "take": 24,
+          "take": 25,
           "s0": 243,
-          "sel": 24,
-          "i": 175
+          "sel": 25,
+          "i": 176
         },
         {
           "w": "a",
           "s": 243.38,
           "e": 243.48,
           "p": 0.846,
-          "take": 24,
+          "take": 25,
           "s0": 243.38,
-          "sel": 24,
-          "i": 176
+          "sel": 25,
+          "i": 177
         },
         {
           "w": "vocare",
           "s": 243.48,
           "e": 243.7,
           "p": 0.038,
-          "take": 24,
+          "take": 25,
           "s0": 243.48,
-          "sel": 24,
-          "i": 177
+          "sel": 25,
+          "i": 178
         },
         {
           "w": "Iuris.",
           "s": 243.7,
           "e": 244.05,
           "p": 0.468,
-          "take": 24,
+          "take": 25,
           "s0": 243.7,
-          "sel": 24,
-          "i": 178
+          "sel": 25,
+          "i": 179
         }
       ],
       "text": "Sigue a vocare Iuris."
@@ -2037,30 +2054,30 @@
           "s": 250.78,
           "e": 250.98,
           "p": 0,
-          "take": 25,
+          "take": 26,
           "s0": 250.6,
-          "sel": 25,
-          "i": 179
+          "sel": 26,
+          "i": 180
         },
         {
           "w": "este",
           "s": 250.98,
           "e": 251.14,
           "p": 0.72,
-          "take": 25,
+          "take": 26,
           "s0": 250.98,
-          "sel": 25,
-          "i": 180
+          "sel": 26,
+          "i": 181
         },
         {
           "w": "video.",
           "s": 251.14,
           "e": 251.38,
           "p": 0.828,
-          "take": 25,
+          "take": 26,
           "s0": 251.14,
-          "sel": 25,
-          "i": 181
+          "sel": 26,
+          "i": 182
         }
       ],
       "text": "Vocare este video."
@@ -2074,70 +2091,70 @@
           "s": 254.34,
           "e": 254.45,
           "p": 0.575,
-          "take": 26,
+          "take": 27,
           "s0": 254.2,
-          "sel": 26,
-          "i": 182
+          "sel": 27,
+          "i": 183
         },
         {
           "w": "qué",
           "s": 254.45,
           "e": 254.55,
           "p": 0.93,
-          "take": 26,
+          "take": 27,
           "s0": 254.45,
-          "sel": 26,
-          "i": 183
+          "sel": 27,
+          "i": 184
         },
         {
           "w": "no",
           "s": 254.55,
           "e": 254.65,
           "p": 0.966,
-          "take": 26,
+          "take": 27,
           "s0": 254.55,
-          "sel": 26,
-          "i": 184
+          "sel": 27,
+          "i": 185
         },
         {
           "w": "sabes",
           "s": 254.65,
           "e": 254.81,
           "p": 0.971,
-          "take": 26,
+          "take": 27,
           "s0": 254.65,
-          "sel": 26,
-          "i": 185
+          "sel": 27,
+          "i": 186
         },
         {
           "w": "cuándo",
           "s": 254.81,
           "e": 255.09,
           "p": 0.825,
-          "take": 26,
+          "take": 27,
           "s0": 254.81,
-          "sel": 26,
-          "i": 186
+          "sel": 27,
+          "i": 187
         },
         {
           "w": "podrás",
           "s": 255.09,
           "e": 255.37,
           "p": 0.793,
-          "take": 26,
+          "take": 27,
           "s0": 255.09,
-          "sel": 26,
-          "i": 187
+          "sel": 27,
+          "i": 188
         },
         {
           "w": "necesitarlo?",
           "s": 255.37,
           "e": 255.9,
           "p": 0.949,
-          "take": 26,
+          "take": 27,
           "s0": 255.37,
-          "sel": 26,
-          "i": 188
+          "sel": 27,
+          "i": 189
         }
       ],
       "text": "¿Por qué no sabes cuándo podrás necesitarlo?"
@@ -2231,7 +2248,7 @@
       "kind": "low-confidence",
       "at": 109.85,
       "text": "Nos",
-      "p": 0.265,
+      "p": 0.189,
       "note": "Verificar ortografía/término en subtítulo."
     },
     {
@@ -2339,17 +2356,37 @@
       "note": "Verificar ortografía/término en subtítulo."
     },
     {
+      "kind": "soft-filler",
+      "at": 163.8,
+      "text": "¡Bueno!",
+      "note": "Revisar: puede tener función (transición o traducción)."
+    },
+    {
       "kind": "low-confidence",
-      "at": 163.84,
-      "text": "Y,",
-      "p": 0.223,
+      "at": 163.8,
+      "text": "¡Bueno!",
+      "p": 0.292,
       "note": "Verificar ortografía/término en subtítulo."
     },
     {
       "kind": "low-confidence",
-      "at": 164.56,
-      "text": "costa",
-      "p": 0.246,
+      "at": 164.06,
+      "text": "Y...",
+      "p": 0.084,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 164.3,
+      "text": "¿Cuántos",
+      "p": 0.474,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 164.58,
+      "text": "coces?",
+      "p": 0.275,
       "note": "Verificar ortografía/término en subtítulo."
     },
     {
@@ -2408,9 +2445,9 @@
     },
     {
       "kind": "low-confidence",
-      "at": 240.37,
-      "text": "Si",
-      "p": 0.537,
+      "at": 239.58,
+      "text": "¿Sigues?",
+      "p": 0.331,
       "note": "Verificar ortografía/término en subtítulo."
     },
     {
@@ -2451,11 +2488,11 @@
   "stats": {
     "sourceDuration": 258.795,
     "sourceSpeechSpan": 247.65,
-    "outputDuration": 48.97,
-    "savedSeconds": 208.935,
-    "words": 189,
-    "wordsPerSecond": 3.791,
-    "acousticAirRemoved": 3.62
+    "outputDuration": 48.78,
+    "savedSeconds": 208.925,
+    "words": 190,
+    "wordsPerSecond": 3.81,
+    "acousticAirRemoved": 3.64
   },
   "speaker": [
     {
@@ -2523,9 +2560,9 @@
     },
     {
       "in": 109.95,
-      "out": 111.72,
+      "out": 111.96,
       "text": "Nos dice que toda persona puede solicitar información.",
-      "timeline": "NNNNNNNNNNNNNNNNNN",
+      "timeline": "NNNNNNNNNNNNNNNNNNNNN",
       "offCamera": 0
     },
     {
@@ -2629,7 +2666,7 @@
     {
       "in": 163.9,
       "out": 165.07,
-      "text": "Y, ¿cuánto costa eso?",
+      "text": "¡Bueno! Y... ¿Cuántos coces?",
       "timeline": "NNNNNNNNNNNN",
       "offCamera": 0
     },
@@ -2676,17 +2713,24 @@
       "offCamera": 0
     },
     {
-      "in": 208.2,
+      "in": 208.72,
       "out": 210.54,
       "text": "Porque estarían vulnerando tus derechos fundamentales.",
-      "timeline": "NNNNNNNNNNNNNNNNNNNNNNNN",
+      "timeline": "NNNNNNNNNNNNNNNNNNN",
       "offCamera": 0
     },
     {
-      "in": 240.35,
+      "in": 239.68,
+      "out": 240.16,
+      "text": "¿Sigues?",
+      "timeline": "NNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 240.74,
       "out": 242.7,
       "text": "Si quieres saber cómo ejercer estos derechos, paso a paso.",
-      "timeline": "NNNNNNNNNNNNNNNNNNNNNNNN",
+      "timeline": "NNNNNNNNNNNNNNNNNNNN",
       "offCamera": 0
     },
     {

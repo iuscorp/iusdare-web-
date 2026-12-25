@@ -52,7 +52,8 @@ const replaceRun = (first, n, words) => {
   replaceRun(at('corros'), 2, ['correos', 'institucionales']);
   replaceRun(at('Que', S('institucionales')), 7, ['que', 'sean', 'parte', 'de', 'actuaciones', 'oficiales']);
   const arr = at('arreglo');
-  replaceRun(at('Y', arr.start), 4, ['¿Y', 'cuánto', 'cuesta', 'eso?']);
+  replaceRun(at('Bueno', arr.start), 4, ['¿Y', 'cuánto', 'cuesta', 'eso?']);
+  replaceRun(at('Sigues'), 3, ['Si', 'quieres']);
   at('Nada', S('sencilla')).text = 'nada.';
   arr.text = 'regla.';
   at('Y', S('Informes')).text = 'y';
@@ -73,7 +74,6 @@ add(
   P({type: 'stepList', title: 'Puedes pedirle al Estado…', steps: ['Cuánto gana tu alcalde', 'En qué gasta tu municipalidad', 'Quién ganó una licitación'], at: [S('cuánto'), S('gasta'), S('quién')].map((t) => r(t - 0.05)), y: 0.668, scale: 0.8, fit: true, start: 0, end: until('Y')}),
   'qué puedes pedir',
 );
-add(P({type: 'verdictStamp', text: 'No pueden negarse', tone: 'deny', y: 0.64, start: S('Y'), end: until('Sí,')}), 'no pueden negarse');
 const tu = S('Sí,');
 add(
   P({type: 'stepList', title: 'Tú puedes pedirla', steps: ['Sin ser abogado', 'Sin ser periodista', 'Sin dar explicaciones'], at: [S('abogado', tu), S('periodista', tu), S('explicaciones', tu)].map((t) => r(t - tu - 0.3)), y: 0.668, scale: 0.84, fit: true, start: tu, end: until('El')}),
@@ -110,18 +110,15 @@ add(
 const rg = S('La', S('oficiales'));
 const co = e.captions[e.captions.indexOf(at('cuánto', rg)) - 1].start;
 add(P({type: 'lawCard', title: 'Principio de publicidad', subtitle: 'Se presume pública', color: 'white', y: 0.66, start: rg, end: until('El', rg)}), 'regla');
-add(P({type: 'verdictStamp', text: 'El secreto es la excepción', tone: 'ok', y: 0.64, start: S('El', rg), end: co - 0.03}), 'excepción');
 
 // ── 5. Costo
 add(P({type: 'textBadge', text: '¿Cuánto cuesta?', y: 0.66, start: co, end: until('La', co)}), 'pregunta');
-add(P({type: 'verdictStamp', text: 'Gratis', tone: 'ok', y: 0.64, start: S('La', co), end: until('Aunque')}), 'nada');
 add(P({type: 'lawCard', title: 'Sólo pagas las copias', subtitle: 'El costo de reproducción', color: 'white', y: 0.66, start: S('Aunque'), end: until('Pero')}), 'copias');
 add(P({type: 'textBadge', text: 'La información no tiene precio', y: 0.66, start: S('Pero'), end: until('¿Y', S('Pero'))}), 'en general');
 
 // ── 6. Si se niegan
 const ng = S('¿Y', S('Pero'));
 add(P({type: 'lawCard', title: 'Ley de Transparencia', subtitle: 'Negarse sin causa legal es falta grave', color: 'yellow', y: 0.66, start: ng, end: until('porque')}), 'falta grave');
-add(P({type: 'verdictStamp', text: 'Vulneran tu derecho', tone: 'deny', y: 0.64, start: S('porque'), end: until('Si', S('porque'))}), 'derecho fundamental');
 
 for (const t of [tu, S('El'), qp, rg, co, ng]) overlays.push({type: 'flash', opacity: 0.45, start: r(t - 0.02), end: r(t + 0.14), note: 'transición'});
 

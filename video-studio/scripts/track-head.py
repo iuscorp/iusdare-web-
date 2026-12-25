@@ -12,6 +12,7 @@ Salida (coordenadas normalizadas 0–1 respecto del fotograma, tiempo del archiv
   {"fps": 30, "cx": [...], "top": [...], "faceH": [...], "detected": 0.97}
 """
 import json
+import os
 import sys
 
 import cv2
@@ -28,6 +29,10 @@ def main() -> None:
     prof = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_profileface.xml")
     cx, top, fh = [], [], []
     prev = None
+    # YuNet (red neuronal de OpenCV) es mucho más preciso que Haar: Haar confundía el pecho o la
+    # chaqueta con un rostro y el subtítulo saltaba. Se usa Haar sólo si falta el modelo.
+    yunet_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "models", "face_detection_yunet_2023mar.onnx")
+    yunet = None
     while True:
         ok, frame = cap.read()
         if not ok:
@@ -37,8 +42,14 @@ def main() -> None:
         small = cv2.resize(frame, (480, int(h * scale)))
         gray = cv2.equalizeHist(cv2.cvtColor(small, cv2.COLOR_BGR2GRAY))
         min_size = (int(480 * 0.08), int(480 * 0.08))
-        faces = list(front.detectMultiScale(gray, 1.1, 5, minSize=min_size))
-        if not faces:
+        if os.path.exists(yunet_path) and hasattr(cv2, "FaceDetectorYN"):
+            if yunet is None:
+                yunet = cv2.FaceDetectorYN.create(yunet_path, "", (small.shape[1], small.shape[0]), 0.6)
+            _, det = yunet.detect(small)
+            faces = [tuple(r[:4]) for r in det] if det is not None else []
+        else:
+            faces = list(front.detectMultiScale(gray, 1.1, 5, minSize=min_size))
+        if not faces and yunet is None:
             faces = list(prof.detectMultiScale(gray, 1.1, 4, minSize=min_size))
             faces += [(gray.shape[1] - x - fw, y, fw, fh_) for (x, y, fw, fh_) in prof.detectMultiScale(cv2.flip(gray, 1), 1.1, 4, minSize=min_size)]
         best = None

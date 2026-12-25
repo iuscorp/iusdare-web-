@@ -1,23 +1,28 @@
 {
  "model": "small",
  "language": "es",
- "duration": 48.853,
- "text": "Sabías que le puedes pedir al Estado que te diga cuánto ganate alcalde, en qué vengas a tu municipalidad o quién gana una licitación y no pueden negarse si tú, sin ser abogado, sin ser periodista y sin tener que dar explicaciones. El artículo 2, inciso 5 de la Constitución. Nos dice que toda persona puede solicitar informaciones ante cualquier entidad pública sin tener cada explicación alguna. O sea, no tienes que justificar nada. ¿Y qué puedes pedir? Contratos, presupuestos... La regla es simple. Toda información del estado se presume que es pública. El secreto vendría a ser la excepción y no... ¿Y cuánto cuesta eso? La respuesta es sencilla. Nada. Aunque bueno, si quieres algunas copias, eso sí tiene un precio. Pero en general, la información pública no tiene ningún precio. ¿Y qué hacer si se niegan? Esto significa una falta... Me pico una falta grave, porque estaría moldenado de tus derechos fundamentales. Si quieres saber cómo ejercer estos derechos paso a paso, sigue a vocare Iuris. Guarda este video porque no sabes cuándo podrás necesitarlo.",
+ "duration": 48.683,
+ "text": "Sabías que le puedes pedir al Estado que te diga cuánto ganate alcalde, en que diga hasta tu municipalidad o quien gana una licitación y no pueden negarse. Si tú, sin ser abogado, sin ser pedoísta y sin tener que dar explicaciones. El artículo... El artículo 2, inciso 5 de la Constitución. Nos dice que toda persona puede solicitar información ante cualquier entidad pública sin tener cada explicación alguna. O sea, no tienes que justificar nada. ¿Y qué puedes pedir? Contratos, presupuestos... La regla es simple. Toda la información del Estado se presume que es pública. El secreto vendría a ser la excepción. El video va a ser el que me dice la excepción y no la arregla. Y ¿Cuánto cuesta eso? Las respuestas sencillas. Nada. Aunque bueno, si quieres algunas copias eso sí tiene un precio. Pero en general la información pública no tiene ningún precio. ¿Y qué es eso si se niegan? Esto significa una p- Esto significa una falta grada, porque estaría vulnerando tus derechos fundamentales. Si quieres saber cómo ejercer estos derechos paso a paso, sigue a Vocare Iuris. Guarda este video porque no sabes cuándo podrás necesitarlo.",
  "segments": [
   {
    "start": 0.0,
-   "end": 3.02,
-   "text": "Sabías que le puedes pedir al Estado que te diga cuánto ganate alcalde, en qué vengas"
+   "end": 2.62,
+   "text": "Sabías que le puedes pedir al Estado que te diga cuánto ganate alcalde,"
   },
   {
-   "start": 3.02,
-   "end": 7.76,
-   "text": "a tu municipalidad o quién gana una licitación y no pueden negarse si tú, sin ser abogado,"
+   "start": 2.68,
+   "end": 6.3,
+   "text": "en que diga hasta tu municipalidad o quien gana una licitación y no pueden negarse."
   },
   {
-   "start": 7.9,
-   "end": 9.94,
-   "text": "sin ser periodista y sin tener que dar explicaciones."
+   "start": 6.38,
+   "end": 9.92,
+   "text": "Si tú, sin ser abogado, sin ser pedoísta y sin tener que dar explicaciones."
+  },
+  {
+   "start": 10.04,
+   "end": 10.48,
+   "text": "El artículo..."
   },
   {
    "start": 10.0,
@@ -26,77 +31,87 @@
   },
   {
    "start": 12.16,
-   "end": 13.92,
-   "text": "Nos dice que toda persona puede solicitar informaciones"
+   "end": 13.94,
+   "text": "Nos dice que toda persona puede solicitar información"
   },
   {
-   "start": 13.92,
-   "end": 16.34,
+   "start": 13.94,
+   "end": 16.54,
    "text": "ante cualquier entidad pública sin tener cada explicación alguna."
   },
   {
-   "start": 16.42,
-   "end": 18.02,
+   "start": 16.66,
+   "end": 18.26,
    "text": "O sea, no tienes que justificar nada."
   },
   {
-   "start": 18.18,
-   "end": 20.34,
+   "start": 18.42,
+   "end": 20.48,
    "text": "¿Y qué puedes pedir? Contratos, presupuestos..."
   },
   {
-   "start": 25.2,
-   "end": 29.66,
-   "text": "La regla es simple. Toda información del estado se presume que es pública. El secreto vendría"
+   "start": 25.42,
+   "end": 29.62,
+   "text": "La regla es simple. Toda la información del Estado se presume que es pública. El secreto"
   },
   {
-   "start": 29.66,
+   "start": 29.62,
    "end": 30.48,
-   "text": "a ser la excepción y no..."
+   "text": "vendría a ser la excepción."
   },
   {
-   "start": 30.94,
-   "end": 32.04,
-   "text": "¿Y cuánto cuesta eso?"
+   "start": 30.0,
+   "end": 31.2,
+   "text": "El video va a ser el que me dice la excepción y no la arregla."
   },
   {
-   "start": 32.22,
-   "end": 32.98,
-   "text": "La respuesta es sencilla."
+   "start": 31.4,
+   "end": 32.28,
+   "text": "Y ¿Cuánto cuesta eso?"
   },
   {
-   "start": 33.12,
-   "end": 36.0,
-   "text": "Nada. Aunque bueno, si quieres algunas copias, eso sí tiene un precio."
+   "start": 32.46,
+   "end": 33.28,
+   "text": "Las respuestas sencillas."
   },
   {
-   "start": 36.12,
-   "end": 38.36,
-   "text": "Pero en general, la información pública no tiene ningún precio."
+   "start": 33.36,
+   "end": 33.5,
+   "text": "Nada."
   },
   {
-   "start": 38.5,
-   "end": 39.28,
-   "text": "¿Y qué hacer si se niegan?"
+   "start": 33.68,
+   "end": 36.22,
+   "text": "Aunque bueno, si quieres algunas copias eso sí tiene un precio."
   },
   {
-   "start": 39.48,
+   "start": 36.36,
+   "end": 38.58,
+   "text": "Pero en general la información pública no tiene ningún precio."
+  },
+  {
+   "start": 38.74,
+   "end": 39.52,
+   "text": "¿Y qué es eso si se niegan?"
+  },
+  {
+   "start": 39.7,
    "end": 40.48,
-   "text": "Esto significa una falta..."
+   "text": "Esto significa una p-"
   },
   {
    "start": 40.0,
-   "end": 43.12,
-   "text": "Me pico una falta grave, porque estaría moldenado de tus derechos fundamentales."
+   "end": 42.82,
+   "text": "Esto significa una falta grada, porque estaría vulnerando tus derechos fundamentales."
   },
   {
-   "start": 43.2,
-   "end": 46.36,
-   "text": "Si quieres saber cómo ejercer estos derechos paso a paso, sigue a vocare Iuris."
+   "start": 42.96,
+   "end": 46.2,
+   "text": "Si quieres saber cómo ejercer estos derechos paso a paso, sigue a Vocare Iuris."
   },
   {
-   "start": 46.44,
-   "end": 48.82,
+   "start": 46.28,
+   "end": 48.66,
    "text": "Guarda este video porque no sabes cuándo podrás necesitarlo."
   }
  ],
@@ -105,7 +120,7 @@
    "w": "Sabías",
    "s": 0.0,
    "e": 0.18,
-   "p": 0.544
+   "p": 0.575
   },
   {
    "w": "que",
@@ -117,211 +132,211 @@
    "w": "le",
    "s": 0.3,
    "e": 0.4,
-   "p": 0.958
+   "p": 0.954
   },
   {
    "w": "puedes",
    "s": 0.4,
    "e": 0.54,
-   "p": 0.731
+   "p": 0.794
   },
   {
    "w": "pedir",
    "s": 0.54,
    "e": 0.74,
-   "p": 0.995
+   "p": 0.994
   },
   {
    "w": "al",
    "s": 0.74,
    "e": 0.88,
-   "p": 0.918
+   "p": 0.934
   },
   {
    "w": "Estado",
    "s": 0.88,
    "e": 1.1,
-   "p": 0.815
+   "p": 0.829
   },
   {
    "w": "que",
    "s": 1.1,
    "e": 1.28,
-   "p": 0.872
+   "p": 0.858
   },
   {
    "w": "te",
    "s": 1.28,
    "e": 1.42,
-   "p": 0.991
+   "p": 0.992
   },
   {
    "w": "diga",
    "s": 1.42,
    "e": 1.68,
-   "p": 0.684
+   "p": 0.653
   },
   {
    "w": "cuánto",
    "s": 1.68,
-   "e": 2.0,
-   "p": 0.768
+   "e": 1.98,
+   "p": 0.759
   },
   {
    "w": "ganate",
-   "s": 2.0,
+   "s": 1.98,
    "e": 2.22,
-   "p": 0.785
+   "p": 0.844
   },
   {
    "w": "alcalde,",
    "s": 2.22,
    "e": 2.62,
-   "p": 0.831
+   "p": 0.793
   },
   {
    "w": "en",
    "s": 2.68,
-   "e": 2.8,
-   "p": 0.934
+   "e": 2.78,
+   "p": 0.93
   },
   {
-   "w": "qué",
-   "s": 2.8,
-   "e": 2.86,
-   "p": 0.463
+   "w": "que",
+   "s": 2.78,
+   "e": 2.84,
+   "p": 0.451
   },
   {
-   "w": "vengas",
-   "s": 2.86,
-   "e": 3.02,
-   "p": 0.475
+   "w": "diga",
+   "s": 2.84,
+   "e": 2.96,
+   "p": 0.54
   },
   {
-   "w": "a",
-   "s": 3.02,
-   "e": 3.08,
-   "p": 0.95
+   "w": "hasta",
+   "s": 2.96,
+   "e": 3.06,
+   "p": 0.723
   },
   {
    "w": "tu",
-   "s": 3.08,
-   "e": 3.16,
-   "p": 0.957
+   "s": 3.06,
+   "e": 3.18,
+   "p": 0.944
   },
   {
    "w": "municipalidad",
-   "s": 3.16,
+   "s": 3.18,
    "e": 3.84,
-   "p": 0.981
+   "p": 0.979
   },
   {
    "w": "o",
    "s": 3.84,
-   "e": 4.1,
-   "p": 0.672
+   "e": 4.12,
+   "p": 0.715
   },
   {
-   "w": "quién",
-   "s": 4.1,
+   "w": "quien",
+   "s": 4.12,
    "e": 4.28,
-   "p": 0.632
+   "p": 0.714
   },
   {
    "w": "gana",
    "s": 4.28,
    "e": 4.44,
-   "p": 0.652
+   "p": 0.703
   },
   {
    "w": "una",
    "s": 4.44,
    "e": 4.58,
-   "p": 0.984
+   "p": 0.988
   },
   {
    "w": "licitación",
    "s": 4.58,
-   "e": 5.1,
-   "p": 0.966
+   "e": 5.08,
+   "p": 0.965
   },
   {
    "w": "y",
-   "s": 5.1,
+   "s": 5.08,
    "e": 5.34,
-   "p": 0.67
+   "p": 0.707
   },
   {
    "w": "no",
    "s": 5.34,
    "e": 5.6,
-   "p": 0.909
+   "p": 0.901
   },
   {
    "w": "pueden",
    "s": 5.6,
    "e": 5.88,
-   "p": 0.805
+   "p": 0.631
   },
   {
-   "w": "negarse",
+   "w": "negarse.",
    "s": 5.88,
    "e": 6.3,
    "p": 0.996
   },
   {
-   "w": "si",
-   "s": 6.3,
+   "w": "Si",
+   "s": 6.38,
    "e": 6.48,
-   "p": 0.564
+   "p": 0.772
   },
   {
    "w": "tú,",
    "s": 6.48,
-   "e": 6.84,
-   "p": 0.717
+   "e": 6.82,
+   "p": 0.574
   },
   {
    "w": "sin",
-   "s": 7.02,
+   "s": 7.06,
    "e": 7.14,
-   "p": 0.996
+   "p": 0.995
   },
   {
    "w": "ser",
    "s": 7.14,
-   "e": 7.26,
+   "e": 7.28,
    "p": 0.999
   },
   {
    "w": "abogado,",
-   "s": 7.26,
+   "s": 7.28,
    "e": 7.76,
-   "p": 0.991
+   "p": 0.992
   },
   {
    "w": "sin",
    "s": 7.9,
-   "e": 7.98,
+   "e": 8.0,
    "p": 0.998
   },
   {
    "w": "ser",
-   "s": 7.98,
+   "s": 8.0,
    "e": 8.14,
-   "p": 0.998
+   "p": 0.997
   },
   {
-   "w": "periodista",
+   "w": "pedoísta",
    "s": 8.14,
    "e": 8.64,
-   "p": 0.694
+   "p": 0.721
   },
   {
    "w": "y",
    "s": 8.64,
    "e": 8.88,
-   "p": 0.846
+   "p": 0.85
   },
   {
    "w": "sin",
@@ -332,50 +347,62 @@
   {
    "w": "tener",
    "s": 9.0,
-   "e": 9.2,
+   "e": 9.18,
    "p": 0.997
   },
   {
    "w": "que",
-   "s": 9.2,
+   "s": 9.18,
    "e": 9.32,
-   "p": 0.827
+   "p": 0.848
   },
   {
    "w": "dar",
    "s": 9.32,
    "e": 9.4,
-   "p": 0.957
+   "p": 0.96
   },
   {
    "w": "explicaciones.",
    "s": 9.4,
-   "e": 9.94,
+   "e": 9.92,
    "p": 0.826
+  },
+  {
+   "w": "El",
+   "s": 10.04,
+   "e": 10.12,
+   "p": 0.855
+  },
+  {
+   "w": "artículo...",
+   "s": 10.12,
+   "e": 10.48,
+   "p": 0.732
   },
   {
    "w": "2,",
    "s": 10.46,
    "e": 10.72,
-   "p": 0.833
+   "p": 0.839
   },
   {
    "w": "inciso",
-   "s": 10.8,
+   "s": 10.78,
    "e": 11.08,
-   "p": 0.467
+   "p": 0.464
   },
   {
    "w": "5",
    "s": 11.08,
    "e": 11.32,
-   "p": 0.878
+   "p": 0.889
   },
   {
    "w": "de",
    "s": 11.32,
    "e": 11.46,
-   "p": 0.941
+   "p": 0.921
   },
   {
    "w": "la",
@@ -387,19 +414,19 @@
    "w": "Constitución.",
    "s": 11.52,
    "e": 12.06,
-   "p": 0.837
+   "p": 0.815
   },
   {
    "w": "Nos",
    "s": 12.16,
    "e": 12.22,
-   "p": 0.387
+   "p": 0.447
   },
   {
    "w": "dice",
    "s": 12.22,
    "e": 12.34,
-   "p": 0.926
+   "p": 0.929
   },
   {
    "w": "que",
@@ -411,721 +438,751 @@
    "w": "toda",
    "s": 12.5,
    "e": 12.64,
-   "p": 0.93
+   "p": 0.94
   },
   {
    "w": "persona",
    "s": 12.64,
-   "e": 12.9,
-   "p": 0.996
+   "e": 12.92,
+   "p": 0.997
   },
   {
    "w": "puede",
-   "s": 12.9,
+   "s": 12.92,
    "e": 13.18,
-   "p": 0.978
+   "p": 0.984
   },
   {
    "w": "solicitar",
    "s": 13.18,
    "e": 13.58,
-   "p": 0.987
+   "p": 0.994
   },
   {
-   "w": "informaciones",
+   "w": "información",
    "s": 13.58,
-   "e": 13.92,
-   "p": 0.355
-  },
-  {
-   "w": "ante",
-   "s": 13.92,
-   "e": 14.1,
-   "p": 0.809
-  },
-  {
-   "w": "cualquier",
-   "s": 14.1,
-   "e": 14.28,
-   "p": 0.981
-  },
-  {
-   "w": "entidad",
-   "s": 14.28,
-   "e": 14.64,
-   "p": 0.966
-  },
-  {
-   "w": "pública",
-   "s": 14.64,
-   "e": 14.92,
-   "p": 0.992
-  },
-  {
-   "w": "sin",
-   "s": 14.92,
-   "e": 15.22,
-   "p": 0.66
-  },
-  {
-   "w": "tener",
-   "s": 15.22,
-   "e": 15.42,
-   "p": 0.988
-  },
-  {
-   "w": "cada",
-   "s": 15.42,
-   "e": 15.56,
-   "p": 0.849
-  },
-  {
-   "w": "explicación",
-   "s": 15.56,
-   "e": 15.98,
-   "p": 0.945
-  },
-  {
-   "w": "alguna.",
-   "s": 15.98,
-   "e": 16.34,
+   "e": 13.94,
    "p": 0.967
   },
   {
-   "w": "O",
-   "s": 16.42,
-   "e": 16.5,
-   "p": 0.955
-  },
-  {
-   "w": "sea,",
-   "s": 16.5,
-   "e": 16.7,
-   "p": 0.921
-  },
-  {
-   "w": "no",
-   "s": 16.94,
-   "e": 17.1,
-   "p": 0.99
-  },
-  {
-   "w": "tienes",
-   "s": 17.1,
-   "e": 17.26,
-   "p": 0.953
-  },
-  {
-   "w": "que",
-   "s": 17.26,
-   "e": 17.38,
-   "p": 0.992
-  },
-  {
-   "w": "justificar",
-   "s": 17.38,
-   "e": 17.74,
-   "p": 0.946
-  },
-  {
-   "w": "nada.",
-   "s": 17.74,
-   "e": 18.02,
-   "p": 0.985
-  },
-  {
-   "w": "¿Y",
-   "s": 18.18,
-   "e": 18.28,
-   "p": 0.848
-  },
-  {
-   "w": "qué",
-   "s": 18.28,
-   "e": 18.44,
+   "w": "ante",
+   "s": 13.94,
+   "e": 14.32,
    "p": 0.943
   },
   {
+   "w": "cualquier",
+   "s": 14.32,
+   "e": 14.52,
+   "p": 0.986
+  },
+  {
+   "w": "entidad",
+   "s": 14.52,
+   "e": 14.86,
+   "p": 0.967
+  },
+  {
+   "w": "pública",
+   "s": 14.86,
+   "e": 15.16,
+   "p": 0.993
+  },
+  {
+   "w": "sin",
+   "s": 15.16,
+   "e": 15.46,
+   "p": 0.727
+  },
+  {
+   "w": "tener",
+   "s": 15.46,
+   "e": 15.66,
+   "p": 0.992
+  },
+  {
+   "w": "cada",
+   "s": 15.66,
+   "e": 15.8,
+   "p": 0.777
+  },
+  {
+   "w": "explicación",
+   "s": 15.8,
+   "e": 16.22,
+   "p": 0.937
+  },
+  {
+   "w": "alguna.",
+   "s": 16.22,
+   "e": 16.54,
+   "p": 0.974
+  },
+  {
+   "w": "O",
+   "s": 16.66,
+   "e": 16.74,
+   "p": 0.968
+  },
+  {
+   "w": "sea,",
+   "s": 16.74,
+   "e": 16.94,
+   "p": 0.902
+  },
+  {
+   "w": "no",
+   "s": 17.14,
+   "e": 17.34,
+   "p": 0.989
+  },
+  {
+   "w": "tienes",
+   "s": 17.34,
+   "e": 17.48,
+   "p": 0.969
+  },
+  {
+   "w": "que",
+   "s": 17.48,
+   "e": 17.62,
+   "p": 0.993
+  },
+  {
+   "w": "justificar",
+   "s": 17.62,
+   "e": 17.98,
+   "p": 0.883
+  },
+  {
+   "w": "nada.",
+   "s": 17.98,
+   "e": 18.26,
+   "p": 0.989
+  },
+  {
+   "w": "¿Y",
+   "s": 18.42,
+   "e": 18.5,
+   "p": 0.865
+  },
+  {
+   "w": "qué",
+   "s": 18.5,
+   "e": 18.66,
+   "p": 0.947
+  },
+  {
    "w": "puedes",
-   "s": 18.44,
-   "e": 18.7,
-   "p": 0.97
+   "s": 18.66,
+   "e": 18.92,
+   "p": 0.971
   },
   {
    "w": "pedir?",
-   "s": 18.7,
-   "e": 18.94,
+   "s": 18.92,
+   "e": 19.2,
    "p": 0.998
   },
   {
    "w": "Contratos,",
-   "s": 19.26,
-   "e": 19.66,
-   "p": 0.932
+   "s": 19.46,
+   "e": 19.86,
+   "p": 0.92
   },
   {
    "w": "presupuestos...",
-   "s": 19.84,
-   "e": 20.34,
-   "p": 0.776
+   "s": 20.04,
+   "e": 20.48,
+   "p": 0.503
   },
   {
    "w": "La",
-   "s": 25.2,
-   "e": 25.64,
+   "s": 25.42,
+   "e": 25.86,
    "p": 0.0
   },
   {
    "w": "regla",
-   "s": 25.64,
-   "e": 26.08,
-   "p": 0.729
+   "s": 25.86,
+   "e": 26.3,
+   "p": 0.687
   },
   {
    "w": "es",
-   "s": 26.08,
-   "e": 26.16,
-   "p": 0.92
+   "s": 26.3,
+   "e": 26.4,
+   "p": 0.946
   },
   {
    "w": "simple.",
-   "s": 26.16,
-   "e": 26.38,
-   "p": 0.97
+   "s": 26.4,
+   "e": 26.62,
+   "p": 0.967
   },
   {
    "w": "Toda",
-   "s": 26.58,
-   "e": 26.74,
-   "p": 0.963
+   "s": 26.86,
+   "e": 26.98,
+   "p": 0.966
+  },
+  {
+   "w": "la",
+   "s": 26.98,
+   "e": 27.02,
+   "p": 0.506
   },
   {
    "w": "información",
-   "s": 26.74,
-   "e": 26.96,
-   "p": 0.461
+   "s": 27.02,
+   "e": 27.24,
+   "p": 0.988
   },
   {
    "w": "del",
-   "s": 26.96,
-   "e": 27.26,
-   "p": 0.937
+   "s": 27.24,
+   "e": 27.48,
+   "p": 0.915
   },
   {
-   "w": "estado",
-   "s": 27.26,
-   "e": 27.58,
-   "p": 0.368
+   "w": "Estado",
+   "s": 27.48,
+   "e": 27.84,
+   "p": 0.643
   },
   {
    "w": "se",
-   "s": 27.58,
-   "e": 27.92,
-   "p": 0.866
+   "s": 27.84,
+   "e": 28.16,
+   "p": 0.922
   },
   {
    "w": "presume",
-   "s": 27.92,
-   "e": 28.18,
+   "s": 28.16,
+   "e": 28.4,
    "p": 0.837
   },
   {
    "w": "que",
-   "s": 28.18,
-   "e": 28.34,
-   "p": 0.96
+   "s": 28.4,
+   "e": 28.58,
+   "p": 0.964
   },
   {
    "w": "es",
-   "s": 28.34,
-   "e": 28.42,
-   "p": 0.991
+   "s": 28.58,
+   "e": 28.66,
+   "p": 0.993
   },
   {
    "w": "pública.",
-   "s": 28.42,
-   "e": 28.72,
-   "p": 0.848
+   "s": 28.66,
+   "e": 28.94,
+   "p": 0.906
   },
   {
    "w": "El",
-   "s": 28.86,
-   "e": 28.96,
-   "p": 0.924
+   "s": 29.1,
+   "e": 29.18,
+   "p": 0.933
   },
   {
    "w": "secreto",
-   "s": 28.96,
-   "e": 29.38,
-   "p": 0.982
+   "s": 29.18,
+   "e": 29.62,
+   "p": 0.984
   },
   {
    "w": "vendría",
-   "s": 29.38,
-   "e": 29.66,
-   "p": 0.937
+   "s": 29.62,
+   "e": 29.9,
+   "p": 0.921
   },
   {
    "w": "a",
-   "s": 29.66,
-   "e": 29.74,
-   "p": 0.798
+   "s": 29.9,
+   "e": 29.94,
+   "p": 0.931
   },
   {
    "w": "ser",
-   "s": 29.74,
-   "e": 29.78,
-   "p": 0.981
+   "s": 29.94,
+   "e": 30.02,
+   "p": 0.955
   },
   {
    "w": "la",
-   "s": 29.78,
-   "e": 29.9,
-   "p": 0.805
+   "s": 30.02,
+   "e": 30.12,
+   "p": 0.951
   },
   {
-   "w": "excepción",
-   "s": 29.9,
-   "e": 30.3,
-   "p": 0.983
+   "w": "excepción.",
+   "s": 30.12,
+   "e": 30.48,
+   "p": 0.989
   },
   {
    "w": "y",
-   "s": 30.3,
-   "e": 30.48,
-   "p": 0.872
+   "s": 30.52,
+   "e": 30.66,
+   "p": 0.766
   },
   {
-   "w": "no...",
-   "s": 30.48,
-   "e": 30.48,
-   "p": 0.579
+   "w": "no",
+   "s": 30.66,
+   "e": 30.72,
+   "p": 0.962
   },
   {
-   "w": "¿Y",
-   "s": 30.94,
-   "e": 31.3,
-   "p": 0.248
+   "w": "la",
+   "s": 30.72,
+   "e": 30.84,
+   "p": 0.936
   },
   {
-   "w": "cuánto",
-   "s": 31.3,
-   "e": 31.66,
-   "p": 0.937
+   "w": "arregla.",
+   "s": 30.84,
+   "e": 31.2,
+   "p": 0.818
+  },
+  {
+   "w": "Y",
+   "s": 31.4,
+   "e": 31.4,
+   "p": 0.504
+  },
+  {
+   "w": "¿Cuánto",
+   "s": 31.4,
+   "e": 31.88,
+   "p": 0.616
   },
   {
    "w": "cuesta",
-   "s": 31.66,
-   "e": 31.9,
-   "p": 0.946
+   "s": 31.88,
+   "e": 32.12,
+   "p": 0.949
   },
   {
    "w": "eso?",
-   "s": 31.9,
-   "e": 32.04,
-   "p": 0.975
-  },
-  {
-   "w": "La",
-   "s": 32.22,
+   "s": 32.12,
    "e": 32.28,
-   "p": 0.546
-  },
-  {
-   "w": "respuesta",
-   "s": 32.28,
-   "e": 32.48,
-   "p": 0.995
-  },
-  {
-   "w": "es",
-   "s": 32.48,
-   "e": 32.64,
-   "p": 0.989
-  },
-  {
-   "w": "sencilla.",
-   "s": 32.64,
-   "e": 32.98,
-   "p": 0.973
-  },
-  {
-   "w": "Nada.",
-   "s": 33.12,
-   "e": 33.26,
-   "p": 0.886
-  },
-  {
-   "w": "Aunque",
-   "s": 33.44,
-   "e": 33.58,
-   "p": 0.989
-  },
-  {
-   "w": "bueno,",
-   "s": 33.58,
-   "e": 33.76,
-   "p": 0.805
-  },
-  {
-   "w": "si",
-   "s": 33.92,
-   "e": 34.0,
-   "p": 0.99
-  },
-  {
-   "w": "quieres",
-   "s": 34.0,
-   "e": 34.2,
-   "p": 0.97
-  },
-  {
-   "w": "algunas",
-   "s": 34.2,
-   "e": 34.46,
-   "p": 0.839
-  },
-  {
-   "w": "copias,",
-   "s": 34.46,
-   "e": 35.0,
-   "p": 0.992
-  },
-  {
-   "w": "eso",
-   "s": 35.18,
-   "e": 35.26,
-   "p": 0.953
-  },
-  {
-   "w": "sí",
-   "s": 35.26,
-   "e": 35.44,
-   "p": 0.596
-  },
-  {
-   "w": "tiene",
-   "s": 35.44,
-   "e": 35.62,
-   "p": 0.929
-  },
-  {
-   "w": "un",
-   "s": 35.62,
-   "e": 35.72,
    "p": 0.968
   },
   {
-   "w": "precio.",
-   "s": 35.72,
-   "e": 36.0,
+   "w": "Las",
+   "s": 32.46,
+   "e": 32.52,
+   "p": 0.319
+  },
+  {
+   "w": "respuestas",
+   "s": 32.52,
+   "e": 32.82,
+   "p": 0.978
+  },
+  {
+   "w": "sencillas.",
+   "s": 32.82,
+   "e": 33.28,
+   "p": 0.741
+  },
+  {
+   "w": "Nada.",
+   "s": 33.36,
+   "e": 33.5,
    "p": 0.946
   },
   {
+   "w": "Aunque",
+   "s": 33.68,
+   "e": 33.8,
+   "p": 0.988
+  },
+  {
+   "w": "bueno,",
+   "s": 33.8,
+   "e": 34.0,
+   "p": 0.856
+  },
+  {
+   "w": "si",
+   "s": 34.16,
+   "e": 34.24,
+   "p": 0.987
+  },
+  {
+   "w": "quieres",
+   "s": 34.24,
+   "e": 34.44,
+   "p": 0.969
+  },
+  {
+   "w": "algunas",
+   "s": 34.44,
+   "e": 34.68,
+   "p": 0.855
+  },
+  {
+   "w": "copias",
+   "s": 34.68,
+   "e": 35.22,
+   "p": 0.989
+  },
+  {
+   "w": "eso",
+   "s": 35.22,
+   "e": 35.48,
+   "p": 0.385
+  },
+  {
+   "w": "sí",
+   "s": 35.48,
+   "e": 35.68,
+   "p": 0.44
+  },
+  {
+   "w": "tiene",
+   "s": 35.68,
+   "e": 35.84,
+   "p": 0.921
+  },
+  {
+   "w": "un",
+   "s": 35.84,
+   "e": 35.94,
+   "p": 0.973
+  },
+  {
+   "w": "precio.",
+   "s": 35.94,
+   "e": 36.22,
+   "p": 0.977
+  },
+  {
    "w": "Pero",
-   "s": 36.12,
-   "e": 36.2,
-   "p": 0.98
+   "s": 36.36,
+   "e": 36.44,
+   "p": 0.981
   },
   {
    "w": "en",
-   "s": 36.2,
-   "e": 36.26,
-   "p": 0.895
+   "s": 36.44,
+   "e": 36.48,
+   "p": 0.941
   },
   {
-   "w": "general,",
-   "s": 36.26,
-   "e": 36.54,
+   "w": "general",
+   "s": 36.48,
+   "e": 36.76,
    "p": 0.998
   },
   {
    "w": "la",
-   "s": 36.88,
-   "e": 36.94,
-   "p": 0.994
+   "s": 36.76,
+   "e": 37.18,
+   "p": 0.637
   },
   {
    "w": "información",
-   "s": 36.94,
-   "e": 37.12,
-   "p": 0.995
-  },
-  {
-   "w": "pública",
-   "s": 37.12,
-   "e": 37.5,
-   "p": 0.981
-  },
-  {
-   "w": "no",
-   "s": 37.5,
-   "e": 37.7,
-   "p": 0.988
-  },
-  {
-   "w": "tiene",
-   "s": 37.7,
-   "e": 37.88,
-   "p": 0.991
-  },
-  {
-   "w": "ningún",
-   "s": 37.88,
-   "e": 38.1,
-   "p": 0.99
-  },
-  {
-   "w": "precio.",
-   "s": 38.1,
-   "e": 38.36,
-   "p": 0.99
-  },
-  {
-   "w": "¿Y",
-   "s": 38.5,
-   "e": 38.58,
-   "p": 0.886
-  },
-  {
-   "w": "qué",
-   "s": 38.58,
-   "e": 38.66,
-   "p": 0.97
-  },
-  {
-   "w": "hacer",
-   "s": 38.66,
-   "e": 38.78,
-   "p": 0.629
-  },
-  {
-   "w": "si",
-   "s": 38.78,
-   "e": 38.88,
+   "s": 37.18,
+   "e": 37.4,
    "p": 0.994
   },
   {
-   "w": "se",
-   "s": 38.88,
-   "e": 39.0,
-   "p": 0.997
+   "w": "pública",
+   "s": 37.4,
+   "e": 37.74,
+   "p": 0.952
   },
   {
-   "w": "niegan?",
-   "s": 39.0,
-   "e": 39.28,
-   "p": 0.833
-  },
-  {
-   "w": "Esto",
-   "s": 39.48,
-   "e": 39.68,
-   "p": 0.838
-  },
-  {
-   "w": "significa",
-   "s": 39.68,
-   "e": 40.0,
+   "w": "no",
+   "s": 37.74,
+   "e": 37.94,
    "p": 0.991
   },
   {
+   "w": "tiene",
+   "s": 37.94,
+   "e": 38.12,
+   "p": 0.988
+  },
+  {
+   "w": "ningún",
+   "s": 38.12,
+   "e": 38.34,
+   "p": 0.985
+  },
+  {
+   "w": "precio.",
+   "s": 38.34,
+   "e": 38.58,
+   "p": 0.991
+  },
+  {
+   "w": "¿Y",
+   "s": 38.74,
+   "e": 38.8,
+   "p": 0.656
+  },
+  {
+   "w": "qué",
+   "s": 38.8,
+   "e": 38.9,
+   "p": 0.951
+  },
+  {
+   "w": "es",
+   "s": 38.9,
+   "e": 38.96,
+   "p": 0.364
+  },
+  {
+   "w": "eso",
+   "s": 38.96,
+   "e": 39.02,
+   "p": 0.207
+  },
+  {
+   "w": "si",
+   "s": 39.02,
+   "e": 39.14,
+   "p": 0.889
+  },
+  {
+   "w": "se",
+   "s": 39.14,
+   "e": 39.24,
+   "p": 0.995
+  },
+  {
+   "w": "niegan?",
+   "s": 39.24,
+   "e": 39.52,
+   "p": 0.835
+  },
+  {
+   "w": "Esto",
+   "s": 39.7,
+   "e": 39.92,
+   "p": 0.82
+  },
+  {
+   "w": "significa",
+   "s": 39.92,
+   "e": 40.26,
+   "p": 0.981
+  },
+  {
    "w": "una",
-   "s": 40.0,
-   "e": 40.24,
-   "p": 0.958
-  },
-  {
-   "w": "falta...",
-   "s": 40.24,
+   "s": 40.26,
    "e": 40.48,
-   "p": 0.552
+   "p": 0.892
   },
   {
-   "w": "grave,",
-   "s": 40.38,
-   "e": 40.72,
-   "p": 0.464
+   "w": "p",
+   "s": 40.48,
+   "e": 40.48,
+   "p": 0.029
+  },
+  {
+   "w": "-",
+   "s": 40.48,
+   "e": 40.48,
+   "p": 0.181
+  },
+  {
+   "w": "una",
+   "s": 40.28,
+   "e": 40.46,
+   "p": 0.97
+  },
+  {
+   "w": "falta",
+   "s": 40.46,
+   "e": 40.62,
+   "p": 0.994
+  },
+  {
+   "w": "grada,",
+   "s": 40.62,
+   "e": 40.98,
+   "p": 0.575
   },
   {
    "w": "porque",
-   "s": 41.04,
-   "e": 41.54,
-   "p": 0.895
+   "s": 41.1,
+   "e": 41.24,
+   "p": 0.939
   },
   {
    "w": "estaría",
-   "s": 41.54,
-   "e": 41.78,
-   "p": 0.933
+   "s": 41.24,
+   "e": 41.48,
+   "p": 0.843
   },
   {
-   "w": "moldenado",
-   "s": 41.78,
-   "e": 42.12,
-   "p": 0.334
-  },
-  {
-   "w": "de",
-   "s": 42.12,
-   "e": 42.22,
-   "p": 0.901
+   "w": "vulnerando",
+   "s": 41.48,
+   "e": 41.84,
+   "p": 0.487
   },
   {
    "w": "tus",
-   "s": 42.22,
-   "e": 42.32,
-   "p": 0.983
+   "s": 41.84,
+   "e": 42.0,
+   "p": 0.937
   },
   {
    "w": "derechos",
-   "s": 42.32,
-   "e": 42.48,
+   "s": 42.0,
+   "e": 42.18,
    "p": 0.991
   },
   {
    "w": "fundamentales.",
-   "s": 42.48,
-   "e": 43.12,
-   "p": 0.826
+   "s": 42.18,
+   "e": 42.82,
+   "p": 0.85
   },
   {
    "w": "Si",
-   "s": 43.2,
-   "e": 43.34,
-   "p": 0.823
+   "s": 42.96,
+   "e": 43.06,
+   "p": 0.973
   },
   {
    "w": "quieres",
-   "s": 43.34,
-   "e": 43.8,
-   "p": 0.929
+   "s": 43.06,
+   "e": 43.32,
+   "p": 0.978
   },
   {
    "w": "saber",
-   "s": 43.8,
-   "e": 44.04,
-   "p": 0.975
+   "s": 43.32,
+   "e": 43.84,
+   "p": 0.86
   },
   {
    "w": "cómo",
-   "s": 44.04,
-   "e": 44.22,
-   "p": 0.67
+   "s": 43.84,
+   "e": 44.06,
+   "p": 0.655
   },
   {
    "w": "ejercer",
-   "s": 44.22,
-   "e": 44.48,
-   "p": 0.982
-  },
-  {
-   "w": "estos",
-   "s": 44.48,
-   "e": 44.58,
-   "p": 0.847
-  },
-  {
-   "w": "derechos",
-   "s": 44.58,
-   "e": 44.84,
-   "p": 0.996
-  },
-  {
-   "w": "paso",
-   "s": 44.84,
-   "e": 45.14,
-   "p": 0.953
-  },
-  {
-   "w": "a",
-   "s": 45.14,
-   "e": 45.28,
-   "p": 0.988
-  },
-  {
-   "w": "paso,",
-   "s": 45.28,
-   "e": 45.48,
-   "p": 0.998
-  },
-  {
-   "w": "sigue",
-   "s": 45.56,
-   "e": 45.66,
-   "p": 0.954
-  },
-  {
-   "w": "a",
-   "s": 45.66,
-   "e": 45.76,
-   "p": 0.224
-  },
-  {
-   "w": "vocare",
-   "s": 45.76,
-   "e": 46.0,
-   "p": 0.033
-  },
-  {
-   "w": "Iuris.",
-   "s": 46.0,
-   "e": 46.36,
-   "p": 0.61
-  },
-  {
-   "w": "Guarda",
-   "s": 46.44,
-   "e": 46.68,
-   "p": 0.789
-  },
-  {
-   "w": "este",
-   "s": 46.68,
-   "e": 46.78,
+   "s": 44.06,
+   "e": 44.32,
    "p": 0.984
   },
   {
+   "w": "estos",
+   "s": 44.32,
+   "e": 44.42,
+   "p": 0.783
+  },
+  {
+   "w": "derechos",
+   "s": 44.42,
+   "e": 44.66,
+   "p": 0.995
+  },
+  {
+   "w": "paso",
+   "s": 44.66,
+   "e": 44.98,
+   "p": 0.946
+  },
+  {
+   "w": "a",
+   "s": 44.98,
+   "e": 45.12,
+   "p": 0.992
+  },
+  {
+   "w": "paso,",
+   "s": 45.12,
+   "e": 45.32,
+   "p": 0.997
+  },
+  {
+   "w": "sigue",
+   "s": 45.4,
+   "e": 45.5,
+   "p": 0.892
+  },
+  {
+   "w": "a",
+   "s": 45.5,
+   "e": 45.6,
+   "p": 0.328
+  },
+  {
+   "w": "Vocare",
+   "s": 45.6,
+   "e": 45.84,
+   "p": 0.157
+  },
+  {
+   "w": "Iuris.",
+   "s": 45.84,
+   "e": 46.2,
+   "p": 0.529
+  },
+  {
+   "w": "Guarda",
+   "s": 46.28,
+   "e": 46.52,
+   "p": 0.806
+  },
+  {
+   "w": "este",
+   "s": 46.52,
+   "e": 46.62,
+   "p": 0.979
+  },
+  {
    "w": "video",
-   "s": 46.78,
-   "e": 47.0,
-   "p": 0.772
+   "s": 46.62,
+   "e": 46.84,
+   "p": 0.672
   },
   {
    "w": "porque",
-   "s": 47.0,
-   "e": 47.42,
-   "p": 0.643
+   "s": 46.84,
+   "e": 47.26,
+   "p": 0.655
   },
   {
    "w": "no",
-   "s": 47.42,
-   "e": 47.56,
-   "p": 0.981
+   "s": 47.26,
+   "e": 47.4,
+   "p": 0.972
   },
   {
    "w": "sabes",
-   "s": 47.56,
-   "e": 47.72,
-   "p": 0.97
+   "s": 47.4,
+   "e": 47.56,
+   "p": 0.952
   },
   {
    "w": "cuándo",
-   "s": 47.72,
-   "e": 48.02,
-   "p": 0.907
+   "s": 47.56,
+   "e": 47.86,
+   "p": 0.902
   },
   {
    "w": "podrás",
-   "s": 48.02,
-   "e": 48.3,
-   "p": 0.877
+   "s": 47.86,
+   "e": 48.14,
+   "p": 0.912
   },
   {
    "w": "necesitarlo.",
-   "s": 48.3,
-   "e": 48.82,
-   "p": 0.958
+   "s": 48.14,
+   "e": 48.66,
+   "p": 0.955
   }
  ]
 }

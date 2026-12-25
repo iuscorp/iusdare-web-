@@ -2,7 +2,7 @@
  "model": "small",
  "language": "es",
  "duration": 258.795,
- "text": "¿Sabías que le puedes pedir al Estado que te diga cuánto ganas al Calde? ¿En qué gasto municipalidad? ¿O quién ganó una licitación? Y no pueden negarse. Si tú, sin ser abogado, sin ser periodista y sin tener que dar explicaciones. El artículo dos y sí, dos, cinco de la constitución. Nos dice que toda persona puede solicitar información. Antecolquencia pública. Síndale. Sin tener cada explicación alguna. O sea, no tienes que justificar nada. ¿Y qué puedes pedir? Contratos, presupuestos, resoluciones. ¿Informes? Y hasta incluso corros incitacionales. Que sea en parte de acusiones oficiales. La regla es simple. Toda la información del Estado se presume que es pública. El secreto vendría a ser la excepción y no la arreglo. Y, ¿cuánto costa eso? La respuesta es sencilla. Nada. Aunque bueno, si quieres algunas copias, eso sí tiene un precio. Pero en general, la información pública no tiene ningún precio. ¿Y qué hacer si se niegan? Esto significa una falta grave. Porque estarían vulnerando tus derechos fundamentales. Si quieres saber cómo ejercer estos derechos, paso a paso. Sigue a vocare Iuris. Vocare este video. ¿Por qué no sabes cuándo podrás necesitarlo?",
+ "text": "¿Sabías que le puedes pedir al Estado que te diga cuánto ganas al Calde? ¿En qué gasto municipalidad? ¿O quién ganó una licitación? Y no pueden negarse. Si tú, sin ser abogado, sin ser periodista y sin tener que dar explicaciones. El artículo dos y sí, dos, cinco de la constitución. Nos dice que toda persona puede solicitar información. Antecolquencia pública. Síndale. Sin tener cada explicación alguna. O sea, no tienes que justificar nada. ¿Y qué puedes pedir? Contratos, presupuestos, resoluciones. ¿Informes? Y hasta incluso corros incitacionales. Que sea en parte de acusiones oficiales. La regla es simple. Toda la información del Estado se presume que es pública. El secreto vendría a ser la excepción y no la arreglo. ¡Bueno! Y... ¿Cuántos coces? ¿Tenés... La respuesta es sencilla. Nada. Aunque bueno, si quieres algunas copias, eso sí tiene un precio. Pero en general, la información pública no tiene ningún precio. ¿Y qué hacer si se niegan? Esto significa una falta grave. Porque estarían vulnerando tus derechos fundamentales. ¿Sigues? ¡Sup! Si quieres saber cómo ejercer estos derechos, paso a paso. Sigue a vocare Iuris. Vocare este video. ¿Por qué no sabes cuándo podrás necesitarlo?",
  "segments": [
   {
    "start": 8.05,
@@ -36,7 +36,7 @@
   },
   {
    "start": 109.6,
-   "end": 111.62,
+   "end": 111.72,
    "text": "Nos dice que toda persona puede solicitar información.",
    "take": 5
   },
@@ -107,9 +107,21 @@
    "take": 15
   },
   {
-   "start": 163.84,
-   "end": 164.9,
-   "text": "Y, ¿cuánto costa eso?",
+   "start": 163.8,
+   "end": 164.06,
+   "text": "¡Bueno!",
+   "take": 16
+  },
+  {
+   "start": 164.06,
+   "end": 164.74,
+   "text": "Y... ¿Cuántos coces?",
+   "take": 16
+  },
+  {
+   "start": 165.06,
+   "end": 165.58,
+   "text": "¿Tenés...",
    "take": 16
   },
   {
@@ -149,28 +161,40 @@
    "take": 22
   },
   {
+   "start": 239.58,
+   "end": 240.06,
+   "text": "¿Sigues?",
+   "take": 23
+  },
+  {
+   "start": 240.32,
+   "end": 240.52,
+   "text": "¡Sup!",
+   "take": 23
+  },
+  {
    "start": 240.37,
    "end": 242.63,
    "text": "Si quieres saber cómo ejercer estos derechos, paso a paso.",
-   "take": 23
+   "take": 24
   },
   {
    "start": 242.5,
    "end": 244.1,
    "text": "Sigue a vocare Iuris.",
-   "take": 24
+   "take": 25
   },
   {
    "start": 250.1,
    "end": 251.38,
    "text": "Vocare este video.",
-   "take": 25
+   "take": 26
   },
   {
    "start": 253.95,
    "end": 255.95,
    "text": "¿Por qué no sabes cuándo podrás necesitarlo?",
-   "take": 26
+   "take": 27
   }
  ],
  "words": [
@@ -535,42 +559,42 @@
    "w": "Nos",
    "s": 109.85,
    "e": 110.04,
-   "p": 0.265,
+   "p": 0.189,
    "take": 5
   },
   {
    "w": "dice",
    "s": 110.04,
    "e": 110.18,
-   "p": 0.822,
+   "p": 0.777,
    "take": 5
   },
   {
    "w": "que",
    "s": 110.18,
    "e": 110.34,
-   "p": 0.996,
+   "p": 0.994,
    "take": 5
   },
   {
    "w": "toda",
    "s": 110.34,
    "e": 110.48,
-   "p": 0.804,
+   "p": 0.701,
    "take": 5
   },
   {
    "w": "persona",
    "s": 110.48,
    "e": 110.74,
-   "p": 0.736,
+   "p": 0.748,
    "take": 5
   },
   {
    "w": "puede",
    "s": 110.74,
    "e": 111.0,
-   "p": 0.975,
+   "p": 0.972,
    "take": 5
   },
   {
@@ -583,8 +607,8 @@
   {
    "w": "información.",
    "s": 111.4,
-   "e": 111.62,
-   "p": 0.952,
+   "e": 111.72,
+   "p": 0.941,
    "take": 5
   },
   {
@@ -1001,31 +1025,31 @@
    "take": 15
   },
   {
-   "w": "Y,",
-   "s": 163.84,
-   "e": 164.04,
-   "p": 0.223,
+   "w": "¡Bueno!",
+   "s": 163.8,
+   "e": 164.06,
+   "p": 0.292,
    "take": 16
   },
   {
-   "w": "¿cuánto",
-   "s": 164.28,
-   "e": 164.56,
-   "p": 0.613,
+   "w": "Y...",
+   "s": 164.06,
+   "e": 164.3,
+   "p": 0.084,
    "take": 16
   },
   {
-   "w": "costa",
-   "s": 164.56,
-   "e": 164.8,
-   "p": 0.246,
+   "w": "¿Cuántos",
+   "s": 164.3,
+   "e": 164.58,
+   "p": 0.474,
    "take": 16
   },
   {
-   "w": "eso?",
-   "s": 164.8,
-   "e": 164.9,
-   "p": 0.851,
+   "w": "coces?",
+   "s": 164.58,
+   "e": 164.74,
+   "p": 0.275,
    "take": 16
   },
   {
@@ -1330,172 +1354,179 @@
    "take": 22
   },
   {
-   "w": "Si",
-   "s": 240.37,
-   "e": 240.77,
-   "p": 0.537,
+   "w": "¿Sigues?",
+   "s": 239.58,
+   "e": 240.06,
+   "p": 0.331,
    "take": 23
   },
   {
+   "w": "Si",
+   "s": 240.62,
+   "e": 240.79,
+   "p": 0.645,
+   "take": 24
+  },
+  {
    "w": "quieres",
-   "s": 240.77,
+   "s": 240.79,
    "e": 240.97,
-   "p": 0.858,
-   "take": 23
+   "p": 0.807,
+   "take": 24
   },
   {
    "w": "saber",
    "s": 240.97,
    "e": 241.19,
-   "p": 0.919,
-   "take": 23
+   "p": 0.897,
+   "take": 24
   },
   {
    "w": "cómo",
    "s": 241.19,
    "e": 241.39,
-   "p": 0.55,
-   "take": 23
+   "p": 0.668,
+   "take": 24
   },
   {
    "w": "ejercer",
    "s": 241.39,
-   "e": 241.65,
-   "p": 0.828,
-   "take": 23
+   "e": 241.67,
+   "p": 0.89,
+   "take": 24
   },
   {
    "w": "estos",
-   "s": 241.65,
+   "s": 241.67,
    "e": 241.77,
-   "p": 0.724,
-   "take": 23
+   "p": 0.682,
+   "take": 24
   },
   {
    "w": "derechos,",
    "s": 241.77,
-   "e": 241.99,
-   "p": 0.997,
-   "take": 23
+   "e": 242.01,
+   "p": 0.996,
+   "take": 24
   },
   {
    "w": "paso",
-   "s": 242.11,
-   "e": 242.31,
-   "p": 0.984,
-   "take": 23
+   "s": 242.13,
+   "e": 242.33,
+   "p": 0.985,
+   "take": 24
   },
   {
    "w": "a",
-   "s": 242.31,
+   "s": 242.33,
    "e": 242.45,
-   "p": 0.989,
-   "take": 23
+   "p": 0.992,
+   "take": 24
   },
   {
    "w": "paso.",
    "s": 242.45,
    "e": 242.63,
-   "p": 0.998,
-   "take": 23
+   "p": 0.999,
+   "take": 24
   },
   {
    "w": "Sigue",
    "s": 243.0,
    "e": 243.38,
    "p": 0.509,
-   "take": 24
+   "take": 25
   },
   {
    "w": "a",
    "s": 243.38,
    "e": 243.48,
    "p": 0.846,
-   "take": 24
+   "take": 25
   },
   {
    "w": "vocare",
    "s": 243.48,
    "e": 243.7,
    "p": 0.038,
-   "take": 24
+   "take": 25
   },
   {
    "w": "Iuris.",
    "s": 243.7,
    "e": 244.1,
    "p": 0.468,
-   "take": 24
+   "take": 25
   },
   {
    "w": "Vocare",
    "s": 250.6,
    "e": 250.98,
    "p": 0.0,
-   "take": 25
+   "take": 26
   },
   {
    "w": "este",
    "s": 250.98,
    "e": 251.14,
    "p": 0.72,
-   "take": 25
+   "take": 26
   },
   {
    "w": "video.",
    "s": 251.14,
    "e": 251.38,
    "p": 0.828,
-   "take": 25
+   "take": 26
   },
   {
    "w": "¿Por",
    "s": 254.2,
    "e": 254.45,
    "p": 0.575,
-   "take": 26
+   "take": 27
   },
   {
    "w": "qué",
    "s": 254.45,
    "e": 254.55,
    "p": 0.93,
-   "take": 26
+   "take": 27
   },
   {
    "w": "no",
    "s": 254.55,
    "e": 254.65,
    "p": 0.966,
-   "take": 26
+   "take": 27
   },
   {
    "w": "sabes",
    "s": 254.65,
    "e": 254.81,
    "p": 0.971,
-   "take": 26
+   "take": 27
   },
   {
    "w": "cuándo",
    "s": 254.81,
    "e": 255.09,
    "p": 0.825,
-   "take": 26
+   "take": 27
   },
   {
    "w": "podrás",
    "s": 255.09,
    "e": 255.37,
    "p": 0.793,
-   "take": 26
+   "take": 27
   },
   {
    "w": "necesitarlo?",
    "s": 255.37,
    "e": 255.95,
    "p": 0.949,
-   "take": 26
+   "take": 27
   }
  ]
 }

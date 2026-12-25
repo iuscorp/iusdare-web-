@@ -26,8 +26,8 @@
  },
  {
   "in": 109.95,
-  "out": 111.73,
-  "forceOut": 111.72,
+  "out": 111.98,
+  "forceOut": 111.96,
   "note": "nos dice que toda persona puede solicitar información"
  },
  {
@@ -116,12 +116,21 @@
  {
   "in": 208.6,
   "out": 210.2,
-  "note": "porque estarían vulnerando tus derechos fundamentales."
+  "note": "porque estarían vulnerando tus derechos fundamentales.",
+  "forceIn": 208.72
  },
  {
-  "in": 240.3,
+  "in": 239.66,
+  "out": 240.17,
+  "forceIn": 239.68,
+  "forceOut": 240.16,
+  "note": "Si quieres"
+ },
+ {
+  "in": 240.72,
   "out": 242.7,
-  "note": "Si quieres saber cómo ejercer estos derechos paso a paso,"
+  "forceIn": 240.74,
+  "note": "saber cómo ejercer estos derechos paso a paso,"
  },
  {
   "in": 243.1,

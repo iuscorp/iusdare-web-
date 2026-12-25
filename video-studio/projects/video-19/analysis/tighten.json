@@ -59,10 +59,10 @@
  },
  {
   "in": 109.95,
-  "out": 111.71,
+  "out": 111.81,
   "voiceIn": 109.97,
-  "voiceOut": 111.71,
-  "thrDb": -43.5,
+  "voiceOut": 111.81,
+  "thrDb": -43.8,
   "pauses": []
  },
  {
@@ -173,10 +173,10 @@
  },
  {
   "in": 163.9,
-  "out": 164.99,
+  "out": 164.83,
   "voiceIn": 163.92,
-  "voiceOut": 164.99,
-  "thrDb": -45.6,
+  "voiceOut": 164.83,
+  "thrDb": -45.0,
   "pauses": []
  },
  {
@@ -236,11 +236,19 @@
   "pauses": []
  },
  {
-  "in": 240.3,
+  "in": 239.66,
+  "out": 240.15,
+  "voiceIn": 239.77,
+  "voiceOut": 240.12,
+  "thrDb": -41.0,
+  "pauses": []
+ },
+ {
+  "in": 240.72,
   "out": 242.7,
-  "voiceIn": 240.39,
+  "voiceIn": 240.76,
   "voiceOut": 242.7,
-  "thrDb": -44.4,
+  "thrDb": -44.5,
   "pauses": []
  },
  {

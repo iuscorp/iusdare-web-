@@ -10,7 +10,7 @@
       "name": "Bitrate de video",
       "ok": true,
       "level": "ok",
-      "detail": "10.0 Mbps"
+      "detail": "8.6 Mbps"
     },
     {
       "name": "Espacio de color",
@@ -28,7 +28,7 @@
       "name": "Duración",
       "ok": true,
       "level": "ok",
-      "detail": "48.90 s (EDL 48.83 s)"
+      "detail": "48.70 s (EDL 48.67 s)"
     },
     {
       "name": "Fotogramas negros",
@@ -64,7 +64,7 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 3 ms, p90 |137| ms, 162/189 palabras alineadas"
+      "detail": "mediana 0 ms, p90 |166| ms, 162/189 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
@@ -76,8 +76,8 @@
   "sync": {
     "matched": 162,
     "total": 189,
-    "medianOffset": 0.0030000000000001137,
-    "p90AbsOffset": 0.13700000000000045,
+    "medianOffset": 0,
+    "p90AbsOffset": 0.16600000000000037,
     "mismatches": [
       {
         "at": 1.977,
@@ -92,133 +92,133 @@
       {
         "at": 3.21,
         "caption": "gasta",
-        "heard": "qué vengas a tu municipalidad"
+        "heard": "que diga hasta tu municipalidad"
       },
       {
         "at": 3.737,
         "caption": "municipalidad",
-        "heard": "o quién"
+        "heard": "o quien"
       },
       {
         "at": 4.287,
         "caption": "ganó",
-        "heard": "o quién gana una licitación"
+        "heard": "o quien gana una licitación"
       },
       {
-        "at": 9.997,
-        "caption": "El",
-        "heard": "(nada)"
+        "at": 8.133,
+        "caption": "periodista",
+        "heard": "sin ser pedoísta"
       },
       {
-        "at": 10.227,
-        "caption": "artículo",
-        "heard": "2,"
-      },
-      {
-        "at": 15.462,
+        "at": 15.695,
         "caption": "que",
         "heard": "tener cada explicación"
       },
       {
-        "at": 15.638,
+        "at": 15.871,
         "caption": "dar",
         "heard": "tener cada explicación alguna."
       },
       {
-        "at": 20.877,
+        "at": 21.11,
         "caption": "resoluciones",
         "heard": "(nada)"
       },
       {
-        "at": 21.7,
+        "at": 21.933,
         "caption": "informes",
         "heard": "(nada)"
       },
       {
-        "at": 22.433,
+        "at": 22.667,
         "caption": "y",
         "heard": "(nada)"
       },
       {
-        "at": 22.543,
+        "at": 22.777,
         "caption": "hasta",
         "heard": "(nada)"
       },
       {
-        "at": 22.643,
+        "at": 22.877,
         "caption": "incluso",
         "heard": "(nada)"
       },
       {
-        "at": 22.863,
+        "at": 23.097,
         "caption": "correos",
         "heard": "(nada)"
       },
       {
-        "at": 23.382,
+        "at": 23.615,
         "caption": "institucionales",
         "heard": "(nada)"
       },
       {
-        "at": 24.343,
+        "at": 24.577,
         "caption": "que",
         "heard": "(nada)"
       },
       {
-        "at": 24.564,
+        "at": 24.798,
         "caption": "sean",
         "heard": "(nada)"
       },
       {
-        "at": 24.784,
+        "at": 25.018,
         "caption": "parte",
         "heard": "La"
       },
       {
-        "at": 25.005,
+        "at": 25.239,
         "caption": "de",
         "heard": "La"
       },
       {
-        "at": 25.226,
+        "at": 25.459,
         "caption": "actuaciones",
         "heard": "La regla"
       },
       {
-        "at": 25.446,
+        "at": 25.679,
         "caption": "oficiales",
         "heard": "La regla"
       },
       {
-        "at": 25.703,
+        "at": 25.937,
         "caption": "La",
         "heard": "regla es"
       },
       {
-        "at": 26.73,
-        "caption": "la",
-        "heard": "Toda información del"
-      },
-      {
-        "at": 30.503,
-        "caption": "la",
-        "heard": "y no... ¿Y"
-      },
-      {
-        "at": 30.603,
+        "at": 30.837,
         "caption": "regla.",
-        "heard": "y no... ¿Y"
+        "heard": "y no la arregla."
       },
       {
-        "at": 41.797,
-        "caption": "vulnerando",
-        "heard": "estaría moldenado de tus"
+        "at": 32.39,
+        "caption": "La",
+        "heard": "eso? Las respuestas sencillas."
+      },
+      {
+        "at": 32.72,
+        "caption": "es",
+        "heard": "Las respuestas sencillas."
+      },
+      {
+        "at": 39.025,
+        "caption": "hacer",
+        "heard": "¿Y qué es eso si se niegan?"
+      },
+      {
+        "at": 40.613,
+        "caption": "grave",
+        "heard": "una p - una falta grada,"
       }
     ]
   },
   "loudness": {
     "integratedLufs": -14,
-    "lra": 3,
+    "lra": 3.1,
     "truePeakDb": -1.5
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-19/video-19-preview.mp4"

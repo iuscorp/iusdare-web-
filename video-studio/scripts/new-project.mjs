@@ -40,10 +40,11 @@ if (native) {
   const targetFps = v.fps && Math.abs(v.fps - 24) < 0.6 ? 24 : 30;
   // rotación de iPhone aplicada (autorotate), 4K→1080 lanczos, rango completo (yuvj) → rango TV BT.709
   // iPhone graba en HDR (HLG / BT.2020, 10 bits): sin conversión de tono los colores salen grises y fríos.
-  // Se convierte a SDR BT.709 con mapeo de tono (mobius, 203 nits de referencia) → colores como los ve el equipo.
+  // Se convierte a SDR BT.709 con mapeo de tono hable (100 nits, desat=2): piel y pared neutras.
+  // mobius/203 dejaba la imagen rosada y saturada (labios y piel rojizos).
   const tr = run('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=color_transfer', '-of', 'csv=p=0', rawCopy]).stdout.trim();
   const hdr = /arib-std-b67|smpte2084/.test(tr);
-  const tone = hdr ? 'zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=mobius:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p10le,' : '';
+  const tone = hdr ? 'zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=2,zscale=t=bt709:m=bt709:r=tv,format=yuv420p10le,' : '';
   if (hdr) console.log(`→ HDR (${tr}) → SDR BT.709 con mapeo de tono (color original)`);
   const vf = `${tone}scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos:out_range=tv:out_color_matrix=bt709,crop=1080:1920,fps=${targetFps},format=yuv420p`;
   console.log(`→ Normalizando ${path.basename(raw)} (${v.width}x${v.height} @ ${v.fps?.toFixed(2)} fps, rot ${v.rotation}) a 1080x1920/${targetFps}p (alta calidad)…`);
