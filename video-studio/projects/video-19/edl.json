@@ -1688,7 +1688,7 @@
       "color": "#E5252A",
       "behindPerson": true,
       "stepFrames": 4,
-      "y": 0.2,
+      "y": 0.115,
       "start": 5.18,
       "end": 6.293,
       "note": "no pueden negarse"
@@ -1706,7 +1706,7 @@
       "color": "#E5252A",
       "behindPerson": true,
       "stepFrames": 4,
-      "y": 0.2,
+      "y": 0.115,
       "start": 28.59,
       "end": 30.737,
       "note": "excepción"
@@ -1722,7 +1722,7 @@
       "color": "#E5252A",
       "behindPerson": true,
       "stepFrames": 4,
-      "y": 0.25,
+      "y": 0.2,
       "start": 31.923,
       "end": 33.14,
       "note": "nada"
@@ -1740,7 +1740,7 @@
       "color": "#E5252A",
       "behindPerson": true,
       "stepFrames": 4,
-      "y": 0.2,
+      "y": 0.115,
       "start": 40.5,
       "end": 42.39,
       "note": "derecho fundamental"
@@ -1750,147 +1750,147 @@
     {
       "name": "click",
       "at": 1.607,
-      "volumeDb": -18
+      "volumeDb": -26
     },
     {
       "name": "shutter",
       "at": 3.19,
-      "volumeDb": -26
+      "volumeDb": -34
     },
     {
       "name": "click",
       "at": 4.057,
-      "volumeDb": -18
+      "volumeDb": -26
     },
     {
       "name": "taco-bell",
       "at": 5.93,
-      "volumeDb": -30
+      "volumeDb": -38
     },
     {
       "name": "whoosh",
       "at": 6.223,
-      "volumeDb": -26
+      "volumeDb": -34
     },
     {
       "name": "shutter",
       "at": 7.023,
-      "volumeDb": -26
+      "volumeDb": -34
     },
     {
       "name": "click",
       "at": 7.833,
-      "volumeDb": -18
+      "volumeDb": -26
     },
     {
       "name": "shutter",
       "at": 9.13,
-      "volumeDb": -26
+      "volumeDb": -34
     },
     {
       "name": "whoosh",
       "at": 9.897,
-      "volumeDb": -26
+      "volumeDb": -34
     },
     {
       "name": "click",
       "at": 10.017,
-      "volumeDb": -18
+      "volumeDb": -26
     },
     {
       "name": "flash",
       "at": 12.117,
-      "volumeDb": -19
+      "volumeDb": -27
     },
     {
       "name": "tap",
       "at": 16.62,
-      "volumeDb": -15
+      "volumeDb": -23
     },
     {
       "name": "whoosh",
       "at": 18.253,
-      "volumeDb": -26
+      "volumeDb": -34
     },
     {
       "name": "shutter",
       "at": 19.23,
-      "volumeDb": -26
+      "volumeDb": -34
     },
     {
       "name": "click",
       "at": 20,
-      "volumeDb": -18
+      "volumeDb": -26
     },
     {
       "name": "shutter",
       "at": 21.09,
-      "volumeDb": -26
+      "volumeDb": -34
     },
     {
       "name": "click",
       "at": 21.883,
-      "volumeDb": -18
+      "volumeDb": -26
     },
     {
       "name": "shutter",
       "at": 23.077,
-      "volumeDb": -26
+      "volumeDb": -34
     },
     {
       "name": "whoosh",
       "at": 25.37,
-      "volumeDb": -26
+      "volumeDb": -34
     },
     {
       "name": "click",
       "at": 25.49,
-      "volumeDb": -18
+      "volumeDb": -26
     },
     {
       "name": "whoosh",
       "at": 30.667,
-      "volumeDb": -26
+      "volumeDb": -34
     },
     {
       "name": "tap",
       "at": 30.767,
-      "volumeDb": -15
+      "volumeDb": -23
     },
     {
       "name": "ui-tone",
       "at": 32.823,
-      "volumeDb": -28
+      "volumeDb": -36
     },
     {
       "name": "shutter",
       "at": 33.22,
-      "volumeDb": -26
+      "volumeDb": -34
     },
     {
       "name": "tap",
       "at": 35.843,
-      "volumeDb": -15
+      "volumeDb": -23
     },
     {
       "name": "whoosh",
       "at": 38.12,
-      "volumeDb": -26
+      "volumeDb": -34
     },
     {
       "name": "click",
       "at": 38.24,
-      "volumeDb": -18
+      "volumeDb": -26
     },
     {
       "name": "undertaker",
       "at": 40.147,
-      "volumeDb": -30
+      "volumeDb": -38
     },
     {
       "name": "gear",
       "at": 43.83,
-      "volumeDb": -19
+      "volumeDb": -27
     }
   ],
   "showSafeZones": false,

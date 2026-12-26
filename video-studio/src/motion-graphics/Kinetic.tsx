@@ -104,12 +104,13 @@ const KineticRows: React.FC<{syllables: string[]; stepFrames?: number; y?: numbe
   const rows = perRow ? syllables.map((x) => [x]) : [syllables.slice(0, mid), syllables.slice(mid)];
   const longest = Math.max(...rows.map((r) => r.join('').length));
   // Druk Wide / Archivo Expanded ≈ 0.95 em por carácter
-  const fontSize = Math.min(220, (width * 0.74) / (longest * 0.95));
+  // perRow (una palabra por fila, detrás de la persona): más grande, hasta ~84 % del ancho
+  const fontSize = perRow ? Math.min(320, (width * 0.84) / (longest * 0.95)) : Math.min(220, (width * 0.74) / (longest * 0.95));
   let idx = 0;
   return (
-    <div style={{position: 'absolute', left: 0, right: 0, top: y * height, textAlign: 'center'}}>
+    <div style={{position: 'absolute', left: 0, right: perRow ? width * 0.06 : 0, top: y * height, textAlign: 'center'}}>
       {rows.map((r, ri) => (
-        <div key={ri} style={{fontFamily: FONTS.wide, fontStretch: '125%', fontWeight: 900, fontSize, lineHeight: 0.92, letterSpacing: '-0.02em', color, whiteSpace: 'nowrap'}}>
+        <div key={ri} style={{fontFamily: FONTS.wide, fontStretch: '125%', fontWeight: 900, fontSize: perRow ? Math.min(170, (width * 0.83) / (r.join('').length * 0.91)) : fontSize, lineHeight: 0.92, letterSpacing: '-0.02em', color, whiteSpace: 'nowrap'}}>
           {r.map((syl) => {
             const i = idx++;
             if (frame < i * stepFrames) return null;

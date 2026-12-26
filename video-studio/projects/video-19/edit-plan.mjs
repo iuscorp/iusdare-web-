@@ -137,17 +137,17 @@ overlays.sort((a, b) => a.start - b.start);
 e.overlays = overlays;
 // palabras de impacto DETRÁS del presentador (donde antes iban los sellos): fuente wide, rojo de marca
 {
-  const W = (syllables, start, end, note) => add({type: 'kineticWord', syllables, layout: 'rows', perRow: true, uppercase: true, color: '#E5252A', behindPerson: true, stepFrames: 4, y: syllables.length === 1 ? 0.25 : 0.2, start, end}, note);
+  const W = (syllables, start, end, note) => add({type: 'kineticWord', syllables, layout: 'rows', perRow: true, uppercase: true, color: '#E5252A', behindPerson: true, stepFrames: 4, y: syllables.length === 1 ? 0.2 : 0.115, start, end}, note);
   W(['NO', 'PUEDEN', 'NEGARSE'], S('Y'), until('Sí,'), 'no pueden negarse');
   W(['EL SECRETO', 'ES LA', 'EXCEPCIÓN'], S('El', rg), co - 0.03, 'excepción');
   W(['GRATIS'], S('La', co), until('Aunque'), 'nada');
   W(['VULNERAN', 'TU', 'DERECHO'], S('porque'), until('Si', S('porque')), 'derecho fundamental');
 }
 
-// efectos de sonido: paleta ORIGINAL; volumen ≈ 50 % (−6 dB) y click/shutter intercalados
+// efectos de sonido: paleta ORIGINAL; volumen ≈ 20 % (−14 dB) y click/shutter intercalados
 {
   const fx = [];
-  const add = (name, at, volumeDb) => fx.push({name, at: r(at), volumeDb: volumeDb - 6});
+  const add = (name, at, volumeDb) => fx.push({name, at: r(at), volumeDb: volumeDb - 14});
   // click y shutter se alternan en cada aparición (ítems de lista y tarjetas legales)
   let alt = 0;
   const tick = (at) => (alt++ % 2 === 0 ? add('click', at, -12) : add('shutter', at + 0.03, -20));

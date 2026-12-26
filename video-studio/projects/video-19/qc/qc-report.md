@@ -1,5 +1,5 @@
 # QC — ¿Sabías que le puedes pedir al Estado cuánto gana tu alcalde? (acceso a la información pública)
-Archivo: `previews/video-19/video-19-preview.mp4` · 2026-12-26T00:38:42.194Z
+Archivo: `previews/video-19/video-19-preview.mp4` · 2026-12-26T01:54:52.674Z
 
 | Verificación | Estado | Detalle |
 |---|---|---|
@@ -10,21 +10,20 @@ Archivo: `previews/video-19/video-19-preview.mp4` · 2026-12-26T00:38:42.194Z
 | Duración | ✅ | 47.80 s (EDL 47.70 s) |
 | Fotogramas negros | ✅ | ninguno |
 | Loudness | ✅ | -14 LUFS (objetivo −14 ±1) |
-| True peak | ✅ | -1.4 dBFS |
+| True peak | ✅ | -1.5 dBFS |
 | Silencios residuales (>0.6 s) | ✅ | ninguno |
 | Primera palabra en el frame 0 | ✅ | 0.00 s |
-| Sincronía de subtítulos | ✅ | mediana 0 ms, p90 |138| ms, 167/189 palabras alineadas |
-| Ortografía / términos | ⚠️ | 22 palabras de subtítulo no coinciden con lo que se oye (revisar lista) |
+| Sincronía de subtítulos | ✅ | mediana 3 ms, p90 |140| ms, 169/189 palabras alineadas |
+| Ortografía / términos | ⚠️ | 20 palabras de subtítulo no coinciden con lo que se oye (revisar lista) |
 
 ## Palabras a verificar
-- 1.98 s: subtítulo “gana” / se oye “cuánto ganate alcalde?”
-- 2.19 s: subtítulo “tu” / se oye “ganate alcalde?”
-- 3.21 s: subtítulo “gasta” / se oye “qué llegas a tu municipalidad?”
-- 3.74 s: subtítulo “municipalidad” / se oye “¿O quién”
+- 1.98 s: subtítulo “gana” / se oye “cuánto ganate alcalde,”
+- 2.19 s: subtítulo “tu” / se oye “ganate alcalde,”
+- 3.21 s: subtítulo “gasta” / se oye “que diga hasta tu municipalidad”
+- 3.74 s: subtítulo “municipalidad” / se oye “o quien”
 - 8.13 s: subtítulo “periodista” / se oye “sin ser pedoísta”
 - 15.70 s: subtítulo “que” / se oye “tener cada explicación”
 - 15.87 s: subtítulo “dar” / se oye “tener cada explicación alguna.”
-- 20.05 s: subtítulo “presupuestos” / se oye “lo supues...”
 - 21.11 s: subtítulo “resoluciones” / se oye “(nada)”
 - 21.93 s: subtítulo “informes” / se oye “(nada)”
 - 22.67 s: subtítulo “y” / se oye “(nada)”
@@ -38,7 +37,6 @@ Archivo: `previews/video-19/video-19-preview.mp4` · 2026-12-26T00:38:42.194Z
 - 24.78 s: subtítulo “de” / se oye “La”
 - 25.00 s: subtítulo “actuaciones” / se oye “La”
 - 25.21 s: subtítulo “oficiales” / se oye “La regla”
-- 33.17 s: subtítulo “Aunque” / se oye “Nada. Bueno, si”
 
 ## Revisión visual (obligatoria)
 Hoja de contacto: `qc/contact-sheet.jpg` (1 fotograma/seg). Revisar: legibilidad del subtítulo,

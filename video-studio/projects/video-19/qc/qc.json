@@ -46,7 +46,7 @@
       "name": "True peak",
       "ok": true,
       "level": "ok",
-      "detail": "-1.4 dBFS"
+      "detail": "-1.5 dBFS"
     },
     {
       "name": "Silencios residuales (>0.6 s)",
@@ -64,40 +64,40 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 0 ms, p90 |138| ms, 167/189 palabras alineadas"
+      "detail": "mediana 3 ms, p90 |140| ms, 169/189 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": false,
       "level": "warn",
-      "detail": "22 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "20 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 167,
+    "matched": 169,
     "total": 189,
-    "medianOffset": 0,
-    "p90AbsOffset": 0.13799999999999812,
+    "medianOffset": 0.0030000000000001137,
+    "p90AbsOffset": 0.14000000000000057,
     "mismatches": [
       {
         "at": 1.977,
         "caption": "gana",
-        "heard": "cuánto ganate alcalde?"
+        "heard": "cuánto ganate alcalde,"
       },
       {
         "at": 2.19,
         "caption": "tu",
-        "heard": "ganate alcalde?"
+        "heard": "ganate alcalde,"
       },
       {
         "at": 3.21,
         "caption": "gasta",
-        "heard": "qué llegas a tu municipalidad?"
+        "heard": "que diga hasta tu municipalidad"
       },
       {
         "at": 3.737,
         "caption": "municipalidad",
-        "heard": "¿O quién"
+        "heard": "o quien"
       },
       {
         "at": 8.133,
@@ -113,11 +113,6 @@
         "at": 15.871,
         "caption": "dar",
         "heard": "tener cada explicación alguna."
-      },
-      {
-        "at": 20.05,
-        "caption": "presupuestos",
-        "heard": "lo supues..."
       },
       {
         "at": 21.11,
@@ -183,18 +178,13 @@
         "at": 25.215,
         "caption": "oficiales",
         "heard": "La regla"
-      },
-      {
-        "at": 33.17,
-        "caption": "Aunque",
-        "heard": "Nada. Bueno, si"
       }
     ]
   },
   "loudness": {
     "integratedLufs": -14,
     "lra": 3.1,
-    "truePeakDb": -1.4
+    "truePeakDb": -1.5
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-19/video-19-preview.mp4"
 }
