@@ -33,37 +33,43 @@ const replaceRun = (first, n, words) => {
   e.captions.splice(i, n, ...nw);
 };
 
-// ── subtítulos
+// ── subtítulos (cada regla es tolerante: si el glosario ya corrigió la palabra, se omite)
 {
-  replaceRun(at('ganas'), 3, ['gana', 'tu', 'alcalde,']);
-  replaceRun(at('En'), 4, ['en', 'qué', 'gasta', 'tu', 'municipalidad']);
-  at('O').text = 'o';
-  at('licitación').text = 'licitación?';
-  at('Sabías').text = '¿Sabías';
-  at('Si', 5).text = 'Sí,';
-  at('tú', 5).text = 'tú,';
-  replaceRun(at('dos'), 5, ['2,', 'inciso', '5']);
-  at('constitución').text = 'Constitución';
-  at('Nos').text = 'nos';
-  replaceRun(at('Antecolquencia'), 1, ['ante', 'cualquier', 'entidad']);
-  replaceRun(at('Sin', 15), 4, ['sin', 'tener', 'que', 'dar', 'explicación']);
-  replaceRun(at('Y', S('justificar')), 4, ['¿Y', 'qué', 'puedes', 'pedir?']);
-  at('Informes').text = 'informes';
-  replaceRun(at('corros'), 2, ['correos', 'institucionales']);
-  replaceRun(at('Que', S('institucionales')), 7, ['que', 'sean', 'parte', 'de', 'actuaciones', 'oficiales']);
-  const arr = at('arreglo');
-  replaceRun(at('Bueno', arr.start), 4, ['¿Y', 'cuánto', 'cuesta', 'eso?']);
-  replaceRun(at('Sigues'), 3, ['Si', 'quieres']);
-  at('Nada', S('sencilla')).text = 'nada.';
-  arr.text = 'regla.';
-  at('Y', S('Informes')).text = 'y';
-  at('Toda', S('simple')).text = 'toda';
-  at('Sigue').text = 'sigue';
-  replaceRun(at('Y', S('precio')), 6, ['¿Y', 'qué', 'hacer', 'si', 'se', 'niegan?']);
-  at('Porque').text = 'porque';
-  at('vocare').text = 'Vocare';
-  replaceRun(at('Vocare', S('Iuris')), 1, ['guarda']);
-  replaceRun(at('Por', S('guarda')), 2, ['porque']);
+  const F = (fn) => { try { fn(); } catch (err) { console.warn('  regla omitida:', err.message); } };
+  F(() => replaceRun(at('ganas'), 3, ['gana', 'tu', 'alcalde,']));
+  F(() => { const a = at('alcalde'); if (!a.text.endsWith(',')) a.text = 'alcalde,'; });
+  F(() => replaceRun(at('En'), 4, ['en', 'qué', 'gasta', 'tu', 'municipalidad']));
+  F(() => { at('O').text = 'o'; });
+  F(() => { at('licitación').text = 'licitación?'; });
+  F(() => { at('Sabías').text = '¿Sabías'; });
+  F(() => { at('Si', 5).text = 'Sí,'; });
+  F(() => { at('tú', 5).text = 'tú,'; });
+  F(() => replaceRun(at('dos'), 5, ['2,', 'inciso', '5']));
+  F(() => { const c = at('2'); c.text = '2,'; });
+  F(() => { at('constitución').text = 'Constitución'; });
+  F(() => { at('Nos').text = 'nos'; });
+  F(() => replaceRun(at('Antecolquencia'), 1, ['ante', 'cualquier', 'entidad']));
+  F(() => replaceRun(at('Sin', 15), 4, ['sin', 'tener', 'que', 'dar', 'explicación']));
+  F(() => replaceRun(at('Y', S('justificar')), 4, ['¿Y', 'qué', 'puedes', 'pedir?']));
+  F(() => { at('Informes').text = 'informes'; });
+  F(() => replaceRun(at('corros'), 2, ['correos', 'institucionales']));
+  F(() => { at('Y', S('informes')).text = 'y'; });
+  F(() => replaceRun(at('Que', S('institucionales')), 6, ['que', 'sean', 'parte', 'de', 'actuaciones', 'oficiales']));
+  F(() => { at('Toda', S('simple')).text = 'toda'; });
+  F(() => {
+    const arr = at('arreglo');
+    const nx = e.captions[e.captions.indexOf(arr) + 1];
+    replaceRun(nx, 4, ['¿Y', 'cuánto', 'cuesta', 'eso?']);
+    arr.text = 'regla.';
+  });
+  F(() => { if (e.captions.some((c) => c.text === 'Sigues')) replaceRun(at('Sigues'), 3, ['Si', 'quieres']); });
+  F(() => { at('Nada', S('sencilla')).text = 'nada.'; });
+  F(() => { at('Sigue').text = 'sigue'; });
+  F(() => replaceRun(at('Y', S('precio')), 6, ['¿Y', 'qué', 'hacer', 'si', 'se', 'niegan?']));
+  F(() => { at('Porque').text = 'porque'; });
+  F(() => { at('vocare').text = 'Vocare'; });
+  F(() => replaceRun(at('Vocare', S('Iuris')), 1, ['guarda']));
+  F(() => replaceRun(at('Por', S('guarda')), 2, ['porque']));
 }
 for (const c of e.captions) c.emphasis = false;
 
@@ -129,18 +135,31 @@ e.segments.forEach((s, i) => {
 e.segments[e.segments.length - 1].move = 'none';
 overlays.sort((a, b) => a.start - b.start);
 e.overlays = overlays;
-// efectos de sonido: paleta ORIGINAL (packs elegidos por el equipo)
+// palabras de impacto DETRÁS del presentador (donde antes iban los sellos): fuente wide, rojo de marca
+{
+  const W = (syllables, start, end, note) => add({type: 'kineticWord', syllables, layout: 'rows', perRow: true, uppercase: true, color: '#E5252A', behindPerson: true, stepFrames: 4, y: syllables.length === 1 ? 0.25 : 0.2, start, end}, note);
+  W(['NO', 'PUEDEN', 'NEGARSE'], S('Y'), until('Sí,'), 'no pueden negarse');
+  W(['EL SECRETO', 'ES LA', 'EXCEPCIÓN'], S('El', rg), co - 0.03, 'excepción');
+  W(['GRATIS'], S('La', co), until('Aunque'), 'nada');
+  W(['VULNERAN', 'TU', 'DERECHO'], S('porque'), until('Si', S('porque')), 'derecho fundamental');
+}
+
+// efectos de sonido: paleta ORIGINAL; volumen ≈ 50 % (−6 dB) y click/shutter intercalados
 {
   const fx = [];
-  const add = (name, at, volumeDb) => fx.push({name, at: r(at), volumeDb});
-  const ov = e.overlays.filter((o) => o.type !== 'flash');
+  const add = (name, at, volumeDb) => fx.push({name, at: r(at), volumeDb: volumeDb - 6});
+  // click y shutter se alternan en cada aparición (ítems de lista y tarjetas legales)
+  let alt = 0;
+  const tick = (at) => (alt++ % 2 === 0 ? add('click', at, -12) : add('shutter', at + 0.03, -20));
   e.overlays.filter((o) => o.type === 'flash').forEach((o) => add('whoosh', o.start - 0.08, -20));
-  ov.forEach((o) => {
-    if (o.type === 'stepList') (o.at ?? []).forEach((t) => add('click', (o.start > 0 ? o.start : 0) + t, -12));
-    if (o.type === 'lawCard') add('shutter', o.start + 0.05, -20);
+  const cues = [];
+  e.overlays.forEach((o) => {
+    if (o.type === 'stepList') (o.at ?? []).forEach((t) => cues.push((o.start > 0 ? o.start : 0) + t));
+    if (o.type === 'lawCard') cues.push(o.start + 0.02);
     if (o.type === 'lawPage') add('flash', o.start, -13);
     if (o.type === 'textBadge') add('tap', o.start, -9);
   });
+  cues.sort((a, b) => a - b).forEach(tick);
   add('taco-bell', S('negarse') + 0.05, -24);
   add('ui-tone', S('nada', S('sencilla')), -22);
   add('undertaker', S('grave'), -24);

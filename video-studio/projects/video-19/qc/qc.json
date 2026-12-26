@@ -28,7 +28,7 @@
       "name": "Duración",
       "ok": true,
       "level": "ok",
-      "detail": "48.70 s (EDL 48.67 s)"
+      "detail": "47.80 s (EDL 47.70 s)"
     },
     {
       "name": "Fotogramas negros",
@@ -64,20 +64,20 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 3 ms, p90 |150| ms, 158/189 palabras alineadas"
+      "detail": "mediana 0 ms, p90 |138| ms, 167/189 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": false,
       "level": "warn",
-      "detail": "31 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "22 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 158,
+    "matched": 167,
     "total": 189,
-    "medianOffset": 0.0030000000000001137,
-    "p90AbsOffset": 0.14999999999999858,
+    "medianOffset": 0,
+    "p90AbsOffset": 0.13799999999999812,
     "mismatches": [
       {
         "at": 1.977,
@@ -85,14 +85,14 @@
         "heard": "cuánto ganate alcalde?"
       },
       {
-        "at": 2.207,
+        "at": 2.19,
         "caption": "tu",
         "heard": "ganate alcalde?"
       },
       {
         "at": 3.21,
         "caption": "gasta",
-        "heard": "qué vengas a tu municipalidad?"
+        "heard": "qué llegas a tu municipalidad?"
       },
       {
         "at": 3.737,
@@ -150,95 +150,50 @@
         "heard": "(nada)"
       },
       {
-        "at": 23.615,
+        "at": 23.627,
         "caption": "institucionales",
         "heard": "(nada)"
       },
       {
-        "at": 24.577,
+        "at": 24.127,
         "caption": "que",
         "heard": "(nada)"
       },
       {
-        "at": 24.798,
+        "at": 24.345,
         "caption": "sean",
         "heard": "(nada)"
       },
       {
-        "at": 25.018,
+        "at": 24.562,
         "caption": "parte",
-        "heard": "La"
+        "heard": "(nada)"
       },
       {
-        "at": 25.239,
+        "at": 24.78,
         "caption": "de",
         "heard": "La"
       },
       {
-        "at": 25.459,
+        "at": 24.998,
         "caption": "actuaciones",
-        "heard": "La regla"
+        "heard": "La"
       },
       {
-        "at": 25.679,
+        "at": 25.215,
         "caption": "oficiales",
         "heard": "La regla"
       },
       {
-        "at": 25.937,
-        "caption": "La",
-        "heard": "regla es"
-      },
-      {
-        "at": 26.963,
-        "caption": "la",
-        "heard": "toda información del"
-      },
-      {
-        "at": 30.517,
-        "caption": "y",
-        "heard": "excepción."
-      },
-      {
-        "at": 30.657,
-        "caption": "no",
-        "heard": "(nada)"
-      },
-      {
-        "at": 30.737,
-        "caption": "la",
-        "heard": "¿Y"
-      },
-      {
-        "at": 30.837,
-        "caption": "regla.",
-        "heard": "¿Y"
-      },
-      {
-        "at": 32.39,
-        "caption": "La",
-        "heard": "eso? Las respuestas sencillas."
-      },
-      {
-        "at": 32.72,
-        "caption": "es",
-        "heard": "Las respuestas sencillas."
-      },
-      {
-        "at": 33.637,
+        "at": 33.17,
         "caption": "Aunque",
         "heard": "Nada. Bueno, si"
-      },
-      {
-        "at": 40.613,
-        "caption": "grave",
-        "heard": "una... significa una falta de grade,"
       }
     ]
   },
   "loudness": {
     "integratedLufs": -14,
-    "lra": 2.8,
+    "lra": 3.1,
     "truePeakDb": -1.4
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-19/video-19-preview.mp4"

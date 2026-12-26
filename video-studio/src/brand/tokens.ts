@@ -30,6 +30,8 @@ export const COLORS = {
   selectionHandle: '#3E6FF0',
   // [REF] acento rojo de negación (✖)
   deny: '#E5252A',
+  // [MARCA] rojo Vocare Iuris para palabras de impacto detrás del presentador (mismo tono que el acento de negación)
+  brandRed: '#E5252A',
   // [REC] colores de apoyo para gráficos explicativos
   ink: '#121212',
   ok: '#22C55E',

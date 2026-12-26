@@ -68,9 +68,10 @@
   "note": "y hasta incluso correos institucionales"
  },
  {
-  "in": 139.0,
+  "in": 139.6,
   "out": 142.1,
-  "note": "que sean parte de actuaciones oficiales."
+  "note": "que sean parte de actuaciones oficiales.",
+  "forceIn": 139.67
  },
  {
   "in": 147.1,
@@ -120,17 +121,10 @@
   "forceIn": 208.72
  },
  {
-  "in": 239.66,
-  "out": 240.17,
-  "forceIn": 239.68,
-  "forceOut": 240.16,
-  "note": "Si quieres"
- },
- {
   "in": 240.72,
   "out": 242.7,
   "forceIn": 240.74,
-  "note": "saber cómo ejercer estos derechos paso a paso,"
+  "note": "Si quieres saber cómo ejercer estos derechos paso a paso,"
  },
  {
   "in": 243.1,

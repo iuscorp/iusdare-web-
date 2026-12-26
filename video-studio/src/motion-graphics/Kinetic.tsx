@@ -46,7 +46,7 @@ export const RevealTitle: React.FC<{lines: string[]; stepFrames?: number; x?: nu
  * cada sílaba entra al ritmo de la pronunciación. Pattern interrupt tipográfico para la
  * palabra-acción del video (denunciar, reclamar, exigir). Oculta el subtítulo mientras dura.
  */
-type KineticProps = {syllables: string[]; stepFrames?: number; x?: number; y?: number; layout?: 'stack' | 'rows' | 'line'; uppercase?: boolean};
+type KineticProps = {syllables: string[]; stepFrames?: number; x?: number; y?: number; layout?: 'stack' | 'rows' | 'line'; uppercase?: boolean; perRow?: boolean; color?: string};
 
 export const KineticWord: React.FC<KineticProps> = (props) =>
   props.layout === 'rows' ? <KineticRows {...props} /> : props.layout === 'line' ? <KineticLine {...props} /> : <KineticStack {...props} />;
@@ -97,11 +97,11 @@ const KineticLine: React.FC<KineticProps> = ({syllables, stepFrames = 3, y = 0.5
  * ancho del cuadro. Pensada para ir DETRÁS de la persona: la cabeza tapa sólo la base de la
  * segunda fila y la palabra sigue leyéndose.
  */
-const KineticRows: React.FC<{syllables: string[]; stepFrames?: number; y?: number}> = ({syllables, stepFrames = 4, y = 0.05}) => {
+const KineticRows: React.FC<{syllables: string[]; stepFrames?: number; y?: number; perRow?: boolean; color?: string}> = ({syllables, stepFrames = 4, y = 0.05, perRow = false, color = COLORS.captionYellow}) => {
   const frame = useCurrentFrame();
   const {fps, width, height} = useVideoConfig();
   const mid = Math.ceil(syllables.length / 2);
-  const rows = [syllables.slice(0, mid), syllables.slice(mid)];
+  const rows = perRow ? syllables.map((x) => [x]) : [syllables.slice(0, mid), syllables.slice(mid)];
   const longest = Math.max(...rows.map((r) => r.join('').length));
   // Druk Wide / Archivo Expanded ≈ 0.95 em por carácter
   const fontSize = Math.min(220, (width * 0.74) / (longest * 0.95));
@@ -109,7 +109,7 @@ const KineticRows: React.FC<{syllables: string[]; stepFrames?: number; y?: numbe
   return (
     <div style={{position: 'absolute', left: 0, right: 0, top: y * height, textAlign: 'center'}}>
       {rows.map((r, ri) => (
-        <div key={ri} style={{fontFamily: FONTS.wide, fontStretch: '125%', fontWeight: 900, fontSize, lineHeight: 0.92, letterSpacing: '-0.02em', color: COLORS.captionYellow, whiteSpace: 'nowrap'}}>
+        <div key={ri} style={{fontFamily: FONTS.wide, fontStretch: '125%', fontWeight: 900, fontSize, lineHeight: 0.92, letterSpacing: '-0.02em', color, whiteSpace: 'nowrap'}}>
           {r.map((syl) => {
             const i = idx++;
             if (frame < i * stepFrames) return null;

@@ -115,37 +115,34 @@
           "i": 10
         },
         {
-          "w": "ganas",
+          "w": "gana",
           "s": 10.51,
-          "e": 10.71,
-          "p": 0.544,
-          "take": 0,
-          "s0": 10.51,
+          "e": 10.723333333333333,
+          "p": 1,
+          "corrected": true,
           "sel": 0,
           "i": 11
         },
         {
-          "w": "al",
-          "s": 10.71,
-          "e": 10.81,
-          "p": 0.725,
-          "take": 0,
-          "s0": 10.71,
+          "w": "tu",
+          "s": 10.723333333333333,
+          "e": 10.936666666666667,
+          "p": 1,
+          "corrected": true,
           "sel": 0,
           "i": 12
         },
         {
-          "w": "Calde?",
-          "s": 10.81,
+          "w": "alcalde,?",
+          "s": 10.936666666666667,
           "e": 11.15,
-          "p": 0.737,
-          "take": 0,
-          "s0": 10.81,
+          "p": 1,
+          "corrected": true,
           "sel": 0,
           "i": 13
         }
       ],
-      "text": "¿Sabías que le puedes pedir al Estado que te diga cuánto ganas al Calde?"
+      "text": "¿Sabías que le puedes pedir al Estado que te diga cuánto gana tu alcalde,?"
     },
     {
       "in": 16.15,
@@ -491,54 +488,31 @@
           "i": 42
         },
         {
-          "w": "dos",
+          "w": "2,",
           "s": 80.3,
-          "e": 80.58,
-          "p": 0.718,
-          "take": 4,
-          "s0": 80.3,
+          "e": 80.59333333333333,
+          "p": 1,
+          "corrected": true,
           "sel": 4,
           "i": 43
         },
         {
-          "w": "y",
-          "s": 80.58,
-          "e": 80.72,
-          "p": 0.334,
-          "take": 4,
-          "s0": 80.58,
+          "w": "inciso",
+          "s": 80.59333333333333,
+          "e": 80.88666666666667,
+          "p": 1,
+          "corrected": true,
           "sel": 4,
           "i": 44
         },
         {
-          "w": "sí,",
-          "s": 80.72,
-          "e": 80.84,
-          "p": 0.484,
-          "take": 4,
-          "s0": 80.72,
+          "w": "5",
+          "s": 80.88666666666667,
+          "e": 81.18,
+          "p": 1,
+          "corrected": true,
           "sel": 4,
           "i": 45
-        },
-        {
-          "w": "dos,",
-          "s": 80.9,
-          "e": 80.95,
-          "p": 0.69,
-          "take": 4,
-          "s0": 80.9,
-          "sel": 4,
-          "i": 46
-        },
-        {
-          "w": "cinco",
-          "s": 81,
-          "e": 81.18,
-          "p": 0.978,
-          "take": 4,
-          "s0": 81,
-          "sel": 4,
-          "i": 47
         },
         {
           "w": "de",
@@ -548,7 +522,7 @@
           "take": 4,
           "s0": 81.18,
           "sel": 4,
-          "i": 48
+          "i": 46
         },
         {
           "w": "la",
@@ -558,7 +532,7 @@
           "take": 4,
           "s0": 81.3,
           "sel": 4,
-          "i": 49
+          "i": 47
         },
         {
           "w": "constitución.",
@@ -568,10 +542,10 @@
           "take": 4,
           "s0": 81.36,
           "sel": 4,
-          "i": 50
+          "i": 48
         }
       ],
-      "text": "El artículo dos y sí, dos, cinco de la constitución."
+      "text": "El artículo 2, inciso 5 de la constitución."
     },
     {
       "in": 109.95,
@@ -585,7 +559,7 @@
           "take": 5,
           "s0": 109.85,
           "sel": 5,
-          "i": 51
+          "i": 49
         },
         {
           "w": "dice",
@@ -595,7 +569,7 @@
           "take": 5,
           "s0": 110.04,
           "sel": 5,
-          "i": 52
+          "i": 50
         },
         {
           "w": "que",
@@ -605,7 +579,7 @@
           "take": 5,
           "s0": 110.18,
           "sel": 5,
-          "i": 53
+          "i": 51
         },
         {
           "w": "toda",
@@ -615,7 +589,7 @@
           "take": 5,
           "s0": 110.34,
           "sel": 5,
-          "i": 54
+          "i": 52
         },
         {
           "w": "persona",
@@ -625,7 +599,7 @@
           "take": 5,
           "s0": 110.48,
           "sel": 5,
-          "i": 55
+          "i": 53
         },
         {
           "w": "puede",
@@ -635,7 +609,7 @@
           "take": 5,
           "s0": 110.74,
           "sel": 5,
-          "i": 56
+          "i": 54
         },
         {
           "w": "solicitar",
@@ -645,7 +619,7 @@
           "take": 5,
           "s0": 111,
           "sel": 5,
-          "i": 57
+          "i": 55
         },
         {
           "w": "información.",
@@ -655,7 +629,7 @@
           "take": 5,
           "s0": 111.4,
           "sel": 5,
-          "i": 58
+          "i": 56
         }
       ],
       "text": "Nos dice que toda persona puede solicitar información."
@@ -672,7 +646,7 @@
           "take": 6,
           "s0": 113.4,
           "sel": 6,
-          "i": 59
+          "i": 57
         },
         {
           "w": "pública.",
@@ -682,7 +656,7 @@
           "take": 6,
           "s0": 114.18,
           "sel": 6,
-          "i": 60
+          "i": 58
         }
       ],
       "text": "Antecolquencia pública."
@@ -699,7 +673,7 @@
           "take": 7,
           "s0": 115.95,
           "sel": 7,
-          "i": 61
+          "i": 59
         },
         {
           "w": "tener",
@@ -709,7 +683,7 @@
           "take": 7,
           "s0": 116.33,
           "sel": 7,
-          "i": 62
+          "i": 60
         },
         {
           "w": "cada",
@@ -719,7 +693,7 @@
           "take": 7,
           "s0": 116.53,
           "sel": 7,
-          "i": 63
+          "i": 61
         },
         {
           "w": "explicación",
@@ -729,7 +703,7 @@
           "take": 7,
           "s0": 116.67,
           "sel": 7,
-          "i": 64
+          "i": 62
         },
         {
           "w": "alguna.",
@@ -739,7 +713,7 @@
           "take": 7,
           "s0": 117.09,
           "sel": 7,
-          "i": 65
+          "i": 63
         }
       ],
       "text": "Sin tener cada explicación alguna."
@@ -756,7 +730,7 @@
           "take": 8,
           "s0": 119.7,
           "sel": 8,
-          "i": 66
+          "i": 64
         },
         {
           "w": "sea,",
@@ -766,7 +740,7 @@
           "take": 8,
           "s0": 119.95,
           "sel": 8,
-          "i": 67
+          "i": 65
         },
         {
           "w": "no",
@@ -776,7 +750,7 @@
           "take": 8,
           "s0": 120.37,
           "sel": 8,
-          "i": 68
+          "i": 66
         },
         {
           "w": "tienes",
@@ -786,7 +760,7 @@
           "take": 8,
           "s0": 120.53,
           "sel": 8,
-          "i": 69
+          "i": 67
         },
         {
           "w": "que",
@@ -796,7 +770,7 @@
           "take": 8,
           "s0": 120.71,
           "sel": 8,
-          "i": 70
+          "i": 68
         },
         {
           "w": "justificar",
@@ -806,7 +780,7 @@
           "take": 8,
           "s0": 120.87,
           "sel": 8,
-          "i": 71
+          "i": 69
         },
         {
           "w": "nada.",
@@ -816,7 +790,7 @@
           "take": 8,
           "s0": 121.21,
           "sel": 8,
-          "i": 72
+          "i": 70
         }
       ],
       "text": "O sea, no tienes que justificar nada."
@@ -833,7 +807,7 @@
           "take": 9,
           "s0": 123.2,
           "sel": 9,
-          "i": 73
+          "i": 71
         },
         {
           "w": "qué",
@@ -843,7 +817,7 @@
           "take": 9,
           "s0": 123.56,
           "sel": 9,
-          "i": 74
+          "i": 72
         },
         {
           "w": "puedes",
@@ -853,7 +827,7 @@
           "take": 9,
           "s0": 123.74,
           "sel": 9,
-          "i": 75
+          "i": 73
         },
         {
           "w": "pedir?",
@@ -863,7 +837,7 @@
           "take": 9,
           "s0": 123.98,
           "sel": 9,
-          "i": 76
+          "i": 74
         }
       ],
       "text": "¿Y qué puedes pedir?"
@@ -880,7 +854,7 @@
           "take": 10,
           "s0": 127.5,
           "sel": 10,
-          "i": 77
+          "i": 75
         },
         {
           "w": "presupuestos,",
@@ -890,7 +864,7 @@
           "take": 10,
           "s0": 128.45,
           "sel": 10,
-          "i": 78
+          "i": 76
         }
       ],
       "text": "Contratos, presupuestos,"
@@ -907,7 +881,7 @@
           "take": 10,
           "s0": 129.51,
           "sel": 10,
-          "i": 79
+          "i": 77
         }
       ],
       "text": "resoluciones."
@@ -924,7 +898,7 @@
           "take": 11,
           "s0": 131.5,
           "sel": 11,
-          "i": 80
+          "i": 78
         }
       ],
       "text": "¿Informes?"
@@ -941,7 +915,7 @@
           "take": 12,
           "s0": 134.5,
           "sel": 12,
-          "i": 81
+          "i": 79
         },
         {
           "w": "hasta",
@@ -951,7 +925,7 @@
           "take": 12,
           "s0": 134.81,
           "sel": 12,
-          "i": 82
+          "i": 80
         },
         {
           "w": "incluso",
@@ -961,114 +935,95 @@
           "take": 12,
           "s0": 134.91,
           "sel": 12,
-          "i": 83
+          "i": 81
         },
         {
-          "w": "corros",
+          "w": "correos",
           "s": 135.13,
-          "e": 135.45,
-          "p": 0.326,
-          "take": 12,
-          "s0": 135.13,
+          "e": 135.66,
+          "p": 1,
+          "corrected": true,
           "sel": 12,
-          "i": 84
+          "i": 82
         },
         {
-          "w": "incitacionales.",
-          "s": 135.45,
+          "w": "institucionales.",
+          "s": 135.66,
           "e": 136.16,
-          "p": 0.528,
-          "take": 12,
-          "s0": 135.45,
+          "p": 1,
+          "corrected": true,
           "sel": 12,
-          "i": 85
+          "i": 83
         }
       ],
-      "text": "Y hasta incluso corros incitacionales."
+      "text": "Y hasta incluso correos institucionales."
     },
     {
-      "in": 138.95,
-      "out": 139.42,
+      "in": 139.67,
+      "out": 140.95,
       "words": [
         {
           "w": "Que",
-          "s": 139.41,
-          "e": 139.42,
-          "p": 0.03,
+          "s": 139.66,
+          "e": 139.75,
+          "p": 0.248,
           "take": 13,
-          "s0": 139.41,
+          "s0": 139.5,
           "sel": 13,
-          "i": 86
-        }
-      ],
-      "text": "Que"
-    },
-    {
-      "in": 139.66,
-      "out": 140.98,
-      "words": [
-        {
-          "w": "sea",
-          "s": 139.71,
-          "e": 139.85,
-          "p": 0.623,
-          "take": 13,
-          "s0": 139.71,
-          "sel": 13,
-          "i": 87
+          "i": 84
         },
         {
-          "w": "en",
-          "s": 139.85,
-          "e": 139.93,
-          "p": 0.626,
+          "w": "sean",
+          "s": 139.75,
+          "e": 139.87,
+          "p": 0.409,
           "take": 13,
-          "s0": 139.85,
+          "s0": 139.75,
           "sel": 13,
-          "i": 88
+          "i": 85
         },
         {
           "w": "parte",
-          "s": 139.93,
+          "s": 139.87,
           "e": 140.05,
-          "p": 0.992,
+          "p": 0.952,
           "take": 13,
-          "s0": 139.93,
+          "s0": 139.87,
           "sel": 13,
-          "i": 89
+          "i": 86
         },
         {
           "w": "de",
           "s": 140.05,
-          "e": 140.21,
-          "p": 0.904,
+          "e": 140.23,
+          "p": 0.982,
           "take": 13,
           "s0": 140.05,
           "sel": 13,
-          "i": 90
+          "i": 87
         },
         {
-          "w": "acusiones",
-          "s": 140.21,
+          "w": "acciones",
+          "s": 140.23,
           "e": 140.43,
-          "p": 0.476,
+          "p": 0.731,
           "take": 13,
-          "s0": 140.21,
+          "s0": 140.23,
           "sel": 13,
-          "i": 91
+          "i": 88
         },
         {
           "w": "oficiales.",
           "s": 140.43,
-          "e": 140.98,
-          "p": 0.951,
+          "e": 140.95,
+          "p": 0.985,
           "take": 13,
           "s0": 140.43,
           "sel": 13,
-          "i": 92
+          "i": 89
         }
       ],
-      "text": "sea en parte de acusiones oficiales."
+      "text": "Que sean parte de acciones oficiales."
     },
     {
       "in": 147.12,
@@ -1082,7 +1037,7 @@
           "take": 14,
           "s0": 147,
           "sel": 14,
-          "i": 93
+          "i": 90
         },
         {
           "w": "regla",
@@ -1092,7 +1047,7 @@
           "take": 14,
           "s0": 147.31,
           "sel": 14,
-          "i": 94
+          "i": 91
         },
         {
           "w": "es",
@@ -1102,7 +1057,7 @@
           "take": 14,
           "s0": 147.55,
           "sel": 14,
-          "i": 95
+          "i": 92
         },
         {
           "w": "simple.",
@@ -1112,7 +1067,7 @@
           "take": 14,
           "s0": 147.63,
           "sel": 14,
-          "i": 96
+          "i": 93
         }
       ],
       "text": "La regla es simple."
@@ -1129,7 +1084,7 @@
           "take": 14,
           "s0": 148.17,
           "sel": 14,
-          "i": 97
+          "i": 94
         },
         {
           "w": "la",
@@ -1139,7 +1094,7 @@
           "take": 14,
           "s0": 148.33,
           "sel": 14,
-          "i": 98
+          "i": 95
         },
         {
           "w": "información",
@@ -1149,7 +1104,7 @@
           "take": 14,
           "s0": 148.41,
           "sel": 14,
-          "i": 99
+          "i": 96
         },
         {
           "w": "del",
@@ -1159,7 +1114,7 @@
           "take": 14,
           "s0": 148.61,
           "sel": 14,
-          "i": 100
+          "i": 97
         },
         {
           "w": "Estado",
@@ -1169,7 +1124,7 @@
           "take": 14,
           "s0": 148.85,
           "sel": 14,
-          "i": 101
+          "i": 98
         },
         {
           "w": "se",
@@ -1179,7 +1134,7 @@
           "take": 14,
           "s0": 149.19,
           "sel": 14,
-          "i": 102
+          "i": 99
         }
       ],
       "text": "Toda la información del Estado se"
@@ -1196,7 +1151,7 @@
           "take": 14,
           "s0": 149.59,
           "sel": 14,
-          "i": 103
+          "i": 100
         },
         {
           "w": "que",
@@ -1206,7 +1161,7 @@
           "take": 14,
           "s0": 149.85,
           "sel": 14,
-          "i": 104
+          "i": 101
         },
         {
           "w": "es",
@@ -1216,7 +1171,7 @@
           "take": 14,
           "s0": 150.01,
           "sel": 14,
-          "i": 105
+          "i": 102
         },
         {
           "w": "pública.",
@@ -1226,7 +1181,7 @@
           "take": 14,
           "s0": 150.09,
           "sel": 14,
-          "i": 106
+          "i": 103
         }
       ],
       "text": "presume que es pública."
@@ -1243,7 +1198,7 @@
           "take": 15,
           "s0": 153.3,
           "sel": 15,
-          "i": 107
+          "i": 104
         },
         {
           "w": "secreto",
@@ -1253,7 +1208,7 @@
           "take": 15,
           "s0": 153.61,
           "sel": 15,
-          "i": 108
+          "i": 105
         },
         {
           "w": "vendría",
@@ -1263,7 +1218,7 @@
           "take": 15,
           "s0": 154.05,
           "sel": 15,
-          "i": 109
+          "i": 106
         },
         {
           "w": "a",
@@ -1273,7 +1228,7 @@
           "take": 15,
           "s0": 154.33,
           "sel": 15,
-          "i": 110
+          "i": 107
         },
         {
           "w": "ser",
@@ -1283,7 +1238,7 @@
           "take": 15,
           "s0": 154.41,
           "sel": 15,
-          "i": 111
+          "i": 108
         },
         {
           "w": "la",
@@ -1293,7 +1248,7 @@
           "take": 15,
           "s0": 154.45,
           "sel": 15,
-          "i": 112
+          "i": 109
         },
         {
           "w": "excepción",
@@ -1303,7 +1258,7 @@
           "take": 15,
           "s0": 154.57,
           "sel": 15,
-          "i": 113
+          "i": 110
         },
         {
           "w": "y",
@@ -1313,7 +1268,7 @@
           "take": 15,
           "s0": 154.95,
           "sel": 15,
-          "i": 114
+          "i": 111
         },
         {
           "w": "no",
@@ -1323,7 +1278,7 @@
           "take": 15,
           "s0": 155.09,
           "sel": 15,
-          "i": 115
+          "i": 112
         },
         {
           "w": "la",
@@ -1333,7 +1288,7 @@
           "take": 15,
           "s0": 155.17,
           "sel": 15,
-          "i": 116
+          "i": 113
         },
         {
           "w": "arreglo.",
@@ -1343,7 +1298,7 @@
           "take": 15,
           "s0": 155.27,
           "sel": 15,
-          "i": 117
+          "i": 114
         }
       ],
       "text": "El secreto vendría a ser la excepción y no la arreglo."
@@ -1353,47 +1308,47 @@
       "out": 165.07,
       "words": [
         {
-          "w": "¡Bueno!",
+          "w": "Y,",
           "s": 163.9,
-          "e": 164.06,
-          "p": 0.292,
+          "e": 164.04,
+          "p": 0.223,
           "take": 16,
-          "s0": 163.8,
+          "s0": 163.84,
+          "sel": 16,
+          "i": 115
+        },
+        {
+          "w": "¿cuánto",
+          "s": 164.28,
+          "e": 164.56,
+          "p": 0.613,
+          "take": 16,
+          "s0": 164.28,
+          "sel": 16,
+          "i": 116
+        },
+        {
+          "w": "costa",
+          "s": 164.56,
+          "e": 164.8,
+          "p": 0.246,
+          "take": 16,
+          "s0": 164.56,
+          "sel": 16,
+          "i": 117
+        },
+        {
+          "w": "eso?",
+          "s": 164.8,
+          "e": 164.9,
+          "p": 0.851,
+          "take": 16,
+          "s0": 164.8,
           "sel": 16,
           "i": 118
-        },
-        {
-          "w": "Y...",
-          "s": 164.06,
-          "e": 164.3,
-          "p": 0.084,
-          "take": 16,
-          "s0": 164.06,
-          "sel": 16,
-          "i": 119
-        },
-        {
-          "w": "¿Cuántos",
-          "s": 164.3,
-          "e": 164.58,
-          "p": 0.474,
-          "take": 16,
-          "s0": 164.3,
-          "sel": 16,
-          "i": 120
-        },
-        {
-          "w": "coces?",
-          "s": 164.58,
-          "e": 164.74,
-          "p": 0.275,
-          "take": 16,
-          "s0": 164.58,
-          "sel": 16,
-          "i": 121
         }
       ],
-      "text": "¡Bueno! Y... ¿Cuántos coces?"
+      "text": "Y, ¿cuánto costa eso?"
     },
     {
       "in": 166.49,
@@ -1407,7 +1362,7 @@
           "take": 17,
           "s0": 166.35,
           "sel": 17,
-          "i": 122
+          "i": 119
         },
         {
           "w": "respuesta",
@@ -1417,7 +1372,7 @@
           "take": 17,
           "s0": 166.62,
           "sel": 17,
-          "i": 123
+          "i": 120
         },
         {
           "w": "es",
@@ -1427,7 +1382,7 @@
           "take": 17,
           "s0": 166.82,
           "sel": 17,
-          "i": 124
+          "i": 121
         },
         {
           "w": "sencilla.",
@@ -1437,7 +1392,7 @@
           "take": 17,
           "s0": 167,
           "sel": 17,
-          "i": 125
+          "i": 122
         }
       ],
       "text": "La respuesta es sencilla."
@@ -1454,7 +1409,7 @@
           "take": 17,
           "s0": 167.86,
           "sel": 17,
-          "i": 126
+          "i": 123
         }
       ],
       "text": "Nada."
@@ -1471,7 +1426,7 @@
           "take": 18,
           "s0": 174.1,
           "sel": 18,
-          "i": 127
+          "i": 124
         },
         {
           "w": "bueno,",
@@ -1481,7 +1436,7 @@
           "take": 18,
           "s0": 174.45,
           "sel": 18,
-          "i": 128
+          "i": 125
         },
         {
           "w": "si",
@@ -1491,7 +1446,7 @@
           "take": 18,
           "s0": 174.77,
           "sel": 18,
-          "i": 129
+          "i": 126
         },
         {
           "w": "quieres",
@@ -1501,7 +1456,7 @@
           "take": 18,
           "s0": 174.87,
           "sel": 18,
-          "i": 130
+          "i": 127
         },
         {
           "w": "algunas",
@@ -1511,7 +1466,7 @@
           "take": 18,
           "s0": 175.07,
           "sel": 18,
-          "i": 131
+          "i": 128
         },
         {
           "w": "copias,",
@@ -1521,7 +1476,7 @@
           "take": 18,
           "s0": 175.33,
           "sel": 18,
-          "i": 132
+          "i": 129
         },
         {
           "w": "eso",
@@ -1531,7 +1486,7 @@
           "take": 18,
           "s0": 175.99,
           "sel": 18,
-          "i": 133
+          "i": 130
         },
         {
           "w": "sí",
@@ -1541,7 +1496,7 @@
           "take": 18,
           "s0": 176.13,
           "sel": 18,
-          "i": 134
+          "i": 131
         },
         {
           "w": "tiene",
@@ -1551,7 +1506,7 @@
           "take": 18,
           "s0": 176.31,
           "sel": 18,
-          "i": 135
+          "i": 132
         },
         {
           "w": "un",
@@ -1561,7 +1516,7 @@
           "take": 18,
           "s0": 176.49,
           "sel": 18,
-          "i": 136
+          "i": 133
         },
         {
           "w": "precio.",
@@ -1571,7 +1526,7 @@
           "take": 18,
           "s0": 176.59,
           "sel": 18,
-          "i": 137
+          "i": 134
         }
       ],
       "text": "Aunque bueno, si quieres algunas copias, eso sí tiene un precio."
@@ -1588,7 +1543,7 @@
           "take": 19,
           "s0": 188.25,
           "sel": 19,
-          "i": 138
+          "i": 135
         },
         {
           "w": "en",
@@ -1598,7 +1553,7 @@
           "take": 19,
           "s0": 188.54,
           "sel": 19,
-          "i": 139
+          "i": 136
         },
         {
           "w": "general,",
@@ -1608,7 +1563,7 @@
           "take": 19,
           "s0": 188.58,
           "sel": 19,
-          "i": 140
+          "i": 137
         },
         {
           "w": "la",
@@ -1618,7 +1573,7 @@
           "take": 19,
           "s0": 189.14,
           "sel": 19,
-          "i": 141
+          "i": 138
         },
         {
           "w": "información",
@@ -1628,7 +1583,7 @@
           "take": 19,
           "s0": 189.28,
           "sel": 19,
-          "i": 142
+          "i": 139
         },
         {
           "w": "pública",
@@ -1638,7 +1593,7 @@
           "take": 19,
           "s0": 189.48,
           "sel": 19,
-          "i": 143
+          "i": 140
         },
         {
           "w": "no",
@@ -1648,7 +1603,7 @@
           "take": 19,
           "s0": 189.86,
           "sel": 19,
-          "i": 144
+          "i": 141
         },
         {
           "w": "tiene",
@@ -1658,7 +1613,7 @@
           "take": 19,
           "s0": 190.04,
           "sel": 19,
-          "i": 145
+          "i": 142
         },
         {
           "w": "ningún",
@@ -1668,7 +1623,7 @@
           "take": 19,
           "s0": 190.22,
           "sel": 19,
-          "i": 146
+          "i": 143
         },
         {
           "w": "precio.",
@@ -1678,7 +1633,7 @@
           "take": 19,
           "s0": 190.42,
           "sel": 19,
-          "i": 147
+          "i": 144
         }
       ],
       "text": "Pero en general, la información pública no tiene ningún precio."
@@ -1695,7 +1650,7 @@
           "take": 20,
           "s0": 192.44,
           "sel": 20,
-          "i": 148
+          "i": 145
         },
         {
           "w": "qué",
@@ -1705,7 +1660,7 @@
           "take": 20,
           "s0": 192.72,
           "sel": 20,
-          "i": 149
+          "i": 146
         },
         {
           "w": "hacer",
@@ -1715,7 +1670,7 @@
           "take": 20,
           "s0": 192.82,
           "sel": 20,
-          "i": 150
+          "i": 147
         },
         {
           "w": "si",
@@ -1725,7 +1680,7 @@
           "take": 20,
           "s0": 192.96,
           "sel": 20,
-          "i": 151
+          "i": 148
         },
         {
           "w": "se",
@@ -1735,7 +1690,7 @@
           "take": 20,
           "s0": 193.04,
           "sel": 20,
-          "i": 152
+          "i": 149
         },
         {
           "w": "niegan?",
@@ -1745,7 +1700,7 @@
           "take": 20,
           "s0": 193.16,
           "sel": 20,
-          "i": 153
+          "i": 150
         }
       ],
       "text": "¿Y qué hacer si se niegan?"
@@ -1762,7 +1717,7 @@
           "take": 21,
           "s0": 195.4,
           "sel": 21,
-          "i": 154
+          "i": 151
         },
         {
           "w": "significa",
@@ -1772,7 +1727,7 @@
           "take": 21,
           "s0": 195.78,
           "sel": 21,
-          "i": 155
+          "i": 152
         },
         {
           "w": "una",
@@ -1782,7 +1737,7 @@
           "take": 21,
           "s0": 196.14,
           "sel": 21,
-          "i": 156
+          "i": 153
         },
         {
           "w": "falta",
@@ -1792,7 +1747,7 @@
           "take": 21,
           "s0": 196.34,
           "sel": 21,
-          "i": 157
+          "i": 154
         },
         {
           "w": "grave.",
@@ -1802,7 +1757,7 @@
           "take": 21,
           "s0": 196.48,
           "sel": 21,
-          "i": 158
+          "i": 155
         }
       ],
       "text": "Esto significa una falta grave."
@@ -1819,7 +1774,7 @@
           "take": 22,
           "s0": 208.5,
           "sel": 22,
-          "i": 159
+          "i": 156
         },
         {
           "w": "estarían",
@@ -1829,7 +1784,7 @@
           "take": 22,
           "s0": 208.85,
           "sel": 22,
-          "i": 160
+          "i": 157
         },
         {
           "w": "vulnerando",
@@ -1839,7 +1794,7 @@
           "take": 22,
           "s0": 209.13,
           "sel": 22,
-          "i": 161
+          "i": 158
         },
         {
           "w": "tus",
@@ -1849,7 +1804,7 @@
           "take": 22,
           "s0": 209.47,
           "sel": 22,
-          "i": 162
+          "i": 159
         },
         {
           "w": "derechos",
@@ -1859,7 +1814,7 @@
           "take": 22,
           "s0": 209.63,
           "sel": 22,
-          "i": 163
+          "i": 160
         },
         {
           "w": "fundamentales.",
@@ -1869,27 +1824,10 @@
           "take": 22,
           "s0": 209.81,
           "sel": 22,
-          "i": 164
+          "i": 161
         }
       ],
       "text": "Porque estarían vulnerando tus derechos fundamentales."
-    },
-    {
-      "in": 239.68,
-      "out": 240.16,
-      "words": [
-        {
-          "w": "¿Sigues?",
-          "s": 239.73,
-          "e": 240.06,
-          "p": 0.331,
-          "take": 23,
-          "s0": 239.58,
-          "sel": 23,
-          "i": 165
-        }
-      ],
-      "text": "¿Sigues?"
     },
     {
       "in": 240.74,
@@ -1900,100 +1838,100 @@
           "s": 240.72,
           "e": 240.79,
           "p": 0.645,
-          "take": 24,
+          "take": 23,
           "s0": 240.62,
-          "sel": 24,
-          "i": 166
+          "sel": 23,
+          "i": 162
         },
         {
           "w": "quieres",
           "s": 240.79,
           "e": 240.97,
           "p": 0.807,
-          "take": 24,
+          "take": 23,
           "s0": 240.79,
-          "sel": 24,
-          "i": 167
+          "sel": 23,
+          "i": 163
         },
         {
           "w": "saber",
           "s": 240.97,
           "e": 241.19,
           "p": 0.897,
-          "take": 24,
+          "take": 23,
           "s0": 240.97,
-          "sel": 24,
-          "i": 168
+          "sel": 23,
+          "i": 164
         },
         {
           "w": "cómo",
           "s": 241.19,
           "e": 241.39,
           "p": 0.668,
-          "take": 24,
+          "take": 23,
           "s0": 241.19,
-          "sel": 24,
-          "i": 169
+          "sel": 23,
+          "i": 165
         },
         {
           "w": "ejercer",
           "s": 241.39,
           "e": 241.67,
           "p": 0.89,
-          "take": 24,
+          "take": 23,
           "s0": 241.39,
-          "sel": 24,
-          "i": 170
+          "sel": 23,
+          "i": 166
         },
         {
           "w": "estos",
           "s": 241.67,
           "e": 241.77,
           "p": 0.682,
-          "take": 24,
+          "take": 23,
           "s0": 241.67,
-          "sel": 24,
-          "i": 171
+          "sel": 23,
+          "i": 167
         },
         {
           "w": "derechos,",
           "s": 241.77,
           "e": 242.01,
           "p": 0.996,
-          "take": 24,
+          "take": 23,
           "s0": 241.77,
-          "sel": 24,
-          "i": 172
+          "sel": 23,
+          "i": 168
         },
         {
           "w": "paso",
           "s": 242.13,
           "e": 242.33,
           "p": 0.985,
-          "take": 24,
+          "take": 23,
           "s0": 242.13,
-          "sel": 24,
-          "i": 173
+          "sel": 23,
+          "i": 169
         },
         {
           "w": "a",
           "s": 242.33,
           "e": 242.45,
           "p": 0.992,
-          "take": 24,
+          "take": 23,
           "s0": 242.33,
-          "sel": 24,
-          "i": 174
+          "sel": 23,
+          "i": 170
         },
         {
           "w": "paso.",
           "s": 242.45,
           "e": 242.63,
           "p": 0.999,
-          "take": 24,
+          "take": 23,
           "s0": 242.45,
-          "sel": 24,
-          "i": 175
+          "sel": 23,
+          "i": 171
         }
       ],
       "text": "Si quieres saber cómo ejercer estos derechos, paso a paso."
@@ -2007,40 +1945,40 @@
           "s": 243.23,
           "e": 243.38,
           "p": 0.509,
-          "take": 25,
+          "take": 24,
           "s0": 243,
-          "sel": 25,
-          "i": 176
+          "sel": 24,
+          "i": 172
         },
         {
           "w": "a",
           "s": 243.38,
           "e": 243.48,
           "p": 0.846,
-          "take": 25,
+          "take": 24,
           "s0": 243.38,
-          "sel": 25,
-          "i": 177
+          "sel": 24,
+          "i": 173
         },
         {
           "w": "vocare",
           "s": 243.48,
           "e": 243.7,
           "p": 0.038,
-          "take": 25,
+          "take": 24,
           "s0": 243.48,
-          "sel": 25,
-          "i": 178
+          "sel": 24,
+          "i": 174
         },
         {
           "w": "Iuris.",
           "s": 243.7,
           "e": 244.05,
           "p": 0.468,
-          "take": 25,
+          "take": 24,
           "s0": 243.7,
-          "sel": 25,
-          "i": 179
+          "sel": 24,
+          "i": 175
         }
       ],
       "text": "Sigue a vocare Iuris."
@@ -2054,30 +1992,30 @@
           "s": 250.78,
           "e": 250.98,
           "p": 0,
-          "take": 26,
+          "take": 25,
           "s0": 250.6,
-          "sel": 26,
-          "i": 180
+          "sel": 25,
+          "i": 176
         },
         {
           "w": "este",
           "s": 250.98,
           "e": 251.14,
           "p": 0.72,
-          "take": 26,
+          "take": 25,
           "s0": 250.98,
-          "sel": 26,
-          "i": 181
+          "sel": 25,
+          "i": 177
         },
         {
           "w": "video.",
           "s": 251.14,
           "e": 251.38,
           "p": 0.828,
-          "take": 26,
+          "take": 25,
           "s0": 251.14,
-          "sel": 26,
-          "i": 182
+          "sel": 25,
+          "i": 178
         }
       ],
       "text": "Vocare este video."
@@ -2091,70 +2029,70 @@
           "s": 254.34,
           "e": 254.45,
           "p": 0.575,
-          "take": 27,
+          "take": 26,
           "s0": 254.2,
-          "sel": 27,
-          "i": 183
+          "sel": 26,
+          "i": 179
         },
         {
           "w": "qué",
           "s": 254.45,
           "e": 254.55,
           "p": 0.93,
-          "take": 27,
+          "take": 26,
           "s0": 254.45,
-          "sel": 27,
-          "i": 184
+          "sel": 26,
+          "i": 180
         },
         {
           "w": "no",
           "s": 254.55,
           "e": 254.65,
           "p": 0.966,
-          "take": 27,
+          "take": 26,
           "s0": 254.55,
-          "sel": 27,
-          "i": 185
+          "sel": 26,
+          "i": 181
         },
         {
           "w": "sabes",
           "s": 254.65,
           "e": 254.81,
           "p": 0.971,
-          "take": 27,
+          "take": 26,
           "s0": 254.65,
-          "sel": 27,
-          "i": 186
+          "sel": 26,
+          "i": 182
         },
         {
           "w": "cuándo",
           "s": 254.81,
           "e": 255.09,
           "p": 0.825,
-          "take": 27,
+          "take": 26,
           "s0": 254.81,
-          "sel": 27,
-          "i": 187
+          "sel": 26,
+          "i": 183
         },
         {
           "w": "podrás",
           "s": 255.09,
           "e": 255.37,
           "p": 0.793,
-          "take": 27,
+          "take": 26,
           "s0": 255.09,
-          "sel": 27,
-          "i": 188
+          "sel": 26,
+          "i": 184
         },
         {
           "w": "necesitarlo?",
           "s": 255.37,
           "e": 255.9,
           "p": 0.949,
-          "take": 27,
+          "take": 26,
           "s0": 255.37,
-          "sel": 27,
-          "i": 189
+          "sel": 26,
+          "i": 185
         }
       ],
       "text": "¿Por qué no sabes cuándo podrás necesitarlo?"
@@ -2190,13 +2128,6 @@
   "flags": [
     {
       "kind": "low-confidence",
-      "at": 10.51,
-      "text": "ganas",
-      "p": 0.544,
-      "note": "Verificar ortografía/término en subtítulo."
-    },
-    {
-      "kind": "low-confidence",
       "at": 16.05,
       "text": "¿En",
       "p": 0.468,
@@ -2228,20 +2159,6 @@
       "at": 79.82,
       "text": "El",
       "p": 0.137,
-      "note": "Verificar ortografía/término en subtítulo."
-    },
-    {
-      "kind": "low-confidence",
-      "at": 80.58,
-      "text": "y",
-      "p": 0.334,
-      "note": "Verificar ortografía/término en subtítulo."
-    },
-    {
-      "kind": "low-confidence",
-      "at": 80.72,
-      "text": "sí,",
-      "p": 0.484,
       "note": "Verificar ortografía/término en subtítulo."
     },
     {
@@ -2322,30 +2239,16 @@
     },
     {
       "kind": "low-confidence",
-      "at": 135.13,
-      "text": "corros",
-      "p": 0.326,
-      "note": "Verificar ortografía/término en subtítulo."
-    },
-    {
-      "kind": "low-confidence",
-      "at": 135.45,
-      "text": "incitacionales.",
-      "p": 0.528,
-      "note": "Verificar ortografía/término en subtítulo."
-    },
-    {
-      "kind": "low-confidence",
-      "at": 139.41,
+      "at": 139.5,
       "text": "Que",
-      "p": 0.03,
+      "p": 0.248,
       "note": "Verificar ortografía/término en subtítulo."
     },
     {
       "kind": "low-confidence",
-      "at": 140.21,
-      "text": "acusiones",
-      "p": 0.476,
+      "at": 139.75,
+      "text": "sean",
+      "p": 0.409,
       "note": "Verificar ortografía/término en subtítulo."
     },
     {
@@ -2356,37 +2259,17 @@
       "note": "Verificar ortografía/término en subtítulo."
     },
     {
-      "kind": "soft-filler",
-      "at": 163.8,
-      "text": "¡Bueno!",
-      "note": "Revisar: puede tener función (transición o traducción)."
-    },
-    {
       "kind": "low-confidence",
-      "at": 163.8,
-      "text": "¡Bueno!",
-      "p": 0.292,
+      "at": 163.84,
+      "text": "Y,",
+      "p": 0.223,
       "note": "Verificar ortografía/término en subtítulo."
     },
     {
       "kind": "low-confidence",
-      "at": 164.06,
-      "text": "Y...",
-      "p": 0.084,
-      "note": "Verificar ortografía/término en subtítulo."
-    },
-    {
-      "kind": "low-confidence",
-      "at": 164.3,
-      "text": "¿Cuántos",
-      "p": 0.474,
-      "note": "Verificar ortografía/término en subtítulo."
-    },
-    {
-      "kind": "low-confidence",
-      "at": 164.58,
-      "text": "coces?",
-      "p": 0.275,
+      "at": 164.56,
+      "text": "costa",
+      "p": 0.246,
       "note": "Verificar ortografía/término en subtítulo."
     },
     {
@@ -2445,13 +2328,6 @@
     },
     {
       "kind": "low-confidence",
-      "at": 239.58,
-      "text": "¿Sigues?",
-      "p": 0.331,
-      "note": "Verificar ortografía/término en subtítulo."
-    },
-    {
-      "kind": "low-confidence",
       "at": 243,
       "text": "Sigue",
       "p": 0.509,
@@ -2488,17 +2364,17 @@
   "stats": {
     "sourceDuration": 258.795,
     "sourceSpeechSpan": 247.65,
-    "outputDuration": 48.78,
-    "savedSeconds": 208.925,
-    "words": 190,
-    "wordsPerSecond": 3.81,
-    "acousticAirRemoved": 3.64
+    "outputDuration": 47.79,
+    "savedSeconds": 209.585,
+    "words": 186,
+    "wordsPerSecond": 3.78,
+    "acousticAirRemoved": 3.36
   },
   "speaker": [
     {
       "in": 8.52,
       "out": 11.19,
-      "text": "¿Sabías que le puedes pedir al Estado que te diga cuánto ganas al Calde?",
+      "text": "¿Sabías que le puedes pedir al Estado que te diga cuánto gana tu alcalde,?",
       "timeline": "NNNNNNNNNNNNNNNNNNNNNNNNNNN",
       "offCamera": 0
     },
@@ -2554,7 +2430,7 @@
     {
       "in": 79.83,
       "out": 81.98,
-      "text": "El artículo dos y sí, dos, cinco de la constitución.",
+      "text": "El artículo 2, inciso 5 de la constitución.",
       "timeline": "NNNNNNNNNNNNNNNNNNNNNN",
       "offCamera": 0
     },
@@ -2617,22 +2493,15 @@
     {
       "in": 134.7,
       "out": 136.16,
-      "text": "Y hasta incluso corros incitacionales.",
+      "text": "Y hasta incluso correos institucionales.",
       "timeline": "NNNNNNNNNNNNNNN",
       "offCamera": 0
     },
     {
-      "in": 138.95,
-      "out": 139.42,
-      "text": "Que",
-      "timeline": "NNNNN",
-      "offCamera": 0
-    },
-    {
-      "in": 139.66,
-      "out": 140.98,
-      "text": "sea en parte de acusiones oficiales.",
-      "timeline": "NNNNNNNNNNNNN.",
+      "in": 139.67,
+      "out": 140.95,
+      "text": "Que sean parte de acciones oficiales.",
+      "timeline": "NNNNNNNNNNNNN",
       "offCamera": 0
     },
     {
@@ -2666,7 +2535,7 @@
     {
       "in": 163.9,
       "out": 165.07,
-      "text": "¡Bueno! Y... ¿Cuántos coces?",
+      "text": "Y, ¿cuánto costa eso?",
       "timeline": "NNNNNNNNNNNN",
       "offCamera": 0
     },
@@ -2717,13 +2586,6 @@
       "out": 210.54,
       "text": "Porque estarían vulnerando tus derechos fundamentales.",
       "timeline": "NNNNNNNNNNNNNNNNNNN",
-      "offCamera": 0
-    },
-    {
-      "in": 239.68,
-      "out": 240.16,
-      "text": "¿Sigues?",
-      "timeline": "NNNNN",
       "offCamera": 0
     },
     {

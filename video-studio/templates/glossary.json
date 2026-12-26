@@ -201,27 +201,47 @@
     },
     {
       "match": "corros incitacionales",
-      "replace": "correos institucionales"
+      "replace": [
+        "correos",
+        "institucionales"
+      ]
     },
     {
       "match": "acusiones oficiales",
-      "replace": "actuaciones oficiales"
+      "replace": [
+        "actuaciones",
+        "oficiales"
+      ]
     },
     {
       "match": "ganas al calde",
-      "replace": "gana tu alcalde,"
+      "replace": [
+        "gana",
+        "tu",
+        "alcalde,"
+      ]
     },
     {
       "match": "boca de yuris",
-      "replace": "Vocare Iuris"
+      "replace": [
+        "Vocare",
+        "Iuris"
+      ]
     },
     {
       "match": "bocareyuris",
-      "replace": "Vocare Iuris"
+      "replace": [
+        "Vocare",
+        "Iuris"
+      ]
     },
     {
       "match": "dos y si dos cinco",
-      "replace": "2, inciso 5"
+      "replace": [
+        "2,",
+        "inciso",
+        "5"
+      ]
     }
   ],
   "comunidad dina": "Comunidad Andina",

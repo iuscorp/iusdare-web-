@@ -18,7 +18,7 @@
       "role": "hook",
       "framing": "subtleIn",
       "move": "settle",
-      "note": "¿Sabías que le puedes pedir al Estado que te diga cuánto ganas al Calde?"
+      "note": "¿Sabías que le puedes pedir al Estado que te diga cuánto gana tu alcalde,?"
     },
     {
       "id": "s02",
@@ -90,7 +90,7 @@
       "role": "legal-basis",
       "framing": "base",
       "move": "none",
-      "note": "El artículo dos y sí, dos, cinco de la constitución."
+      "note": "El artículo 2, inciso 5 de la constitución."
     },
     {
       "id": "s10",
@@ -171,55 +171,46 @@
       "role": "context",
       "framing": "subtleIn",
       "move": "none",
-      "note": "Y hasta incluso corros incitacionales."
+      "note": "Y hasta incluso correos institucionales."
     },
     {
       "id": "s19",
-      "in": 138.967,
-      "out": 139.433,
-      "role": "context",
-      "framing": "base",
-      "move": "none",
-      "note": "Que"
-    },
-    {
-      "id": "s20",
       "in": 139.667,
       "out": 140.967,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
-      "note": "sea en parte de acusiones oficiales."
+      "note": "Que sean parte de acciones oficiales."
     },
     {
-      "id": "s21",
+      "id": "s20",
       "in": 147.133,
       "out": 148.067,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "La regla es simple."
     },
     {
-      "id": "s22",
+      "id": "s21",
       "in": 148.2,
       "out": 149.467,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "Toda la información del Estado se"
     },
     {
-      "id": "s23",
+      "id": "s22",
       "in": 149.533,
       "out": 150.5,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "presume que es pública."
     },
     {
-      "id": "s24",
+      "id": "s23",
       "in": 153.5,
       "out": 155.667,
       "role": "twist",
@@ -228,52 +219,52 @@
       "note": "El secreto vendría a ser la excepción y no la arreglo."
     },
     {
-      "id": "s25",
+      "id": "s24",
       "in": 163.9,
       "out": 165.067,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
-      "note": "¡Bueno! Y... ¿Cuántos coces?"
+      "note": "Y, ¿cuánto costa eso?"
     },
     {
-      "id": "s26",
+      "id": "s25",
       "in": 166.5,
       "out": 167.4,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "La respuesta es sencilla."
     },
     {
-      "id": "s27",
+      "id": "s26",
       "in": 167.9,
       "out": 168.233,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "Nada."
     },
     {
-      "id": "s28",
+      "id": "s27",
       "in": 174.267,
       "out": 175.933,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "Aunque bueno, si quieres algunas copias,"
     },
     {
-      "id": "s29",
+      "id": "s28",
       "in": 175.933,
       "out": 176.933,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "eso sí tiene un precio."
     },
     {
-      "id": "s30",
+      "id": "s29",
       "in": 188.4,
       "out": 190.8,
       "role": "twist",
@@ -282,43 +273,34 @@
       "note": "Pero en general, la información pública no tiene ningún precio."
     },
     {
-      "id": "s31",
+      "id": "s30",
       "in": 192.633,
       "out": 193.633,
       "role": "steps",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "¿Y qué hacer si se niegan?"
     },
     {
-      "id": "s32",
+      "id": "s31",
       "in": 195.567,
       "out": 196.967,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "Esto significa una falta grave."
     },
     {
-      "id": "s33",
+      "id": "s32",
       "in": 208.733,
       "out": 210.533,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "Porque estarían vulnerando tus derechos fundamentales."
     },
     {
-      "id": "s34",
-      "in": 239.667,
-      "out": 240.167,
-      "role": "context",
-      "framing": "subtleIn",
-      "move": "none",
-      "note": "¿Sigues?"
-    },
-    {
-      "id": "s35",
+      "id": "s33",
       "in": 240.733,
       "out": 242.067,
       "role": "context",
@@ -327,7 +309,7 @@
       "note": "Si quieres saber cómo ejercer estos derechos,"
     },
     {
-      "id": "s36",
+      "id": "s34",
       "in": 242.067,
       "out": 242.7,
       "role": "context",
@@ -336,7 +318,7 @@
       "note": "paso a paso."
     },
     {
-      "id": "s37",
+      "id": "s35",
       "in": 243.233,
       "out": 244.1,
       "role": "cta",
@@ -345,7 +327,7 @@
       "note": "Sigue a vocare Iuris."
     },
     {
-      "id": "s38",
+      "id": "s36",
       "in": 250.767,
       "out": 251.633,
       "role": "context",
@@ -354,7 +336,7 @@
       "note": "Vocare este video."
     },
     {
-      "id": "s39",
+      "id": "s37",
       "in": 254.333,
       "out": 255.9,
       "role": "cta",
@@ -431,20 +413,20 @@
       "emphasis": false
     },
     {
-      "text": "ganas",
+      "text": "gana",
       "start": 1.977,
-      "end": 2.177,
+      "end": 2.19,
       "emphasis": false
     },
     {
-      "text": "al",
-      "start": 2.177,
-      "end": 2.297,
+      "text": "tu",
+      "start": 2.19,
+      "end": 2.403,
       "emphasis": false
     },
     {
-      "text": "Calde",
-      "start": 2.277,
+      "text": "alcalde",
+      "start": 2.403,
       "end": 2.667,
       "emphasis": false
     },
@@ -623,32 +605,20 @@
       "emphasis": false
     },
     {
-      "text": "dos",
+      "text": "2",
       "start": 10.467,
-      "end": 10.747,
+      "end": 10.76,
       "emphasis": false
     },
     {
-      "text": "y",
-      "start": 10.747,
-      "end": 10.887,
+      "text": "inciso",
+      "start": 10.76,
+      "end": 11.053,
       "emphasis": false
     },
     {
-      "text": "sí",
-      "start": 10.887,
-      "end": 11.067,
-      "emphasis": false
-    },
-    {
-      "text": "dos",
-      "start": 11.067,
-      "end": 11.187,
-      "emphasis": false
-    },
-    {
-      "text": "cinco",
-      "start": 11.167,
+      "text": "5",
+      "start": 11.053,
       "end": 11.347,
       "emphasis": false
     },
@@ -869,643 +839,639 @@
       "emphasis": false
     },
     {
-      "text": "corros",
+      "text": "correos",
       "start": 23.097,
-      "end": 23.417,
+      "end": 23.627,
       "emphasis": false
     },
     {
-      "text": "incitacionales",
-      "start": 23.417,
+      "text": "institucionales",
+      "start": 23.627,
       "end": 24.133,
       "emphasis": false
     },
     {
       "text": "Que",
-      "start": 24.577,
-      "end": 24.697,
+      "start": 24.127,
+      "end": 24.247,
       "emphasis": false
     },
     {
-      "text": "sea",
-      "start": 24.643,
-      "end": 24.783,
-      "emphasis": false
-    },
-    {
-      "text": "en",
-      "start": 24.783,
-      "end": 24.903,
+      "text": "sean",
+      "start": 24.217,
+      "end": 24.337,
       "emphasis": false
     },
     {
       "text": "parte",
-      "start": 24.863,
-      "end": 24.983,
+      "start": 24.337,
+      "end": 24.517,
       "emphasis": false
     },
     {
       "text": "de",
-      "start": 24.983,
-      "end": 25.143,
+      "start": 24.517,
+      "end": 24.697,
       "emphasis": false
     },
     {
-      "text": "acusiones",
-      "start": 25.143,
-      "end": 25.363,
+      "text": "acciones",
+      "start": 24.697,
+      "end": 24.897,
       "emphasis": false
     },
     {
       "text": "oficiales",
-      "start": 25.363,
-      "end": 25.9,
+      "start": 24.897,
+      "end": 25.433,
       "emphasis": false
     },
     {
       "text": "La",
-      "start": 25.937,
-      "end": 26.077,
+      "start": 25.47,
+      "end": 25.61,
       "emphasis": false
     },
     {
       "text": "regla",
-      "start": 26.077,
-      "end": 26.317,
+      "start": 25.61,
+      "end": 25.85,
       "emphasis": false
     },
     {
       "text": "es",
-      "start": 26.317,
-      "end": 26.437,
+      "start": 25.85,
+      "end": 25.97,
       "emphasis": false
     },
     {
       "text": "simple",
-      "start": 26.397,
-      "end": 26.833,
+      "start": 25.93,
+      "end": 26.367,
       "emphasis": false
     },
     {
       "text": "Toda",
-      "start": 26.833,
-      "end": 26.963,
+      "start": 26.367,
+      "end": 26.497,
       "emphasis": false
     },
     {
       "text": "la",
-      "start": 26.963,
-      "end": 27.083,
+      "start": 26.497,
+      "end": 26.617,
       "emphasis": false
     },
     {
       "text": "información",
-      "start": 27.043,
-      "end": 27.243,
+      "start": 26.577,
+      "end": 26.777,
       "emphasis": false
     },
     {
       "text": "del",
-      "start": 27.243,
-      "end": 27.483,
+      "start": 26.777,
+      "end": 27.017,
       "emphasis": false
     },
     {
       "text": "Estado",
-      "start": 27.483,
-      "end": 27.823,
+      "start": 27.017,
+      "end": 27.357,
       "emphasis": false
     },
     {
       "text": "se",
-      "start": 27.823,
-      "end": 28.1,
+      "start": 27.357,
+      "end": 27.633,
       "emphasis": false
     },
     {
       "text": "presume",
-      "start": 28.157,
-      "end": 28.417,
+      "start": 27.69,
+      "end": 27.95,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 28.417,
-      "end": 28.577,
+      "start": 27.95,
+      "end": 28.11,
       "emphasis": false
     },
     {
       "text": "es",
-      "start": 28.577,
-      "end": 28.697,
+      "start": 28.11,
+      "end": 28.23,
       "emphasis": false
     },
     {
       "text": "pública",
-      "start": 28.657,
-      "end": 29.067,
+      "start": 28.19,
+      "end": 28.6,
       "emphasis": false
     },
     {
       "text": "El",
-      "start": 29.057,
-      "end": 29.177,
+      "start": 28.59,
+      "end": 28.71,
       "emphasis": false
     },
     {
       "text": "secreto",
-      "start": 29.177,
-      "end": 29.617,
+      "start": 28.71,
+      "end": 29.15,
       "emphasis": false
     },
     {
       "text": "vendría",
-      "start": 29.617,
-      "end": 29.897,
+      "start": 29.15,
+      "end": 29.43,
       "emphasis": false
     },
     {
       "text": "a",
-      "start": 29.897,
-      "end": 30.017,
+      "start": 29.43,
+      "end": 29.55,
       "emphasis": false
     },
     {
       "text": "ser",
-      "start": 29.977,
-      "end": 30.097,
+      "start": 29.51,
+      "end": 29.63,
       "emphasis": false
     },
     {
       "text": "la",
-      "start": 30.027,
-      "end": 30.147,
+      "start": 29.56,
+      "end": 29.68,
       "emphasis": false
     },
     {
       "text": "excepción",
-      "start": 30.137,
-      "end": 30.517,
+      "start": 29.67,
+      "end": 30.05,
       "emphasis": false
     },
     {
       "text": "y",
-      "start": 30.517,
-      "end": 30.657,
+      "start": 30.05,
+      "end": 30.19,
       "emphasis": false
     },
     {
       "text": "no",
-      "start": 30.657,
-      "end": 30.777,
+      "start": 30.19,
+      "end": 30.31,
       "emphasis": false
     },
     {
       "text": "la",
-      "start": 30.737,
-      "end": 30.857,
+      "start": 30.27,
+      "end": 30.39,
       "emphasis": false
     },
     {
       "text": "arreglo",
-      "start": 30.837,
-      "end": 31.233,
-      "emphasis": false
-    },
-    {
-      "text": "Bueno",
-      "start": 31.233,
-      "end": 31.393,
+      "start": 30.37,
+      "end": 30.767,
       "emphasis": false
     },
     {
       "text": "Y",
-      "start": 31.393,
-      "end": 31.633,
+      "start": 30.767,
+      "end": 31.147,
       "emphasis": false
     },
     {
-      "text": "Cuántos",
-      "start": 31.633,
-      "end": 31.913,
+      "text": "cuánto",
+      "start": 31.147,
+      "end": 31.427,
       "emphasis": false
     },
     {
-      "text": "coces",
-      "start": 31.913,
-      "end": 32.4,
-      "emphasis": false
-    },
-    {
-      "text": "La",
-      "start": 32.39,
-      "end": 32.52,
-      "emphasis": false
-    },
-    {
-      "text": "respuesta",
-      "start": 32.52,
-      "end": 32.72,
-      "emphasis": false
-    },
-    {
-      "text": "es",
-      "start": 32.72,
-      "end": 32.9,
-      "emphasis": false
-    },
-    {
-      "text": "sencilla",
-      "start": 32.9,
-      "end": 33.3,
-      "emphasis": false
-    },
-    {
-      "text": "Nada",
-      "start": 33.29,
-      "end": 33.633,
-      "emphasis": false
-    },
-    {
-      "text": "Aunque",
-      "start": 33.637,
-      "end": 33.817,
-      "emphasis": false
-    },
-    {
-      "text": "bueno",
-      "start": 33.817,
-      "end": 34.137,
-      "emphasis": false
-    },
-    {
-      "text": "si",
-      "start": 34.137,
-      "end": 34.257,
-      "emphasis": false
-    },
-    {
-      "text": "quieres",
-      "start": 34.237,
-      "end": 34.437,
-      "emphasis": false
-    },
-    {
-      "text": "algunas",
-      "start": 34.437,
-      "end": 34.697,
-      "emphasis": false
-    },
-    {
-      "text": "copias",
-      "start": 34.697,
-      "end": 35.3,
+      "text": "costa",
+      "start": 31.427,
+      "end": 31.667,
       "emphasis": false
     },
     {
       "text": "eso",
-      "start": 35.357,
-      "end": 35.497,
+      "start": 31.667,
+      "end": 31.933,
       "emphasis": false
     },
     {
-      "text": "sí",
-      "start": 35.497,
-      "end": 35.677,
+      "text": "La",
+      "start": 31.923,
+      "end": 32.053,
       "emphasis": false
     },
     {
-      "text": "tiene",
-      "start": 35.677,
-      "end": 35.857,
+      "text": "respuesta",
+      "start": 32.053,
+      "end": 32.253,
       "emphasis": false
     },
     {
-      "text": "un",
-      "start": 35.857,
-      "end": 35.977,
+      "text": "es",
+      "start": 32.253,
+      "end": 32.433,
       "emphasis": false
     },
     {
-      "text": "precio",
-      "start": 35.957,
-      "end": 36.3,
+      "text": "sencilla",
+      "start": 32.433,
+      "end": 32.833,
       "emphasis": false
     },
     {
-      "text": "Pero",
-      "start": 36.31,
-      "end": 36.44,
+      "text": "Nada",
+      "start": 32.823,
+      "end": 33.167,
       "emphasis": false
     },
     {
-      "text": "en",
-      "start": 36.44,
-      "end": 36.56,
+      "text": "Aunque",
+      "start": 33.17,
+      "end": 33.35,
       "emphasis": false
     },
     {
-      "text": "general",
-      "start": 36.49,
-      "end": 37.04,
-      "emphasis": false
-    },
-    {
-      "text": "la",
-      "start": 37.04,
-      "end": 37.18,
-      "emphasis": false
-    },
-    {
-      "text": "información",
-      "start": 37.18,
-      "end": 37.38,
-      "emphasis": false
-    },
-    {
-      "text": "pública",
-      "start": 37.38,
-      "end": 37.76,
-      "emphasis": false
-    },
-    {
-      "text": "no",
-      "start": 37.76,
-      "end": 37.94,
-      "emphasis": false
-    },
-    {
-      "text": "tiene",
-      "start": 37.94,
-      "end": 38.12,
-      "emphasis": false
-    },
-    {
-      "text": "ningún",
-      "start": 38.12,
-      "end": 38.32,
-      "emphasis": false
-    },
-    {
-      "text": "precio",
-      "start": 38.32,
-      "end": 38.7,
-      "emphasis": false
-    },
-    {
-      "text": "Y",
-      "start": 38.687,
-      "end": 38.807,
-      "emphasis": false
-    },
-    {
-      "text": "qué",
-      "start": 38.787,
-      "end": 38.907,
-      "emphasis": false
-    },
-    {
-      "text": "hacer",
-      "start": 38.887,
-      "end": 39.027,
+      "text": "bueno",
+      "start": 33.35,
+      "end": 33.67,
       "emphasis": false
     },
     {
       "text": "si",
-      "start": 39.027,
-      "end": 39.147,
-      "emphasis": false
-    },
-    {
-      "text": "se",
-      "start": 39.107,
-      "end": 39.227,
-      "emphasis": false
-    },
-    {
-      "text": "niegan",
-      "start": 39.227,
-      "end": 39.7,
-      "emphasis": false
-    },
-    {
-      "text": "Esto",
-      "start": 39.703,
-      "end": 39.913,
-      "emphasis": false
-    },
-    {
-      "text": "significa",
-      "start": 39.913,
-      "end": 40.273,
-      "emphasis": false
-    },
-    {
-      "text": "una",
-      "start": 40.273,
-      "end": 40.473,
-      "emphasis": false
-    },
-    {
-      "text": "falta",
-      "start": 40.473,
-      "end": 40.613,
-      "emphasis": false
-    },
-    {
-      "text": "grave",
-      "start": 40.613,
-      "end": 41.1,
-      "emphasis": false
-    },
-    {
-      "text": "Porque",
-      "start": 40.967,
-      "end": 41.217,
-      "emphasis": false
-    },
-    {
-      "text": "estarían",
-      "start": 41.217,
-      "end": 41.497,
-      "emphasis": false
-    },
-    {
-      "text": "vulnerando",
-      "start": 41.497,
-      "end": 41.837,
-      "emphasis": false
-    },
-    {
-      "text": "tus",
-      "start": 41.837,
-      "end": 41.997,
-      "emphasis": false
-    },
-    {
-      "text": "derechos",
-      "start": 41.997,
-      "end": 42.177,
-      "emphasis": true
-    },
-    {
-      "text": "fundamentales",
-      "start": 42.177,
-      "end": 42.9,
-      "emphasis": false
-    },
-    {
-      "text": "Sigues",
-      "start": 42.963,
-      "end": 43.4,
-      "emphasis": false
-    },
-    {
-      "text": "Si",
-      "start": 43.387,
-      "end": 43.507,
+      "start": 33.67,
+      "end": 33.79,
       "emphasis": false
     },
     {
       "text": "quieres",
-      "start": 43.457,
-      "end": 43.637,
+      "start": 33.77,
+      "end": 33.97,
       "emphasis": false
     },
     {
-      "text": "saber",
-      "start": 43.637,
-      "end": 43.857,
+      "text": "algunas",
+      "start": 33.97,
+      "end": 34.23,
       "emphasis": false
     },
     {
-      "text": "cómo",
-      "start": 43.857,
-      "end": 44.057,
+      "text": "copias",
+      "start": 34.23,
+      "end": 34.833,
       "emphasis": false
     },
     {
-      "text": "ejercer",
-      "start": 44.057,
-      "end": 44.337,
+      "text": "eso",
+      "start": 34.89,
+      "end": 35.03,
       "emphasis": false
     },
     {
-      "text": "estos",
-      "start": 44.337,
-      "end": 44.457,
+      "text": "sí",
+      "start": 35.03,
+      "end": 35.21,
       "emphasis": false
     },
     {
-      "text": "derechos",
-      "start": 44.437,
-      "end": 44.733,
-      "emphasis": true
-    },
-    {
-      "text": "paso",
-      "start": 44.797,
-      "end": 44.997,
+      "text": "tiene",
+      "start": 35.21,
+      "end": 35.39,
       "emphasis": false
     },
     {
-      "text": "a",
-      "start": 44.997,
-      "end": 45.117,
+      "text": "un",
+      "start": 35.39,
+      "end": 35.51,
       "emphasis": false
     },
     {
-      "text": "paso",
-      "start": 45.117,
-      "end": 45.367,
+      "text": "precio",
+      "start": 35.49,
+      "end": 35.833,
       "emphasis": false
     },
     {
-      "text": "Sigue",
-      "start": 45.363,
-      "end": 45.513,
+      "text": "Pero",
+      "start": 35.843,
+      "end": 35.973,
       "emphasis": false
     },
     {
-      "text": "a",
-      "start": 45.513,
-      "end": 45.633,
+      "text": "en",
+      "start": 35.973,
+      "end": 36.093,
       "emphasis": false
     },
     {
-      "text": "vocare",
-      "start": 45.613,
-      "end": 45.833,
+      "text": "general",
+      "start": 36.023,
+      "end": 36.573,
       "emphasis": false
     },
     {
-      "text": "Iuris",
-      "start": 45.833,
-      "end": 46.233,
+      "text": "la",
+      "start": 36.573,
+      "end": 36.713,
       "emphasis": false
     },
     {
-      "text": "Vocare",
-      "start": 46.247,
-      "end": 46.447,
+      "text": "información",
+      "start": 36.713,
+      "end": 36.913,
       "emphasis": false
     },
     {
-      "text": "este",
-      "start": 46.447,
-      "end": 46.607,
-      "emphasis": false
-    },
-    {
-      "text": "video",
-      "start": 46.607,
-      "end": 47.1,
-      "emphasis": false
-    },
-    {
-      "text": "Por",
-      "start": 47.107,
-      "end": 47.227,
-      "emphasis": false
-    },
-    {
-      "text": "qué",
-      "start": 47.217,
-      "end": 47.337,
+      "text": "pública",
+      "start": 36.913,
+      "end": 37.293,
       "emphasis": false
     },
     {
       "text": "no",
-      "start": 47.317,
-      "end": 47.437,
+      "start": 37.293,
+      "end": 37.473,
+      "emphasis": false
+    },
+    {
+      "text": "tiene",
+      "start": 37.473,
+      "end": 37.653,
+      "emphasis": false
+    },
+    {
+      "text": "ningún",
+      "start": 37.653,
+      "end": 37.853,
+      "emphasis": false
+    },
+    {
+      "text": "precio",
+      "start": 37.853,
+      "end": 38.233,
+      "emphasis": false
+    },
+    {
+      "text": "Y",
+      "start": 38.22,
+      "end": 38.34,
+      "emphasis": false
+    },
+    {
+      "text": "qué",
+      "start": 38.32,
+      "end": 38.44,
+      "emphasis": false
+    },
+    {
+      "text": "hacer",
+      "start": 38.42,
+      "end": 38.56,
+      "emphasis": false
+    },
+    {
+      "text": "si",
+      "start": 38.56,
+      "end": 38.68,
+      "emphasis": false
+    },
+    {
+      "text": "se",
+      "start": 38.64,
+      "end": 38.76,
+      "emphasis": false
+    },
+    {
+      "text": "niegan",
+      "start": 38.76,
+      "end": 39.233,
+      "emphasis": false
+    },
+    {
+      "text": "Esto",
+      "start": 39.237,
+      "end": 39.447,
+      "emphasis": false
+    },
+    {
+      "text": "significa",
+      "start": 39.447,
+      "end": 39.807,
+      "emphasis": false
+    },
+    {
+      "text": "una",
+      "start": 39.807,
+      "end": 40.007,
+      "emphasis": false
+    },
+    {
+      "text": "falta",
+      "start": 40.007,
+      "end": 40.147,
+      "emphasis": false
+    },
+    {
+      "text": "grave",
+      "start": 40.147,
+      "end": 40.633,
+      "emphasis": false
+    },
+    {
+      "text": "Porque",
+      "start": 40.5,
+      "end": 40.75,
+      "emphasis": false
+    },
+    {
+      "text": "estarían",
+      "start": 40.75,
+      "end": 41.03,
+      "emphasis": false
+    },
+    {
+      "text": "vulnerando",
+      "start": 41.03,
+      "end": 41.37,
+      "emphasis": false
+    },
+    {
+      "text": "tus",
+      "start": 41.37,
+      "end": 41.53,
+      "emphasis": false
+    },
+    {
+      "text": "derechos",
+      "start": 41.53,
+      "end": 41.71,
+      "emphasis": true
+    },
+    {
+      "text": "fundamentales",
+      "start": 41.71,
+      "end": 42.433,
+      "emphasis": false
+    },
+    {
+      "text": "Si",
+      "start": 42.42,
+      "end": 42.54,
+      "emphasis": false
+    },
+    {
+      "text": "quieres",
+      "start": 42.49,
+      "end": 42.67,
+      "emphasis": false
+    },
+    {
+      "text": "saber",
+      "start": 42.67,
+      "end": 42.89,
+      "emphasis": false
+    },
+    {
+      "text": "cómo",
+      "start": 42.89,
+      "end": 43.09,
+      "emphasis": false
+    },
+    {
+      "text": "ejercer",
+      "start": 43.09,
+      "end": 43.37,
+      "emphasis": false
+    },
+    {
+      "text": "estos",
+      "start": 43.37,
+      "end": 43.49,
+      "emphasis": false
+    },
+    {
+      "text": "derechos",
+      "start": 43.47,
+      "end": 43.767,
+      "emphasis": true
+    },
+    {
+      "text": "paso",
+      "start": 43.83,
+      "end": 44.03,
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "start": 44.03,
+      "end": 44.15,
+      "emphasis": false
+    },
+    {
+      "text": "paso",
+      "start": 44.15,
+      "end": 44.4,
+      "emphasis": false
+    },
+    {
+      "text": "Sigue",
+      "start": 44.397,
+      "end": 44.547,
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "start": 44.547,
+      "end": 44.667,
+      "emphasis": false
+    },
+    {
+      "text": "vocare",
+      "start": 44.647,
+      "end": 44.867,
+      "emphasis": false
+    },
+    {
+      "text": "Iuris",
+      "start": 44.867,
+      "end": 45.267,
+      "emphasis": false
+    },
+    {
+      "text": "Vocare",
+      "start": 45.28,
+      "end": 45.48,
+      "emphasis": false
+    },
+    {
+      "text": "este",
+      "start": 45.48,
+      "end": 45.64,
+      "emphasis": false
+    },
+    {
+      "text": "video",
+      "start": 45.64,
+      "end": 46.133,
+      "emphasis": false
+    },
+    {
+      "text": "Por",
+      "start": 46.14,
+      "end": 46.26,
+      "emphasis": false
+    },
+    {
+      "text": "qué",
+      "start": 46.25,
+      "end": 46.37,
+      "emphasis": false
+    },
+    {
+      "text": "no",
+      "start": 46.35,
+      "end": 46.47,
       "emphasis": false
     },
     {
       "text": "sabes",
-      "start": 47.417,
-      "end": 47.577,
+      "start": 46.45,
+      "end": 46.61,
       "emphasis": false
     },
     {
       "text": "cuándo",
-      "start": 47.577,
-      "end": 47.857,
+      "start": 46.61,
+      "end": 46.89,
       "emphasis": false
     },
     {
       "text": "podrás",
-      "start": 47.857,
-      "end": 48.137,
+      "start": 46.89,
+      "end": 47.17,
       "emphasis": false
     },
     {
       "text": "necesitarlo",
-      "start": 48.137,
-      "end": 48.667,
+      "start": 47.17,
+      "end": 47.7,
       "emphasis": false
     }
   ],
   "overlays": [
+    {
+      "type": "lawCard",
+      "title": "Art. 2",
+      "color": "yellow",
+      "start": 10,
+      "end": 12.133,
+      "auto": true
+    },
     {
       "type": "sticker",
       "emoji": "🧾",
@@ -1518,8 +1484,8 @@
       "type": "sticker",
       "emoji": "🫢",
       "size": 170,
-      "start": 29.167,
-      "end": 31.267,
+      "start": 28.700000000000003,
+      "end": 30.8,
       "auto": true
     }
   ],

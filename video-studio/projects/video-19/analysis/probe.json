@@ -1,5 +1,5 @@
 {
-  "key": "709257735-1798213267676.479",
+  "key": "579195492-1798233158293.5562",
   "raw": {
     "file": "/home/user/iusdare-web-/video-studio/footage/raw/video-19/raw.mov",
     "duration": 258.791667,
@@ -23,8 +23,8 @@
   "proxy": {
     "file": "/home/user/iusdare-web-/video-studio/public/footage/video-19/source.mp4",
     "duration": 258.8,
-    "sizeMB": 709.3,
-    "bitrateKbps": 21925,
+    "sizeMB": 579.2,
+    "bitrateKbps": 17904,
     "video": {
       "codec": "h264",
       "width": 1080,
@@ -614,8 +614,8 @@
   },
   "video": {
     "blackSegments": [],
-    "lumaAvg": 159.4,
-    "saturationAvg": 11.5
+    "lumaAvg": 154.3,
+    "saturationAvg": 7.6
   },
   "warnings": [
     "Resolución de origen 1920x1080: se escala a 1080x1920 (posible pérdida de nitidez; limita los punch-in a ≤1.15x)."

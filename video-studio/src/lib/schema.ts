@@ -135,6 +135,10 @@ export const overlaySchema = z.discriminatedUnion('type', [
     layout: z.enum(['stack', 'rows', 'line']).optional(),
     /** 'line': en MAYÚSCULAS */
     uppercase: z.boolean().optional(),
+    /** 'rows': una sílaba/palabra por fila (en vez de repartir en 2 filas) */
+    perRow: z.boolean().optional(),
+    /** color del texto (por defecto amarillo de subtítulo); p. ej. COLORS.brandRed */
+    color: z.string().optional(),
   }),
   z.object({...base, type: z.literal('revealTitle'), lines: z.array(z.string()), stepFrames: z.number().optional()}),
   z.object({...base, type: z.literal('textBadge'), text: z.string()}),
