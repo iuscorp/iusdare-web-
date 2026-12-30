@@ -28,7 +28,7 @@
       "name": "Duración",
       "ok": true,
       "level": "ok",
-      "detail": "45.44 s (EDL 45.43 s)"
+      "detail": "45.50 s (EDL 45.43 s)"
     },
     {
       "name": "Fotogramas negros",
@@ -46,7 +46,7 @@
       "name": "True peak",
       "ok": true,
       "level": "ok",
-      "detail": "-2.6 dBFS"
+      "detail": "-1.7 dBFS"
     },
     {
       "name": "Silencios residuales (>0.6 s)",
@@ -64,25 +64,25 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 3 ms, p90 |90| ms, 134/149 palabras alineadas"
+      "detail": "mediana 7 ms, p90 |90| ms, 133/149 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": false,
       "level": "warn",
-      "detail": "15 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "16 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 134,
+    "matched": 133,
     "total": 149,
-    "medianOffset": 0.0030000000000001137,
+    "medianOffset": 0.006999999999997897,
     "p90AbsOffset": 0.0899999999999963,
     "mismatches": [
       {
         "at": 4.818,
         "caption": "pagando",
-        "heard": "está estagando un impuesto"
+        "heard": "estás tagando un impuesto"
       },
       {
         "at": 10.65,
@@ -140,6 +140,11 @@
         "heard": "vez que ves el precio de"
       },
       {
+        "at": 40.24,
+        "caption": "impuesto",
+        "heard": "hay un importador. que"
+      },
+      {
         "at": 41.347,
         "caption": "Sigue",
         "heard": "ves si abocare"
@@ -158,8 +163,8 @@
   },
   "loudness": {
     "integratedLufs": -14,
-    "lra": 6,
-    "truePeakDb": -2.6
+    "lra": 6.3,
+    "truePeakDb": -1.7
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-20/video-20-preview.mp4"
 }

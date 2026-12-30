@@ -91,7 +91,14 @@ const P = (o) => ({x: 0.47, y: 0.665, ...o});
 const rel = (t0, ws) => ws.map((t) => r(t - t0 - 0.05));
 
 // ── 1. HOOK: cada vez que compras…
-add(P({type: 'stepList', title: 'Cada vez que compras…', steps: ['Una cerveza', 'Gasolina', 'Cigarros'], at: [S('cerveza') - 0.3, S('gasolina') - 0.2, S('cigarros') - 0.2].map((t) => r(t)), y: 0.668, scale: 0.8, fit: true, start: 0, end: until('estás')}), 'hook');
+{
+  const hook = [['cerveza', 'cerveza', 'Cerveza', 470], ['gasolina', 'combustibles', 'Gasolina', 470], ['cigarros', 'tabaco', 'Cigarros', 380]];
+  hook.forEach(([w, file, label, cw], k) => {
+    const t0 = S(w) - 0.15;
+    const t1 = k + 1 < hook.length ? S(hook[k + 1][0]) - 0.2 : until('estás');
+    add({type: 'cutout', image: `images/video-20/${file}.png`, x: 0.47, y: 0.66, w: cw, rotate: k % 2 ? 4 : -4, label, start: t0, end: t1}, `foto ${label}`);
+  });
+}
 
 // ── 2. Qué es
 const se = S('Se');
@@ -143,10 +150,10 @@ e.overlays = overlays;
   W(['UN IMPUESTO', 'QUE', 'NO VES'], S('hay', S('ahí')), until('Sigue'), 'cierre');
 }
 
-// efectos de sonido: paleta ORIGINAL; volumen ≈ 45 % (−7 dB), más efectos y click/shutter intercalados
+// efectos de sonido: paleta ORIGINAL; volumen de la paleta (sin atenuar), más efectos y click/shutter intercalados
 {
   const fx = [];
-  const add = (name, at, volumeDb) => fx.push({name, at: r(at), volumeDb: volumeDb - 7});
+  const add = (name, at, volumeDb) => fx.push({name, at: r(at), volumeDb: volumeDb});
   let alt = 0;
   const tick = (at) => (alt++ % 2 === 0 ? add('click', at, -12) : add('shutter', at + 0.03, -20));
   e.overlays.filter((o) => o.type === 'flash').forEach((o) => add('whoosh', o.start - 0.08, -20));
@@ -155,7 +162,7 @@ e.overlays = overlays;
     if (o.type === 'stepList') (o.at ?? []).forEach((t) => cues.push((o.start > 0 ? o.start : 0) + t));
     if (o.type === 'lawCard') cues.push(o.start + 0.02);
     if (o.type === 'textBadge') add('tap', o.start, -9);
-    if (o.type === 'cutout') add('swish', o.start, -16), add('pop', o.start + 0.12, -14);
+    if (o.type === 'cutout') add('swoosh-x2', o.start - 0.05, -12);
     if (o.type === 'kineticWord') add('whoosh', o.start - 0.06, -18), add('hit', o.start + 0.1, -22);
   });
   cues.sort((a, b) => a - b).forEach(tick);

@@ -1225,25 +1225,40 @@
   ],
   "overlays": [
     {
+      "type": "cutout",
+      "image": "images/video-20/cerveza.png",
       "x": 0.47,
-      "y": 0.668,
-      "type": "stepList",
-      "title": "Cada vez que compras…",
-      "steps": [
-        "Una cerveza",
-        "Gasolina",
-        "Cigarros"
-      ],
-      "at": [
-        1.393,
-        2.403,
-        3.657
-      ],
-      "scale": 0.8,
-      "fit": true,
-      "start": 0,
+      "y": 0.66,
+      "w": 470,
+      "rotate": -4,
+      "label": "Cerveza",
+      "start": 1.543,
+      "end": 2.403,
+      "note": "foto Cerveza"
+    },
+    {
+      "type": "cutout",
+      "image": "images/video-20/combustibles.png",
+      "x": 0.47,
+      "y": 0.66,
+      "w": 470,
+      "rotate": 4,
+      "label": "Gasolina",
+      "start": 2.453,
+      "end": 3.657,
+      "note": "foto Gasolina"
+    },
+    {
+      "type": "cutout",
+      "image": "images/video-20/tabaco.png",
+      "x": 0.47,
+      "y": 0.66,
+      "w": 380,
+      "rotate": -4,
+      "label": "Cigarros",
+      "start": 3.707,
       "end": 4.473,
-      "note": "hook"
+      "note": "foto Cigarros"
     },
     {
       "type": "flash",
@@ -1490,204 +1505,179 @@
   ],
   "sfx": [
     {
-      "name": "click",
-      "at": 1.393,
-      "volumeDb": -19
+      "name": "swoosh-x2",
+      "at": 1.493,
+      "volumeDb": -12
     },
     {
-      "name": "shutter",
-      "at": 2.433,
-      "volumeDb": -27
+      "name": "swoosh-x2",
+      "at": 2.403,
+      "volumeDb": -12
     },
     {
-      "name": "click",
+      "name": "swoosh-x2",
       "at": 3.657,
-      "volumeDb": -19
+      "volumeDb": -12
     },
     {
       "name": "whoosh",
       "at": 4.443,
-      "volumeDb": -25
+      "volumeDb": -18
     },
     {
       "name": "hit",
       "at": 4.603,
-      "volumeDb": -29
+      "volumeDb": -22
     },
     {
       "name": "whoosh",
       "at": 7.48,
-      "volumeDb": -27
+      "volumeDb": -20
     },
     {
-      "name": "shutter",
-      "at": 7.63,
-      "volumeDb": -27
+      "name": "click",
+      "at": 7.6,
+      "volumeDb": -12
     },
     {
       "name": "digital",
       "at": 7.63,
-      "volumeDb": -25
+      "volumeDb": -18
     },
     {
       "name": "whoosh",
       "at": 9.44,
-      "volumeDb": -25
+      "volumeDb": -18
     },
     {
       "name": "hit",
       "at": 9.6,
-      "volumeDb": -29
+      "volumeDb": -22
     },
     {
       "name": "ding",
       "at": 10.65,
-      "volumeDb": -27
+      "volumeDb": -20
     },
     {
-      "name": "click",
-      "at": 12.92,
-      "volumeDb": -19
+      "name": "shutter",
+      "at": 12.95,
+      "volumeDb": -20
     },
     {
       "name": "whoosh",
       "at": 15.173,
-      "volumeDb": -27
+      "volumeDb": -20
     },
     {
-      "name": "swish",
-      "at": 16.697,
-      "volumeDb": -23
+      "name": "swoosh-x2",
+      "at": 16.647,
+      "volumeDb": -12
     },
     {
-      "name": "pop",
-      "at": 16.817,
-      "volumeDb": -21
+      "name": "swoosh-x2",
+      "at": 17.427,
+      "volumeDb": -12
     },
     {
-      "name": "swish",
-      "at": 17.477,
-      "volumeDb": -23
+      "name": "swoosh-x2",
+      "at": 18.16,
+      "volumeDb": -12
     },
     {
-      "name": "pop",
-      "at": 17.597,
-      "volumeDb": -21
+      "name": "swoosh-x2",
+      "at": 19.02,
+      "volumeDb": -12
     },
     {
-      "name": "swish",
-      "at": 18.21,
-      "volumeDb": -23
-    },
-    {
-      "name": "pop",
-      "at": 18.33,
-      "volumeDb": -21
-    },
-    {
-      "name": "swish",
-      "at": 19.07,
-      "volumeDb": -23
-    },
-    {
-      "name": "pop",
-      "at": 19.19,
-      "volumeDb": -21
-    },
-    {
-      "name": "swish",
-      "at": 20.37,
-      "volumeDb": -23
-    },
-    {
-      "name": "pop",
-      "at": 20.49,
-      "volumeDb": -21
+      "name": "swoosh-x2",
+      "at": 20.32,
+      "volumeDb": -12
     },
     {
       "name": "whoosh",
       "at": 21.17,
-      "volumeDb": -27
-    },
-    {
-      "name": "shutter",
-      "at": 22.413,
-      "volumeDb": -27
+      "volumeDb": -20
     },
     {
       "name": "click",
-      "at": 23.863,
-      "volumeDb": -19
+      "at": 22.383,
+      "volumeDb": -12
+    },
+    {
+      "name": "shutter",
+      "at": 23.893,
+      "volumeDb": -20
     },
     {
       "name": "tap",
       "at": 25.233,
-      "volumeDb": -16
+      "volumeDb": -9
     },
     {
       "name": "tap",
       "at": 27.967,
-      "volumeDb": -16
+      "volumeDb": -9
     },
     {
       "name": "whoosh",
       "at": 29.34,
-      "volumeDb": -27
+      "volumeDb": -20
     },
     {
-      "name": "shutter",
-      "at": 29.49,
-      "volumeDb": -27
+      "name": "click",
+      "at": 29.46,
+      "volumeDb": -12
     },
     {
       "name": "stamp",
       "at": 29.49,
-      "volumeDb": -23
+      "volumeDb": -16
     },
     {
       "name": "whoosh",
       "at": 34.767,
-      "volumeDb": -25
+      "volumeDb": -18
     },
     {
       "name": "taco-bell",
       "at": 34.877,
-      "volumeDb": -31
+      "volumeDb": -24
     },
     {
       "name": "hit",
       "at": 34.927,
-      "volumeDb": -29
+      "volumeDb": -22
     },
     {
       "name": "tap",
       "at": 35.167,
-      "volumeDb": -16
+      "volumeDb": -9
     },
     {
       "name": "riser",
       "at": 36.06,
-      "volumeDb": -29
+      "volumeDb": -22
     },
     {
       "name": "whoosh",
       "at": 36.56,
-      "volumeDb": -27
+      "volumeDb": -20
     },
     {
       "name": "whoosh",
       "at": 39.87,
-      "volumeDb": -25
+      "volumeDb": -18
     },
     {
       "name": "hit",
       "at": 40.03,
-      "volumeDb": -29
+      "volumeDb": -22
     },
     {
       "name": "gear",
       "at": 41.347,
-      "volumeDb": -20
+      "volumeDb": -13
     }
   ],
   "showSafeZones": false,

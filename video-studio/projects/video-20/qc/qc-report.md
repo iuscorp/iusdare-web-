@@ -1,5 +1,5 @@
 # QC — video-20
-Archivo: `previews/video-20/video-20-preview.mp4` · 2026-12-30T17:16:38.838Z
+Archivo: `previews/video-20/video-20-preview.mp4` · 2026-12-30T22:19:52.392Z
 
 | Verificación | Estado | Detalle |
 |---|---|---|
@@ -7,17 +7,17 @@ Archivo: `previews/video-20/video-20-preview.mp4` · 2026-12-30T17:16:38.838Z
 | Bitrate de video | ⚠️ | 5.5 Mbps |
 | Espacio de color | ✅ | yuv420p · bt709 · rango tv (esperado bt709/tv como el original) |
 | FPS | ✅ | 30 (footage 30) |
-| Duración | ✅ | 45.44 s (EDL 45.43 s) |
+| Duración | ✅ | 45.50 s (EDL 45.43 s) |
 | Fotogramas negros | ✅ | ninguno |
 | Loudness | ✅ | -14 LUFS (objetivo −14 ±1) |
-| True peak | ✅ | -2.6 dBFS |
+| True peak | ✅ | -1.7 dBFS |
 | Silencios residuales (>0.6 s) | ✅ | ninguno |
 | Primera palabra en el frame 0 | ✅ | 0.01 s |
-| Sincronía de subtítulos | ✅ | mediana 3 ms, p90 |90| ms, 134/149 palabras alineadas |
-| Ortografía / términos | ⚠️ | 15 palabras de subtítulo no coinciden con lo que se oye (revisar lista) |
+| Sincronía de subtítulos | ✅ | mediana 7 ms, p90 |90| ms, 133/149 palabras alineadas |
+| Ortografía / términos | ⚠️ | 16 palabras de subtítulo no coinciden con lo que se oye (revisar lista) |
 
 ## Palabras a verificar
-- 4.82 s: subtítulo “pagando” / se oye “está estagando un impuesto”
+- 4.82 s: subtítulo “pagando” / se oye “estás tagando un impuesto”
 - 10.65 s: subtítulo “IGV.” / se oye “como IGB.”
 - 13.09 s: subtítulo “IGV” / se oye “El IGB graba”
 - 13.48 s: subtítulo “grava” / se oye “IGB graba casi”
@@ -29,6 +29,7 @@ Archivo: `previews/video-20/video-20-preview.mp4` · 2026-12-30T17:16:38.838Z
 - 34.29 s: subtítulo “asumiendo.” / se oye “lo está sumiendo.”
 - 36.13 s: subtítulo “precio” / se oye “en el preso final.”
 - 37.85 s: subtítulo “veas” / se oye “vez que ves el precio de”
+- 40.24 s: subtítulo “impuesto” / se oye “hay un importador. que”
 - 41.35 s: subtítulo “Sigue” / se oye “ves si abocare”
 - 41.52 s: subtítulo “a” / se oye “si abocare”
 - 41.83 s: subtítulo “Vocare” / se oye “abocare Iuris”
