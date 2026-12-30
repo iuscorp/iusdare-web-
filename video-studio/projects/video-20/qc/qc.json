@@ -28,7 +28,7 @@
       "name": "Duración",
       "ok": true,
       "level": "ok",
-      "detail": "46.68 s (EDL 46.67 s)"
+      "detail": "45.44 s (EDL 45.43 s)"
     },
     {
       "name": "Fotogramas negros",
@@ -46,7 +46,7 @@
       "name": "True peak",
       "ok": true,
       "level": "ok",
-      "detail": "-2.5 dBFS"
+      "detail": "-2.6 dBFS"
     },
     {
       "name": "Silencios residuales (>0.6 s)",
@@ -64,20 +64,20 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 0 ms, p90 |83| ms, 132/151 palabras alineadas"
+      "detail": "mediana 3 ms, p90 |90| ms, 134/149 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": false,
       "level": "warn",
-      "detail": "19 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "15 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 132,
-    "total": 151,
-    "medianOffset": 0,
-    "p90AbsOffset": 0.08299999999999841,
+    "matched": 134,
+    "total": 149,
+    "medianOffset": 0.0030000000000001137,
+    "p90AbsOffset": 0.0899999999999963,
     "mismatches": [
       {
         "at": 4.818,
@@ -105,72 +105,52 @@
         "heard": "el ICC graba"
       },
       {
-        "at": 16.283,
+        "at": 16.163,
         "caption": "grava",
-        "heard": "ICC graba productos"
+        "heard": "ICC graba"
       },
       {
-        "at": 20.383,
-        "caption": "algunos",
-        "heard": "(nada)"
+        "at": 21.43,
+        "caption": "qué?",
+        "heard": "porque por dos"
       },
       {
-        "at": 20.863,
-        "caption": "vehículos",
-        "heard": "(nada)"
+        "at": 25.563,
+        "caption": "dañan",
+        "heard": "Porque bañan"
       },
       {
-        "at": 21.493,
-        "caption": "y",
-        "heard": "(nada)"
-      },
-      {
-        "at": 21.563,
-        "caption": "hasta",
-        "heard": "(nada)"
-      },
-      {
-        "at": 21.683,
-        "caption": "juegos",
-        "heard": "(nada)"
-      },
-      {
-        "at": 21.883,
-        "caption": "de",
-        "heard": "¿Por"
-      },
-      {
-        "at": 22.023,
-        "caption": "azar.",
-        "heard": "¿Por"
-      },
-      {
-        "at": 28.083,
+        "at": 26.85,
         "caption": "daño",
         "heard": "o hacen baño al medio"
       },
       {
-        "at": 37.36,
+        "at": 34.287,
+        "caption": "asumiendo.",
+        "heard": "lo está sumiendo."
+      },
+      {
+        "at": 36.127,
         "caption": "precio",
         "heard": "en el preso final."
       },
       {
-        "at": 39.083,
+        "at": 37.85,
         "caption": "veas",
         "heard": "vez que ves el precio de"
       },
       {
-        "at": 42.58,
+        "at": 41.347,
         "caption": "Sigue",
         "heard": "ves si abocare"
       },
       {
-        "at": 42.758,
+        "at": 41.524,
         "caption": "a",
         "heard": "si abocare"
       },
       {
-        "at": 43.065,
+        "at": 41.832,
         "caption": "Vocare",
         "heard": "abocare Iuris"
       }
@@ -179,7 +159,7 @@
   "loudness": {
     "integratedLufs": -14,
     "lra": 6,
-    "truePeakDb": -2.5
+    "truePeakDb": -2.6
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-20/video-20-preview.mp4"
 }

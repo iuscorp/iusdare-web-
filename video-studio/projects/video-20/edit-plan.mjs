@@ -101,7 +101,16 @@ add(P({type: 'lawCard', title: 'IGV', subtitle: 'Grava casi todo lo que compras'
 
 // ── 3. Qué grava el ISC
 const pe = S('Pero', ig);
-add(P({type: 'stepList', title: 'El ISC grava…', steps: ['Alcohol', 'Tabaco', 'Combustibles', 'Algunos vehículos', 'Juegos de azar'], at: rel(pe, [S('alcohol'), S('tabaco'), S('combustibles'), S('algunos'), S('juegos')]), y: 0.666, scale: 0.74, fit: true, start: pe, end: until('¿Por')}), 'bienes gravados');
+// fotos de los productos (recorte sin fondo), una por palabra
+{
+  const items = [['alcohol', 'Alcohol', 430], ['tabaco', 'Tabaco', 380], ['combustibles', 'Combustibles', 470], ['algunos', 'Algunos vehículos', 560], ['juegos', 'Juegos de azar', 520]];
+  const files = {alcohol: 'alcohol', tabaco: 'tabaco', combustibles: 'combustibles', algunos: 'vehiculos', juegos: 'azar'};
+  items.forEach(([w, label, cw], k) => {
+    const t0 = S(w, pe) - 0.08;
+    const t1 = k + 1 < items.length ? S(items[k + 1][0], pe) - 0.1 : until('¿Por');
+    add({type: 'cutout', image: `images/video-20/${files[w]}.png`, x: 0.47, y: 0.66, w: cw, rotate: k % 2 ? 4 : -4, label, start: t0, end: t1}, `foto ${label}`);
+  });
+}
 
 // ── 4. Por qué existe
 const pq = S('¿Por');
@@ -134,10 +143,10 @@ e.overlays = overlays;
   W(['UN IMPUESTO', 'QUE', 'NO VES'], S('hay', S('ahí')), until('Sigue'), 'cierre');
 }
 
-// efectos de sonido: paleta ORIGINAL; volumen ≈ 20 % (−14 dB) y click/shutter intercalados
+// efectos de sonido: paleta ORIGINAL; volumen ≈ 45 % (−7 dB), más efectos y click/shutter intercalados
 {
   const fx = [];
-  const add = (name, at, volumeDb) => fx.push({name, at: r(at), volumeDb: volumeDb - 14});
+  const add = (name, at, volumeDb) => fx.push({name, at: r(at), volumeDb: volumeDb - 7});
   let alt = 0;
   const tick = (at) => (alt++ % 2 === 0 ? add('click', at, -12) : add('shutter', at + 0.03, -20));
   e.overlays.filter((o) => o.type === 'flash').forEach((o) => add('whoosh', o.start - 0.08, -20));
@@ -146,10 +155,16 @@ e.overlays = overlays;
     if (o.type === 'stepList') (o.at ?? []).forEach((t) => cues.push((o.start > 0 ? o.start : 0) + t));
     if (o.type === 'lawCard') cues.push(o.start + 0.02);
     if (o.type === 'textBadge') add('tap', o.start, -9);
+    if (o.type === 'cutout') add('swish', o.start, -16), add('pop', o.start + 0.12, -14);
+    if (o.type === 'kineticWord') add('whoosh', o.start - 0.06, -18), add('hit', o.start + 0.1, -22);
   });
   cues.sort((a, b) => a - b).forEach(tick);
   add('taco-bell', tu + 0.05, -24);
   add('gear', S('Sigue'), -13);
+  add('stamp', oj + 0.05, -16);
+  add('ding', S('IGV', se) , -20);
+  add('digital', se + 0.05, -18);
+  add('riser', S('Así') - 0.6, -22);
   e.sfx = fx.sort((a, b) => a.at - b.at);
 }
 

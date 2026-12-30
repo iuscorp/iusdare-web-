@@ -2,7 +2,7 @@
  "model": "small",
  "language": "es",
  "duration": 177.899,
- "text": "¿Sabías que cada vez que compras una cerveza? Carras gasolina. ¿O alguien compra cigarros? Está estagando un impuesto extra que ni siquiera aparece en el ticket. Se llama impuesto selectivo al consumo. Y no, no cuenta como IGV. Son dos impuestos distintos. El IGV graba casi todo lo que compras. Pero el ICC graba productos específicos. alcohol, tabaco Compostibles. Compostibles. ¿Algunos vehículos? Y hasta el juego de azar. ¿Por qué? ¿Por qué? Perdón. Por dos razones. Recohación del Estado. Y desincentivar su consumo. Porque dañen tu salud o hacen daño al medio ambiente. Esa funciona regulatoria. Pero ojo. Legalmente lo debería pagar el productor o importador. Pero adivina quién lo está asumiendo. Tú. Tú, porque va incluido en el preso final. Así que la próxima vez que ves el precio de una chela. ¿Ya sabes que hay? Hay un impuesto que no ves. Si, abocare Iuris y guarda este video. No sabes cuándo podrás necesitarlo.",
+ "text": "¿Sabías que cada vez que compras una cerveza? Carras gasolina. ¿O alguien compra cigarros? Está estagando un impuesto extra que ni siquiera aparece en el ticket. Se llama impuesto selectivo al consumo. Y no, no cuenta como IGV. Son dos impuestos distintos. El IGV graba casi todo lo que compras. Pero el ICC graba... alcohol, tabaco Compostibles. Compostibles. ¿Algunos vehículos? Y hasta el juego de azar. ¿Por qué? ¿Por qué? Perdón. Por dos razones. Recohación del Estado. Y desincentivar su consumo. Porque dañen tu salud o hacen daño al medio ambiente. Esa funciona regulatoria. Pero ojo. Legalmente lo debería pagar el productor o importador. Pero adivina quién lo está asumiendo. Tú. Tú, porque va incluido en el preso final. Así que la próxima vez que ves el precio de una chela. ¿Ya sabes que hay? Hay un impuesto que no ves. Si, abocare Iuris y guarda este video. No sabes cuándo podrás necesitarlo.",
  "segments": [
   {
    "start": 17.6,
@@ -54,8 +54,8 @@
   },
   {
    "start": 57.15,
-   "end": 60.51,
-   "text": "Pero el ICC graba productos específicos.",
+   "end": 59.29,
+   "text": "Pero el ICC graba...",
    "take": 8
   },
   {
@@ -552,42 +552,28 @@
    "w": "Pero",
    "s": 57.4,
    "e": 57.81,
-   "p": 0.41,
+   "p": 0.241,
    "take": 8
   },
   {
    "w": "el",
    "s": 57.81,
    "e": 58.15,
-   "p": 0.633,
+   "p": 0.556,
    "take": 8
   },
   {
    "w": "ICC",
    "s": 58.15,
-   "e": 58.55,
-   "p": 0.566,
+   "e": 58.43,
+   "p": 0.539,
    "take": 8
   },
   {
-   "w": "graba",
-   "s": 58.55,
-   "e": 58.95,
-   "p": 0.823,
-   "take": 8
-  },
-  {
-   "w": "productos",
-   "s": 58.95,
-   "e": 59.61,
-   "p": 0.842,
-   "take": 8
-  },
-  {
-   "w": "específicos.",
-   "s": 59.61,
-   "e": 60.51,
-   "p": 0.981,
+   "w": "graba...",
+   "s": 58.43,
+   "e": 59.29,
+   "p": 0.55,
    "take": 8
   },
   {
