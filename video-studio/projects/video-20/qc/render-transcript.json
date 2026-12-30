@@ -1,0 +1,934 @@
+{
+ "model": "small",
+ "language": "es",
+ "duration": 46.677,
+ "text": "Sabías que cada vez que compras una cerveza, carga gasolina, o alguien compra cigarros, está estagando un impuesto extra que ni siquiera aparece en el ticket, se llama impuesto selectivo al consumo. Y no, no cuenta... No cuenta como IGB. Son dos impuestos distintos. El IGB graba casi todo lo que compras, pero el ICC graba productos específicos. Alcool, tabaco, combustibles. ¿Por qué? Por dos razones, recabación del estado y desincentivar su consumo, porque dañan tu salud o hacen baño al medio ambiente. Esa función es regulatoria. Pero ojo, legalmente lo debería pagar el productor o importador, pero adivina quién lo está asumiendo. Tú, porque va incluido en el preso final. Así que la próxima vez que ves el precio de una chela, ya sabes. Ya sabes que ahí hay un impuesto que no ves si abocare Iuris y guarda este video, no sabes cuando podrás necesitarlo.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.48,
+   "text": "Sabías que cada vez que compras una cerveza, carga gasolina, o alguien compra cigarros,"
+  },
+  {
+   "start": 4.56,
+   "end": 9.42,
+   "text": "está estagando un impuesto extra que ni siquiera aparece en el ticket, se llama impuesto selectivo al consumo."
+  },
+  {
+   "start": 9.54,
+   "end": 10.26,
+   "text": "Y no, no cuenta..."
+  },
+  {
+   "start": 10.0,
+   "end": 12.64,
+   "text": "No cuenta como IGB. Son dos impuestos distintos."
+  },
+  {
+   "start": 12.94,
+   "end": 17.98,
+   "text": "El IGB graba casi todo lo que compras, pero el ICC graba productos específicos."
+  },
+  {
+   "start": 18.04,
+   "end": 20.28,
+   "text": "Alcool, tabaco, combustibles."
+  },
+  {
+   "start": 22.18,
+   "end": 27.26,
+   "text": "¿Por qué? Por dos razones, recabación del estado y desincentivar su consumo, porque dañan"
+  },
+  {
+   "start": 27.26,
+   "end": 30.48,
+   "text": "tu salud o hacen baño al medio ambiente. Esa función es regulatoria."
+  },
+  {
+   "start": 30.66,
+   "end": 36.02,
+   "text": "Pero ojo, legalmente lo debería pagar el productor o importador, pero adivina quién lo está asumiendo."
+  },
+  {
+   "start": 36.12,
+   "end": 37.8,
+   "text": "Tú, porque va incluido en el preso final."
+  },
+  {
+   "start": 37.94,
+   "end": 40.48,
+   "text": "Así que la próxima vez que ves el precio de una chela, ya sabes."
+  },
+  {
+   "start": 40.0,
+   "end": 46.64,
+   "text": "Ya sabes que ahí hay un impuesto que no ves si abocare Iuris y guarda este video, no sabes cuando podrás necesitarlo."
+  }
+ ],
+ "words": [
+  {
+   "w": "Sabías",
+   "s": 0.0,
+   "e": 0.38,
+   "p": 0.635
+  },
+  {
+   "w": "que",
+   "s": 0.38,
+   "e": 0.58,
+   "p": 0.985
+  },
+  {
+   "w": "cada",
+   "s": 0.58,
+   "e": 0.9,
+   "p": 0.975
+  },
+  {
+   "w": "vez",
+   "s": 0.9,
+   "e": 1.14,
+   "p": 0.996
+  },
+  {
+   "w": "que",
+   "s": 1.14,
+   "e": 1.24,
+   "p": 0.985
+  },
+  {
+   "w": "compras",
+   "s": 1.24,
+   "e": 1.56,
+   "p": 0.962
+  },
+  {
+   "w": "una",
+   "s": 1.56,
+   "e": 1.68,
+   "p": 0.98
+  },
+  {
+   "w": "cerveza,",
+   "s": 1.68,
+   "e": 2.24,
+   "p": 0.996
+  },
+  {
+   "w": "carga",
+   "s": 2.32,
+   "e": 2.52,
+   "p": 0.326
+  },
+  {
+   "w": "gasolina,",
+   "s": 2.52,
+   "e": 3.08,
+   "p": 0.988
+  },
+  {
+   "w": "o",
+   "s": 3.26,
+   "e": 3.34,
+   "p": 0.978
+  },
+  {
+   "w": "alguien",
+   "s": 3.34,
+   "e": 3.56,
+   "p": 0.995
+  },
+  {
+   "w": "compra",
+   "s": 3.56,
+   "e": 3.86,
+   "p": 0.771
+  },
+  {
+   "w": "cigarros,",
+   "s": 3.86,
+   "e": 4.48,
+   "p": 0.977
+  },
+  {
+   "w": "está",
+   "s": 4.56,
+   "e": 4.7,
+   "p": 0.568
+  },
+  {
+   "w": "estagando",
+   "s": 4.7,
+   "e": 5.12,
+   "p": 0.729
+  },
+  {
+   "w": "un",
+   "s": 5.12,
+   "e": 5.24,
+   "p": 0.994
+  },
+  {
+   "w": "impuesto",
+   "s": 5.24,
+   "e": 5.64,
+   "p": 0.997
+  },
+  {
+   "w": "extra",
+   "s": 5.64,
+   "e": 5.96,
+   "p": 0.985
+  },
+  {
+   "w": "que",
+   "s": 5.96,
+   "e": 6.14,
+   "p": 0.896
+  },
+  {
+   "w": "ni",
+   "s": 6.14,
+   "e": 6.28,
+   "p": 0.99
+  },
+  {
+   "w": "siquiera",
+   "s": 6.28,
+   "e": 6.58,
+   "p": 0.997
+  },
+  {
+   "w": "aparece",
+   "s": 6.58,
+   "e": 6.88,
+   "p": 0.849
+  },
+  {
+   "w": "en",
+   "s": 6.88,
+   "e": 7.1,
+   "p": 0.992
+  },
+  {
+   "w": "el",
+   "s": 7.1,
+   "e": 7.22,
+   "p": 0.997
+  },
+  {
+   "w": "ticket,",
+   "s": 7.22,
+   "e": 7.46,
+   "p": 0.924
+  },
+  {
+   "w": "se",
+   "s": 7.6,
+   "e": 7.68,
+   "p": 0.917
+  },
+  {
+   "w": "llama",
+   "s": 7.68,
+   "e": 7.96,
+   "p": 0.993
+  },
+  {
+   "w": "impuesto",
+   "s": 7.96,
+   "e": 8.46,
+   "p": 0.821
+  },
+  {
+   "w": "selectivo",
+   "s": 8.46,
+   "e": 8.96,
+   "p": 0.965
+  },
+  {
+   "w": "al",
+   "s": 8.96,
+   "e": 9.04,
+   "p": 0.988
+  },
+  {
+   "w": "consumo.",
+   "s": 9.04,
+   "e": 9.42,
+   "p": 0.997
+  },
+  {
+   "w": "Y",
+   "s": 9.54,
+   "e": 9.64,
+   "p": 0.853
+  },
+  {
+   "w": "no,",
+   "s": 9.64,
+   "e": 9.8,
+   "p": 0.957
+  },
+  {
+   "w": "no",
+   "s": 9.92,
+   "e": 10.08,
+   "p": 0.977
+  },
+  {
+   "w": "cuenta...",
+   "s": 10.08,
+   "e": 10.26,
+   "p": 0.532
+  },
+  {
+   "w": "como",
+   "s": 10.38,
+   "e": 10.66,
+   "p": 0.93
+  },
+  {
+   "w": "IGB.",
+   "s": 10.66,
+   "e": 11.2,
+   "p": 0.565
+  },
+  {
+   "w": "Son",
+   "s": 11.46,
+   "e": 11.62,
+   "p": 0.971
+  },
+  {
+   "w": "dos",
+   "s": 11.62,
+   "e": 11.82,
+   "p": 0.889
+  },
+  {
+   "w": "impuestos",
+   "s": 11.82,
+   "e": 12.24,
+   "p": 0.997
+  },
+  {
+   "w": "distintos.",
+   "s": 12.24,
+   "e": 12.64,
+   "p": 0.986
+  },
+  {
+   "w": "El",
+   "s": 12.94,
+   "e": 13.08,
+   "p": 0.885
+  },
+  {
+   "w": "IGB",
+   "s": 13.08,
+   "e": 13.5,
+   "p": 0.979
+  },
+  {
+   "w": "graba",
+   "s": 13.5,
+   "e": 13.86,
+   "p": 0.926
+  },
+  {
+   "w": "casi",
+   "s": 13.86,
+   "e": 14.04,
+   "p": 0.98
+  },
+  {
+   "w": "todo",
+   "s": 14.04,
+   "e": 14.42,
+   "p": 0.951
+  },
+  {
+   "w": "lo",
+   "s": 14.42,
+   "e": 14.6,
+   "p": 0.988
+  },
+  {
+   "w": "que",
+   "s": 14.6,
+   "e": 14.72,
+   "p": 0.998
+  },
+  {
+   "w": "compras,",
+   "s": 14.72,
+   "e": 15.22,
+   "p": 0.926
+  },
+  {
+   "w": "pero",
+   "s": 15.3,
+   "e": 15.5,
+   "p": 0.95
+  },
+  {
+   "w": "el",
+   "s": 15.5,
+   "e": 15.88,
+   "p": 0.859
+  },
+  {
+   "w": "ICC",
+   "s": 15.88,
+   "e": 16.14,
+   "p": 0.607
+  },
+  {
+   "w": "graba",
+   "s": 16.14,
+   "e": 16.68,
+   "p": 0.938
+  },
+  {
+   "w": "productos",
+   "s": 16.68,
+   "e": 17.08,
+   "p": 0.929
+  },
+  {
+   "w": "específicos.",
+   "s": 17.08,
+   "e": 17.98,
+   "p": 0.986
+  },
+  {
+   "w": "Alcool,",
+   "s": 18.04,
+   "e": 18.5,
+   "p": 0.405
+  },
+  {
+   "w": "tabaco,",
+   "s": 18.76,
+   "e": 19.32,
+   "p": 0.634
+  },
+  {
+   "w": "combustibles.",
+   "s": 19.56,
+   "e": 20.28,
+   "p": 0.966
+  },
+  {
+   "w": "¿Por",
+   "s": 22.18,
+   "e": 22.62,
+   "p": 0.35
+  },
+  {
+   "w": "qué?",
+   "s": 22.62,
+   "e": 22.8,
+   "p": 0.876
+  },
+  {
+   "w": "Por",
+   "s": 23.02,
+   "e": 23.02,
+   "p": 0.747
+  },
+  {
+   "w": "dos",
+   "s": 23.02,
+   "e": 23.16,
+   "p": 0.912
+  },
+  {
+   "w": "razones,",
+   "s": 23.16,
+   "e": 23.64,
+   "p": 0.995
+  },
+  {
+   "w": "recabación",
+   "s": 23.7,
+   "e": 24.14,
+   "p": 0.7
+  },
+  {
+   "w": "del",
+   "s": 24.14,
+   "e": 24.28,
+   "p": 0.987
+  },
+  {
+   "w": "estado",
+   "s": 24.28,
+   "e": 24.6,
+   "p": 0.701
+  },
+  {
+   "w": "y",
+   "s": 24.6,
+   "e": 24.98,
+   "p": 0.86
+  },
+  {
+   "w": "desincentivar",
+   "s": 24.98,
+   "e": 25.86,
+   "p": 0.846
+  },
+  {
+   "w": "su",
+   "s": 25.86,
+   "e": 25.92,
+   "p": 0.987
+  },
+  {
+   "w": "consumo,",
+   "s": 25.92,
+   "e": 26.38,
+   "p": 0.998
+  },
+  {
+   "w": "porque",
+   "s": 26.46,
+   "e": 26.78,
+   "p": 0.526
+  },
+  {
+   "w": "dañan",
+   "s": 26.78,
+   "e": 27.26,
+   "p": 0.528
+  },
+  {
+   "w": "tu",
+   "s": 27.26,
+   "e": 27.32,
+   "p": 0.927
+  },
+  {
+   "w": "salud",
+   "s": 27.32,
+   "e": 27.68,
+   "p": 0.998
+  },
+  {
+   "w": "o",
+   "s": 27.68,
+   "e": 27.94,
+   "p": 0.926
+  },
+  {
+   "w": "hacen",
+   "s": 27.94,
+   "e": 28.1,
+   "p": 0.969
+  },
+  {
+   "w": "baño",
+   "s": 28.1,
+   "e": 28.38,
+   "p": 0.956
+  },
+  {
+   "w": "al",
+   "s": 28.38,
+   "e": 28.48,
+   "p": 0.987
+  },
+  {
+   "w": "medio",
+   "s": 28.48,
+   "e": 28.64,
+   "p": 0.992
+  },
+  {
+   "w": "ambiente.",
+   "s": 28.64,
+   "e": 29.04,
+   "p": 0.976
+  },
+  {
+   "w": "Esa",
+   "s": 29.24,
+   "e": 29.46,
+   "p": 0.929
+  },
+  {
+   "w": "función",
+   "s": 29.46,
+   "e": 29.66,
+   "p": 0.906
+  },
+  {
+   "w": "es",
+   "s": 29.66,
+   "e": 29.88,
+   "p": 0.992
+  },
+  {
+   "w": "regulatoria.",
+   "s": 29.88,
+   "e": 30.48,
+   "p": 0.924
+  },
+  {
+   "w": "Pero",
+   "s": 30.66,
+   "e": 30.96,
+   "p": 0.024
+  },
+  {
+   "w": "ojo,",
+   "s": 30.96,
+   "e": 31.26,
+   "p": 0.554
+  },
+  {
+   "w": "legalmente",
+   "s": 31.38,
+   "e": 32.02,
+   "p": 0.978
+  },
+  {
+   "w": "lo",
+   "s": 32.02,
+   "e": 32.16,
+   "p": 0.963
+  },
+  {
+   "w": "debería",
+   "s": 32.16,
+   "e": 32.56,
+   "p": 0.98
+  },
+  {
+   "w": "pagar",
+   "s": 32.56,
+   "e": 32.76,
+   "p": 0.892
+  },
+  {
+   "w": "el",
+   "s": 32.76,
+   "e": 32.96,
+   "p": 0.94
+  },
+  {
+   "w": "productor",
+   "s": 32.96,
+   "e": 33.52,
+   "p": 0.955
+  },
+  {
+   "w": "o",
+   "s": 33.52,
+   "e": 33.66,
+   "p": 0.969
+  },
+  {
+   "w": "importador,",
+   "s": 33.66,
+   "e": 34.24,
+   "p": 0.96
+  },
+  {
+   "w": "pero",
+   "s": 34.3,
+   "e": 34.48,
+   "p": 0.909
+  },
+  {
+   "w": "adivina",
+   "s": 34.48,
+   "e": 35.02,
+   "p": 0.968
+  },
+  {
+   "w": "quién",
+   "s": 35.02,
+   "e": 35.26,
+   "p": 0.504
+  },
+  {
+   "w": "lo",
+   "s": 35.26,
+   "e": 35.38,
+   "p": 0.977
+  },
+  {
+   "w": "está",
+   "s": 35.38,
+   "e": 35.52,
+   "p": 0.904
+  },
+  {
+   "w": "asumiendo.",
+   "s": 35.52,
+   "e": 36.02,
+   "p": 0.862
+  },
+  {
+   "w": "Tú,",
+   "s": 36.12,
+   "e": 36.22,
+   "p": 0.706
+  },
+  {
+   "w": "porque",
+   "s": 36.44,
+   "e": 36.54,
+   "p": 0.951
+  },
+  {
+   "w": "va",
+   "s": 36.54,
+   "e": 36.68,
+   "p": 0.861
+  },
+  {
+   "w": "incluido",
+   "s": 36.68,
+   "e": 37.12,
+   "p": 0.972
+  },
+  {
+   "w": "en",
+   "s": 37.12,
+   "e": 37.28,
+   "p": 0.896
+  },
+  {
+   "w": "el",
+   "s": 37.28,
+   "e": 37.36,
+   "p": 0.996
+  },
+  {
+   "w": "preso",
+   "s": 37.36,
+   "e": 37.6,
+   "p": 0.592
+  },
+  {
+   "w": "final.",
+   "s": 37.6,
+   "e": 37.8,
+   "p": 0.993
+  },
+  {
+   "w": "Así",
+   "s": 37.94,
+   "e": 38.08,
+   "p": 0.881
+  },
+  {
+   "w": "que",
+   "s": 38.08,
+   "e": 38.24,
+   "p": 0.993
+  },
+  {
+   "w": "la",
+   "s": 38.24,
+   "e": 38.38,
+   "p": 0.925
+  },
+  {
+   "w": "próxima",
+   "s": 38.38,
+   "e": 38.66,
+   "p": 0.99
+  },
+  {
+   "w": "vez",
+   "s": 38.66,
+   "e": 38.96,
+   "p": 0.992
+  },
+  {
+   "w": "que",
+   "s": 38.96,
+   "e": 39.08,
+   "p": 0.986
+  },
+  {
+   "w": "ves",
+   "s": 39.08,
+   "e": 39.2,
+   "p": 0.635
+  },
+  {
+   "w": "el",
+   "s": 39.2,
+   "e": 39.3,
+   "p": 0.95
+  },
+  {
+   "w": "precio",
+   "s": 39.3,
+   "e": 39.48,
+   "p": 0.734
+  },
+  {
+   "w": "de",
+   "s": 39.48,
+   "e": 39.62,
+   "p": 0.987
+  },
+  {
+   "w": "una",
+   "s": 39.62,
+   "e": 39.72,
+   "p": 0.99
+  },
+  {
+   "w": "chela,",
+   "s": 39.72,
+   "e": 40.12,
+   "p": 0.975
+  },
+  {
+   "w": "ya",
+   "s": 40.24,
+   "e": 40.34,
+   "p": 0.89
+  },
+  {
+   "w": "sabes.",
+   "s": 40.34,
+   "e": 40.48,
+   "p": 0.266
+  },
+  {
+   "w": "sabes",
+   "s": 40.32,
+   "e": 40.64,
+   "p": 0.992
+  },
+  {
+   "w": "que",
+   "s": 40.64,
+   "e": 40.84,
+   "p": 0.902
+  },
+  {
+   "w": "ahí",
+   "s": 40.84,
+   "e": 41.08,
+   "p": 0.676
+  },
+  {
+   "w": "hay",
+   "s": 41.08,
+   "e": 41.34,
+   "p": 0.969
+  },
+  {
+   "w": "un",
+   "s": 41.34,
+   "e": 41.46,
+   "p": 0.991
+  },
+  {
+   "w": "impuesto",
+   "s": 41.46,
+   "e": 41.92,
+   "p": 0.999
+  },
+  {
+   "w": "que",
+   "s": 41.92,
+   "e": 42.1,
+   "p": 0.978
+  },
+  {
+   "w": "no",
+   "s": 42.1,
+   "e": 42.26,
+   "p": 0.996
+  },
+  {
+   "w": "ves",
+   "s": 42.26,
+   "e": 42.5,
+   "p": 0.947
+  },
+  {
+   "w": "si",
+   "s": 42.5,
+   "e": 42.76,
+   "p": 0.436
+  },
+  {
+   "w": "abocare",
+   "s": 42.76,
+   "e": 43.24,
+   "p": 0.71
+  },
+  {
+   "w": "Iuris",
+   "s": 43.24,
+   "e": 43.68,
+   "p": 0.635
+  },
+  {
+   "w": "y",
+   "s": 43.68,
+   "e": 43.84,
+   "p": 0.983
+  },
+  {
+   "w": "guarda",
+   "s": 43.84,
+   "e": 44.22,
+   "p": 0.983
+  },
+  {
+   "w": "este",
+   "s": 44.22,
+   "e": 44.46,
+   "p": 0.973
+  },
+  {
+   "w": "video,",
+   "s": 44.46,
+   "e": 44.8,
+   "p": 0.558
+  },
+  {
+   "w": "no",
+   "s": 45.02,
+   "e": 45.14,
+   "p": 0.946
+  },
+  {
+   "w": "sabes",
+   "s": 45.14,
+   "e": 45.36,
+   "p": 0.997
+  },
+  {
+   "w": "cuando",
+   "s": 45.36,
+   "e": 45.64,
+   "p": 0.426
+  },
+  {
+   "w": "podrás",
+   "s": 45.64,
+   "e": 46.08,
+   "p": 0.937
+  },
+  {
+   "w": "necesitarlo.",
+   "s": 46.08,
+   "e": 46.64,
+   "p": 0.953
+  }
+ ]
+}

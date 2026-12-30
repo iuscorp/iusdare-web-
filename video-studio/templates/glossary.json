@@ -242,6 +242,55 @@
         "inciso",
         "5"
       ]
+    },
+    {
+      "match": "icc",
+      "replace": [
+        "ISC"
+      ]
+    },
+    {
+      "match": "igb",
+      "replace": [
+        "IGV"
+      ]
+    },
+    {
+      "match": "isc graba",
+      "replace": [
+        "ISC",
+        "grava"
+      ]
+    },
+    {
+      "match": "igv graba",
+      "replace": [
+        "IGV",
+        "grava"
+      ]
+    },
+    {
+      "match": "si abocare iuris",
+      "replace": [
+        "Sigue",
+        "a",
+        "Vocare",
+        "Iuris"
+      ]
+    },
+    {
+      "match": "abocare iuris",
+      "replace": [
+        "a",
+        "Vocare",
+        "Iuris"
+      ]
+    },
+    {
+      "match": "recohacion",
+      "replace": [
+        "recaudación"
+      ]
     }
   ],
   "comunidad dina": "Comunidad Andina",

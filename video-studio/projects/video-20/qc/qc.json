@@ -1,0 +1,185 @@
+{
+  "checks": [
+    {
+      "name": "Resolución",
+      "ok": true,
+      "level": "ok",
+      "detail": "1080x1920 (revisión)"
+    },
+    {
+      "name": "Bitrate de video",
+      "ok": false,
+      "level": "warn",
+      "detail": "5.5 Mbps"
+    },
+    {
+      "name": "Espacio de color",
+      "ok": true,
+      "level": "ok",
+      "detail": "yuv420p · bt709 · rango tv (esperado bt709/tv como el original)"
+    },
+    {
+      "name": "FPS",
+      "ok": true,
+      "level": "ok",
+      "detail": "30 (footage 30)"
+    },
+    {
+      "name": "Duración",
+      "ok": true,
+      "level": "ok",
+      "detail": "46.68 s (EDL 46.67 s)"
+    },
+    {
+      "name": "Fotogramas negros",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Loudness",
+      "ok": true,
+      "level": "ok",
+      "detail": "-14 LUFS (objetivo −14 ±1)"
+    },
+    {
+      "name": "True peak",
+      "ok": true,
+      "level": "ok",
+      "detail": "-2.5 dBFS"
+    },
+    {
+      "name": "Silencios residuales (>0.6 s)",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Primera palabra en el frame 0",
+      "ok": true,
+      "level": "ok",
+      "detail": "0.01 s"
+    },
+    {
+      "name": "Sincronía de subtítulos",
+      "ok": true,
+      "level": "ok",
+      "detail": "mediana 0 ms, p90 |83| ms, 132/151 palabras alineadas"
+    },
+    {
+      "name": "Ortografía / términos",
+      "ok": false,
+      "level": "warn",
+      "detail": "19 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+    }
+  ],
+  "sync": {
+    "matched": 132,
+    "total": 151,
+    "medianOffset": 0,
+    "p90AbsOffset": 0.08299999999999841,
+    "mismatches": [
+      {
+        "at": 4.818,
+        "caption": "pagando",
+        "heard": "está estagando un impuesto"
+      },
+      {
+        "at": 10.65,
+        "caption": "IGV.",
+        "heard": "como IGB."
+      },
+      {
+        "at": 13.09,
+        "caption": "IGV",
+        "heard": "El IGB graba"
+      },
+      {
+        "at": 13.48,
+        "caption": "grava",
+        "heard": "IGB graba casi"
+      },
+      {
+        "at": 15.883,
+        "caption": "ISC",
+        "heard": "el ICC graba"
+      },
+      {
+        "at": 16.283,
+        "caption": "grava",
+        "heard": "ICC graba productos"
+      },
+      {
+        "at": 20.383,
+        "caption": "algunos",
+        "heard": "(nada)"
+      },
+      {
+        "at": 20.863,
+        "caption": "vehículos",
+        "heard": "(nada)"
+      },
+      {
+        "at": 21.493,
+        "caption": "y",
+        "heard": "(nada)"
+      },
+      {
+        "at": 21.563,
+        "caption": "hasta",
+        "heard": "(nada)"
+      },
+      {
+        "at": 21.683,
+        "caption": "juegos",
+        "heard": "(nada)"
+      },
+      {
+        "at": 21.883,
+        "caption": "de",
+        "heard": "¿Por"
+      },
+      {
+        "at": 22.023,
+        "caption": "azar.",
+        "heard": "¿Por"
+      },
+      {
+        "at": 28.083,
+        "caption": "daño",
+        "heard": "o hacen baño al medio"
+      },
+      {
+        "at": 37.36,
+        "caption": "precio",
+        "heard": "en el preso final."
+      },
+      {
+        "at": 39.083,
+        "caption": "veas",
+        "heard": "vez que ves el precio de"
+      },
+      {
+        "at": 42.58,
+        "caption": "Sigue",
+        "heard": "ves si abocare"
+      },
+      {
+        "at": 42.758,
+        "caption": "a",
+        "heard": "si abocare"
+      },
+      {
+        "at": 43.065,
+        "caption": "Vocare",
+        "heard": "abocare Iuris"
+      }
+    ]
+  },
+  "loudness": {
+    "integratedLufs": -14,
+    "lra": 6,
+    "truePeakDb": -2.5
+  },
+  "file": "/home/user/iusdare-web-/video-studio/previews/video-20/video-20-preview.mp4"
+}
