@@ -1,5 +1,5 @@
 # QC — video-20
-Archivo: `previews/video-20/video-20-preview.mp4` · 2026-12-30T22:19:52.392Z
+Archivo: `previews/video-20/video-20-preview.mp4` · 2026-12-30T22:44:57.412Z
 
 | Verificación | Estado | Detalle |
 |---|---|---|
@@ -13,18 +13,17 @@ Archivo: `previews/video-20/video-20-preview.mp4` · 2026-12-30T22:19:52.392Z
 | True peak | ✅ | -1.7 dBFS |
 | Silencios residuales (>0.6 s) | ✅ | ninguno |
 | Primera palabra en el frame 0 | ✅ | 0.01 s |
-| Sincronía de subtítulos | ✅ | mediana 7 ms, p90 |90| ms, 133/149 palabras alineadas |
-| Ortografía / términos | ⚠️ | 16 palabras de subtítulo no coinciden con lo que se oye (revisar lista) |
+| Sincronía de subtítulos | ✅ | mediana 3 ms, p90 |80| ms, 134/149 palabras alineadas |
+| Ortografía / términos | ⚠️ | 15 palabras de subtítulo no coinciden con lo que se oye (revisar lista) |
 
 ## Palabras a verificar
-- 4.82 s: subtítulo “pagando” / se oye “estás tagando un impuesto”
-- 10.65 s: subtítulo “IGV.” / se oye “como IGB.”
-- 13.09 s: subtítulo “IGV” / se oye “El IGB graba”
-- 13.48 s: subtítulo “grava” / se oye “IGB graba casi”
+- 4.82 s: subtítulo “pagando” / se oye “está estagando un impuesto”
+- 13.48 s: subtítulo “grava” / se oye “IGV graba casi”
 - 15.88 s: subtítulo “ISC” / se oye “el ICC graba”
 - 16.16 s: subtítulo “grava” / se oye “ICC graba”
+- 17.56 s: subtítulo “tabaco,” / se oye “drávaco,”
 - 21.43 s: subtítulo “qué?” / se oye “porque por dos”
-- 25.56 s: subtítulo “dañan” / se oye “Porque bañan”
+- 25.56 s: subtítulo “dañan” / se oye “porque bañan”
 - 26.85 s: subtítulo “daño” / se oye “o hacen baño al medio”
 - 34.29 s: subtítulo “asumiendo.” / se oye “lo está sumiendo.”
 - 36.13 s: subtítulo “precio” / se oye “en el preso final.”

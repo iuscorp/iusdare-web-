@@ -92,11 +92,11 @@ const rel = (t0, ws) => ws.map((t) => r(t - t0 - 0.05));
 
 // ── 1. HOOK: cada vez que compras…
 {
-  const hook = [['cerveza', 'cerveza', 'Cerveza', 470], ['gasolina', 'combustibles', 'Gasolina', 470], ['cigarros', 'tabaco', 'Cigarros', 380]];
+  const hook = [['cerveza', 'cerveza', 'Cerveza', 320], ['gasolina', 'combustibles', 'Gasolina', 330], ['cigarros', 'tabaco', 'Cigarros', 260]];
   hook.forEach(([w, file, label, cw], k) => {
     const t0 = S(w) - 0.15;
     const t1 = k + 1 < hook.length ? S(hook[k + 1][0]) - 0.2 : until('estás');
-    add({type: 'cutout', image: `images/video-20/${file}.png`, x: 0.47, y: 0.66, w: cw, rotate: k % 2 ? 4 : -4, label, start: t0, end: t1}, `foto ${label}`);
+    add({type: 'cutout', image: `images/video-20/${file}.png`, x: 0.47, y: 0.69, w: cw, rotate: k % 2 ? 4 : -4, label, start: t0, end: t1}, `foto ${label}`);
   });
 }
 
@@ -162,7 +162,7 @@ e.overlays = overlays;
     if (o.type === 'stepList') (o.at ?? []).forEach((t) => cues.push((o.start > 0 ? o.start : 0) + t));
     if (o.type === 'lawCard') cues.push(o.start + 0.02);
     if (o.type === 'textBadge') add('tap', o.start, -9);
-    if (o.type === 'cutout') add('swoosh-x2', o.start - 0.05, -12);
+    if (o.type === 'cutout') add('pop', o.start, -3), add('click', o.start + 0.01, -8);
     if (o.type === 'kineticWord') add('whoosh', o.start - 0.06, -18), add('hit', o.start + 0.1, -22);
   });
   cues.sort((a, b) => a - b).forEach(tick);

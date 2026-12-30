@@ -1228,8 +1228,8 @@
       "type": "cutout",
       "image": "images/video-20/cerveza.png",
       "x": 0.47,
-      "y": 0.66,
-      "w": 470,
+      "y": 0.69,
+      "w": 320,
       "rotate": -4,
       "label": "Cerveza",
       "start": 1.543,
@@ -1240,8 +1240,8 @@
       "type": "cutout",
       "image": "images/video-20/combustibles.png",
       "x": 0.47,
-      "y": 0.66,
-      "w": 470,
+      "y": 0.69,
+      "w": 330,
       "rotate": 4,
       "label": "Gasolina",
       "start": 2.453,
@@ -1252,8 +1252,8 @@
       "type": "cutout",
       "image": "images/video-20/tabaco.png",
       "x": 0.47,
-      "y": 0.66,
-      "w": 380,
+      "y": 0.69,
+      "w": 260,
       "rotate": -4,
       "label": "Cigarros",
       "start": 3.707,
@@ -1505,19 +1505,34 @@
   ],
   "sfx": [
     {
-      "name": "swoosh-x2",
-      "at": 1.493,
-      "volumeDb": -12
+      "name": "pop",
+      "at": 1.543,
+      "volumeDb": -3
     },
     {
-      "name": "swoosh-x2",
-      "at": 2.403,
-      "volumeDb": -12
+      "name": "click",
+      "at": 1.553,
+      "volumeDb": -8
     },
     {
-      "name": "swoosh-x2",
-      "at": 3.657,
-      "volumeDb": -12
+      "name": "pop",
+      "at": 2.453,
+      "volumeDb": -3
+    },
+    {
+      "name": "click",
+      "at": 2.463,
+      "volumeDb": -8
+    },
+    {
+      "name": "pop",
+      "at": 3.707,
+      "volumeDb": -3
+    },
+    {
+      "name": "click",
+      "at": 3.717,
+      "volumeDb": -8
     },
     {
       "name": "whoosh",
@@ -1570,29 +1585,54 @@
       "volumeDb": -20
     },
     {
-      "name": "swoosh-x2",
-      "at": 16.647,
-      "volumeDb": -12
+      "name": "pop",
+      "at": 16.697,
+      "volumeDb": -3
     },
     {
-      "name": "swoosh-x2",
-      "at": 17.427,
-      "volumeDb": -12
+      "name": "click",
+      "at": 16.707,
+      "volumeDb": -8
     },
     {
-      "name": "swoosh-x2",
-      "at": 18.16,
-      "volumeDb": -12
+      "name": "pop",
+      "at": 17.477,
+      "volumeDb": -3
     },
     {
-      "name": "swoosh-x2",
-      "at": 19.02,
-      "volumeDb": -12
+      "name": "click",
+      "at": 17.487,
+      "volumeDb": -8
     },
     {
-      "name": "swoosh-x2",
-      "at": 20.32,
-      "volumeDb": -12
+      "name": "pop",
+      "at": 18.21,
+      "volumeDb": -3
+    },
+    {
+      "name": "click",
+      "at": 18.22,
+      "volumeDb": -8
+    },
+    {
+      "name": "pop",
+      "at": 19.07,
+      "volumeDb": -3
+    },
+    {
+      "name": "click",
+      "at": 19.08,
+      "volumeDb": -8
+    },
+    {
+      "name": "pop",
+      "at": 20.37,
+      "volumeDb": -3
+    },
+    {
+      "name": "click",
+      "at": 20.38,
+      "volumeDb": -8
     },
     {
       "name": "whoosh",

@@ -64,40 +64,30 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 7 ms, p90 |90| ms, 133/149 palabras alineadas"
+      "detail": "mediana 3 ms, p90 |80| ms, 134/149 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": false,
       "level": "warn",
-      "detail": "16 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "15 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 133,
+    "matched": 134,
     "total": 149,
-    "medianOffset": 0.006999999999997897,
-    "p90AbsOffset": 0.0899999999999963,
+    "medianOffset": 0.0030000000000001137,
+    "p90AbsOffset": 0.08000000000000185,
     "mismatches": [
       {
         "at": 4.818,
         "caption": "pagando",
-        "heard": "estás tagando un impuesto"
-      },
-      {
-        "at": 10.65,
-        "caption": "IGV.",
-        "heard": "como IGB."
-      },
-      {
-        "at": 13.09,
-        "caption": "IGV",
-        "heard": "El IGB graba"
+        "heard": "está estagando un impuesto"
       },
       {
         "at": 13.48,
         "caption": "grava",
-        "heard": "IGB graba casi"
+        "heard": "IGV graba casi"
       },
       {
         "at": 15.883,
@@ -110,6 +100,11 @@
         "heard": "ICC graba"
       },
       {
+        "at": 17.557,
+        "caption": "tabaco,",
+        "heard": "drávaco,"
+      },
+      {
         "at": 21.43,
         "caption": "qué?",
         "heard": "porque por dos"
@@ -117,7 +112,7 @@
       {
         "at": 25.563,
         "caption": "dañan",
-        "heard": "Porque bañan"
+        "heard": "porque bañan"
       },
       {
         "at": 26.85,
@@ -163,7 +158,7 @@
   },
   "loudness": {
     "integratedLufs": -14,
-    "lra": 6.3,
+    "lra": 6.2,
     "truePeakDb": -1.7
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-20/video-20-preview.mp4"
