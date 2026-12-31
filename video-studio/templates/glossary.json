@@ -291,6 +291,42 @@
       "replace": [
         "recaudación"
       ]
+    },
+    {
+      "match": "fendalmar",
+      "replace": [
+        "frente",
+        "al",
+        "mar"
+      ]
+    },
+    {
+      "match": "plagas privadas",
+      "replace": [
+        "playas",
+        "privadas"
+      ]
+    },
+    {
+      "match": "mi siela",
+      "replace": [
+        "mi",
+        "cielo"
+      ]
+    },
+    {
+      "match": "juntas de propietarios",
+      "replace": [
+        "Junta",
+        "de",
+        "Propietarios"
+      ]
+    },
+    {
+      "match": "condominio",
+      "replace": [
+        "condominio"
+      ]
     }
   ],
   "comunidad dina": "Comunidad Andina",

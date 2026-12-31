@@ -1,0 +1,120 @@
+{
+  "checks": [
+    {
+      "name": "Resolución",
+      "ok": true,
+      "level": "ok",
+      "detail": "1080x1920 (revisión)"
+    },
+    {
+      "name": "Bitrate de video",
+      "ok": true,
+      "level": "ok",
+      "detail": "9.8 Mbps"
+    },
+    {
+      "name": "Espacio de color",
+      "ok": true,
+      "level": "ok",
+      "detail": "yuv420p · bt709 · rango tv (esperado bt709/tv como el original)"
+    },
+    {
+      "name": "FPS",
+      "ok": true,
+      "level": "ok",
+      "detail": "24 (footage 24)"
+    },
+    {
+      "name": "Duración",
+      "ok": true,
+      "level": "ok",
+      "detail": "56.70 s (EDL 56.67 s)"
+    },
+    {
+      "name": "Fotogramas negros",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Loudness",
+      "ok": true,
+      "level": "ok",
+      "detail": "-14.2 LUFS (objetivo −14 ±1)"
+    },
+    {
+      "name": "True peak",
+      "ok": true,
+      "level": "ok",
+      "detail": "-1.4 dBFS"
+    },
+    {
+      "name": "Silencios residuales (>0.6 s)",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Primera palabra en el frame 0",
+      "ok": true,
+      "level": "ok",
+      "detail": "0.00 s"
+    },
+    {
+      "name": "Sincronía de subtítulos",
+      "ok": true,
+      "level": "ok",
+      "detail": "mediana 0 ms, p90 |43| ms, 179/185 palabras alineadas"
+    },
+    {
+      "name": "Ortografía / términos",
+      "ok": true,
+      "level": "ok",
+      "detail": "6 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+    }
+  ],
+  "sync": {
+    "matched": 179,
+    "total": 185,
+    "medianOffset": 0,
+    "p90AbsOffset": 0.04299999999999926,
+    "mismatches": [
+      {
+        "at": 3.297,
+        "caption": "cielo.",
+        "heard": "mi siela."
+      },
+      {
+        "at": 14.4,
+        "caption": "del",
+        "heard": "de Perú son"
+      },
+      {
+        "at": 18.015,
+        "caption": "te",
+        "heard": "ni de las ganas"
+      },
+      {
+        "at": 52.1,
+        "caption": "playas",
+        "heard": "las plagas privadas."
+      },
+      {
+        "at": 54.125,
+        "caption": "sigue",
+        "heard": "siga Vocare"
+      },
+      {
+        "at": 54.345,
+        "caption": "a",
+        "heard": "siga Vocare Iuris"
+      }
+    ]
+  },
+  "loudness": {
+    "integratedLufs": -14.2,
+    "lra": 3.2,
+    "truePeakDb": -1.4
+  },
+  "file": "/home/user/iusdare-web-/video-studio/previews/video-21/video-21-preview.mp4"
+}
