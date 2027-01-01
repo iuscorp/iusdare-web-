@@ -10,7 +10,7 @@
       "name": "Bitrate de video",
       "ok": true,
       "level": "ok",
-      "detail": "9.8 Mbps"
+      "detail": "9.9 Mbps"
     },
     {
       "name": "Espacio de color",
@@ -28,7 +28,7 @@
       "name": "Duración",
       "ok": true,
       "level": "ok",
-      "detail": "55.30 s (EDL 55.21 s)"
+      "detail": "54.60 s (EDL 54.58 s)"
     },
     {
       "name": "Fotogramas negros",
@@ -46,7 +46,7 @@
       "name": "True peak",
       "ok": true,
       "level": "ok",
-      "detail": "-1.3 dBFS"
+      "detail": "-1.4 dBFS"
     },
     {
       "name": "Silencios residuales (>0.6 s)",
@@ -64,20 +64,20 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 5 ms, p90 |45| ms, 176/185 palabras alineadas"
+      "detail": "mediana 1 ms, p90 |69| ms, 163/185 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
-      "ok": true,
-      "level": "ok",
-      "detail": "9 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "ok": false,
+      "level": "warn",
+      "detail": "22 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 176,
+    "matched": 163,
     "total": 185,
-    "medianOffset": 0.005000000000002558,
-    "p90AbsOffset": 0.045000000000001705,
+    "medianOffset": 0.0010000000000012221,
+    "p90AbsOffset": 0.06900000000000261,
     "mismatches": [
       {
         "at": 3.217,
@@ -87,49 +87,114 @@
       {
         "at": 9.463,
         "caption": "¿La",
-        "heard": "quien, ¿las juntas de"
+        "heard": "quién, ¿las juntas de"
       },
       {
-        "at": 13.62,
+        "at": 11.742,
+        "caption": "legislación,",
+        "heard": "nuestra ley, las"
+      },
+      {
+        "at": 12.988,
         "caption": "del",
-        "heard": "de Perú son"
+        "heard": "de Perú"
       },
       {
-        "at": 17.235,
+        "at": 16.603,
         "caption": "te",
         "heard": "ni de las ganas"
       },
       {
-        "at": 18.975,
+        "at": 18.343,
         "caption": "ahí",
         "heard": "sombrilla y 20"
       },
       {
-        "at": 20.47,
-        "caption": "No",
-        "heard": "es raro,"
+        "at": 40.433,
+        "caption": "municipalidad",
+        "heard": "a la..."
       },
       {
-        "at": 38.507,
-        "caption": "Grábalo,",
-        "heard": "el paso, clábalo,"
+        "at": 41.158,
+        "caption": "y",
+        "heard": "(nada)"
       },
       {
-        "at": 50.65,
-        "caption": "playas",
-        "heard": "las plagas privadas."
+        "at": 41.268,
+        "caption": "a",
+        "heard": "(nada)"
       },
       {
-        "at": 52.675,
+        "at": 41.368,
+        "caption": "la",
+        "heard": "(nada)"
+      },
+      {
+        "at": 41.488,
+        "caption": "Superintendencia",
+        "heard": "(nada)"
+      },
+      {
+        "at": 42.368,
+        "caption": "de",
+        "heard": "(nada)"
+      },
+      {
+        "at": 42.488,
+        "caption": "Bienes",
+        "heard": "(nada)"
+      },
+      {
+        "at": 42.788,
+        "caption": "Nacionales,",
+        "heard": "(nada)"
+      },
+      {
+        "at": 43.419,
+        "caption": "Quién",
+        "heard": "(nada)"
+      },
+      {
+        "at": 43.645,
+        "caption": "supervisa",
+        "heard": "(nada)"
+      },
+      {
+        "at": 44.265,
+        "caption": "las",
+        "heard": "(nada)"
+      },
+      {
+        "at": 44.425,
+        "caption": "playas.",
+        "heard": "Comprar"
+      },
+      {
+        "at": 50.398,
+        "caption": "privadas.",
+        "heard": "playas. que,"
+      },
+      {
+        "at": 50.901,
+        "caption": "Así",
+        "heard": "que,"
+      },
+      {
+        "at": 52.043,
         "caption": "sigue",
-        "heard": "siga a Vocare Iuris"
+        "heard": "siga Vocare"
+      },
+      {
+        "at": 52.263,
+        "caption": "a",
+        "heard": "siga Vocare Iuris"
       }
     ]
   },
   "loudness": {
     "integratedLufs": -14.2,
-    "lra": 3.1,
-    "truePeakDb": -1.3
+    "lra": 3.2,
+    "truePeakDb": -1.4
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-21/video-21-preview.mp4"
 }

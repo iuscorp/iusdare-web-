@@ -52,6 +52,16 @@ const replaceRun = (first, n, words) => {
     }
     segs.push({...s, in: r(cur), out: r(b)});
   }
+  // voz fuera de cámara («¿sí o no?» tras «legislación» y un murmullo antes de «Las playas»): fuera
+  const CUT = [[56.98, 57.45], [61.45, 62.08]];
+  for (let i = segs.length - 1; i >= 0; i--) {
+    const s = segs[i];
+    for (const [c0, c1] of CUT) {
+      if (s.in >= c0 && s.out <= c1) { segs.splice(i, 1); break; }
+      if (s.in < c0 && s.out > c0) s.out = c0;
+      else if (s.in < c1 && s.out > c1) s.in = c1;
+    }
+  }
   segs.forEach((s, i) => { s.id = `s${String(i + 1).padStart(2, '0')}`; });
   const toSrc = (t) => { let acc = 0; for (const s of old) { const d = s.out - s.in; if (t <= acc + d + 1e-6) return s.in + (t - acc); acc += d; } return old.at(-1).out; };
   const toOut = (src) => { let acc = 0; for (const s of segs) { if (src < s.in) return acc; if (src <= s.out) return acc + (src - s.in); acc += s.out - s.in; } return acc; };
@@ -129,7 +139,7 @@ for (const c of e.captions) c.emphasis = false;
 
 // Motions ARRIBA de la presentadora (entre el margen superior de IG y su cabeza), estilo selección con cursor.
 // Sin fotos ni sellos: nada sobre la cara.
-const L = (text, start, end, note) => add({type: 'selectionLabel', text, cursor: true, hideCaptions: true, x: 0.5, y: 0.2, start: start - 0.05, end}, note);
+const L = (text, start, end, note) => add({type: 'selectionLabel', text, cursor: true, keepSelected: true, color: '#FFE61B', hideCaptions: true, x: 0.5, y: 0.2, start: start - 0.05, end}, note);
 const se = S('Pero', S('residentes'));
 const leg = S('Según', S('Propietarios'));
 const cy = S('¿Y', S('metros'));
@@ -137,7 +147,6 @@ L('Ley 26856 · Art. 1\nBienes de uso público', leg, until('Todas'), 'ley de pl
 L('Inalienables:\nno se venden', S('No', S('Todas.')), until('ni'), 'inalienables');
 L('Imprescriptibles:\nno se ganan\ncon el tiempo', S('ni'), until('No', S('sombrilla')), 'imprescriptibles');
 const nr = S('No', S('sombrilla'));
-L('2022 · Asia (Cañete)\n29 playas supervisadas\n18 sin libre acceso', S('Supervisaron'), until('Pero', S('Asia')), 'dato 2022 (verificar fuente)');
 const pt = S('Pero', S('Asia'));
 L('Sí es privado:\ncasa, club\ny condominio', S('no', pt), until('Lo'), 'propiedad privada');
 L('Ley 26856 · Art. 4\nAcceso libre\ncada 1000 m', S('Lo'), cy - 0.03, 'acceso cada 1000 m');
@@ -160,6 +169,7 @@ e.overlays = overlays;
   const W = (syllables, start, end, note) => add({type: 'kineticWord', syllables, layout: 'rows', perRow: true, uppercase: true, color: '#E5252A', behindPerson: true, stepFrames: 4, y: syllables.length === 1 ? 0.2 : 0.15, start, end}, note);
   W(['¿PLAYA', 'PRIVADA?'], 0.05, until('Te'), 'hook');
   W(['¿SEGÚN', 'QUIÉN?'], se, until('Según', S('Propietarios')), 'según quién');
+  W(['EN 2022', '29 PLAYAS', '18 SIN ACCESO'], S('en', S('raro:')), until('Pero', S('Asia')), 'dato 2022');
   W(['TODAS'], S('Todas.'), until('No', S('Todas.')), 'todas');
   W(['¿TE CIERRAN', 'EL PASO?'], cy, until('Grábalo,'), 'te cierran el paso');
   W(['NO EXISTEN', 'PLAYAS', 'PRIVADAS'], ac, cta - 0.03, 'cierre');

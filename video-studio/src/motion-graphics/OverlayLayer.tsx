@@ -24,7 +24,7 @@ export const renderOverlay = (o: Overlay, durationInFrames: number) => {
     case 'lawCard':
       return <LawCard title={o.title} subtitle={o.subtitle} footnote={o.footnote} color={o.color} {...clean(pos)} />;
     case 'selectionLabel':
-      return <SelectionLabel text={o.text} cursor={o.cursor} durationInFrames={durationInFrames} {...clean(pos)} />;
+      return <SelectionLabel text={o.text} cursor={o.cursor} keepSelected={o.keepSelected} color={o.color} durationInFrames={durationInFrames} {...clean(pos)} />;
     case 'documentCover':
       return <DocumentCover image={o.image} label={o.label} {...clean(pos)} />;
     case 'logoBadge':
