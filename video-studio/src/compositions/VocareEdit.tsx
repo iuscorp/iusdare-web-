@@ -174,6 +174,7 @@ const SafeZones: React.FC = () => (
     <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: `${SAFE_ZONE.top * 100}%`, background: 'rgba(255,0,0,0.25)'}} />
     <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: `${SAFE_ZONE.bottom * 100}%`, background: 'rgba(255,0,0,0.25)'}} />
     <div style={{position: 'absolute', top: 0, bottom: 0, right: 0, width: `${SAFE_ZONE.right * 100}%`, background: 'rgba(255,0,0,0.18)'}} />
+    <div style={{position: 'absolute', top: 0, bottom: 0, left: 0, width: `${SAFE_ZONE.left * 100}%`, background: 'rgba(255,0,0,0.18)'}} />
   </AbsoluteFill>
 );
 

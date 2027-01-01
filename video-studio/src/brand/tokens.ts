@@ -122,9 +122,12 @@ export const AUDIO = {
 export const SAFE_ZONE = {
   // [REC] zonas seguras TikTok/Reels (UI de la plataforma)
   // Instagram Reels: ~220 px arriba (cabecera), ~420 px abajo (usuario, descripción, audio), ~130 px a la derecha (iconos)
+  // TikTok: ~190 px arriba (Siguiendo/Para ti), ~520 px abajo (usuario, descripción, sonido),
+  // ~290 px a la derecha (botones), ~100 px a la izquierda. Se usa la zona más estricta de ambas.
   top: 0.115,
-  bottom: 0.22,
-  right: 0.12,
+  bottom: 0.27,
+  right: 0.15,
+  left: 0.05,
 } as const;
 
 export const BRAND = {

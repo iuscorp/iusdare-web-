@@ -10,7 +10,7 @@
       "name": "Bitrate de video",
       "ok": true,
       "level": "ok",
-      "detail": "9.8 Mbps"
+      "detail": "9.9 Mbps"
     },
     {
       "name": "Espacio de color",
@@ -28,7 +28,7 @@
       "name": "Duración",
       "ok": true,
       "level": "ok",
-      "detail": "56.70 s (EDL 56.67 s)"
+      "detail": "54.30 s (EDL 54.25 s)"
     },
     {
       "name": "Fotogramas negros",
@@ -46,7 +46,7 @@
       "name": "True peak",
       "ok": true,
       "level": "ok",
-      "detail": "-1.4 dBFS"
+      "detail": "-1.5 dBFS"
     },
     {
       "name": "Silencios residuales (>0.6 s)",
@@ -64,57 +64,72 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 0 ms, p90 |43| ms, 179/185 palabras alineadas"
+      "detail": "mediana -75 ms, p90 |178| ms, 176/185 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": true,
       "level": "ok",
-      "detail": "6 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "9 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 179,
+    "matched": 176,
     "total": 185,
-    "medianOffset": 0,
-    "p90AbsOffset": 0.04299999999999926,
+    "medianOffset": -0.07500000000000284,
+    "p90AbsOffset": 0.17799999999999727,
     "mismatches": [
       {
-        "at": 3.297,
+        "at": 3.047,
         "caption": "cielo.",
         "heard": "mi siela."
       },
       {
-        "at": 14.4,
+        "at": 13.36,
         "caption": "del",
         "heard": "de Perú son"
       },
       {
-        "at": 18.015,
+        "at": 16.905,
         "caption": "te",
         "heard": "ni de las ganas"
       },
       {
-        "at": 52.1,
-        "caption": "playas",
-        "heard": "las plagas privadas."
+        "at": 18.645,
+        "caption": "ahí",
+        "heard": "sombrilla y 20"
       },
       {
-        "at": 54.125,
+        "at": 30.238,
+        "caption": "en",
+        "heard": "de alguien. un club"
+      },
+      {
+        "at": 50.502,
+        "caption": "Así",
+        "heard": "privadas. que,"
+      },
+      {
+        "at": 51.033,
+        "caption": "lo",
+        "heard": "que, ya no te habéis"
+      },
+      {
+        "at": 51.153,
+        "caption": "sabes,",
+        "heard": "ya no te habéis"
+      },
+      {
+        "at": 51.555,
         "caption": "sigue",
-        "heard": "siga Vocare"
-      },
-      {
-        "at": 54.345,
-        "caption": "a",
-        "heard": "siga Vocare Iuris"
+        "heard": "ya no te habéis ido a Vocare"
       }
     ]
   },
   "loudness": {
     "integratedLufs": -14.2,
-    "lra": 3.2,
-    "truePeakDb": -1.4
+    "lra": 3,
+    "truePeakDb": -1.5
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-21/video-21-preview.mp4"
 }

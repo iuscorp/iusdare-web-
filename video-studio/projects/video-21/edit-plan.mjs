@@ -28,6 +28,45 @@ const replaceRun = (first, n, words) => {
   e.captions.splice(i, n, ...words.map((w, k) => ({...run[0], text: w, start: r(t0 + k * d), end: r(t0 + (k + 1) * d)})));
 };
 
+// ── recorte de silencios: colas de cada plano ≤ 0,05 s y pausas internas ≥ 0,18 s fuera
+{
+  const L = JSON.parse(fs.readFileSync(path.join(dir, 'analysis', 'loudness-10ms.json'), 'utf8'));
+  const quiet = (t) => (L.db[Math.floor(t / L.hop)] ?? -99) < -42;
+  const PAD = 0.05, MIN_GAP = 0.18, step = L.hop;
+  const old = e.segments.map((s) => ({...s}));
+  const segs = [];
+  for (const s of old) {
+    let a = s.in, b = s.out;
+    while (a < b - 0.1 && quiet(a)) a += step;
+    while (b > a + 0.1 && quiet(b - step)) b -= step;
+    a = Math.max(s.in, a - PAD); b = Math.min(s.out, b + PAD);
+    let cur = a;
+    for (let t = a + PAD; t < b - PAD; ) {
+      if (quiet(t)) {
+        let u = t; while (u < b && quiet(u)) u += step;
+        if (u - t >= MIN_GAP && u < b - PAD) { if (t + PAD - cur >= 0.15) segs.push({...s, in: r(cur), out: r(t + PAD)}); cur = u - PAD; }
+        t = u;
+      } else t += step;
+    }
+    segs.push({...s, in: r(cur), out: r(b)});
+  }
+  segs.forEach((s, i) => { s.id = `s${String(i + 1).padStart(2, '0')}`; });
+  const toSrc = (t) => { let acc = 0; for (const s of old) { const d = s.out - s.in; if (t <= acc + d + 1e-6) return s.in + (t - acc); acc += d; } return old.at(-1).out; };
+  const toOut = (src) => { let acc = 0; for (const s of segs) { if (src < s.in) return acc; if (src <= s.out) return acc + (src - s.in); acc += s.out - s.in; } return acc; };
+  const before = old.reduce((x, s) => x + s.out - s.in, 0);
+  // cada palabra se asigna según su fuente (los segmentos antiguos pueden solaparse en fuente → usar el índice del plano)
+  const oldStarts = []; { let acc = 0; for (const s of old) { oldStarts.push(acc); acc += s.out - s.in; } }
+  const mapT = (t) => {
+    let k = oldStarts.findLastIndex((x) => x <= t + 1e-6); if (k < 0) k = 0;
+    const src = old[k].in + (t - oldStarts[k]);
+    let acc = 0; for (const s of segs) { if (s.id && s.note === old[k].note && src >= s.in - 1e-6 && src <= s.out + 1e-6) return acc + (src - s.in); acc += s.out - s.in; }
+    return toOut(src);
+  };
+  for (const c of e.captions) { c.start = r(mapT(c.start)); c.end = r(Math.max(c.start + 0.08, mapT(c.end))); }
+  e.segments = segs;
+  console.log(`  silencios: ${before.toFixed(2)} s → ${segs.reduce((x, s) => x + s.out - s.in, 0).toFixed(2)} s, ${old.length} → ${segs.length} planos`);
+}
+
 // ── subtítulos
 {
   const F = (fn) => { try { fn(); } catch (err) { console.warn('  regla omitida:', err.message); } };
@@ -88,11 +127,10 @@ for (const c of e.captions) c.emphasis = false;
 
 // Motions ARRIBA de la presentadora (entre el margen superior de IG y su cabeza), estilo selección con cursor.
 // Sin fotos ni sellos: nada sobre la cara.
-const L = (text, start, end, note) => add({type: 'selectionLabel', text, cursor: true, x: 0.47, y: 0.175, start: start - 0.05, end}, note);
+const L = (text, start, end, note) => add({type: 'selectionLabel', text, cursor: true, x: 0.45, y: 0.175, start: start - 0.05, end}, note);
 const se = S('Pero', S('residentes'));
 const leg = S('Según', S('Propietarios'));
 const cy = S('¿Y', S('metros'));
-L('«Solo para residentes»', S('Esa'), se - 0.03, 'cita');
 L('Ley 26856 · Art. 1\nBienes de uso público', leg, until('Todas'), 'ley de playas');
 L('Inalienables:\nno se venden', S('No', S('Todas.')), until('ni'), 'inalienables');
 L('Imprescriptibles:\nno se ganan\ncon el tiempo', S('ni'), until('No', S('sombrilla')), 'imprescriptibles');
