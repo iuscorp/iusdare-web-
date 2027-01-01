@@ -28,7 +28,7 @@
       "name": "Duración",
       "ok": true,
       "level": "ok",
-      "detail": "54.60 s (EDL 54.58 s)"
+      "detail": "54.90 s (EDL 54.83 s)"
     },
     {
       "name": "Fotogramas negros",
@@ -46,7 +46,7 @@
       "name": "True peak",
       "ok": true,
       "level": "ok",
-      "detail": "-1.5 dBFS"
+      "detail": "-1.4 dBFS"
     },
     {
       "name": "Silencios residuales (>0.6 s)",
@@ -64,20 +64,20 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 1 ms, p90 |69| ms, 172/185 palabras alineadas"
+      "detail": "mediana 3 ms, p90 |55| ms, 178/185 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": true,
       "level": "ok",
-      "detail": "13 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "7 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 172,
+    "matched": 178,
     "total": 185,
-    "medianOffset": 0.0010000000000012221,
-    "p90AbsOffset": 0.06899999999999906,
+    "medianOffset": 0.0030000000000001137,
+    "p90AbsOffset": 0.054999999999999716,
     "mismatches": [
       {
         "at": 3.217,
@@ -90,66 +90,36 @@
         "heard": "quién, ¿las juntas de"
       },
       {
-        "at": 11.742,
-        "caption": "legislación,",
-        "heard": "nuestra ley, las"
-      },
-      {
-        "at": 12.988,
+        "at": 13.248,
         "caption": "del",
-        "heard": "de Perú"
+        "heard": "de Perú son"
       },
       {
-        "at": 16.603,
+        "at": 16.863,
         "caption": "te",
         "heard": "ni de las ganas"
       },
       {
-        "at": 18.343,
+        "at": 18.603,
         "caption": "ahí",
         "heard": "sombrilla y 20"
       },
       {
-        "at": 45.27,
-        "caption": "frente",
-        "heard": "Fendalmar"
+        "at": 30.356,
+        "caption": "en",
+        "heard": "alguien. un club"
       },
       {
-        "at": 45.437,
-        "caption": "al",
-        "heard": "Fendalmar no"
-      },
-      {
-        "at": 45.603,
-        "caption": "mar",
-        "heard": "Fendalmar no incluye"
-      },
-      {
-        "at": 50.398,
-        "caption": "privadas.",
-        "heard": "playas. que"
-      },
-      {
-        "at": 50.901,
-        "caption": "Así",
-        "heard": "que ya"
-      },
-      {
-        "at": 52.043,
+        "at": 52.303,
         "caption": "sigue",
-        "heard": "siga Vocare"
-      },
-      {
-        "at": 52.263,
-        "caption": "a",
-        "heard": "siga Vocare Iuris"
+        "heard": "siga a Vocare"
       }
     ]
   },
   "loudness": {
     "integratedLufs": -14.2,
-    "lra": 3.1,
-    "truePeakDb": -1.5
+    "lra": 3.2,
+    "truePeakDb": -1.4
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-21/video-21-preview.mp4"
 }

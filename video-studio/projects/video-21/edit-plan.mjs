@@ -53,7 +53,7 @@ const replaceRun = (first, n, words) => {
     segs.push({...s, in: r(cur), out: r(b)});
   }
   // voz fuera de cámara («¿sí o no?» tras «legislación» y un murmullo antes de «Las playas»): fuera
-  const CUT = [[56.98, 57.45], [61.45, 62.08]];
+  const CUT = [[57.24, 57.45], [61.45, 62.08]];
   for (let i = segs.length - 1; i >= 0; i--) {
     const s = segs[i];
     for (const [c0, c1] of CUT) {
@@ -145,18 +145,12 @@ const L = (text, start, end, note) => add({type: 'selectionLabel', text, cursor:
 const se = S('Pero', S('residentes'));
 const leg = S('Según', S('Propietarios'));
 const cy = S('¿Y', S('metros'));
-L('Ley 26856 · Art. 1\nBienes de uso público', leg, until('Todas'), 'ley de playas');
-L('Inalienables:\nno se venden', S('No', S('Todas.')), until('ni'), 'inalienables');
-L('Imprescriptibles:\nno se ganan\ncon el tiempo', S('ni'), until('No', S('sombrilla')), 'imprescriptibles');
 const nr = S('No', S('sombrilla'));
 const pt = S('Pero', S('Asia'));
-L('Sí es privado:\ncasa, club\ny condominio', S('no', pt), until('Lo'), 'propiedad privada');
-L('Ley 26856 · Art. 4\nAcceso libre\ncada 1000 m', S('Lo'), cy - 0.03, 'acceso cada 1000 m');
 const g = S('Grábalo,');
-L('1 · Grábalo', g, until('anota'), 'paso 1');
-L('2 · Anota la ubicación', S('anota'), until('avisa'), 'paso 2');
-L('3 · Avisa a la municipalidad\ny a la SBN', S('avisa'), until('Comprar'), 'paso 3');
-L('Frente al mar ≠ la playa', S('Comprar'), until('Así'), 'frente al mar');
+const rel = (t0, ws) => ws.map((t) => r(t - t0 + 0.05));
+// pasos 1-2-3 como motion (línea de tiempo) arriba de la presentadora
+add({type: 'timeline', x: 0.5, y: 0.19, scale: 1.35, points: [{label: '1', sub: 'Grábalo'}, {label: '2', sub: 'Ubicación'}, {label: '3', sub: 'Muni y SBN'}], at: rel(g, [g + 0.05, S('anota'), S('avisa')]), start: g - 0.05, end: until('Comprar')}, 'qué hacer');
 const ac = S('Así');
 const cta = S('Así', S('mito'));
 for (const t of [se, leg, nr, pt, cy, ac, cta]) overlays.push({type: 'flash', opacity: 0.45, start: r(t - 0.02), end: r(t + 0.14), note: 'transición'});
@@ -168,7 +162,7 @@ e.overlays = overlays;
 
 // palabras rojas detrás del presentador
 {
-  const W = (syllables, start, end, note) => add({type: 'kineticWord', syllables, layout: 'rows', perRow: true, uppercase: true, color: '#E5252A', behindPerson: true, stepFrames: 4, y: syllables.length === 1 ? 0.2 : 0.15, start, end}, note);
+  const W = (syllables, start, end, note) => add({type: 'kineticWord', syllables, layout: 'rows', perRow: true, uppercase: true, color: '#E5252A', behindPerson: true, keepCaptions: true, stepFrames: 4, y: syllables.length === 1 ? 0.2 : 0.15, start, end}, note);
   W(['¿PLAYA', 'PRIVADA?'], 0.05, until('Te'), 'hook');
   W(['¿SEGÚN', 'QUIÉN?'], se, until('Según', S('Propietarios')), 'según quién');
   W(['EN 2022', '29 PLAYAS', '18 SIN ACCESO'], S('en', S('raro:')), until('Pero', S('Asia')), 'dato 2022');
@@ -186,6 +180,7 @@ e.overlays = overlays;
   const cues = [];
   e.overlays.forEach((o) => {
     if (o.type === 'flash') add('whoosh', o.start - 0.08, -20);
+    if (o.type === 'timeline') (o.at ?? []).forEach((t) => cues.push(o.start + Math.max(0, t)));
     if (o.type === 'selectionLabel') o.mode === 'type' ? add('type', o.start + 0.02, -20) : (add('click-soft', o.start + 0.1, -10), add('click', o.start + 0.68, -12));
     if (o.type === 'stepList') (o.at ?? []).forEach((t) => cues.push(o.start + Math.max(0, t)));
     if (o.type === 'lawCard') cues.push(o.start + 0.02);
@@ -201,6 +196,10 @@ e.overlays = overlays;
   e.sfx = fx.sort((a, b) => a.at - b.at);
 }
 
+// subtítulos siempre visibles: mientras hay palabras rojas o la línea de tiempo arriba, bajan al pecho (no tapan la cara)
+for (const c of e.captions) {
+  if (e.overlays.some((o) => (o.type === 'kineticWord' || o.type === 'timeline') && c.start < o.end && c.end > o.start)) c.y = 0.6;
+}
 e.colorPreset = 'none';
 fs.writeFileSync(path.join(dir, 'edl.json'), JSON.stringify(e, null, 2));
 console.log(`✓ plan: ${e.overlays.length} recursos, ${e.sfx.length} sfx`);

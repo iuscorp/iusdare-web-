@@ -61,6 +61,8 @@ const base = {
   behindPerson: z.boolean().optional(),
   /** oculta los subtítulos mientras se ve (el recurso ya dice lo mismo y ocupa su franja) */
   hideCaptions: z.boolean().optional(),
+  /** mantiene los subtítulos aunque el recurso normalmente los oculte (p. ej. kineticWord) */
+  keepCaptions: z.boolean().optional(),
 };
 
 export const overlaySchema = z.discriminatedUnion('type', [

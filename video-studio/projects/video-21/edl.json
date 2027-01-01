@@ -95,7 +95,7 @@
     {
       "id": "s10",
       "in": 55.792,
-      "out": 56.98,
+      "out": 57.24,
       "role": "context",
       "framing": "subtleIn",
       "move": "slowPush",
@@ -404,73 +404,85 @@
       "text": "¿Tu",
       "start": 0,
       "end": 0.225,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "casa",
       "start": 0.225,
       "end": 0.385,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "de",
       "start": 0.385,
       "end": 0.585,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "playa",
       "start": 0.585,
       "end": 1.005,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "es",
       "start": 1.005,
       "end": 1.145,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "privada?",
       "start": 1.145,
       "end": 1.75,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "Pero",
       "start": 1.767,
       "end": 1.957,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "la",
       "start": 1.957,
       "end": 2.337,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "playa",
       "start": 2.337,
       "end": 2.757,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "no,",
       "start": 2.757,
       "end": 3.045,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "mi",
       "start": 3.097,
       "end": 3.217,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "cielo.",
       "start": 3.217,
       "end": 3.628,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "Te",
@@ -584,61 +596,71 @@
       "text": "Pero",
       "start": 8.52,
       "end": 8.83,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "¿según",
       "start": 8.83,
       "end": 9.07,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "quien",
       "start": 9.07,
       "end": 9.462,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "¿La",
       "start": 9.463,
       "end": 9.608,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "Junta",
       "start": 9.608,
       "end": 9.848,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "de",
       "start": 9.848,
       "end": 9.968,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "Propietarios",
       "start": 9.908,
       "end": 10.388,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "o",
       "start": 10.388,
       "end": 10.548,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "la",
       "start": 10.548,
       "end": 10.668,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "ley?",
       "start": 10.668,
       "end": 11.043,
-      "emphasis": false
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "Según",
@@ -655,859 +677,914 @@
     {
       "text": "legislación,",
       "start": 11.742,
-      "end": 12.233,
+      "end": 12.493,
       "emphasis": false
     },
     {
       "text": "las",
-      "start": 12.233,
-      "end": 12.408,
+      "start": 12.493,
+      "end": 12.668,
       "emphasis": false
     },
     {
       "text": "playas",
-      "start": 12.408,
-      "end": 12.988,
+      "start": 12.668,
+      "end": 13.248,
       "emphasis": false
     },
     {
       "text": "del",
-      "start": 12.988,
-      "end": 13.108,
+      "start": 13.248,
+      "end": 13.368,
       "emphasis": false
     },
     {
       "text": "Perú",
-      "start": 13.068,
-      "end": 13.408,
-      "emphasis": false
-    },
-    {
-      "text": "son",
-      "start": 13.408,
+      "start": 13.328,
       "end": 13.668,
       "emphasis": false
     },
     {
-      "text": "bienes",
+      "text": "son",
       "start": 13.668,
-      "end": 14.171,
+      "end": 13.928,
+      "emphasis": false
+    },
+    {
+      "text": "bienes",
+      "start": 13.928,
+      "end": 14.431,
       "emphasis": false
     },
     {
       "text": "de",
-      "start": 14.188,
-      "end": 14.308,
+      "start": 14.448,
+      "end": 14.568,
       "emphasis": false
     },
     {
       "text": "uso",
-      "start": 14.288,
-      "end": 14.468,
+      "start": 14.548,
+      "end": 14.728,
       "emphasis": false
     },
     {
       "text": "público.",
-      "start": 14.468,
-      "end": 15.088,
+      "start": 14.728,
+      "end": 15.348,
       "emphasis": false
     },
     {
       "text": "Todas.",
-      "start": 15.105,
-      "end": 15.463,
-      "emphasis": false
+      "start": 15.365,
+      "end": 15.723,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "No",
-      "start": 15.471,
-      "end": 15.611,
+      "start": 15.731,
+      "end": 15.871,
       "emphasis": false
     },
     {
       "text": "se",
-      "start": 15.611,
-      "end": 15.771,
+      "start": 15.871,
+      "end": 16.031,
       "emphasis": false
     },
     {
       "text": "compran,",
-      "start": 15.771,
-      "end": 16.421,
+      "start": 16.031,
+      "end": 16.681,
       "emphasis": false
     },
     {
       "text": "ni",
-      "start": 16.413,
-      "end": 16.603,
+      "start": 16.673,
+      "end": 16.863,
       "emphasis": false
     },
     {
       "text": "te",
-      "start": 16.603,
-      "end": 16.803,
+      "start": 16.863,
+      "end": 17.063,
       "emphasis": false
     },
     {
       "text": "las",
-      "start": 16.803,
-      "end": 16.943,
+      "start": 17.063,
+      "end": 17.203,
       "emphasis": false
     },
     {
       "text": "ganas",
-      "start": 16.943,
-      "end": 17.283,
+      "start": 17.203,
+      "end": 17.543,
       "emphasis": false
     },
     {
       "text": "por",
-      "start": 17.283,
-      "end": 17.423,
+      "start": 17.543,
+      "end": 17.683,
       "emphasis": false
     },
     {
       "text": "poner",
-      "start": 17.423,
-      "end": 17.743,
+      "start": 17.683,
+      "end": 18.003,
       "emphasis": false
     },
     {
       "text": "tu",
-      "start": 17.743,
-      "end": 17.923,
+      "start": 18.003,
+      "end": 18.183,
       "emphasis": false
     },
     {
       "text": "sombrilla",
-      "start": 17.923,
-      "end": 18.343,
+      "start": 18.183,
+      "end": 18.603,
       "emphasis": false
     },
     {
       "text": "ahí",
-      "start": 18.343,
-      "end": 18.463,
+      "start": 18.603,
+      "end": 18.723,
       "emphasis": false
     },
     {
       "text": "20",
-      "start": 18.463,
-      "end": 18.803,
+      "start": 18.723,
+      "end": 19.063,
       "emphasis": false
     },
     {
       "text": "veranos",
-      "start": 18.803,
-      "end": 19.296,
+      "start": 19.063,
+      "end": 19.556,
       "emphasis": false
     },
     {
       "text": "seguidos.",
-      "start": 19.283,
-      "end": 19.838,
+      "start": 19.543,
+      "end": 20.098,
       "emphasis": false
     },
     {
       "text": "No",
-      "start": 19.838,
-      "end": 19.998,
+      "start": 20.098,
+      "end": 20.258,
       "emphasis": false
     },
     {
       "text": "es",
-      "start": 19.998,
-      "end": 20.118,
+      "start": 20.258,
+      "end": 20.378,
       "emphasis": false
     },
     {
       "text": "raro:",
-      "start": 20.098,
-      "end": 20.505,
+      "start": 20.358,
+      "end": 20.765,
       "emphasis": false
     },
     {
       "text": "en",
-      "start": 20.505,
-      "end": 20.665,
-      "emphasis": false
+      "start": 20.765,
+      "end": 20.925,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "2022",
-      "start": 20.665,
-      "end": 21.63,
-      "emphasis": false
+      "start": 20.925,
+      "end": 21.89,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "Supervisaron",
-      "start": 21.63,
-      "end": 22.3,
-      "emphasis": false
+      "start": 21.89,
+      "end": 22.56,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "29",
-      "start": 22.3,
-      "end": 22.99,
-      "emphasis": false
+      "start": 22.56,
+      "end": 23.25,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "playas",
-      "start": 22.99,
-      "end": 23.706,
-      "emphasis": false
+      "start": 23.25,
+      "end": 23.966,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "solo",
-      "start": 23.691,
-      "end": 23.901,
-      "emphasis": false
+      "start": 23.951,
+      "end": 24.161,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "en",
-      "start": 23.901,
-      "end": 24.121,
-      "emphasis": false
+      "start": 24.161,
+      "end": 24.381,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "Asia",
-      "start": 24.121,
-      "end": 24.54,
-      "emphasis": false
+      "start": 24.381,
+      "end": 24.8,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "y",
-      "start": 24.531,
-      "end": 24.651,
-      "emphasis": false
+      "start": 24.791,
+      "end": 24.911,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "18",
-      "start": 24.641,
-      "end": 25.161,
-      "emphasis": false
+      "start": 24.901,
+      "end": 25.421,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "no",
-      "start": 25.161,
-      "end": 25.661,
-      "emphasis": false
+      "start": 25.421,
+      "end": 25.921,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "permitían",
-      "start": 25.661,
-      "end": 26.181,
-      "emphasis": false
+      "start": 25.921,
+      "end": 26.441,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "el",
-      "start": 26.181,
-      "end": 26.341,
-      "emphasis": false
+      "start": 26.441,
+      "end": 26.601,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "libre",
-      "start": 26.341,
-      "end": 26.461,
-      "emphasis": false
+      "start": 26.601,
+      "end": 26.721,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "acceso.",
-      "start": 26.441,
-      "end": 26.831,
-      "emphasis": false
+      "start": 26.701,
+      "end": 27.091,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "Pero",
-      "start": 26.834,
-      "end": 27.224,
+      "start": 27.094,
+      "end": 27.484,
       "emphasis": false
     },
     {
       "text": "tampoco",
-      "start": 27.224,
-      "end": 27.431,
+      "start": 27.484,
+      "end": 27.691,
       "emphasis": false
     },
     {
       "text": "se",
-      "start": 27.431,
-      "end": 27.611,
+      "start": 27.691,
+      "end": 27.871,
       "emphasis": false
     },
     {
       "text": "emocionen:",
-      "start": 27.611,
-      "end": 28.056,
+      "start": 27.871,
+      "end": 28.316,
       "emphasis": false
     },
     {
       "text": "no",
-      "start": 28.111,
-      "end": 28.231,
+      "start": 28.371,
+      "end": 28.491,
       "emphasis": false
     },
     {
       "text": "te",
-      "start": 28.211,
-      "end": 28.371,
+      "start": 28.471,
+      "end": 28.631,
       "emphasis": false
     },
     {
       "text": "puedes",
-      "start": 28.371,
-      "end": 28.651,
+      "start": 28.631,
+      "end": 28.911,
       "emphasis": false
     },
     {
       "text": "meter",
-      "start": 28.651,
-      "end": 29.021,
+      "start": 28.911,
+      "end": 29.281,
       "emphasis": false
     },
     {
       "text": "en",
-      "start": 29.021,
-      "end": 29.261,
+      "start": 29.281,
+      "end": 29.521,
       "emphasis": false
     },
     {
       "text": "la",
-      "start": 29.261,
-      "end": 29.381,
+      "start": 29.521,
+      "end": 29.641,
       "emphasis": false
     },
     {
       "text": "casa",
-      "start": 29.361,
-      "end": 29.581,
+      "start": 29.621,
+      "end": 29.841,
       "emphasis": false
     },
     {
       "text": "de",
-      "start": 29.581,
-      "end": 29.761,
+      "start": 29.841,
+      "end": 30.021,
       "emphasis": false
     },
     {
       "text": "alguien,",
-      "start": 29.761,
-      "end": 30.113,
+      "start": 30.021,
+      "end": 30.373,
       "emphasis": false
     },
     {
       "text": "en",
-      "start": 30.096,
-      "end": 30.216,
+      "start": 30.356,
+      "end": 30.476,
       "emphasis": false
     },
     {
       "text": "un",
-      "start": 30.206,
-      "end": 30.346,
+      "start": 30.466,
+      "end": 30.606,
       "emphasis": false
     },
     {
       "text": "club",
-      "start": 30.346,
-      "end": 30.646,
+      "start": 30.606,
+      "end": 30.906,
       "emphasis": false
     },
     {
       "text": "y",
-      "start": 30.646,
-      "end": 30.804,
+      "start": 30.906,
+      "end": 31.064,
       "emphasis": false
     },
     {
       "text": "mucho",
-      "start": 30.923,
-      "end": 31.143,
-      "emphasis": false
-    },
-    {
-      "text": "menos",
-      "start": 31.143,
+      "start": 31.183,
       "end": 31.403,
       "emphasis": false
     },
     {
-      "text": "en",
+      "text": "menos",
       "start": 31.403,
-      "end": 31.603,
+      "end": 31.663,
+      "emphasis": false
+    },
+    {
+      "text": "en",
+      "start": 31.663,
+      "end": 31.863,
       "emphasis": false
     },
     {
       "text": "un",
-      "start": 31.603,
-      "end": 31.723,
+      "start": 31.863,
+      "end": 31.983,
       "emphasis": false
     },
     {
       "text": "condominio.",
-      "start": 31.703,
-      "end": 32.336,
+      "start": 31.963,
+      "end": 32.596,
       "emphasis": false
     },
     {
       "text": "Lo",
-      "start": 32.336,
-      "end": 32.453,
+      "start": 32.596,
+      "end": 32.713,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 32.433,
-      "end": 32.573,
+      "start": 32.693,
+      "end": 32.833,
       "emphasis": false
     },
     {
       "text": "sí",
-      "start": 32.573,
-      "end": 32.813,
+      "start": 32.833,
+      "end": 33.073,
       "emphasis": false
     },
     {
       "text": "debe",
-      "start": 32.813,
-      "end": 33.033,
+      "start": 33.073,
+      "end": 33.293,
       "emphasis": false
     },
     {
       "text": "haber",
-      "start": 33.033,
-      "end": 33.416,
+      "start": 33.293,
+      "end": 33.676,
       "emphasis": false
     },
     {
       "text": "es",
-      "start": 33.425,
-      "end": 33.791,
+      "start": 33.685,
+      "end": 34.051,
       "emphasis": false
     },
     {
       "text": "una",
-      "start": 33.803,
-      "end": 34.033,
+      "start": 34.063,
+      "end": 34.293,
       "emphasis": false
     },
     {
       "text": "vía",
-      "start": 34.033,
-      "end": 34.353,
+      "start": 34.293,
+      "end": 34.613,
       "emphasis": false
     },
     {
       "text": "de",
-      "start": 34.353,
-      "end": 34.473,
+      "start": 34.613,
+      "end": 34.733,
       "emphasis": false
     },
     {
       "text": "libre",
-      "start": 34.473,
-      "end": 34.653,
+      "start": 34.733,
+      "end": 34.913,
       "emphasis": false
     },
     {
       "text": "acceso",
-      "start": 34.653,
-      "end": 35,
+      "start": 34.913,
+      "end": 35.26,
       "emphasis": false
     },
     {
       "text": "al",
-      "start": 34.983,
-      "end": 35.173,
+      "start": 35.243,
+      "end": 35.433,
       "emphasis": false
     },
     {
       "text": "menos",
-      "start": 35.173,
-      "end": 35.413,
+      "start": 35.433,
+      "end": 35.673,
       "emphasis": false
     },
     {
       "text": "cada",
-      "start": 35.413,
-      "end": 35.793,
+      "start": 35.673,
+      "end": 36.053,
       "emphasis": false
     },
     {
       "text": "mil",
-      "start": 35.793,
-      "end": 36.033,
+      "start": 36.053,
+      "end": 36.293,
       "emphasis": false
     },
     {
       "text": "metros.",
-      "start": 36.033,
-      "end": 36.416,
-      "emphasis": false
+      "start": 36.293,
+      "end": 36.676,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "¿Y",
-      "start": 36.4,
-      "end": 36.53,
-      "emphasis": false
+      "start": 36.66,
+      "end": 36.79,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "si",
-      "start": 36.53,
-      "end": 36.79,
-      "emphasis": false
+      "start": 36.79,
+      "end": 37.05,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "te",
-      "start": 36.79,
-      "end": 37.17,
-      "emphasis": false
+      "start": 37.05,
+      "end": 37.43,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "cierran",
-      "start": 37.17,
-      "end": 37.51,
-      "emphasis": false
+      "start": 37.43,
+      "end": 37.77,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "el",
-      "start": 37.51,
-      "end": 37.63,
-      "emphasis": false
+      "start": 37.77,
+      "end": 37.89,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "paso?",
-      "start": 37.57,
-      "end": 37.875,
-      "emphasis": false
+      "start": 37.83,
+      "end": 38.135,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "Grábalo,",
-      "start": 37.875,
-      "end": 38.416,
-      "emphasis": false
+      "start": 38.135,
+      "end": 38.676,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "anota",
-      "start": 38.5,
-      "end": 38.72,
-      "emphasis": false
+      "start": 38.76,
+      "end": 38.98,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "la",
-      "start": 38.72,
-      "end": 38.84,
-      "emphasis": false
+      "start": 38.98,
+      "end": 39.1,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "ubicación",
-      "start": 38.84,
-      "end": 39.26,
-      "emphasis": false
+      "start": 39.1,
+      "end": 39.52,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "y",
-      "start": 39.26,
-      "end": 39.416,
-      "emphasis": false
+      "start": 39.52,
+      "end": 39.676,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "avisa",
-      "start": 39.533,
-      "end": 40.013,
-      "emphasis": false
+      "start": 39.793,
+      "end": 40.273,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "a",
-      "start": 40.013,
-      "end": 40.333,
-      "emphasis": false
+      "start": 40.273,
+      "end": 40.593,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "la",
-      "start": 40.333,
-      "end": 40.453,
-      "emphasis": false
+      "start": 40.593,
+      "end": 40.713,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "municipalidad",
-      "start": 40.433,
-      "end": 41.166,
-      "emphasis": false
+      "start": 40.693,
+      "end": 41.426,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "y",
-      "start": 41.158,
-      "end": 41.278,
-      "emphasis": false
+      "start": 41.418,
+      "end": 41.538,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "a",
-      "start": 41.268,
-      "end": 41.388,
-      "emphasis": false
+      "start": 41.528,
+      "end": 41.648,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "la",
-      "start": 41.368,
-      "end": 41.488,
-      "emphasis": false
+      "start": 41.628,
+      "end": 41.748,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "Superintendencia",
-      "start": 41.488,
-      "end": 42.368,
-      "emphasis": false
+      "start": 41.748,
+      "end": 42.628,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "de",
-      "start": 42.368,
-      "end": 42.488,
-      "emphasis": false
+      "start": 42.628,
+      "end": 42.748,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "Bienes",
-      "start": 42.488,
-      "end": 42.788,
-      "emphasis": false
+      "start": 42.748,
+      "end": 43.048,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "Nacionales,",
-      "start": 42.788,
-      "end": 43.416,
-      "emphasis": false
+      "start": 43.048,
+      "end": 43.676,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "Quién",
-      "start": 43.419,
-      "end": 43.645,
-      "emphasis": false
+      "start": 43.679,
+      "end": 43.905,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "supervisa",
-      "start": 43.645,
-      "end": 44.265,
-      "emphasis": false
+      "start": 43.905,
+      "end": 44.525,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "las",
-      "start": 44.265,
-      "end": 44.425,
-      "emphasis": false
+      "start": 44.525,
+      "end": 44.685,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "playas.",
-      "start": 44.425,
-      "end": 44.793,
-      "emphasis": false
+      "start": 44.685,
+      "end": 45.053,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "Comprar",
-      "start": 44.86,
-      "end": 45.27,
+      "start": 45.12,
+      "end": 45.53,
       "emphasis": false
     },
     {
       "text": "frente",
-      "start": 45.27,
-      "end": 45.437,
+      "start": 45.53,
+      "end": 45.697,
       "emphasis": false
     },
     {
       "text": "al",
-      "start": 45.437,
-      "end": 45.603,
+      "start": 45.697,
+      "end": 45.863,
       "emphasis": false
     },
     {
       "text": "mar",
-      "start": 45.603,
-      "end": 45.77,
+      "start": 45.863,
+      "end": 46.03,
       "emphasis": false
     },
     {
       "text": "no",
-      "start": 45.77,
-      "end": 46.01,
+      "start": 46.03,
+      "end": 46.27,
       "emphasis": false
     },
     {
       "text": "incluye",
-      "start": 46.01,
-      "end": 46.47,
+      "start": 46.27,
+      "end": 46.73,
       "emphasis": false
     },
     {
       "text": "la",
-      "start": 46.47,
-      "end": 46.59,
+      "start": 46.73,
+      "end": 46.85,
       "emphasis": false
     },
     {
       "text": "playa.",
-      "start": 46.59,
-      "end": 47.043,
+      "start": 46.85,
+      "end": 47.303,
       "emphasis": false
     },
     {
       "text": "Así",
-      "start": 47.068,
-      "end": 47.258,
-      "emphasis": false
+      "start": 47.328,
+      "end": 47.518,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "que",
-      "start": 47.258,
-      "end": 47.478,
-      "emphasis": false
+      "start": 47.518,
+      "end": 47.738,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "es",
-      "start": 47.478,
-      "end": 47.838,
-      "emphasis": false
+      "start": 47.738,
+      "end": 48.098,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "un",
-      "start": 47.838,
-      "end": 48.138,
-      "emphasis": false
+      "start": 48.098,
+      "end": 48.398,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "mito",
-      "start": 48.138,
-      "end": 48.538,
-      "emphasis": false
+      "start": 48.398,
+      "end": 48.798,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "que",
-      "start": 48.538,
-      "end": 48.738,
-      "emphasis": false
+      "start": 48.798,
+      "end": 48.998,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "existan",
-      "start": 48.738,
-      "end": 49.098,
-      "emphasis": false
+      "start": 48.998,
+      "end": 49.358,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "en",
-      "start": 49.098,
-      "end": 49.358,
-      "emphasis": false
+      "start": 49.358,
+      "end": 49.618,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "Perú",
-      "start": 49.358,
-      "end": 49.751,
-      "emphasis": false
+      "start": 49.618,
+      "end": 50.011,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "las",
-      "start": 49.738,
-      "end": 50.018,
-      "emphasis": false
+      "start": 49.998,
+      "end": 50.278,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "playas",
-      "start": 50.018,
-      "end": 50.398,
-      "emphasis": false
+      "start": 50.278,
+      "end": 50.658,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "privadas.",
-      "start": 50.398,
-      "end": 50.918,
-      "emphasis": false
+      "start": 50.658,
+      "end": 51.178,
+      "emphasis": false,
+      "y": 0.6
     },
     {
       "text": "Así",
-      "start": 50.901,
-      "end": 51.051,
-      "emphasis": false
-    },
-    {
-      "text": "que",
-      "start": 51.051,
+      "start": 51.161,
       "end": 51.311,
       "emphasis": false
     },
     {
-      "text": "ya",
+      "text": "que",
       "start": 51.311,
-      "end": 51.451,
-      "emphasis": false
-    },
-    {
-      "text": "lo",
-      "start": 51.451,
       "end": 51.571,
       "emphasis": false
     },
     {
-      "text": "sabes,",
+      "text": "ya",
       "start": 51.571,
-      "end": 51.96,
+      "end": 51.711,
+      "emphasis": false
+    },
+    {
+      "text": "lo",
+      "start": 51.711,
+      "end": 51.831,
+      "emphasis": false
+    },
+    {
+      "text": "sabes,",
+      "start": 51.831,
+      "end": 52.22,
       "emphasis": false
     },
     {
       "text": "sigue",
-      "start": 52.043,
-      "end": 52.263,
-      "emphasis": false
-    },
-    {
-      "text": "a",
-      "start": 52.263,
-      "end": 52.383,
-      "emphasis": false
-    },
-    {
-      "text": "Vocare",
-      "start": 52.313,
+      "start": 52.303,
       "end": 52.523,
       "emphasis": false
     },
     {
-      "text": "Iuris",
+      "text": "a",
       "start": 52.523,
-      "end": 52.823,
+      "end": 52.643,
+      "emphasis": false
+    },
+    {
+      "text": "Vocare",
+      "start": 52.573,
+      "end": 52.783,
+      "emphasis": false
+    },
+    {
+      "text": "Iuris",
+      "start": 52.783,
+      "end": 53.083,
       "emphasis": false
     },
     {
       "text": "para",
-      "start": 52.823,
-      "end": 53.043,
+      "start": 53.083,
+      "end": 53.303,
       "emphasis": false
     },
     {
       "text": "conocer",
-      "start": 53.043,
-      "end": 53.363,
+      "start": 53.303,
+      "end": 53.623,
       "emphasis": false
     },
     {
       "text": "más",
-      "start": 53.363,
-      "end": 53.763,
+      "start": 53.623,
+      "end": 54.023,
       "emphasis": false
     },
     {
       "text": "sobre",
-      "start": 53.763,
-      "end": 53.983,
+      "start": 54.023,
+      "end": 54.243,
       "emphasis": false
     },
     {
       "text": "tus",
-      "start": 53.983,
-      "end": 54.143,
+      "start": 54.243,
+      "end": 54.403,
       "emphasis": false
     },
     {
       "text": "derechos.",
-      "start": 54.143,
-      "end": 54.585,
+      "start": 54.403,
+      "end": 54.845,
       "emphasis": false
     }
   ],
@@ -1520,19 +1597,6 @@
       "note": "transición"
     },
     {
-      "type": "selectionLabel",
-      "text": "Ley 26856 · Art. 1\nBienes de uso público",
-      "cursor": true,
-      "mode": "type",
-      "color": "#FFE61B",
-      "hideCaptions": true,
-      "x": 0.5,
-      "y": 0.2,
-      "start": 11.002,
-      "end": 15.075,
-      "note": "ley de playas"
-    },
-    {
       "type": "flash",
       "opacity": 0.45,
       "start": 11.032,
@@ -1540,142 +1604,66 @@
       "note": "transición"
     },
     {
-      "type": "selectionLabel",
-      "text": "Inalienables:\nno se venden",
-      "cursor": true,
-      "mode": "drag",
-      "color": "#FFE61B",
-      "hideCaptions": true,
-      "x": 0.5,
-      "y": 0.2,
-      "start": 15.421,
-      "end": 16.383,
-      "note": "inalienables"
-    },
-    {
-      "type": "selectionLabel",
-      "text": "Imprescriptibles:\nno se ganan\ncon el tiempo",
-      "cursor": true,
-      "mode": "type",
-      "color": "#FFE61B",
-      "hideCaptions": true,
-      "x": 0.5,
-      "y": 0.2,
-      "start": 16.363,
-      "end": 19.808,
-      "note": "imprescriptibles"
-    },
-    {
       "type": "flash",
       "opacity": 0.45,
-      "start": 19.818,
-      "end": 19.978,
+      "start": 20.078,
+      "end": 20.238,
       "note": "transición"
     },
     {
       "type": "flash",
       "opacity": 0.45,
-      "start": 26.814,
-      "end": 26.974,
-      "note": "transición"
-    },
-    {
-      "type": "selectionLabel",
-      "text": "Sí es privado:\ncasa, club\ny condominio",
-      "cursor": true,
-      "mode": "drag",
-      "color": "#FFE61B",
-      "hideCaptions": true,
-      "x": 0.5,
-      "y": 0.2,
-      "start": 28.061,
-      "end": 32.306,
-      "note": "propiedad privada"
-    },
-    {
-      "type": "selectionLabel",
-      "text": "Ley 26856 · Art. 4\nAcceso libre\ncada 1000 m",
-      "cursor": true,
-      "mode": "type",
-      "color": "#FFE61B",
-      "hideCaptions": true,
-      "x": 0.5,
-      "y": 0.2,
-      "start": 32.286,
-      "end": 36.37,
-      "note": "acceso cada 1000 m"
-    },
-    {
-      "type": "flash",
-      "opacity": 0.45,
-      "start": 36.38,
-      "end": 36.54,
-      "note": "transición"
-    },
-    {
-      "type": "selectionLabel",
-      "text": "1 · Grábalo",
-      "cursor": true,
-      "mode": "drag",
-      "color": "#FFE61B",
-      "hideCaptions": true,
-      "x": 0.5,
-      "y": 0.2,
-      "start": 37.825,
-      "end": 38.47,
-      "note": "paso 1"
-    },
-    {
-      "type": "selectionLabel",
-      "text": "2 · Anota la ubicación",
-      "cursor": true,
-      "mode": "type",
-      "color": "#FFE61B",
-      "hideCaptions": true,
-      "x": 0.5,
-      "y": 0.2,
-      "start": 38.45,
-      "end": 39.503,
-      "note": "paso 2"
-    },
-    {
-      "type": "selectionLabel",
-      "text": "3 · Avisa a la municipalidad\ny a la SBN",
-      "cursor": true,
-      "mode": "drag",
-      "color": "#FFE61B",
-      "hideCaptions": true,
-      "x": 0.5,
-      "y": 0.2,
-      "start": 39.483,
-      "end": 44.83,
-      "note": "paso 3"
-    },
-    {
-      "type": "selectionLabel",
-      "text": "Frente al mar ≠ la playa",
-      "cursor": true,
-      "mode": "type",
-      "color": "#FFE61B",
-      "hideCaptions": true,
-      "x": 0.5,
-      "y": 0.2,
-      "start": 44.81,
-      "end": 47.038,
-      "note": "frente al mar"
-    },
-    {
-      "type": "flash",
-      "opacity": 0.45,
-      "start": 47.048,
-      "end": 47.208,
+      "start": 27.074,
+      "end": 27.234,
       "note": "transición"
     },
     {
       "type": "flash",
       "opacity": 0.45,
-      "start": 50.881,
-      "end": 51.041,
+      "start": 36.64,
+      "end": 36.8,
+      "note": "transición"
+    },
+    {
+      "type": "timeline",
+      "x": 0.5,
+      "y": 0.19,
+      "scale": 1.35,
+      "points": [
+        {
+          "label": "1",
+          "sub": "Grábalo"
+        },
+        {
+          "label": "2",
+          "sub": "Ubicación"
+        },
+        {
+          "label": "3",
+          "sub": "Muni y SBN"
+        }
+      ],
+      "at": [
+        0.1,
+        0.675,
+        1.708
+      ],
+      "start": 38.085,
+      "end": 45.09,
+      "note": "qué hacer"
+    },
+    {
+      "type": "flash",
+      "opacity": 0.45,
+      "start": 47.308,
+      "end": 47.468,
+      "note": "transición"
+    },
+    {
+      "type": "flash",
+      "opacity": 0.45,
+      "start": 51.141,
+      "end": 51.301,
       "note": "transición"
     },
     {
@@ -1689,6 +1677,7 @@
       "uppercase": true,
       "color": "#E5252A",
       "behindPerson": true,
+      "keepCaptions": true,
       "stepFrames": 4,
       "y": 0.15,
       "start": 0.05,
@@ -1706,6 +1695,7 @@
       "uppercase": true,
       "color": "#E5252A",
       "behindPerson": true,
+      "keepCaptions": true,
       "stepFrames": 4,
       "y": 0.15,
       "start": 8.52,
@@ -1724,10 +1714,11 @@
       "uppercase": true,
       "color": "#E5252A",
       "behindPerson": true,
+      "keepCaptions": true,
       "stepFrames": 4,
       "y": 0.15,
-      "start": 20.505,
-      "end": 26.804,
+      "start": 20.765,
+      "end": 27.064,
       "note": "dato 2022"
     },
     {
@@ -1740,10 +1731,11 @@
       "uppercase": true,
       "color": "#E5252A",
       "behindPerson": true,
+      "keepCaptions": true,
       "stepFrames": 4,
       "y": 0.2,
-      "start": 15.105,
-      "end": 15.441,
+      "start": 15.365,
+      "end": 15.701,
       "note": "todas"
     },
     {
@@ -1757,10 +1749,11 @@
       "uppercase": true,
       "color": "#E5252A",
       "behindPerson": true,
+      "keepCaptions": true,
       "stepFrames": 4,
       "y": 0.15,
-      "start": 36.4,
-      "end": 37.845,
+      "start": 36.66,
+      "end": 38.105,
       "note": "te cierran el paso"
     },
     {
@@ -1775,10 +1768,11 @@
       "uppercase": true,
       "color": "#E5252A",
       "behindPerson": true,
+      "keepCaptions": true,
       "stepFrames": 4,
       "y": 0.15,
-      "start": 47.068,
-      "end": 50.871,
+      "start": 47.328,
+      "end": 51.131,
       "note": "cierre"
     }
   ],
@@ -1814,148 +1808,98 @@
       "volumeDb": -20
     },
     {
-      "name": "type",
-      "at": 11.022,
-      "volumeDb": -20
-    },
-    {
       "name": "ding",
-      "at": 14.368,
+      "at": 14.628,
       "volumeDb": -20
     },
     {
       "name": "whoosh",
-      "at": 15.045,
+      "at": 15.305,
       "volumeDb": -18
     },
     {
       "name": "hit",
-      "at": 15.205,
+      "at": 15.465,
       "volumeDb": -22
     },
     {
-      "name": "click-soft",
-      "at": 15.521,
-      "volumeDb": -10
-    },
-    {
-      "name": "click",
-      "at": 16.101,
-      "volumeDb": -12
-    },
-    {
-      "name": "type",
-      "at": 16.383,
+      "name": "whoosh",
+      "at": 19.998,
       "volumeDb": -20
     },
     {
       "name": "whoosh",
-      "at": 19.738,
-      "volumeDb": -20
-    },
-    {
-      "name": "whoosh",
-      "at": 20.445,
+      "at": 20.705,
       "volumeDb": -18
     },
     {
       "name": "hit",
-      "at": 20.605,
+      "at": 20.865,
       "volumeDb": -22
     },
     {
       "name": "whoosh",
-      "at": 26.734,
-      "volumeDb": -20
-    },
-    {
-      "name": "click-soft",
-      "at": 28.161,
-      "volumeDb": -10
-    },
-    {
-      "name": "click",
-      "at": 28.741,
-      "volumeDb": -12
-    },
-    {
-      "name": "type",
-      "at": 32.306,
+      "at": 26.994,
       "volumeDb": -20
     },
     {
       "name": "whoosh",
-      "at": 36.3,
+      "at": 36.56,
       "volumeDb": -20
     },
     {
       "name": "whoosh",
-      "at": 36.34,
+      "at": 36.6,
       "volumeDb": -18
     },
     {
       "name": "hit",
-      "at": 36.5,
+      "at": 36.76,
       "volumeDb": -22
     },
     {
-      "name": "click-soft",
-      "at": 37.925,
-      "volumeDb": -10
+      "name": "click",
+      "at": 38.185,
+      "volumeDb": -12
     },
     {
-      "name": "type",
-      "at": 38.47,
+      "name": "shutter",
+      "at": 38.79,
       "volumeDb": -20
     },
     {
       "name": "click",
-      "at": 38.505,
+      "at": 39.793,
       "volumeDb": -12
-    },
-    {
-      "name": "click-soft",
-      "at": 39.583,
-      "volumeDb": -10
-    },
-    {
-      "name": "click",
-      "at": 40.163,
-      "volumeDb": -12
-    },
-    {
-      "name": "type",
-      "at": 44.83,
-      "volumeDb": -20
     },
     {
       "name": "riser",
-      "at": 46.468,
+      "at": 46.728,
       "volumeDb": -22
     },
     {
       "name": "whoosh",
-      "at": 46.968,
+      "at": 47.228,
       "volumeDb": -20
     },
     {
       "name": "whoosh",
-      "at": 47.008,
+      "at": 47.268,
       "volumeDb": -18
     },
     {
       "name": "hit",
-      "at": 47.168,
+      "at": 47.428,
       "volumeDb": -22
     },
     {
       "name": "whoosh",
-      "at": 50.801,
+      "at": 51.061,
       "volumeDb": -20
     },
     {
       "name": "gear",
-      "at": 52.043,
+      "at": 52.303,
       "volumeDb": -13
     }
   ],
