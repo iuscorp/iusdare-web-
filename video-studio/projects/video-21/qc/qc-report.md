@@ -1,5 +1,5 @@
 # QC — video-21
-Archivo: `previews/video-21/video-21-preview.mp4` · 2027-01-01T18:09:49.496Z
+Archivo: `previews/video-21/video-21-preview.mp4` · 2027-01-01T18:19:39.733Z
 
 | Verificación | Estado | Detalle |
 |---|---|---|
