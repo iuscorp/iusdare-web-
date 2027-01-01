@@ -73,7 +73,7 @@ export const overlaySchema = z.discriminatedUnion('type', [
     footnote: z.string().optional(),
     color: z.enum(['white', 'yellow']).default('white'),
   }),
-  z.object({...base, type: z.literal('selectionLabel'), text: z.string(), cursor: z.boolean().default(true), /** la caja de selección queda todo el tiempo y el cursor hace clic */ keepSelected: z.boolean().optional(), /** color de la letra (p. ej. amarillo de subtítulo) */ color: z.string().optional()}),
+  z.object({...base, type: z.literal('selectionLabel'), text: z.string(), cursor: z.boolean().default(true), /** la caja de selección queda todo el tiempo y el cursor hace clic */ keepSelected: z.boolean().optional(), /** color de la letra (p. ej. amarillo de subtítulo) */ color: z.string().optional(), /** 'select' caja de selección · 'type' se escribe letra a letra · 'drag' el cursor arrastra la caja y la deja */ mode: z.enum(['select', 'type', 'drag']).optional()}),
   z.object({...base, type: z.literal('documentCover'), image: z.string(), label: z.string().optional()}),
   z.object({...base, type: z.literal('logoBadge'), image: z.string(), label: z.string().optional()}),
   z.object({

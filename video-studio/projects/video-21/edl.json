@@ -1523,7 +1523,7 @@
       "type": "selectionLabel",
       "text": "Ley 26856 · Art. 1\nBienes de uso público",
       "cursor": true,
-      "keepSelected": true,
+      "mode": "type",
       "color": "#FFE61B",
       "hideCaptions": true,
       "x": 0.5,
@@ -1543,7 +1543,7 @@
       "type": "selectionLabel",
       "text": "Inalienables:\nno se venden",
       "cursor": true,
-      "keepSelected": true,
+      "mode": "drag",
       "color": "#FFE61B",
       "hideCaptions": true,
       "x": 0.5,
@@ -1556,7 +1556,7 @@
       "type": "selectionLabel",
       "text": "Imprescriptibles:\nno se ganan\ncon el tiempo",
       "cursor": true,
-      "keepSelected": true,
+      "mode": "type",
       "color": "#FFE61B",
       "hideCaptions": true,
       "x": 0.5,
@@ -1583,7 +1583,7 @@
       "type": "selectionLabel",
       "text": "Sí es privado:\ncasa, club\ny condominio",
       "cursor": true,
-      "keepSelected": true,
+      "mode": "drag",
       "color": "#FFE61B",
       "hideCaptions": true,
       "x": 0.5,
@@ -1596,7 +1596,7 @@
       "type": "selectionLabel",
       "text": "Ley 26856 · Art. 4\nAcceso libre\ncada 1000 m",
       "cursor": true,
-      "keepSelected": true,
+      "mode": "type",
       "color": "#FFE61B",
       "hideCaptions": true,
       "x": 0.5,
@@ -1616,7 +1616,7 @@
       "type": "selectionLabel",
       "text": "1 · Grábalo",
       "cursor": true,
-      "keepSelected": true,
+      "mode": "drag",
       "color": "#FFE61B",
       "hideCaptions": true,
       "x": 0.5,
@@ -1629,7 +1629,7 @@
       "type": "selectionLabel",
       "text": "2 · Anota la ubicación",
       "cursor": true,
-      "keepSelected": true,
+      "mode": "type",
       "color": "#FFE61B",
       "hideCaptions": true,
       "x": 0.5,
@@ -1642,7 +1642,7 @@
       "type": "selectionLabel",
       "text": "3 · Avisa a la municipalidad\ny a la SBN",
       "cursor": true,
-      "keepSelected": true,
+      "mode": "drag",
       "color": "#FFE61B",
       "hideCaptions": true,
       "x": 0.5,
@@ -1655,7 +1655,7 @@
       "type": "selectionLabel",
       "text": "Frente al mar ≠ la playa",
       "cursor": true,
-      "keepSelected": true,
+      "mode": "type",
       "color": "#FFE61B",
       "hideCaptions": true,
       "x": 0.5,
@@ -1814,8 +1814,8 @@
       "volumeDb": -20
     },
     {
-      "name": "click",
-      "at": 11.052,
+      "name": "type",
+      "at": 11.022,
       "volumeDb": -12
     },
     {
@@ -1834,13 +1834,18 @@
       "volumeDb": -22
     },
     {
-      "name": "shutter",
-      "at": 15.501,
-      "volumeDb": -20
+      "name": "click-soft",
+      "at": 15.521,
+      "volumeDb": -10
     },
     {
       "name": "click",
-      "at": 16.413,
+      "at": 16.101,
+      "volumeDb": -12
+    },
+    {
+      "name": "type",
+      "at": 16.383,
       "volumeDb": -12
     },
     {
@@ -1864,13 +1869,18 @@
       "volumeDb": -20
     },
     {
-      "name": "shutter",
-      "at": 28.141,
-      "volumeDb": -20
+      "name": "click-soft",
+      "at": 28.161,
+      "volumeDb": -10
     },
     {
       "name": "click",
-      "at": 32.336,
+      "at": 28.741,
+      "volumeDb": -12
+    },
+    {
+      "name": "type",
+      "at": 32.306,
       "volumeDb": -12
     },
     {
@@ -1889,23 +1899,33 @@
       "volumeDb": -22
     },
     {
-      "name": "shutter",
-      "at": 37.905,
-      "volumeDb": -20
+      "name": "click-soft",
+      "at": 37.925,
+      "volumeDb": -10
     },
     {
-      "name": "click",
-      "at": 38.5,
+      "name": "type",
+      "at": 38.47,
       "volumeDb": -12
     },
     {
-      "name": "shutter",
-      "at": 39.563,
-      "volumeDb": -20
+      "name": "click",
+      "at": 38.505,
+      "volumeDb": -12
+    },
+    {
+      "name": "click-soft",
+      "at": 39.583,
+      "volumeDb": -10
     },
     {
       "name": "click",
-      "at": 44.86,
+      "at": 40.163,
+      "volumeDb": -12
+    },
+    {
+      "name": "type",
+      "at": 44.83,
       "volumeDb": -12
     },
     {

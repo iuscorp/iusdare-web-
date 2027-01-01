@@ -139,7 +139,9 @@ for (const c of e.captions) c.emphasis = false;
 
 // Motions ARRIBA de la presentadora (entre el margen superior de IG y su cabeza), estilo selección con cursor.
 // Sin fotos ni sellos: nada sobre la cara.
-const L = (text, start, end, note) => add({type: 'selectionLabel', text, cursor: true, keepSelected: true, color: '#FFE61B', hideCaptions: true, x: 0.5, y: 0.2, start: start - 0.05, end}, note);
+let nL = 0;
+// alterna: se escribe (typing) / el cursor arrastra la caja y la deja
+const L = (text, start, end, note) => add({type: 'selectionLabel', text, cursor: true, mode: nL++ % 2 === 0 ? 'type' : 'drag', color: '#FFE61B', hideCaptions: true, x: 0.5, y: 0.2, start: start - 0.05, end}, note);
 const se = S('Pero', S('residentes'));
 const leg = S('Según', S('Propietarios'));
 const cy = S('¿Y', S('metros'));
@@ -184,7 +186,7 @@ e.overlays = overlays;
   const cues = [];
   e.overlays.forEach((o) => {
     if (o.type === 'flash') add('whoosh', o.start - 0.08, -20);
-    if (o.type === 'selectionLabel') cues.push(o.start + 0.05);
+    if (o.type === 'selectionLabel') o.mode === 'type' ? add('type', o.start + 0.02, -12) : (add('click-soft', o.start + 0.1, -10), add('click', o.start + 0.68, -12));
     if (o.type === 'stepList') (o.at ?? []).forEach((t) => cues.push(o.start + Math.max(0, t)));
     if (o.type === 'lawCard') cues.push(o.start + 0.02);
     if (o.type === 'textBadge') add('tap', o.start, -9);

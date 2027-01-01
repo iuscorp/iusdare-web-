@@ -46,7 +46,7 @@
       "name": "True peak",
       "ok": true,
       "level": "ok",
-      "detail": "-1.4 dBFS"
+      "detail": "-1.5 dBFS"
     },
     {
       "name": "Silencios residuales (>0.6 s)",
@@ -64,20 +64,20 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 1 ms, p90 |69| ms, 163/185 palabras alineadas"
+      "detail": "mediana 1 ms, p90 |53| ms, 171/185 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
-      "ok": false,
-      "level": "warn",
-      "detail": "22 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "ok": true,
+      "level": "ok",
+      "detail": "14 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 163,
+    "matched": 171,
     "total": 185,
-    "medianOffset": 0.0010000000000012221,
-    "p90AbsOffset": 0.06900000000000261,
+    "medianOffset": 0.0009999999999976694,
+    "p90AbsOffset": 0.05300000000000438,
     "mismatches": [
       {
         "at": 3.217,
@@ -87,12 +87,12 @@
       {
         "at": 9.463,
         "caption": "¿La",
-        "heard": "quién, ¿las juntas de"
+        "heard": "quien, ¿las juntas de"
       },
       {
         "at": 11.742,
         "caption": "legislación,",
-        "heard": "nuestra ley, las"
+        "heard": "nuestra ley,"
       },
       {
         "at": 12.988,
@@ -105,79 +105,39 @@
         "heard": "ni de las ganas"
       },
       {
+        "at": 17.743,
+        "caption": "tu",
+        "heard": "por poner su sombrilla"
+      },
+      {
         "at": 18.343,
         "caption": "ahí",
         "heard": "sombrilla y 20"
       },
       {
-        "at": 40.433,
-        "caption": "municipalidad",
-        "heard": "a la..."
+        "at": 45.27,
+        "caption": "frente",
+        "heard": "Comprar Fendalmar"
       },
       {
-        "at": 41.158,
-        "caption": "y",
-        "heard": "(nada)"
+        "at": 45.437,
+        "caption": "al",
+        "heard": "Fendalmar no"
       },
       {
-        "at": 41.268,
-        "caption": "a",
-        "heard": "(nada)"
-      },
-      {
-        "at": 41.368,
-        "caption": "la",
-        "heard": "(nada)"
-      },
-      {
-        "at": 41.488,
-        "caption": "Superintendencia",
-        "heard": "(nada)"
-      },
-      {
-        "at": 42.368,
-        "caption": "de",
-        "heard": "(nada)"
-      },
-      {
-        "at": 42.488,
-        "caption": "Bienes",
-        "heard": "(nada)"
-      },
-      {
-        "at": 42.788,
-        "caption": "Nacionales,",
-        "heard": "(nada)"
-      },
-      {
-        "at": 43.419,
-        "caption": "Quién",
-        "heard": "(nada)"
-      },
-      {
-        "at": 43.645,
-        "caption": "supervisa",
-        "heard": "(nada)"
-      },
-      {
-        "at": 44.265,
-        "caption": "las",
-        "heard": "(nada)"
-      },
-      {
-        "at": 44.425,
-        "caption": "playas.",
-        "heard": "Comprar"
+        "at": 45.603,
+        "caption": "mar",
+        "heard": "Fendalmar no incluye"
       },
       {
         "at": 50.398,
         "caption": "privadas.",
-        "heard": "playas. que,"
+        "heard": "playas. que"
       },
       {
         "at": 50.901,
         "caption": "Así",
-        "heard": "que,"
+        "heard": "que ya"
       },
       {
         "at": 52.043,
@@ -194,7 +154,7 @@
   "loudness": {
     "integratedLufs": -14.2,
     "lra": 3.2,
-    "truePeakDb": -1.4
+    "truePeakDb": -1.5
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-21/video-21-preview.mp4"
 }
