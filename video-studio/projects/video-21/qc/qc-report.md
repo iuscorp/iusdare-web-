@@ -1,10 +1,10 @@
 # QC — video-21
-Archivo: `previews/video-21/video-21-preview.mp4` · 2027-01-01T04:19:38.690Z
+Archivo: `previews/video-21/video-21-preview.mp4` · 2027-01-01T04:27:02.438Z
 
 | Verificación | Estado | Detalle |
 |---|---|---|
 | Resolución | ✅ | 1080x1920 (revisión) |
-| Bitrate de video | ✅ | 9.9 Mbps |
+| Bitrate de video | ✅ | 9.8 Mbps |
 | Espacio de color | ✅ | yuv420p · bt709 · rango tv (esperado bt709/tv como el original) |
 | FPS | ✅ | 24 (footage 24) |
 | Duración | ✅ | 55.30 s (EDL 55.21 s) |
