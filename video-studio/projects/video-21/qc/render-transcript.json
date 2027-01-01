@@ -2,7 +2,7 @@
  "model": "small",
  "language": "es",
  "duration": 54.592,
- "text": "Tu casa de playa es privada, pero la playa no, mi siela. Te vas al sur por año nuevo y la seguridad te frena. Esa playa es solo para residentes, pero según quien, ¿las juntas de propietarios? ¿Propetarios o la ley? Según nuestra ley, las playas de Perú son bienes de uso público. Todas no se compran ni de las ganas por poner su sombrilla y 20 veranos seguidos. No es raro. Era raro, en 2022, supervisaron 29 playas solo en Asia y 18 no permitían el libro acces, pero tampoco se emocione, no te puedes meter en la casa de alguien en un clip. En un club y mucho menos en un condominio. Lo que sí debe haber es una vía de libre acceso, al menos cada mil metros. Y si te cierran el paso, grábalo, anota la ubicación y avisa a la... A la municipalidad y a la superintendencia de bienes nacionales. Quien supervisa las playas. Comprar Fendalmar no incluye la playa. Así que es un mito que existe en el Perú, las playas. Así que ya lo sabe, siga Vocare Iuris para conocer más sobre tus derechos.",
+ "text": "Tu casa de playa es privada, pero la playa no, mi siela. Te vas al sur por año nuevo y la seguridad te frena. Esa playa es solo para residentes, pero según quién, ¿las juntas de propietarios? ¿Propetarios o la ley? Según nuestra ley, las playas de Perú son bienes de uso público. Todas no se compran ni de las ganas por poner tu sombrilla y 20 veranos seguidos. No es raro. Era raro, en 2022, supervisaron 29 playas solo en Asia y 18 no permitían el libro acces, pero tampoco se emocione, no te puedes meter en la casa de alguien en un clip. En un club y mucho menos en un condominio. Lo que sí debe haber es una vía de libre acceso, al menos cada mil metros. Y si te cierran el paso, grábalo, anota la ubicación y avisa a la... A la municipalidad y a la superintendencia de bienes nacionales, quieren supervisar las playas. Comprar Fendalmar no incluye la playa, así que es un mito que existe en Perú, las playas. Así que ya lo sabe, siga Vocare Iuris para conocer más sobre tus derechos.",
  "segments": [
   {
    "start": 0.0,
@@ -17,7 +17,7 @@
   {
    "start": 6.4,
    "end": 10.36,
-   "text": "Esa playa es solo para residentes, pero según quien, ¿las juntas de propietarios?"
+   "text": "Esa playa es solo para residentes, pero según quién, ¿las juntas de propietarios?"
   },
   {
    "start": 10.0,
@@ -25,14 +25,14 @@
    "text": "¿Propetarios o la ley?"
   },
   {
-   "start": 11.0,
+   "start": 11.02,
    "end": 14.9,
    "text": "Según nuestra ley, las playas de Perú son bienes de uso público."
   },
   {
    "start": 15.14,
    "end": 19.76,
-   "text": "Todas no se compran ni de las ganas por poner su sombrilla y 20 veranos seguidos."
+   "text": "Todas no se compran ni de las ganas por poner tu sombrilla y 20 veranos seguidos."
   },
   {
    "start": 19.88,
@@ -41,17 +41,17 @@
   },
   {
    "start": 20.0,
-   "end": 26.44,
+   "end": 26.46,
    "text": "Era raro, en 2022, supervisaron 29 playas solo en Asia y 18 no permitían el libro"
   },
   {
-   "start": 26.44,
+   "start": 26.46,
    "end": 30.48,
    "text": "acces, pero tampoco se emocione, no te puedes meter en la casa de alguien en un clip."
   },
   {
    "start": 30.0,
-   "end": 32.26,
+   "end": 32.28,
    "text": "En un club y mucho menos en un condominio."
   },
   {
@@ -66,23 +66,13 @@
   },
   {
    "start": 40.0,
-   "end": 43.4,
-   "text": "A la municipalidad y a la superintendencia de bienes nacionales."
+   "end": 44.82,
+   "text": "A la municipalidad y a la superintendencia de bienes nacionales, quieren supervisar las playas."
   },
   {
-   "start": 43.42,
-   "end": 44.8,
-   "text": "Quien supervisa las playas."
-  },
-  {
-   "start": 44.84,
-   "end": 47.04,
-   "text": "Comprar Fendalmar no incluye la playa."
-  },
-  {
-   "start": 47.08,
+   "start": 44.82,
    "end": 50.4,
-   "text": "Así que es un mito que existe en el Perú, las playas."
+   "text": "Comprar Fendalmar no incluye la playa, así que es un mito que existe en Perú, las playas."
   },
   {
    "start": 50.0,
@@ -95,31 +85,31 @@
    "w": "Tu",
    "s": 0.0,
    "e": 0.22,
-   "p": 0.699
+   "p": 0.677
   },
   {
    "w": "casa",
    "s": 0.22,
    "e": 0.4,
-   "p": 0.98
+   "p": 0.978
   },
   {
    "w": "de",
    "s": 0.4,
    "e": 0.6,
-   "p": 0.879
+   "p": 0.886
   },
   {
    "w": "playa",
    "s": 0.6,
    "e": 0.98,
-   "p": 0.96
+   "p": 0.969
   },
   {
    "w": "es",
    "s": 0.98,
    "e": 1.14,
-   "p": 0.987
+   "p": 0.988
   },
   {
    "w": "privada,",
@@ -131,49 +121,49 @@
    "w": "pero",
    "s": 1.78,
    "e": 1.94,
-   "p": 0.972
+   "p": 0.97
   },
   {
    "w": "la",
    "s": 1.94,
    "e": 2.32,
-   "p": 0.815
+   "p": 0.792
   },
   {
    "w": "playa",
    "s": 2.32,
    "e": 2.74,
-   "p": 0.997
+   "p": 0.996
   },
   {
    "w": "no,",
    "s": 2.74,
    "e": 2.98,
-   "p": 0.95
+   "p": 0.948
   },
   {
    "w": "mi",
    "s": 3.08,
    "e": 3.18,
-   "p": 0.619
+   "p": 0.631
   },
   {
    "w": "siela.",
    "s": 3.18,
    "e": 3.62,
-   "p": 0.611
+   "p": 0.633
   },
   {
    "w": "Te",
    "s": 3.8,
    "e": 3.88,
-   "p": 0.955
+   "p": 0.965
   },
   {
    "w": "vas",
    "s": 3.88,
    "e": 4.06,
-   "p": 0.975
+   "p": 0.969
   },
   {
    "w": "al",
@@ -185,19 +175,19 @@
    "w": "sur",
    "s": 4.22,
    "e": 4.48,
-   "p": 0.968
+   "p": 0.965
   },
   {
    "w": "por",
    "s": 4.48,
    "e": 4.72,
-   "p": 0.941
+   "p": 0.93
   },
   {
    "w": "año",
    "s": 4.72,
    "e": 4.88,
-   "p": 0.92
+   "p": 0.909
   },
   {
    "w": "nuevo",
@@ -209,19 +199,19 @@
    "w": "y",
    "s": 5.12,
    "e": 5.36,
-   "p": 0.956
+   "p": 0.918
   },
   {
    "w": "la",
    "s": 5.36,
    "e": 5.44,
-   "p": 0.994
+   "p": 0.993
   },
   {
    "w": "seguridad",
    "s": 5.44,
    "e": 5.7,
-   "p": 0.992
+   "p": 0.993
   },
   {
    "w": "te",
@@ -233,13 +223,13 @@
    "w": "frena.",
    "s": 5.88,
    "e": 6.26,
-   "p": 0.685
+   "p": 0.673
   },
   {
    "w": "Esa",
    "s": 6.4,
    "e": 6.64,
-   "p": 0.955
+   "p": 0.959
   },
   {
    "w": "playa",
@@ -251,13 +241,13 @@
    "w": "es",
    "s": 7.04,
    "e": 7.32,
-   "p": 0.9
+   "p": 0.877
   },
   {
    "w": "solo",
    "s": 7.32,
    "e": 7.52,
-   "p": 0.744
+   "p": 0.756
   },
   {
    "w": "para",
@@ -269,37 +259,37 @@
    "w": "residentes,",
    "s": 7.72,
    "e": 8.4,
-   "p": 0.877
+   "p": 0.875
   },
   {
    "w": "pero",
    "s": 8.48,
    "e": 8.68,
-   "p": 0.965
+   "p": 0.969
   },
   {
    "w": "según",
    "s": 8.68,
    "e": 9.06,
-   "p": 0.666
+   "p": 0.726
   },
   {
-   "w": "quien,",
+   "w": "quién,",
    "s": 9.06,
    "e": 9.38,
-   "p": 0.584
+   "p": 0.379
   },
   {
    "w": "¿las",
    "s": 9.54,
    "e": 9.62,
-   "p": 0.562
+   "p": 0.53
   },
   {
    "w": "juntas",
    "s": 9.62,
    "e": 9.86,
-   "p": 0.865
+   "p": 0.876
   },
   {
    "w": "de",
@@ -311,91 +301,91 @@
    "w": "propietarios?",
    "s": 9.92,
    "e": 10.36,
-   "p": 0.986
+   "p": 0.985
   },
   {
    "w": "o",
    "s": 10.38,
    "e": 10.56,
-   "p": 0.351
+   "p": 0.498
   },
   {
    "w": "la",
    "s": 10.56,
    "e": 10.68,
-   "p": 0.81
+   "p": 0.816
   },
   {
    "w": "ley?",
    "s": 10.68,
    "e": 10.82,
-   "p": 0.969
+   "p": 0.97
   },
   {
    "w": "Según",
-   "s": 11.0,
-   "e": 11.38,
+   "s": 11.02,
+   "e": 11.4,
    "p": 0.964
   },
   {
    "w": "nuestra",
-   "s": 11.38,
-   "e": 11.74,
-   "p": 0.875
+   "s": 11.4,
+   "e": 11.78,
+   "p": 0.78
   },
   {
    "w": "ley,",
-   "s": 11.74,
-   "e": 11.94,
-   "p": 0.965
+   "s": 11.78,
+   "e": 11.96,
+   "p": 0.951
   },
   {
    "w": "las",
-   "s": 12.24,
+   "s": 12.08,
    "e": 12.24,
-   "p": 0.827
+   "p": 0.749
   },
   {
    "w": "playas",
    "s": 12.24,
    "e": 13.02,
-   "p": 0.735
+   "p": 0.832
   },
   {
    "w": "de",
    "s": 13.02,
    "e": 13.12,
-   "p": 0.97
+   "p": 0.959
   },
   {
    "w": "Perú",
    "s": 13.12,
    "e": 13.44,
-   "p": 0.931
+   "p": 0.947
   },
   {
    "w": "son",
    "s": 13.44,
    "e": 13.7,
-   "p": 0.948
+   "p": 0.944
   },
   {
    "w": "bienes",
    "s": 13.7,
    "e": 14.22,
-   "p": 0.939
+   "p": 0.934
   },
   {
    "w": "de",
    "s": 14.22,
    "e": 14.34,
-   "p": 0.992
+   "p": 0.991
   },
   {
    "w": "uso",
    "s": 14.34,
    "e": 14.52,
-   "p": 0.991
+   "p": 0.988
   },
   {
    "w": "público.",
@@ -407,103 +397,103 @@
    "w": "Todas",
    "s": 15.14,
    "e": 15.48,
-   "p": 0.977
+   "p": 0.974
   },
   {
    "w": "no",
    "s": 15.48,
    "e": 15.68,
-   "p": 0.609
+   "p": 0.604
   },
   {
    "w": "se",
    "s": 15.68,
    "e": 15.82,
-   "p": 0.994
+   "p": 0.991
   },
   {
    "w": "compran",
    "s": 15.82,
    "e": 16.34,
-   "p": 0.971
+   "p": 0.973
   },
   {
    "w": "ni",
    "s": 16.34,
-   "e": 16.64,
-   "p": 0.518
+   "e": 16.66,
+   "p": 0.63
   },
   {
    "w": "de",
-   "s": 16.64,
+   "s": 16.66,
    "e": 16.84,
-   "p": 0.772
+   "p": 0.801
   },
   {
    "w": "las",
    "s": 16.84,
    "e": 16.98,
-   "p": 0.634
+   "p": 0.912
   },
   {
    "w": "ganas",
    "s": 16.98,
-   "e": 17.3,
-   "p": 0.998
+   "e": 17.32,
+   "p": 0.999
   },
   {
    "w": "por",
-   "s": 17.3,
+   "s": 17.32,
    "e": 17.46,
-   "p": 0.987
+   "p": 0.983
   },
   {
    "w": "poner",
    "s": 17.46,
    "e": 17.78,
-   "p": 0.98
+   "p": 0.973
   },
   {
-   "w": "su",
+   "w": "tu",
    "s": 17.78,
    "e": 17.96,
-   "p": 0.111
+   "p": 0.095
   },
   {
    "w": "sombrilla",
    "s": 17.96,
    "e": 18.36,
-   "p": 0.717
+   "p": 0.69
   },
   {
    "w": "y",
    "s": 18.36,
    "e": 18.5,
-   "p": 0.774
+   "p": 0.741
   },
   {
    "w": "20",
    "s": 18.5,
    "e": 18.88,
-   "p": 0.888
+   "p": 0.851
   },
   {
    "w": "veranos",
    "s": 18.88,
    "e": 19.32,
-   "p": 0.812
+   "p": 0.809
   },
   {
    "w": "seguidos.",
    "s": 19.32,
    "e": 19.76,
-   "p": 0.956
+   "p": 0.958
   },
   {
    "w": "No",
    "s": 19.88,
    "e": 20.02,
-   "p": 0.887
+   "p": 0.865
   },
   {
    "w": "es",
@@ -515,31 +505,31 @@
    "w": "raro.",
    "s": 20.1,
    "e": 20.4,
-   "p": 0.971
+   "p": 0.979
   },
   {
    "w": "en",
    "s": 20.58,
    "e": 20.68,
-   "p": 0.969
+   "p": 0.971
   },
   {
    "w": "2022,",
    "s": 20.68,
    "e": 21.38,
-   "p": 0.964
+   "p": 0.962
   },
   {
    "w": "supervisaron",
    "s": 21.64,
    "e": 22.32,
-   "p": 0.854
+   "p": 0.851
   },
   {
    "w": "29",
    "s": 22.32,
    "e": 23.0,
-   "p": 0.987
+   "p": 0.986
   },
   {
    "w": "playas",
@@ -551,43 +541,43 @@
    "w": "solo",
    "s": 23.66,
    "e": 23.9,
-   "p": 0.697
+   "p": 0.683
   },
   {
    "w": "en",
    "s": 23.9,
    "e": 24.1,
-   "p": 0.962
+   "p": 0.956
   },
   {
    "w": "Asia",
    "s": 24.1,
    "e": 24.38,
-   "p": 0.857
+   "p": 0.824
   },
   {
    "w": "y",
    "s": 24.38,
    "e": 24.64,
-   "p": 0.565
+   "p": 0.599
   },
   {
    "w": "18",
    "s": 24.64,
    "e": 25.2,
-   "p": 0.975
+   "p": 0.977
   },
   {
    "w": "no",
    "s": 25.2,
    "e": 25.66,
-   "p": 0.931
+   "p": 0.935
   },
   {
    "w": "permitían",
    "s": 25.66,
    "e": 26.16,
-   "p": 0.924
+   "p": 0.929
   },
   {
    "w": "el",
@@ -598,74 +588,74 @@
   {
    "w": "libro",
    "s": 26.34,
-   "e": 26.44,
-   "p": 0.261
+   "e": 26.46,
+   "p": 0.338
   },
   {
    "w": "acces,",
-   "s": 26.44,
+   "s": 26.46,
    "e": 26.66,
-   "p": 0.251
+   "p": 0.241
   },
   {
    "w": "pero",
    "s": 26.86,
-   "e": 27.04,
-   "p": 0.958
+   "e": 27.02,
+   "p": 0.956
   },
   {
    "w": "tampoco",
-   "s": 27.04,
+   "s": 27.02,
    "e": 27.42,
-   "p": 0.926
+   "p": 0.902
   },
   {
    "w": "se",
    "s": 27.42,
    "e": 27.6,
-   "p": 0.967
+   "p": 0.962
   },
   {
    "w": "emocione,",
    "s": 27.6,
    "e": 27.98,
-   "p": 0.672
+   "p": 0.662
   },
   {
    "w": "no",
    "s": 28.1,
-   "e": 28.2,
-   "p": 0.966
+   "e": 28.18,
+   "p": 0.959
   },
   {
    "w": "te",
-   "s": 28.2,
+   "s": 28.18,
    "e": 28.34,
-   "p": 0.923
+   "p": 0.943
   },
   {
    "w": "puedes",
    "s": 28.34,
-   "e": 28.62,
-   "p": 0.956
+   "e": 28.6,
+   "p": 0.962
   },
   {
    "w": "meter",
-   "s": 28.62,
+   "s": 28.6,
    "e": 28.98,
-   "p": 0.916
+   "p": 0.919
   },
   {
    "w": "en",
    "s": 28.98,
    "e": 29.24,
-   "p": 0.989
+   "p": 0.988
   },
   {
    "w": "la",
    "s": 29.24,
    "e": 29.34,
-   "p": 0.976
+   "p": 0.973
   },
   {
    "w": "casa",
@@ -677,49 +667,49 @@
    "w": "de",
    "s": 29.56,
    "e": 29.74,
-   "p": 0.981
+   "p": 0.983
   },
   {
    "w": "alguien",
    "s": 29.74,
    "e": 29.98,
-   "p": 0.986
+   "p": 0.988
   },
   {
    "w": "en",
    "s": 29.98,
-   "e": 30.18,
-   "p": 0.47
+   "e": 30.2,
+   "p": 0.482
   },
   {
    "w": "un",
-   "s": 30.18,
+   "s": 30.2,
    "e": 30.32,
-   "p": 0.982
+   "p": 0.983
   },
   {
    "w": "clip.",
    "s": 30.32,
    "e": 30.48,
-   "p": 0.287
+   "p": 0.276
   },
   {
    "w": "club",
-   "s": 30.34,
+   "s": 30.32,
    "e": 30.64,
-   "p": 0.955
+   "p": 0.959
   },
   {
    "w": "y",
    "s": 30.64,
    "e": 30.9,
-   "p": 0.831
+   "p": 0.853
   },
   {
    "w": "mucho",
    "s": 30.9,
    "e": 31.14,
-   "p": 0.894
+   "p": 0.901
   },
   {
    "w": "menos",
@@ -742,74 +732,74 @@
   {
    "w": "condominio.",
    "s": 31.7,
-   "e": 32.26,
-   "p": 0.877
+   "e": 32.28,
+   "p": 0.889
   },
   {
    "w": "Lo",
    "s": 32.32,
    "e": 32.44,
-   "p": 0.973
+   "p": 0.982
   },
   {
    "w": "que",
    "s": 32.44,
-   "e": 32.56,
+   "e": 32.58,
    "p": 0.999
   },
   {
    "w": "sí",
-   "s": 32.56,
-   "e": 32.82,
-   "p": 0.87
+   "s": 32.58,
+   "e": 32.8,
+   "p": 0.877
   },
   {
    "w": "debe",
-   "s": 32.82,
-   "e": 33.04,
-   "p": 0.987
+   "s": 32.8,
+   "e": 33.0,
+   "p": 0.99
   },
   {
    "w": "haber",
-   "s": 33.04,
-   "e": 33.4,
-   "p": 0.452
+   "s": 33.0,
+   "e": 33.34,
+   "p": 0.597
   },
   {
    "w": "es",
-   "s": 33.4,
+   "s": 33.34,
    "e": 33.68,
-   "p": 0.869
+   "p": 0.862
   },
   {
    "w": "una",
    "s": 33.68,
-   "e": 34.04,
-   "p": 0.936
+   "e": 34.02,
+   "p": 0.95
   },
   {
    "w": "vía",
-   "s": 34.04,
+   "s": 34.02,
    "e": 34.34,
-   "p": 0.85
+   "p": 0.879
   },
   {
    "w": "de",
    "s": 34.34,
    "e": 34.48,
-   "p": 0.955
+   "p": 0.953
   },
   {
    "w": "libre",
    "s": 34.48,
    "e": 34.64,
-   "p": 0.926
+   "p": 0.93
   },
   {
    "w": "acceso,",
    "s": 34.64,
-   "e": 34.92,
-   "p": 0.597
+   "e": 34.9,
+   "p": 0.612
   },
   {
    "w": "al",
@@ -820,56 +810,56 @@
   {
    "w": "menos",
    "s": 35.16,
-   "e": 35.44,
+   "e": 35.42,
    "p": 0.998
   },
   {
    "w": "cada",
-   "s": 35.44,
+   "s": 35.42,
    "e": 35.78,
-   "p": 0.967
+   "p": 0.954
   },
   {
    "w": "mil",
    "s": 35.78,
    "e": 36.02,
-   "p": 0.69
+   "p": 0.685
   },
   {
    "w": "metros.",
    "s": 36.02,
    "e": 36.34,
-   "p": 0.99
+   "p": 0.992
   },
   {
    "w": "Y",
    "s": 36.42,
    "e": 36.54,
-   "p": 0.92
+   "p": 0.935
   },
   {
    "w": "si",
    "s": 36.54,
    "e": 36.78,
-   "p": 0.966
+   "p": 0.964
   },
   {
    "w": "te",
    "s": 36.78,
    "e": 37.16,
-   "p": 0.952
+   "p": 0.95
   },
   {
    "w": "cierran",
    "s": 37.16,
    "e": 37.44,
-   "p": 0.791
+   "p": 0.772
   },
   {
    "w": "el",
    "s": 37.44,
    "e": 37.56,
-   "p": 0.73
+   "p": 0.83
   },
   {
    "w": "paso,",
@@ -881,239 +871,233 @@
    "w": "grábalo,",
    "s": 37.92,
    "e": 38.4,
-   "p": 0.764
+   "p": 0.766
   },
   {
    "w": "anota",
-   "s": 38.46,
+   "s": 38.5,
    "e": 38.72,
-   "p": 0.957
+   "p": 0.954
   },
   {
    "w": "la",
    "s": 38.72,
    "e": 38.84,
-   "p": 0.967
+   "p": 0.968
   },
   {
    "w": "ubicación",
    "s": 38.84,
-   "e": 39.24,
-   "p": 0.987
+   "e": 39.26,
+   "p": 0.988
   },
   {
    "w": "y",
-   "s": 39.24,
+   "s": 39.26,
    "e": 39.56,
-   "p": 0.887
+   "p": 0.871
   },
   {
    "w": "avisa",
    "s": 39.56,
    "e": 40.02,
-   "p": 0.776
+   "p": 0.825
   },
   {
    "w": "a",
    "s": 40.02,
    "e": 40.38,
-   "p": 0.64
+   "p": 0.656
   },
   {
    "w": "la...",
    "s": 40.38,
    "e": 40.48,
-   "p": 0.723
+   "p": 0.722
   },
   {
    "w": "la",
    "s": 40.32,
    "e": 40.44,
-   "p": 0.93
+   "p": 0.927
   },
   {
    "w": "municipalidad",
    "s": 40.44,
    "e": 41.16,
-   "p": 0.823
+   "p": 0.818
   },
   {
    "w": "y",
    "s": 41.16,
    "e": 41.28,
-   "p": 0.684
+   "p": 0.685
   },
   {
    "w": "a",
    "s": 41.28,
    "e": 41.38,
-   "p": 0.879
+   "p": 0.868
   },
   {
    "w": "la",
    "s": 41.38,
    "e": 41.48,
-   "p": 0.983
+   "p": 0.982
   },
   {
    "w": "superintendencia",
    "s": 41.48,
    "e": 42.36,
-   "p": 0.753
+   "p": 0.728
   },
   {
    "w": "de",
    "s": 42.36,
    "e": 42.5,
-   "p": 0.991
+   "p": 0.993
   },
   {
    "w": "bienes",
    "s": 42.5,
    "e": 42.78,
-   "p": 0.986
+   "p": 0.988
   },
   {
-   "w": "nacionales.",
+   "w": "nacionales,",
    "s": 42.78,
    "e": 43.4,
    "p": 0.991
   },
   {
-   "w": "Quien",
-   "s": 43.42,
-   "e": 43.64,
-   "p": 0.585
+   "w": "quieren",
+   "s": 43.4,
+   "e": 43.58,
+   "p": 0.754
   },
   {
-   "w": "supervisa",
-   "s": 43.64,
-   "e": 44.26,
-   "p": 0.769
+   "w": "supervisar",
+   "s": 43.58,
+   "e": 44.32,
+   "p": 0.904
   },
   {
    "w": "las",
-   "s": 44.26,
-   "e": 44.42,
-   "p": 0.719
+   "s": 44.32,
+   "e": 44.44,
+   "p": 0.939
   },
   {
    "w": "playas.",
-   "s": 44.42,
-   "e": 44.8,
-   "p": 0.956
+   "s": 44.44,
+   "e": 44.82,
+   "p": 0.962
   },
   {
    "w": "Comprar",
-   "s": 44.84,
+   "s": 44.82,
    "e": 45.26,
-   "p": 0.809
+   "p": 0.815
   },
   {
    "w": "Fendalmar",
    "s": 45.26,
    "e": 45.76,
-   "p": 0.732
+   "p": 0.762
   },
   {
    "w": "no",
    "s": 45.76,
    "e": 46.02,
-   "p": 0.983
+   "p": 0.982
   },
   {
    "w": "incluye",
    "s": 46.02,
-   "e": 46.48,
-   "p": 0.994
+   "e": 46.46,
+   "p": 0.993
   },
   {
    "w": "la",
-   "s": 46.48,
-   "e": 46.62,
-   "p": 0.55
+   "s": 46.46,
+   "e": 46.6,
+   "p": 0.631
   },
   {
-   "w": "playa.",
-   "s": 46.62,
+   "w": "playa,",
+   "s": 46.6,
    "e": 47.04,
-   "p": 0.949
+   "p": 0.947
   },
   {
-   "w": "Así",
+   "w": "así",
    "s": 47.08,
    "e": 47.26,
-   "p": 0.922
+   "p": 0.925
   },
   {
    "w": "que",
    "s": 47.26,
    "e": 47.48,
-   "p": 0.981
+   "p": 0.975
   },
   {
    "w": "es",
    "s": 47.48,
    "e": 47.86,
-   "p": 0.853
+   "p": 0.956
   },
   {
    "w": "un",
    "s": 47.86,
    "e": 48.16,
-   "p": 0.933
+   "p": 0.935
   },
   {
    "w": "mito",
    "s": 48.16,
    "e": 48.54,
-   "p": 0.967
+   "p": 0.971
   },
   {
    "w": "que",
    "s": 48.54,
    "e": 48.74,
-   "p": 0.943
+   "p": 0.949
   },
   {
    "w": "existe",
    "s": 48.74,
    "e": 49.12,
-   "p": 0.936
+   "p": 0.939
   },
   {
    "w": "en",
    "s": 49.12,
    "e": 49.34,
-   "p": 0.976
-  },
-  {
-   "w": "el",
-   "s": 49.34,
-   "e": 49.46,
-   "p": 0.642
+   "p": 0.979
   },
   {
    "w": "Perú,",
-   "s": 49.46,
+   "s": 49.34,
    "e": 49.74,
-   "p": 0.981
+   "p": 0.657
   },
   {
    "w": "las",
    "s": 49.92,
    "e": 50.02,
-   "p": 0.838
+   "p": 0.857
   },
   {
    "w": "playas.",
    "s": 50.02,
    "e": 50.4,
-   "p": 0.98
+   "p": 0.976
   },
   {
    "w": "que",
-   "s": 50.62,
+   "s": 50.84,
    "e": 51.24,
    "p": 0.983
   },
@@ -1121,67 +1105,67 @@
    "w": "ya",
    "s": 51.24,
    "e": 51.44,
-   "p": 0.714
+   "p": 0.689
   },
   {
    "w": "lo",
    "s": 51.44,
    "e": 51.56,
-   "p": 0.39
+   "p": 0.432
   },
   {
    "w": "sabe,",
    "s": 51.56,
    "e": 51.8,
-   "p": 0.362
+   "p": 0.301
   },
   {
    "w": "siga",
    "s": 52.0,
    "e": 52.26,
-   "p": 0.855
+   "p": 0.871
   },
   {
    "w": "Vocare",
    "s": 52.26,
    "e": 52.5,
-   "p": 0.034
+   "p": 0.031
   },
   {
    "w": "Iuris",
    "s": 52.5,
    "e": 52.84,
-   "p": 0.317
+   "p": 0.302
   },
   {
    "w": "para",
    "s": 52.84,
    "e": 53.06,
-   "p": 0.932
+   "p": 0.934
   },
   {
    "w": "conocer",
    "s": 53.06,
    "e": 53.36,
-   "p": 0.994
+   "p": 0.993
   },
   {
    "w": "más",
    "s": 53.36,
    "e": 53.76,
-   "p": 0.984
+   "p": 0.986
   },
   {
    "w": "sobre",
    "s": 53.76,
    "e": 54.0,
-   "p": 0.988
+   "p": 0.989
   },
   {
    "w": "tus",
    "s": 54.0,
    "e": 54.12,
-   "p": 0.942
+   "p": 0.944
   },
   {
    "w": "derechos.",

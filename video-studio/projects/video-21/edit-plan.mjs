@@ -186,7 +186,7 @@ e.overlays = overlays;
   const cues = [];
   e.overlays.forEach((o) => {
     if (o.type === 'flash') add('whoosh', o.start - 0.08, -20);
-    if (o.type === 'selectionLabel') o.mode === 'type' ? add('type', o.start + 0.02, -12) : (add('click-soft', o.start + 0.1, -10), add('click', o.start + 0.68, -12));
+    if (o.type === 'selectionLabel') o.mode === 'type' ? add('type', o.start + 0.02, -20) : (add('click-soft', o.start + 0.1, -10), add('click', o.start + 0.68, -12));
     if (o.type === 'stepList') (o.at ?? []).forEach((t) => cues.push(o.start + Math.max(0, t)));
     if (o.type === 'lawCard') cues.push(o.start + 0.02);
     if (o.type === 'textBadge') add('tap', o.start, -9);

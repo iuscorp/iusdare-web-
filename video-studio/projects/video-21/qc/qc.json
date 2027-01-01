@@ -64,20 +64,20 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 1 ms, p90 |53| ms, 171/185 palabras alineadas"
+      "detail": "mediana 1 ms, p90 |69| ms, 172/185 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": true,
       "level": "ok",
-      "detail": "14 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "13 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 171,
+    "matched": 172,
     "total": 185,
-    "medianOffset": 0.0009999999999976694,
-    "p90AbsOffset": 0.05300000000000438,
+    "medianOffset": 0.0010000000000012221,
+    "p90AbsOffset": 0.06899999999999906,
     "mismatches": [
       {
         "at": 3.217,
@@ -87,12 +87,12 @@
       {
         "at": 9.463,
         "caption": "¿La",
-        "heard": "quien, ¿las juntas de"
+        "heard": "quién, ¿las juntas de"
       },
       {
         "at": 11.742,
         "caption": "legislación,",
-        "heard": "nuestra ley,"
+        "heard": "nuestra ley, las"
       },
       {
         "at": 12.988,
@@ -105,11 +105,6 @@
         "heard": "ni de las ganas"
       },
       {
-        "at": 17.743,
-        "caption": "tu",
-        "heard": "por poner su sombrilla"
-      },
-      {
         "at": 18.343,
         "caption": "ahí",
         "heard": "sombrilla y 20"
@@ -117,7 +112,7 @@
       {
         "at": 45.27,
         "caption": "frente",
-        "heard": "Comprar Fendalmar"
+        "heard": "Fendalmar"
       },
       {
         "at": 45.437,
@@ -153,7 +148,7 @@
   },
   "loudness": {
     "integratedLufs": -14.2,
-    "lra": 3.2,
+    "lra": 3.1,
     "truePeakDb": -1.5
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-21/video-21-preview.mp4"

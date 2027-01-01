@@ -1816,7 +1816,7 @@
     {
       "name": "type",
       "at": 11.022,
-      "volumeDb": -12
+      "volumeDb": -20
     },
     {
       "name": "ding",
@@ -1846,7 +1846,7 @@
     {
       "name": "type",
       "at": 16.383,
-      "volumeDb": -12
+      "volumeDb": -20
     },
     {
       "name": "whoosh",
@@ -1881,7 +1881,7 @@
     {
       "name": "type",
       "at": 32.306,
-      "volumeDb": -12
+      "volumeDb": -20
     },
     {
       "name": "whoosh",
@@ -1906,7 +1906,7 @@
     {
       "name": "type",
       "at": 38.47,
-      "volumeDb": -12
+      "volumeDb": -20
     },
     {
       "name": "click",
@@ -1926,7 +1926,7 @@
     {
       "name": "type",
       "at": 44.83,
-      "volumeDb": -12
+      "volumeDb": -20
     },
     {
       "name": "riser",
