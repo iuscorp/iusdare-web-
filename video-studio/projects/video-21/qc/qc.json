@@ -10,7 +10,7 @@
       "name": "Bitrate de video",
       "ok": true,
       "level": "ok",
-      "detail": "9.9 Mbps"
+      "detail": "9.8 Mbps"
     },
     {
       "name": "Espacio de color",
@@ -28,7 +28,7 @@
       "name": "Duración",
       "ok": true,
       "level": "ok",
-      "detail": "54.30 s (EDL 54.25 s)"
+      "detail": "55.90 s (EDL 55.88 s)"
     },
     {
       "name": "Fotogramas negros",
@@ -64,71 +64,81 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana -75 ms, p90 |178| ms, 176/185 palabras alineadas"
+      "detail": "mediana -15 ms, p90 |70| ms, 174/185 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": true,
       "level": "ok",
-      "detail": "9 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "11 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 176,
+    "matched": 174,
     "total": 185,
-    "medianOffset": -0.07500000000000284,
-    "p90AbsOffset": 0.17799999999999727,
+    "medianOffset": -0.014999999999997016,
+    "p90AbsOffset": 0.07000000000000028,
     "mismatches": [
       {
-        "at": 3.047,
+        "at": 3.217,
         "caption": "cielo.",
         "heard": "mi siela."
       },
       {
-        "at": 13.36,
+        "at": 9.463,
+        "caption": "¿La",
+        "heard": "quién, ¿las juntas de"
+      },
+      {
+        "at": 14.11,
         "caption": "del",
         "heard": "de Perú son"
       },
       {
-        "at": 16.905,
+        "at": 17.725,
         "caption": "te",
         "heard": "ni de las ganas"
       },
       {
-        "at": 18.645,
+        "at": 19.465,
         "caption": "ahí",
         "heard": "sombrilla y 20"
       },
       {
-        "at": 30.238,
-        "caption": "en",
-        "heard": "de alguien. un club"
+        "at": 20.405,
+        "caption": "seguidos.",
+        "heard": "(nada)"
       },
       {
-        "at": 50.502,
-        "caption": "Así",
-        "heard": "privadas. que,"
+        "at": 20.96,
+        "caption": "No",
+        "heard": "es raro,"
       },
       {
-        "at": 51.033,
+        "at": 51.27,
+        "caption": "playas",
+        "heard": "las plagas privadas."
+      },
+      {
+        "at": 52.703,
         "caption": "lo",
-        "heard": "que, ya no te habéis"
+        "heard": "Así que ya no te habés"
       },
       {
-        "at": 51.153,
+        "at": 52.823,
         "caption": "sabes,",
-        "heard": "ya no te habéis"
+        "heard": "ya no te habés siga"
       },
       {
-        "at": 51.555,
+        "at": 53.295,
         "caption": "sigue",
-        "heard": "ya no te habéis ido a Vocare"
+        "heard": "te habés siga a vocare"
       }
     ]
   },
   "loudness": {
     "integratedLufs": -14.2,
-    "lra": 3,
+    "lra": 3.2,
     "truePeakDb": -1.5
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-21/video-21-preview.mp4"

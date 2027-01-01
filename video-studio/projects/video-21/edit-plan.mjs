@@ -32,13 +32,14 @@ const replaceRun = (first, n, words) => {
 {
   const L = JSON.parse(fs.readFileSync(path.join(dir, 'analysis', 'loudness-10ms.json'), 'utf8'));
   const quiet = (t) => (L.db[Math.floor(t / L.hop)] ?? -99) < -42;
+  const silent = (t) => (L.db[Math.floor(t / L.hop)] ?? -99) < -50; // bordes: no comerse finales suaves
   const PAD = 0.05, MIN_GAP = 0.18, step = L.hop;
   const old = e.segments.map((s) => ({...s}));
   const segs = [];
   for (const s of old) {
     let a = s.in, b = s.out;
-    while (a < b - 0.1 && quiet(a)) a += step;
-    while (b > a + 0.1 && quiet(b - step)) b -= step;
+    while (a < b - 0.1 && silent(a)) a += step;
+    while (b > a + 0.1 && silent(b - step)) b -= step;
     a = Math.max(s.in, a - PAD); b = Math.min(s.out, b + PAD);
     let cur = a;
     for (let t = a + PAD; t < b - PAD; ) {
