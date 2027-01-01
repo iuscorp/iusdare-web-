@@ -59,6 +59,8 @@ const base = {
   y: z.number().optional(),
   /** se dibuja DETRÁS del presentador (requiere edl.personMatte, scripts/matte.mjs) */
   behindPerson: z.boolean().optional(),
+  /** oculta los subtítulos mientras se ve (el recurso ya dice lo mismo y ocupa su franja) */
+  hideCaptions: z.boolean().optional(),
 };
 
 export const overlaySchema = z.discriminatedUnion('type', [

@@ -54,7 +54,7 @@ export const VocareEdit: React.FC<Edl> = (edl) => {
 
       {edl.captions.map((c, i) => {
         // [REF] la letra gigante ocupa el lugar del subtítulo: se oculta mientras está en pantalla
-        if (edl.overlays.some((o) => (o.type === 'bigLetter' || o.type === 'kineticWord') && c.start < o.end && c.end > o.start)) return null;
+        if (edl.overlays.some((o) => (o.type === 'bigLetter' || o.type === 'kineticWord' || o.hideCaptions) && c.start < o.end && c.end > o.start)) return null;
         const from = Math.round(c.start * fps);
         const dur = Math.max(1, Math.round(c.end * fps) - from);
         const segIdx = Math.max(0, starts.findIndex((s, k) => from >= s && from < (starts[k + 1] ?? Infinity)));

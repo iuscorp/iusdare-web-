@@ -97,6 +97,7 @@ const KineticLine: React.FC<KineticProps> = ({syllables, stepFrames = 3, y = 0.5
  * ancho del cuadro. Pensada para ir DETRÁS de la persona: la cabeza tapa sólo la base de la
  * segunda fila y la palabra sigue leyéndose.
  */
+// perRow: centrada en el cuadro (los botones de TikTok están más abajo, fuera de esta franja)
 const KineticRows: React.FC<{syllables: string[]; stepFrames?: number; y?: number; perRow?: boolean; color?: string}> = ({syllables, stepFrames = 4, y = 0.05, perRow = false, color = COLORS.captionYellow}) => {
   const frame = useCurrentFrame();
   const {fps, width, height} = useVideoConfig();
@@ -108,9 +109,9 @@ const KineticRows: React.FC<{syllables: string[]; stepFrames?: number; y?: numbe
   const fontSize = perRow ? Math.min(320, (width * 0.84) / (longest * 0.95)) : Math.min(220, (width * 0.74) / (longest * 0.95));
   let idx = 0;
   return (
-    <div style={{position: 'absolute', left: perRow ? width * SAFE_ZONE.left : 0, right: perRow ? width * SAFE_ZONE.right : 0, top: y * height, textAlign: 'center'}}>
+    <div style={{position: 'absolute', left: perRow ? width * SAFE_ZONE.left : 0, right: perRow ? width * SAFE_ZONE.left : 0, top: y * height, textAlign: 'center'}}>
       {rows.map((r, ri) => (
-        <div key={ri} style={{fontFamily: FONTS.wide, fontStretch: '125%', fontWeight: 900, fontSize: perRow ? Math.min(170, (width * (1 - SAFE_ZONE.left - SAFE_ZONE.right) * 0.96) / (r.join('').length * 0.91)) : fontSize, lineHeight: 0.92, letterSpacing: '-0.02em', color, whiteSpace: 'nowrap'}}>
+        <div key={ri} style={{fontFamily: FONTS.wide, fontStretch: '125%', fontWeight: 900, fontSize: perRow ? Math.min(230, (width * (1 - 2 * SAFE_ZONE.left) * 0.97) / (r.join('').length * 0.91)) : fontSize, lineHeight: 0.92, letterSpacing: '-0.02em', color, whiteSpace: 'nowrap'}}>
           {r.map((syl) => {
             const i = idx++;
             if (frame < i * stepFrames) return null;

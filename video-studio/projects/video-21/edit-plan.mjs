@@ -31,7 +31,8 @@ const replaceRun = (first, n, words) => {
 // ── recorte de silencios: colas de cada plano ≤ 0,05 s y pausas internas ≥ 0,18 s fuera
 {
   const L = JSON.parse(fs.readFileSync(path.join(dir, 'analysis', 'loudness-10ms.json'), 'utf8'));
-  const quiet = (t) => (L.db[Math.floor(t / L.hop)] ?? -99) < -42;
+  // pausa interna: mediana de 70 ms bajo −40 dB (ignora picos sueltos de ruido de fondo)
+  const quiet = (t) => { const k = Math.floor(t / L.hop); const w = L.db.slice(Math.max(0, k - 3), k + 4).sort((x, y) => x - y); return (w[3] ?? -99) < -40; };
   const silent = (t) => (L.db[Math.floor(t / L.hop)] ?? -99) < -50; // bordes: no comerse finales suaves
   const PAD = 0.05, MIN_GAP = 0.18, step = L.hop;
   const old = e.segments.map((s) => ({...s}));
@@ -128,7 +129,7 @@ for (const c of e.captions) c.emphasis = false;
 
 // Motions ARRIBA de la presentadora (entre el margen superior de IG y su cabeza), estilo selección con cursor.
 // Sin fotos ni sellos: nada sobre la cara.
-const L = (text, start, end, note) => add({type: 'selectionLabel', text, cursor: true, x: 0.45, y: 0.175, start: start - 0.05, end}, note);
+const L = (text, start, end, note) => add({type: 'selectionLabel', text, cursor: true, hideCaptions: true, x: 0.5, y: 0.2, start: start - 0.05, end}, note);
 const se = S('Pero', S('residentes'));
 const leg = S('Según', S('Propietarios'));
 const cy = S('¿Y', S('metros'));
@@ -156,7 +157,7 @@ e.overlays = overlays;
 
 // palabras rojas detrás del presentador
 {
-  const W = (syllables, start, end, note) => add({type: 'kineticWord', syllables, layout: 'rows', perRow: true, uppercase: true, color: '#E5252A', behindPerson: true, stepFrames: 4, y: syllables.length === 1 ? 0.2 : 0.115, start, end}, note);
+  const W = (syllables, start, end, note) => add({type: 'kineticWord', syllables, layout: 'rows', perRow: true, uppercase: true, color: '#E5252A', behindPerson: true, stepFrames: 4, y: syllables.length === 1 ? 0.2 : 0.15, start, end}, note);
   W(['¿PLAYA', 'PRIVADA?'], 0.05, until('Te'), 'hook');
   W(['¿SEGÚN', 'QUIÉN?'], se, until('Según', S('Propietarios')), 'según quién');
   W(['TODAS'], S('Todas.'), until('No', S('Todas.')), 'todas');
