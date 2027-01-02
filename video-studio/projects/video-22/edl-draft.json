@@ -94,12 +94,12 @@
     },
     {
       "id": "s10",
-      "in": 150.067,
+      "in": 150.1,
       "out": 151.2,
       "role": "context",
       "framing": "subtleIn",
       "move": "none",
-      "note": "repositos pequeños"
+      "note": "depósitos pequeños"
     },
     {
       "id": "s11",
@@ -131,50 +131,41 @@
     {
       "id": "s14",
       "in": 181.567,
-      "out": 184.167,
+      "out": 184.6,
       "role": "context",
       "framing": "subtleIn",
       "move": "none",
-      "note": "Ya sabes por qué a veces te llegan de numeros desconocidos"
+      "note": "Ya sabes por qué a veces te llegan ya de numeros desconocidos"
     },
     {
       "id": "s15",
-      "in": 184.167,
-      "out": 185.167,
-      "role": "context",
-      "framing": "base",
-      "move": "none",
-      "note": "y te piden que lo empiezas."
-    },
-    {
-      "id": "s16",
       "in": 221.7,
       "out": 221.833,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "Paso"
     },
     {
-      "id": "s17",
+      "id": "s16",
       "in": 221.9,
       "out": 222.4,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "dos."
     },
     {
-      "id": "s18",
+      "id": "s17",
       "in": 222.5,
       "out": 223.267,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "Estratificación."
     },
     {
-      "id": "s19",
+      "id": "s18",
       "in": 223.633,
       "out": 225.333,
       "role": "twist",
@@ -183,304 +174,304 @@
       "note": "Suena complicado, pero es sencillo."
     },
     {
-      "id": "s20",
+      "id": "s19",
       "in": 229.4,
       "out": 231.067,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "Una desintrodución al diner del sistema,"
     },
     {
-      "id": "s21",
+      "id": "s20",
       "in": 231.333,
       "out": 233.267,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "lo que hacen es que la mueven mil y un veces."
     },
     {
-      "id": "s22",
+      "id": "s21",
       "in": 244.167,
       "out": 245.867,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "Ya sea en transferencias, empresas,"
     },
     {
-      "id": "s23",
+      "id": "s22",
       "in": 245.867,
       "out": 247.467,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "compras o ventas simuladas."
     },
     {
-      "id": "s24",
+      "id": "s23",
       "in": 249.5,
       "out": 250.267,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "Y hasta incluso en"
     },
     {
-      "id": "s25",
+      "id": "s24",
       "in": 250.333,
       "out": 251.1,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "criptomonedas."
     },
     {
-      "id": "s26",
+      "id": "s25",
       "in": 258.567,
       "out": 260.733,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "Todo esto lo hacen para que nadie pueda racer el origen."
     },
     {
-      "id": "s27",
+      "id": "s26",
       "in": 263.1,
       "out": 263.667,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "Paso 3."
     },
     {
-      "id": "s28",
+      "id": "s27",
       "in": 263.8,
       "out": 264.633,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "Integración."
     },
     {
-      "id": "s29",
+      "id": "s28",
       "in": 274.1,
       "out": 276.2,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "¿El dinero es sucio que ya fue invertido en negocios,"
     },
     {
-      "id": "s30",
+      "id": "s29",
       "in": 276.2,
       "out": 277.767,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "criptos o depas?"
     },
     {
-      "id": "s31",
+      "id": "s30",
       "in": 280.9,
       "out": 282.567,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "Regresa limpio."
     },
     {
-      "id": "s32",
+      "id": "s31",
       "in": 298.167,
       "out": 299.533,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "a las manos del ladrón. Con"
     },
     {
-      "id": "s33",
+      "id": "s32",
       "in": 285.2,
       "out": 287.933,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "Con la cuarta de que es fruto de sus inversiones."
     },
     {
-      "id": "s34",
+      "id": "s33",
       "in": 337.2,
       "out": 339.133,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "¿Acaso resulta tan fácil lavar dinero en el Perú?"
     },
     {
-      "id": "s35",
+      "id": "s34",
       "in": 345.167,
       "out": 345.667,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
-      "note": "pues no,"
+      "note": "cuando... Pues no,"
     },
     {
-      "id": "s36",
+      "id": "s35",
       "in": 345.867,
       "out": 347.433,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
-      "note": "Dado que la UIFP -1"
+      "note": "Dado que la UIF Perú -1"
     },
     {
-      "id": "s37",
+      "id": "s36",
       "in": 348.6,
-      "out": 350.267,
+      "out": 350.333,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "Bancos notarios, casa de cambio."
     },
     {
-      "id": "s38",
+      "id": "s37",
       "in": 354.933,
       "out": 355.833,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "Inmobiliarias."
     },
     {
-      "id": "s39",
+      "id": "s38",
       "in": 357.167,
       "out": 358.267,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "Ya, hasta incluso casinos."
     },
     {
-      "id": "s40",
+      "id": "s39",
       "in": 360.867,
       "out": 363.467,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "¿Están obligados a reportar este tipo de conductas"
     },
     {
-      "id": "s41",
+      "id": "s40",
       "in": 363.467,
       "out": 364.167,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "sospechosas?"
     },
     {
-      "id": "s42",
+      "id": "s41",
       "in": 371.2,
       "out": 371.367,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "Por"
     },
     {
-      "id": "s43",
+      "id": "s42",
       "in": 371.433,
       "out": 374.233,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
-      "note": "eso, si te aprecia el dinero por recibirte positos en tu cuenta."
+      "note": "eso, si te aprecia el dinero por recibir depósitos en tu cuenta."
     },
     {
-      "id": "s44",
+      "id": "s43",
       "in": 379.067,
       "out": 381.133,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "¿Ofigurar como ven un negocio que no conoces?"
     },
     {
-      "id": "s45",
+      "id": "s44",
       "in": 382.6,
       "out": 383.467,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "No es que sea un favor."
     },
     {
-      "id": "s46",
+      "id": "s45",
       "in": 385.267,
       "out": 386.3,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "¡Es lavado activos!"
     },
     {
-      "id": "s47",
+      "id": "s46",
       "in": 388.7,
       "out": 390.1,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "Y la pena puede ir de 8"
     },
     {
-      "id": "s48",
+      "id": "s47",
       "in": 390.167,
       "out": 391.467,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "hasta 15 años de prisión."
     },
     {
-      "id": "s49",
+      "id": "s48",
       "in": 405.3,
       "out": 406.967,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "Así que ya sabes lo que se lavará activos."
     },
     {
-      "id": "s50",
+      "id": "s49",
       "in": 450.067,
       "out": 451.367,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "Y por eso tengo mucho cuidado cuando"
     },
     {
-      "id": "s51",
+      "id": "s50",
       "in": 451.467,
       "out": 452.467,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "te depositen y"
     },
     {
-      "id": "s52",
+      "id": "s51",
       "in": 452.533,
       "out": 454.333,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "luego te piden que lo deposites a otra cuenta."
     },
     {
-      "id": "s53",
+      "id": "s52",
       "in": 456.5,
       "out": 456.633,
       "role": "cta",
@@ -489,29 +480,29 @@
       "note": "Sigue"
     },
     {
-      "id": "s54",
+      "id": "s53",
       "in": 456.9,
       "out": 457.7,
       "role": "recap",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "a vocare Iuris."
     },
     {
-      "id": "s55",
+      "id": "s54",
       "in": 460.333,
       "out": 461.5,
       "role": "context",
-      "framing": "base",
+      "framing": "subtleIn",
       "move": "none",
       "note": "Para saber más sobre tus derechos."
     },
     {
-      "id": "s56",
+      "id": "s55",
       "in": 462.933,
       "out": 463.6,
       "role": "context",
-      "framing": "subtleIn",
+      "framing": "base",
       "move": "none",
       "note": "Y obligaciones."
     }
@@ -783,1388 +774,1370 @@
     },
     {
       "text": "Haciendo",
-      "start": 10.1,
+      "start": 10.16,
       "end": 10.467,
       "emphasis": false
     },
     {
-      "text": "repositos",
-      "start": 10.71,
-      "end": 11.03,
+      "text": "depósitos",
+      "start": 10.677,
+      "end": 11.017,
       "emphasis": false
     },
     {
       "text": "pequeños",
-      "start": 11.03,
-      "end": 11.6,
+      "start": 11.017,
+      "end": 11.567,
       "emphasis": false
     },
     {
       "text": "o",
-      "start": 11.597,
-      "end": 11.717,
+      "start": 11.563,
+      "end": 11.683,
       "emphasis": false
     },
     {
       "text": "fraccionados",
-      "start": 11.697,
-      "end": 12.367,
+      "start": 11.663,
+      "end": 12.333,
       "emphasis": false
     },
     {
       "text": "Para",
-      "start": 12.37,
-      "end": 12.49,
+      "start": 12.337,
+      "end": 12.457,
       "emphasis": false
     },
     {
       "text": "no",
-      "start": 12.603,
-      "end": 12.763,
+      "start": 12.57,
+      "end": 12.73,
       "emphasis": false
     },
     {
       "text": "llamar",
-      "start": 12.763,
-      "end": 13.043,
+      "start": 12.73,
+      "end": 13.01,
       "emphasis": false
     },
     {
       "text": "la",
-      "start": 13.043,
-      "end": 13.163,
+      "start": 13.01,
+      "end": 13.13,
       "emphasis": false
     },
     {
       "text": "atención",
-      "start": 13.093,
-      "end": 13.283,
+      "start": 13.06,
+      "end": 13.25,
       "emphasis": false
     },
     {
       "text": "de",
-      "start": 13.283,
-      "end": 13.443,
+      "start": 13.25,
+      "end": 13.41,
       "emphasis": false
     },
     {
       "text": "los",
-      "start": 13.443,
-      "end": 13.563,
+      "start": 13.41,
+      "end": 13.53,
       "emphasis": false
     },
     {
       "text": "bancos",
-      "start": 13.523,
-      "end": 13.933,
+      "start": 13.49,
+      "end": 13.9,
       "emphasis": false
     },
     {
       "text": "Ya",
-      "start": 13.917,
-      "end": 14.037,
+      "start": 13.883,
+      "end": 14.003,
       "emphasis": false
     },
     {
       "text": "sabes",
-      "start": 14.027,
-      "end": 14.247,
+      "start": 13.993,
+      "end": 14.213,
       "emphasis": false
     },
     {
       "text": "por",
-      "start": 14.247,
-      "end": 14.407,
+      "start": 14.213,
+      "end": 14.373,
       "emphasis": false
     },
     {
       "text": "qué",
-      "start": 14.407,
-      "end": 14.527,
+      "start": 14.373,
+      "end": 14.493,
       "emphasis": false
     },
     {
       "text": "a",
-      "start": 14.527,
-      "end": 14.647,
+      "start": 14.493,
+      "end": 14.613,
       "emphasis": false
     },
     {
       "text": "veces",
-      "start": 14.577,
-      "end": 14.697,
+      "start": 14.543,
+      "end": 14.663,
       "emphasis": false
     },
     {
       "text": "te",
-      "start": 14.687,
-      "end": 14.847,
+      "start": 14.653,
+      "end": 14.813,
       "emphasis": false
     },
     {
       "text": "llegan",
-      "start": 14.847,
-      "end": 15.327,
+      "start": 14.813,
+      "end": 15.053,
+      "emphasis": false
+    },
+    {
+      "text": "ya",
+      "start": 15.053,
+      "end": 15.173,
       "emphasis": false
     },
     {
       "text": "de",
-      "start": 15.327,
-      "end": 15.447,
+      "start": 15.133,
+      "end": 15.593,
       "emphasis": false
     },
     {
       "text": "numeros",
-      "start": 15.377,
-      "end": 15.947,
+      "start": 15.593,
+      "end": 15.913,
       "emphasis": false
     },
     {
       "text": "desconocidos",
-      "start": 15.947,
-      "end": 16.533,
-      "emphasis": false
-    },
-    {
-      "text": "y",
-      "start": 16.547,
-      "end": 16.687,
-      "emphasis": false
-    },
-    {
-      "text": "te",
-      "start": 16.687,
-      "end": 16.807,
-      "emphasis": false
-    },
-    {
-      "text": "piden",
-      "start": 16.807,
-      "end": 16.987,
-      "emphasis": false
-    },
-    {
-      "text": "que",
-      "start": 16.987,
-      "end": 17.107,
-      "emphasis": false
-    },
-    {
-      "text": "lo",
-      "start": 17.107,
-      "end": 17.227,
-      "emphasis": false
-    },
-    {
-      "text": "empiezas",
-      "start": 17.187,
-      "end": 17.533,
+      "start": 15.913,
+      "end": 16.933,
       "emphasis": false
     },
     {
       "text": "Paso",
-      "start": 17.543,
-      "end": 17.667,
+      "start": 16.943,
+      "end": 17.067,
       "emphasis": false
     },
     {
       "text": "dos",
-      "start": 17.897,
-      "end": 18.167,
+      "start": 17.297,
+      "end": 17.567,
       "emphasis": false
     },
     {
       "text": "Estratificación",
-      "start": 18.297,
-      "end": 18.933,
+      "start": 17.697,
+      "end": 18.333,
       "emphasis": false
     },
     {
       "text": "Suena",
-      "start": 18.93,
-      "end": 19.05,
+      "start": 18.33,
+      "end": 18.45,
       "emphasis": false
     },
     {
       "text": "complicado",
-      "start": 19.05,
-      "end": 19.65,
+      "start": 18.45,
+      "end": 19.05,
       "emphasis": false
     },
     {
       "text": "pero",
-      "start": 19.65,
-      "end": 19.77,
+      "start": 19.05,
+      "end": 19.17,
       "emphasis": false
     },
     {
       "text": "es",
-      "start": 19.75,
-      "end": 20.15,
+      "start": 19.15,
+      "end": 19.55,
       "emphasis": false
     },
     {
       "text": "sencillo",
-      "start": 20.15,
-      "end": 20.633,
+      "start": 19.55,
+      "end": 20.033,
       "emphasis": false
     },
     {
       "text": "Una",
-      "start": 20.703,
-      "end": 21.063,
+      "start": 20.103,
+      "end": 20.463,
       "emphasis": false
     },
     {
       "text": "desintrodución",
-      "start": 21.063,
-      "end": 21.423,
+      "start": 20.463,
+      "end": 20.823,
       "emphasis": false
     },
     {
       "text": "al",
-      "start": 21.423,
-      "end": 21.543,
+      "start": 20.823,
+      "end": 20.943,
       "emphasis": false
     },
     {
       "text": "diner",
-      "start": 21.543,
-      "end": 21.703,
+      "start": 20.943,
+      "end": 21.103,
       "emphasis": false
     },
     {
       "text": "del",
-      "start": 21.703,
-      "end": 21.823,
+      "start": 21.103,
+      "end": 21.223,
       "emphasis": false
     },
     {
       "text": "sistema",
-      "start": 21.803,
-      "end": 22.3,
+      "start": 21.203,
+      "end": 21.7,
       "emphasis": false
     },
     {
       "text": "lo",
-      "start": 22.357,
-      "end": 22.477,
+      "start": 21.757,
+      "end": 21.877,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 22.457,
-      "end": 22.577,
+      "start": 21.857,
+      "end": 21.977,
       "emphasis": false
     },
     {
       "text": "hacen",
-      "start": 22.577,
-      "end": 22.757,
+      "start": 21.977,
+      "end": 22.157,
       "emphasis": false
     },
     {
       "text": "es",
-      "start": 22.757,
-      "end": 22.977,
+      "start": 22.157,
+      "end": 22.377,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 22.977,
-      "end": 23.097,
+      "start": 22.377,
+      "end": 22.497,
       "emphasis": false
     },
     {
       "text": "la",
-      "start": 23.097,
-      "end": 23.217,
+      "start": 22.497,
+      "end": 22.617,
       "emphasis": false
     },
     {
       "text": "mueven",
-      "start": 23.217,
-      "end": 23.517,
+      "start": 22.617,
+      "end": 22.917,
       "emphasis": false
     },
     {
       "text": "mil",
-      "start": 23.517,
-      "end": 23.777,
+      "start": 22.917,
+      "end": 23.177,
       "emphasis": false
     },
     {
       "text": "y",
-      "start": 23.777,
-      "end": 23.897,
+      "start": 23.177,
+      "end": 23.297,
       "emphasis": false
     },
     {
       "text": "un",
-      "start": 23.877,
-      "end": 23.997,
+      "start": 23.277,
+      "end": 23.397,
       "emphasis": false
     },
     {
       "text": "veces",
-      "start": 23.927,
-      "end": 24.233,
+      "start": 23.327,
+      "end": 23.633,
       "emphasis": false
     },
     {
       "text": "Ya",
-      "start": 24.267,
-      "end": 24.397,
+      "start": 23.667,
+      "end": 23.797,
       "emphasis": false
     },
     {
       "text": "sea",
-      "start": 24.397,
-      "end": 24.637,
+      "start": 23.797,
+      "end": 24.037,
       "emphasis": false
     },
     {
       "text": "en",
-      "start": 24.637,
-      "end": 24.977,
+      "start": 24.037,
+      "end": 24.377,
       "emphasis": false
     },
     {
       "text": "transferencias",
-      "start": 24.977,
-      "end": 25.497,
+      "start": 24.377,
+      "end": 24.897,
       "emphasis": false
     },
     {
       "text": "empresas",
-      "start": 25.497,
-      "end": 25.933,
+      "start": 24.897,
+      "end": 25.333,
       "emphasis": false
     },
     {
       "text": "compras",
-      "start": 26.017,
-      "end": 26.417,
+      "start": 25.417,
+      "end": 25.817,
       "emphasis": false
     },
     {
       "text": "o",
-      "start": 26.417,
-      "end": 26.637,
+      "start": 25.817,
+      "end": 26.037,
       "emphasis": false
     },
     {
       "text": "ventas",
-      "start": 26.637,
-      "end": 27.037,
+      "start": 26.037,
+      "end": 26.437,
       "emphasis": false
     },
     {
       "text": "simuladas",
-      "start": 27.037,
-      "end": 27.533,
+      "start": 26.437,
+      "end": 26.933,
       "emphasis": false
     },
     {
       "text": "Y",
-      "start": 27.533,
-      "end": 27.653,
+      "start": 26.933,
+      "end": 27.053,
       "emphasis": false
     },
     {
       "text": "hasta",
-      "start": 27.623,
-      "end": 27.743,
+      "start": 27.023,
+      "end": 27.143,
       "emphasis": false
     },
     {
       "text": "incluso",
-      "start": 27.743,
-      "end": 28.083,
+      "start": 27.143,
+      "end": 27.483,
       "emphasis": false
     },
     {
       "text": "en",
-      "start": 28.083,
-      "end": 28.3,
+      "start": 27.483,
+      "end": 27.7,
       "emphasis": false
     },
     {
       "text": "criptomonedas",
-      "start": 28.437,
-      "end": 29.067,
+      "start": 27.837,
+      "end": 28.467,
       "emphasis": false
     },
     {
       "text": "Todo",
-      "start": 29.05,
-      "end": 29.17,
+      "start": 28.45,
+      "end": 28.57,
       "emphasis": false
     },
     {
       "text": "esto",
-      "start": 29.17,
-      "end": 29.35,
+      "start": 28.57,
+      "end": 28.75,
       "emphasis": false
     },
     {
       "text": "lo",
-      "start": 29.35,
-      "end": 29.47,
+      "start": 28.75,
+      "end": 28.87,
       "emphasis": false
     },
     {
       "text": "hacen",
-      "start": 29.45,
-      "end": 29.59,
+      "start": 28.85,
+      "end": 28.99,
       "emphasis": false
     },
     {
       "text": "para",
-      "start": 29.59,
-      "end": 29.79,
+      "start": 28.99,
+      "end": 29.19,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 29.79,
-      "end": 29.91,
+      "start": 29.19,
+      "end": 29.31,
       "emphasis": false
     },
     {
       "text": "nadie",
-      "start": 29.91,
-      "end": 30.07,
+      "start": 29.31,
+      "end": 29.47,
       "emphasis": false
     },
     {
       "text": "pueda",
-      "start": 30.07,
-      "end": 30.31,
+      "start": 29.47,
+      "end": 29.71,
       "emphasis": false
     },
     {
       "text": "racer",
-      "start": 30.31,
-      "end": 30.67,
+      "start": 29.71,
+      "end": 30.07,
       "emphasis": false
     },
     {
       "text": "el",
-      "start": 30.67,
-      "end": 30.81,
+      "start": 30.07,
+      "end": 30.21,
       "emphasis": false
     },
     {
       "text": "origen",
-      "start": 30.81,
-      "end": 31.233,
+      "start": 30.21,
+      "end": 30.633,
       "emphasis": false
     },
     {
       "text": "Paso",
-      "start": 31.233,
-      "end": 31.443,
+      "start": 30.633,
+      "end": 30.843,
       "emphasis": false
     },
     {
       "text": "3",
-      "start": 31.443,
-      "end": 31.8,
+      "start": 30.843,
+      "end": 31.2,
       "emphasis": false
     },
     {
       "text": "Integración",
-      "start": 31.93,
-      "end": 32.633,
+      "start": 31.33,
+      "end": 32.033,
       "emphasis": false
     },
     {
       "text": "El",
-      "start": 32.723,
-      "end": 33.083,
+      "start": 32.123,
+      "end": 32.483,
       "emphasis": false
     },
     {
       "text": "dinero",
-      "start": 33.083,
-      "end": 33.243,
+      "start": 32.483,
+      "end": 32.643,
       "emphasis": false
     },
     {
       "text": "es",
-      "start": 33.243,
-      "end": 33.383,
+      "start": 32.643,
+      "end": 32.783,
       "emphasis": false
     },
     {
       "text": "sucio",
-      "start": 33.383,
-      "end": 33.523,
+      "start": 32.783,
+      "end": 32.923,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 33.523,
-      "end": 33.643,
+      "start": 32.923,
+      "end": 33.043,
       "emphasis": false
     },
     {
       "text": "ya",
-      "start": 33.623,
-      "end": 33.743,
+      "start": 33.023,
+      "end": 33.143,
       "emphasis": false
     },
     {
       "text": "fue",
-      "start": 33.723,
-      "end": 33.843,
+      "start": 33.123,
+      "end": 33.243,
       "emphasis": false
     },
     {
       "text": "invertido",
-      "start": 33.803,
-      "end": 34.143,
+      "start": 33.203,
+      "end": 33.543,
       "emphasis": false
     },
     {
       "text": "en",
-      "start": 34.143,
-      "end": 34.263,
+      "start": 33.543,
+      "end": 33.663,
       "emphasis": false
     },
     {
       "text": "negocios",
-      "start": 34.223,
-      "end": 34.733,
+      "start": 33.623,
+      "end": 34.133,
       "emphasis": false
     },
     {
       "text": "criptos",
-      "start": 34.843,
-      "end": 35.583,
+      "start": 34.243,
+      "end": 34.983,
       "emphasis": false
     },
     {
       "text": "o",
-      "start": 35.583,
-      "end": 35.763,
+      "start": 34.983,
+      "end": 35.163,
       "emphasis": false
     },
     {
       "text": "depas",
-      "start": 35.763,
-      "end": 36.3,
+      "start": 35.163,
+      "end": 35.7,
       "emphasis": false
     },
     {
       "text": "Regresa",
-      "start": 36.5,
-      "end": 36.78,
+      "start": 35.9,
+      "end": 36.18,
       "emphasis": false
     },
     {
       "text": "limpio",
-      "start": 36.78,
-      "end": 37.967,
+      "start": 36.18,
+      "end": 37.367,
       "emphasis": false
     },
     {
       "text": "a",
-      "start": 38.1,
-      "end": 38.3,
+      "start": 37.5,
+      "end": 37.7,
       "emphasis": false
     },
     {
       "text": "las",
-      "start": 38.3,
-      "end": 38.42,
+      "start": 37.7,
+      "end": 37.82,
       "emphasis": false
     },
     {
       "text": "manos",
-      "start": 38.42,
-      "end": 38.58,
+      "start": 37.82,
+      "end": 37.98,
       "emphasis": false
     },
     {
       "text": "del",
-      "start": 38.58,
-      "end": 38.74,
+      "start": 37.98,
+      "end": 38.14,
       "emphasis": false
     },
     {
       "text": "ladrón",
-      "start": 38.74,
-      "end": 39.26,
+      "start": 38.14,
+      "end": 38.66,
       "emphasis": false
     },
     {
       "text": "Con",
-      "start": 39.26,
-      "end": 39.38,
+      "start": 38.66,
+      "end": 38.78,
       "emphasis": false
     },
     {
       "text": "Con",
-      "start": 39.333,
-      "end": 39.483,
+      "start": 38.733,
+      "end": 38.883,
       "emphasis": false
     },
     {
       "text": "la",
-      "start": 39.483,
-      "end": 39.603,
+      "start": 38.883,
+      "end": 39.003,
       "emphasis": false
     },
     {
       "text": "cuarta",
-      "start": 39.603,
-      "end": 40.063,
+      "start": 39.003,
+      "end": 39.463,
       "emphasis": false
     },
     {
       "text": "de",
-      "start": 40.063,
-      "end": 40.343,
+      "start": 39.463,
+      "end": 39.743,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 40.343,
-      "end": 40.483,
+      "start": 39.743,
+      "end": 39.883,
       "emphasis": false
     },
     {
       "text": "es",
-      "start": 40.483,
-      "end": 40.703,
+      "start": 39.883,
+      "end": 40.103,
       "emphasis": false
     },
     {
       "text": "fruto",
-      "start": 40.703,
-      "end": 41.143,
+      "start": 40.103,
+      "end": 40.543,
       "emphasis": false
     },
     {
       "text": "de",
-      "start": 41.143,
-      "end": 41.263,
+      "start": 40.543,
+      "end": 40.663,
       "emphasis": false
     },
     {
       "text": "sus",
-      "start": 41.243,
-      "end": 41.383,
+      "start": 40.643,
+      "end": 40.783,
       "emphasis": false
     },
     {
       "text": "inversiones",
-      "start": 41.383,
-      "end": 42.067,
+      "start": 40.783,
+      "end": 41.467,
       "emphasis": false
     },
     {
       "text": "Acaso",
-      "start": 42.067,
-      "end": 42.397,
+      "start": 41.467,
+      "end": 41.797,
       "emphasis": false
     },
     {
       "text": "resulta",
-      "start": 42.397,
-      "end": 42.697,
+      "start": 41.797,
+      "end": 42.097,
       "emphasis": false
     },
     {
       "text": "tan",
-      "start": 42.697,
-      "end": 42.817,
+      "start": 42.097,
+      "end": 42.217,
       "emphasis": false
     },
     {
       "text": "fácil",
-      "start": 42.777,
-      "end": 43.017,
+      "start": 42.177,
+      "end": 42.417,
       "emphasis": false
     },
     {
       "text": "lavar",
-      "start": 43.017,
-      "end": 43.297,
+      "start": 42.417,
+      "end": 42.697,
       "emphasis": false
     },
     {
       "text": "dinero",
-      "start": 43.297,
-      "end": 43.437,
+      "start": 42.697,
+      "end": 42.837,
       "emphasis": false
     },
     {
       "text": "en",
-      "start": 43.437,
-      "end": 43.617,
+      "start": 42.837,
+      "end": 43.017,
       "emphasis": false
     },
     {
       "text": "el",
-      "start": 43.617,
-      "end": 43.737,
+      "start": 43.017,
+      "end": 43.137,
       "emphasis": false
     },
     {
       "text": "Perú",
-      "start": 43.697,
-      "end": 44,
-      "emphasis": false
-    },
-    {
-      "text": "pues",
-      "start": 44.013,
-      "end": 44.173,
-      "emphasis": false
-    },
-    {
-      "text": "no",
-      "start": 44.173,
-      "end": 44.5,
-      "emphasis": false
-    },
-    {
-      "text": "Dado",
-      "start": 44.533,
-      "end": 44.723,
-      "emphasis": false
-    },
-    {
-      "text": "que",
-      "start": 44.723,
-      "end": 44.903,
-      "emphasis": false
-    },
-    {
-      "text": "la",
-      "start": 44.903,
-      "end": 45.103,
-      "emphasis": false
-    },
-    {
-      "text": "UIFP",
-      "start": 45.103,
-      "end": 45.803,
-      "emphasis": false
-    },
-    {
-      "text": "-1",
-      "start": 45.803,
-      "end": 46.067,
-      "emphasis": false
-    },
-    {
-      "text": "Bancos",
-      "start": 46.067,
-      "end": 46.337,
-      "emphasis": false
-    },
-    {
-      "text": "notarios",
-      "start": 46.337,
-      "end": 46.997,
-      "emphasis": false
-    },
-    {
-      "text": "casa",
-      "start": 46.997,
-      "end": 47.117,
-      "emphasis": false
-    },
-    {
-      "text": "de",
-      "start": 47.117,
-      "end": 47.357,
-      "emphasis": false
-    },
-    {
-      "text": "cambio",
-      "start": 47.357,
-      "end": 47.733,
-      "emphasis": false
-    },
-    {
-      "text": "Inmobiliarias",
-      "start": 47.8,
-      "end": 48.633,
-      "emphasis": false
-    },
-    {
-      "text": "Ya",
-      "start": 48.627,
-      "end": 48.837,
-      "emphasis": false
-    },
-    {
-      "text": "hasta",
-      "start": 48.837,
-      "end": 48.957,
-      "emphasis": false
-    },
-    {
-      "text": "incluso",
-      "start": 48.887,
-      "end": 49.097,
-      "emphasis": false
-    },
-    {
-      "text": "casinos",
-      "start": 49.097,
-      "end": 49.733,
-      "emphasis": false
-    },
-    {
-      "text": "Están",
-      "start": 49.747,
-      "end": 50.267,
-      "emphasis": false
-    },
-    {
-      "text": "obligados",
-      "start": 50.267,
-      "end": 50.967,
-      "emphasis": false
-    },
-    {
-      "text": "a",
-      "start": 50.967,
-      "end": 51.087,
-      "emphasis": false
-    },
-    {
-      "text": "reportar",
-      "start": 51.067,
-      "end": 51.447,
-      "emphasis": false
-    },
-    {
-      "text": "este",
-      "start": 51.447,
-      "end": 51.567,
-      "emphasis": false
-    },
-    {
-      "text": "tipo",
-      "start": 51.547,
-      "end": 51.847,
-      "emphasis": false
-    },
-    {
-      "text": "de",
-      "start": 51.847,
-      "end": 51.987,
-      "emphasis": false
-    },
-    {
-      "text": "conductas",
-      "start": 51.987,
-      "end": 52.333,
-      "emphasis": false
-    },
-    {
-      "text": "sospechosas",
-      "start": 52.347,
-      "end": 53.033,
-      "emphasis": false
-    },
-    {
-      "text": "Por",
-      "start": 53.033,
-      "end": 53.2,
-      "emphasis": false
-    },
-    {
-      "text": "eso",
-      "start": 53.357,
-      "end": 53.817,
-      "emphasis": false
-    },
-    {
-      "text": "si",
-      "start": 53.817,
-      "end": 53.937,
-      "emphasis": false
-    },
-    {
-      "text": "te",
-      "start": 53.917,
-      "end": 54.037,
-      "emphasis": false
-    },
-    {
-      "text": "aprecia",
-      "start": 54.017,
-      "end": 54.177,
-      "emphasis": false
-    },
-    {
-      "text": "el",
-      "start": 54.177,
-      "end": 54.297,
-      "emphasis": false
-    },
-    {
-      "text": "dinero",
-      "start": 54.237,
-      "end": 54.457,
-      "emphasis": false
-    },
-    {
-      "text": "por",
-      "start": 54.457,
-      "end": 54.657,
-      "emphasis": false
-    },
-    {
-      "text": "recibirte",
-      "start": 54.657,
-      "end": 55.157,
-      "emphasis": false
-    },
-    {
-      "text": "positos",
-      "start": 55.157,
-      "end": 55.477,
-      "emphasis": false
-    },
-    {
-      "text": "en",
-      "start": 55.477,
-      "end": 55.597,
-      "emphasis": false
-    },
-    {
-      "text": "tu",
-      "start": 55.577,
-      "end": 55.697,
-      "emphasis": false
-    },
-    {
-      "text": "cuenta",
-      "start": 55.657,
-      "end": 56,
-      "emphasis": false
-    },
-    {
-      "text": "Ofigurar",
-      "start": 56.093,
-      "end": 56.413,
-      "emphasis": false
-    },
-    {
-      "text": "como",
-      "start": 56.413,
-      "end": 56.573,
-      "emphasis": false
-    },
-    {
-      "text": "ven",
-      "start": 56.573,
-      "end": 56.733,
-      "emphasis": false
-    },
-    {
-      "text": "un",
-      "start": 56.733,
-      "end": 56.873,
-      "emphasis": false
-    },
-    {
-      "text": "negocio",
-      "start": 56.873,
-      "end": 57.253,
-      "emphasis": false
-    },
-    {
-      "text": "que",
-      "start": 57.253,
-      "end": 57.393,
-      "emphasis": false
-    },
-    {
-      "text": "no",
-      "start": 57.393,
-      "end": 57.553,
-      "emphasis": false
-    },
-    {
-      "text": "conoces",
-      "start": 57.553,
-      "end": 58.067,
-      "emphasis": false
-    },
-    {
-      "text": "No",
-      "start": 58.077,
-      "end": 58.247,
-      "emphasis": false
-    },
-    {
-      "text": "es",
-      "start": 58.247,
-      "end": 58.367,
-      "emphasis": false
-    },
-    {
-      "text": "que",
-      "start": 58.347,
-      "end": 58.467,
-      "emphasis": false
-    },
-    {
-      "text": "sea",
-      "start": 58.397,
-      "end": 58.517,
-      "emphasis": false
-    },
-    {
-      "text": "un",
-      "start": 58.507,
-      "end": 58.627,
-      "emphasis": false
-    },
-    {
-      "text": "favor",
-      "start": 58.557,
-      "end": 58.933,
-      "emphasis": false
-    },
-    {
-      "text": "Es",
-      "start": 58.947,
-      "end": 59.147,
-      "emphasis": false
-    },
-    {
-      "text": "lavado",
-      "start": 59.147,
-      "end": 59.487,
-      "emphasis": false
-    },
-    {
-      "text": "activos",
-      "start": 59.487,
-      "end": 59.967,
-      "emphasis": false
-    },
-    {
-      "text": "Y",
-      "start": 59.977,
-      "end": 60.097,
-      "emphasis": false
-    },
-    {
-      "text": "la",
-      "start": 60.077,
-      "end": 60.197,
-      "emphasis": false
-    },
-    {
-      "text": "pena",
-      "start": 60.177,
-      "end": 60.357,
-      "emphasis": false
-    },
-    {
-      "text": "puede",
-      "start": 60.357,
-      "end": 60.617,
-      "emphasis": false
-    },
-    {
-      "text": "ir",
-      "start": 60.617,
-      "end": 60.737,
-      "emphasis": false
-    },
-    {
-      "text": "de",
-      "start": 60.737,
-      "end": 60.857,
-      "emphasis": false
-    },
-    {
-      "text": "8",
-      "start": 60.857,
-      "end": 61.367,
-      "emphasis": false
-    },
-    {
-      "text": "hasta",
-      "start": 61.36,
-      "end": 61.57,
-      "emphasis": false
-    },
-    {
-      "text": "15",
-      "start": 61.57,
-      "end": 61.91,
-      "emphasis": false
-    },
-    {
-      "text": "años",
-      "start": 61.91,
-      "end": 62.13,
-      "emphasis": false
-    },
-    {
-      "text": "de",
-      "start": 62.13,
-      "end": 62.25,
-      "emphasis": false
-    },
-    {
-      "text": "prisión",
-      "start": 62.25,
-      "end": 62.667,
-      "emphasis": false
-    },
-    {
-      "text": "Así",
-      "start": 62.677,
-      "end": 62.857,
-      "emphasis": false
-    },
-    {
-      "text": "que",
-      "start": 62.857,
-      "end": 62.977,
-      "emphasis": false
-    },
-    {
-      "text": "ya",
-      "start": 62.977,
-      "end": 63.097,
-      "emphasis": false
-    },
-    {
-      "text": "sabes",
-      "start": 63.077,
-      "end": 63.277,
-      "emphasis": false
-    },
-    {
-      "text": "lo",
-      "start": 63.277,
-      "end": 63.417,
-      "emphasis": false
-    },
-    {
-      "text": "que",
-      "start": 63.417,
-      "end": 63.537,
-      "emphasis": false
-    },
-    {
-      "text": "se",
-      "start": 63.497,
-      "end": 63.617,
-      "emphasis": false
-    },
-    {
-      "text": "lavará",
-      "start": 63.597,
-      "end": 63.937,
-      "emphasis": false
-    },
-    {
-      "text": "activos",
-      "start": 63.937,
-      "end": 64.333,
-      "emphasis": false
-    },
-    {
-      "text": "Y",
-      "start": 64.347,
-      "end": 64.467,
-      "emphasis": false
-    },
-    {
-      "text": "por",
-      "start": 64.437,
-      "end": 64.557,
-      "emphasis": false
-    },
-    {
-      "text": "eso",
-      "start": 64.557,
-      "end": 64.677,
-      "emphasis": false
-    },
-    {
-      "text": "tengo",
-      "start": 64.677,
-      "end": 64.837,
-      "emphasis": false
-    },
-    {
-      "text": "mucho",
-      "start": 64.837,
-      "end": 64.997,
-      "emphasis": false
-    },
-    {
-      "text": "cuidado",
-      "start": 64.997,
-      "end": 65.317,
+      "start": 43.097,
+      "end": 43.4,
       "emphasis": false
     },
     {
       "text": "cuando",
-      "start": 65.317,
-      "end": 65.633,
+      "start": 43.403,
+      "end": 43.523,
       "emphasis": false
     },
     {
-      "text": "te",
-      "start": 65.737,
-      "end": 65.977,
+      "text": "Pues",
+      "start": 43.403,
+      "end": 43.553,
       "emphasis": false
     },
     {
-      "text": "depositen",
-      "start": 65.977,
-      "end": 66.517,
+      "text": "no",
+      "start": 43.553,
+      "end": 43.9,
       "emphasis": false
     },
     {
-      "text": "y",
-      "start": 66.517,
-      "end": 66.637,
-      "emphasis": false
-    },
-    {
-      "text": "luego",
-      "start": 66.73,
-      "end": 66.87,
-      "emphasis": false
-    },
-    {
-      "text": "te",
-      "start": 66.87,
-      "end": 67.03,
-      "emphasis": false
-    },
-    {
-      "text": "piden",
-      "start": 67.03,
-      "end": 67.27,
+      "text": "Dado",
+      "start": 43.933,
+      "end": 44.123,
       "emphasis": false
     },
     {
       "text": "que",
-      "start": 67.27,
-      "end": 67.41,
+      "start": 44.123,
+      "end": 44.303,
       "emphasis": false
     },
     {
-      "text": "lo",
-      "start": 67.41,
-      "end": 67.53,
+      "text": "la",
+      "start": 44.303,
+      "end": 44.503,
       "emphasis": false
     },
     {
-      "text": "deposites",
-      "start": 67.51,
-      "end": 67.87,
+      "text": "UIF",
+      "start": 44.503,
+      "end": 44.853,
+      "emphasis": false
+    },
+    {
+      "text": "Perú",
+      "start": 44.853,
+      "end": 45.203,
+      "emphasis": false
+    },
+    {
+      "text": "-1",
+      "start": 45.203,
+      "end": 45.467,
+      "emphasis": false
+    },
+    {
+      "text": "Bancos",
+      "start": 45.467,
+      "end": 45.737,
+      "emphasis": false
+    },
+    {
+      "text": "notarios",
+      "start": 45.737,
+      "end": 46.377,
+      "emphasis": false
+    },
+    {
+      "text": "casa",
+      "start": 46.377,
+      "end": 46.517,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "start": 46.517,
+      "end": 46.757,
+      "emphasis": false
+    },
+    {
+      "text": "cambio",
+      "start": 46.757,
+      "end": 47.2,
+      "emphasis": false
+    },
+    {
+      "text": "Inmobiliarias",
+      "start": 47.267,
+      "end": 48.1,
+      "emphasis": false
+    },
+    {
+      "text": "Ya",
+      "start": 48.093,
+      "end": 48.303,
+      "emphasis": false
+    },
+    {
+      "text": "hasta",
+      "start": 48.303,
+      "end": 48.423,
+      "emphasis": false
+    },
+    {
+      "text": "incluso",
+      "start": 48.353,
+      "end": 48.563,
+      "emphasis": false
+    },
+    {
+      "text": "casinos",
+      "start": 48.563,
+      "end": 49.2,
+      "emphasis": false
+    },
+    {
+      "text": "Están",
+      "start": 49.213,
+      "end": 49.733,
+      "emphasis": false
+    },
+    {
+      "text": "obligados",
+      "start": 49.733,
+      "end": 50.433,
       "emphasis": false
     },
     {
       "text": "a",
-      "start": 67.87,
-      "end": 67.99,
+      "start": 50.433,
+      "end": 50.553,
       "emphasis": false
     },
     {
-      "text": "otra",
-      "start": 67.95,
-      "end": 68.11,
+      "text": "reportar",
+      "start": 50.533,
+      "end": 50.913,
+      "emphasis": false
+    },
+    {
+      "text": "este",
+      "start": 50.913,
+      "end": 51.033,
+      "emphasis": false
+    },
+    {
+      "text": "tipo",
+      "start": 51.013,
+      "end": 51.313,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "start": 51.313,
+      "end": 51.453,
+      "emphasis": false
+    },
+    {
+      "text": "conductas",
+      "start": 51.453,
+      "end": 51.8,
+      "emphasis": false
+    },
+    {
+      "text": "sospechosas",
+      "start": 51.813,
+      "end": 52.5,
+      "emphasis": false
+    },
+    {
+      "text": "Por",
+      "start": 52.5,
+      "end": 52.667,
+      "emphasis": false
+    },
+    {
+      "text": "eso",
+      "start": 52.823,
+      "end": 53.283,
+      "emphasis": false
+    },
+    {
+      "text": "si",
+      "start": 53.283,
+      "end": 53.403,
+      "emphasis": false
+    },
+    {
+      "text": "te",
+      "start": 53.383,
+      "end": 53.503,
+      "emphasis": false
+    },
+    {
+      "text": "aprecia",
+      "start": 53.483,
+      "end": 53.643,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "start": 53.643,
+      "end": 53.763,
+      "emphasis": false
+    },
+    {
+      "text": "dinero",
+      "start": 53.703,
+      "end": 53.923,
+      "emphasis": false
+    },
+    {
+      "text": "por",
+      "start": 53.923,
+      "end": 54.123,
+      "emphasis": false
+    },
+    {
+      "text": "recibir",
+      "start": 54.123,
+      "end": 54.533,
+      "emphasis": false
+    },
+    {
+      "text": "depósitos",
+      "start": 54.533,
+      "end": 54.943,
+      "emphasis": false
+    },
+    {
+      "text": "en",
+      "start": 54.943,
+      "end": 55.063,
+      "emphasis": false
+    },
+    {
+      "text": "tu",
+      "start": 55.043,
+      "end": 55.163,
       "emphasis": false
     },
     {
       "text": "cuenta",
-      "start": 68.11,
-      "end": 68.433,
+      "start": 55.123,
+      "end": 55.467,
       "emphasis": false
     },
     {
-      "text": "Sigue",
-      "start": 68.433,
-      "end": 68.567,
+      "text": "Ofigurar",
+      "start": 55.56,
+      "end": 55.88,
+      "emphasis": false
+    },
+    {
+      "text": "como",
+      "start": 55.88,
+      "end": 56.04,
+      "emphasis": false
+    },
+    {
+      "text": "ven",
+      "start": 56.04,
+      "end": 56.2,
+      "emphasis": false
+    },
+    {
+      "text": "un",
+      "start": 56.2,
+      "end": 56.34,
+      "emphasis": false
+    },
+    {
+      "text": "negocio",
+      "start": 56.34,
+      "end": 56.72,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "start": 56.72,
+      "end": 56.86,
+      "emphasis": false
+    },
+    {
+      "text": "no",
+      "start": 56.86,
+      "end": 57.02,
+      "emphasis": false
+    },
+    {
+      "text": "conoces",
+      "start": 57.02,
+      "end": 57.533,
+      "emphasis": false
+    },
+    {
+      "text": "No",
+      "start": 57.543,
+      "end": 57.713,
+      "emphasis": false
+    },
+    {
+      "text": "es",
+      "start": 57.713,
+      "end": 57.833,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "start": 57.813,
+      "end": 57.933,
+      "emphasis": false
+    },
+    {
+      "text": "sea",
+      "start": 57.863,
+      "end": 57.983,
+      "emphasis": false
+    },
+    {
+      "text": "un",
+      "start": 57.973,
+      "end": 58.093,
+      "emphasis": false
+    },
+    {
+      "text": "favor",
+      "start": 58.023,
+      "end": 58.4,
+      "emphasis": false
+    },
+    {
+      "text": "Es",
+      "start": 58.413,
+      "end": 58.613,
+      "emphasis": false
+    },
+    {
+      "text": "lavado",
+      "start": 58.613,
+      "end": 58.953,
+      "emphasis": false
+    },
+    {
+      "text": "activos",
+      "start": 58.953,
+      "end": 59.433,
+      "emphasis": false
+    },
+    {
+      "text": "Y",
+      "start": 59.443,
+      "end": 59.563,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "start": 59.543,
+      "end": 59.663,
+      "emphasis": false
+    },
+    {
+      "text": "pena",
+      "start": 59.643,
+      "end": 59.823,
+      "emphasis": false
+    },
+    {
+      "text": "puede",
+      "start": 59.823,
+      "end": 60.083,
+      "emphasis": false
+    },
+    {
+      "text": "ir",
+      "start": 60.083,
+      "end": 60.203,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "start": 60.203,
+      "end": 60.323,
+      "emphasis": false
+    },
+    {
+      "text": "8",
+      "start": 60.323,
+      "end": 60.833,
+      "emphasis": false
+    },
+    {
+      "text": "hasta",
+      "start": 60.827,
+      "end": 61.037,
+      "emphasis": false
+    },
+    {
+      "text": "15",
+      "start": 61.037,
+      "end": 61.377,
+      "emphasis": false
+    },
+    {
+      "text": "años",
+      "start": 61.377,
+      "end": 61.597,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "start": 61.597,
+      "end": 61.717,
+      "emphasis": false
+    },
+    {
+      "text": "prisión",
+      "start": 61.717,
+      "end": 62.133,
+      "emphasis": false
+    },
+    {
+      "text": "Así",
+      "start": 62.143,
+      "end": 62.323,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "start": 62.323,
+      "end": 62.443,
+      "emphasis": false
+    },
+    {
+      "text": "ya",
+      "start": 62.443,
+      "end": 62.563,
+      "emphasis": false
+    },
+    {
+      "text": "sabes",
+      "start": 62.543,
+      "end": 62.743,
+      "emphasis": false
+    },
+    {
+      "text": "lo",
+      "start": 62.743,
+      "end": 62.883,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "start": 62.883,
+      "end": 63.003,
+      "emphasis": false
+    },
+    {
+      "text": "se",
+      "start": 62.963,
+      "end": 63.083,
+      "emphasis": false
+    },
+    {
+      "text": "lavará",
+      "start": 63.063,
+      "end": 63.403,
+      "emphasis": false
+    },
+    {
+      "text": "activos",
+      "start": 63.403,
+      "end": 63.8,
+      "emphasis": false
+    },
+    {
+      "text": "Y",
+      "start": 63.813,
+      "end": 63.933,
+      "emphasis": false
+    },
+    {
+      "text": "por",
+      "start": 63.903,
+      "end": 64.023,
+      "emphasis": false
+    },
+    {
+      "text": "eso",
+      "start": 64.023,
+      "end": 64.143,
+      "emphasis": false
+    },
+    {
+      "text": "tengo",
+      "start": 64.143,
+      "end": 64.303,
+      "emphasis": false
+    },
+    {
+      "text": "mucho",
+      "start": 64.303,
+      "end": 64.463,
+      "emphasis": false
+    },
+    {
+      "text": "cuidado",
+      "start": 64.463,
+      "end": 64.783,
+      "emphasis": false
+    },
+    {
+      "text": "cuando",
+      "start": 64.783,
+      "end": 65.1,
+      "emphasis": false
+    },
+    {
+      "text": "te",
+      "start": 65.203,
+      "end": 65.443,
+      "emphasis": false
+    },
+    {
+      "text": "depositen",
+      "start": 65.443,
+      "end": 65.983,
+      "emphasis": false
+    },
+    {
+      "text": "y",
+      "start": 65.983,
+      "end": 66.103,
+      "emphasis": false
+    },
+    {
+      "text": "luego",
+      "start": 66.197,
+      "end": 66.337,
+      "emphasis": false
+    },
+    {
+      "text": "te",
+      "start": 66.337,
+      "end": 66.497,
+      "emphasis": false
+    },
+    {
+      "text": "piden",
+      "start": 66.497,
+      "end": 66.737,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "start": 66.737,
+      "end": 66.877,
+      "emphasis": false
+    },
+    {
+      "text": "lo",
+      "start": 66.877,
+      "end": 66.997,
+      "emphasis": false
+    },
+    {
+      "text": "deposites",
+      "start": 66.977,
+      "end": 67.337,
       "emphasis": false
     },
     {
       "text": "a",
-      "start": 68.727,
-      "end": 68.847,
+      "start": 67.337,
+      "end": 67.457,
+      "emphasis": false
+    },
+    {
+      "text": "otra",
+      "start": 67.417,
+      "end": 67.577,
+      "emphasis": false
+    },
+    {
+      "text": "cuenta",
+      "start": 67.577,
+      "end": 67.9,
+      "emphasis": false
+    },
+    {
+      "text": "Sigue",
+      "start": 67.9,
+      "end": 68.033,
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "start": 68.193,
+      "end": 68.313,
       "emphasis": false
     },
     {
       "text": "vocare",
-      "start": 68.807,
-      "end": 69.007,
+      "start": 68.273,
+      "end": 68.473,
       "emphasis": false
     },
     {
       "text": "Iuris",
-      "start": 69.007,
-      "end": 69.367,
+      "start": 68.473,
+      "end": 68.833,
       "emphasis": false
     },
     {
       "text": "Para",
-      "start": 69.363,
-      "end": 69.493,
+      "start": 68.83,
+      "end": 68.96,
       "emphasis": false
     },
     {
       "text": "saber",
-      "start": 69.493,
-      "end": 69.713,
+      "start": 68.96,
+      "end": 69.18,
       "emphasis": false
     },
     {
       "text": "más",
-      "start": 69.713,
-      "end": 69.893,
+      "start": 69.18,
+      "end": 69.36,
       "emphasis": false
     },
     {
       "text": "sobre",
-      "start": 69.893,
-      "end": 70.053,
+      "start": 69.36,
+      "end": 69.52,
       "emphasis": false
     },
     {
       "text": "tus",
-      "start": 70.053,
-      "end": 70.193,
+      "start": 69.52,
+      "end": 69.66,
       "emphasis": false
     },
     {
       "text": "derechos",
-      "start": 70.193,
-      "end": 70.533,
+      "start": 69.66,
+      "end": 70,
       "emphasis": true
     },
     {
       "text": "Y",
-      "start": 70.53,
-      "end": 70.66,
+      "start": 69.997,
+      "end": 70.127,
       "emphasis": false
     },
     {
       "text": "obligaciones",
-      "start": 70.66,
-      "end": 71.2,
+      "start": 70.127,
+      "end": 70.667,
       "emphasis": false
     }
   ],
@@ -2181,48 +2154,48 @@
       "type": "sticker",
       "emoji": "🏦",
       "size": 170,
-      "start": 12.567,
-      "end": 14.533,
+      "start": 12.533,
+      "end": 14.5,
       "auto": true
     },
     {
       "type": "sticker",
       "emoji": "💼",
       "size": 170,
-      "start": 24.333000000000002,
-      "end": 26.433,
+      "start": 23.733,
+      "end": 25.833,
       "auto": true
     },
     {
       "type": "sticker",
       "emoji": "💸",
       "size": 170,
-      "start": 32.733000000000004,
-      "end": 34.833000000000006,
+      "start": 32.133,
+      "end": 34.233000000000004,
       "auto": true
     },
     {
       "type": "sticker",
       "emoji": "💸",
       "size": 170,
-      "start": 42.167,
-      "end": 44.267,
+      "start": 41.567,
+      "end": 43.667,
       "auto": true
     },
     {
       "type": "sticker",
       "emoji": "🏦",
       "size": 170,
-      "start": 46.167,
-      "end": 48.267,
+      "start": 45.567,
+      "end": 47.667,
       "auto": true
     },
     {
       "type": "sticker",
       "emoji": "💸",
       "size": 170,
-      "start": 53.300000000000004,
-      "end": 55.400000000000006,
+      "start": 52.767,
+      "end": 54.867000000000004,
       "auto": true
     }
   ],

@@ -33,10 +33,15 @@ const replaceRun = (first, n, words) => {
   const L = JSON.parse(fs.readFileSync(path.join(dir, 'analysis', 'loudness-10ms.json'), 'utf8'));
   // pausa interna: mediana de 70 ms bajo −40 dB (ignora picos sueltos de ruido de fondo)
   const quiet = (t) => { const k = Math.floor(t / L.hop); const w = L.db.slice(Math.max(0, k - 3), k + 4).sort((x, y) => x - y); return (w[3] ?? -99) < -40; };
+  const deep = (t) => { const k = Math.floor(t / L.hop); const w = L.db.slice(Math.max(0, k - 3), k + 4).sort((x, y) => x - y); return (w[3] ?? -99) < -50; };
   const silent = (t) => (L.db[Math.floor(t / L.hop)] ?? -99) < -50; // bordes: no comerse finales suaves
   const PAD = 0.05, MIN_GAP = 0.18, step = L.hop;
   const old = e.segments.map((s) => ({...s}));
   const segs = [];
+  // palabras en tiempo fuente: una pausa interna nunca corta dentro de una palabra (voz que baja al final)
+  const os = []; { let acc = 0; for (const s of old) { os.push(acc); acc += s.out - s.in; } }
+  const words = e.captions.map((c) => { let k = os.findLastIndex((x) => x <= c.start + 1e-6); if (k < 0) k = 0; const a0 = old[k].in + (c.start - os[k]); return [a0, a0 + Math.min(c.end - c.start, 0.075 * norm(c.text).length + 0.08)]; }); // whisper estira palabras sobre las pausas: se limita por su largo
+  const inWord = (t, u) => words.some(([w0, w1]) => t < w1 - 0.04 && u > w0 + 0.04);
   for (const s of old) {
     let a = s.in, b = s.out;
     while (a < b - 0.1 && silent(a)) a += step;
@@ -46,11 +51,23 @@ const replaceRun = (first, n, words) => {
     for (let t = a + PAD; t < b - PAD; ) {
       if (quiet(t)) {
         let u = t; while (u < b && quiet(u)) u += step;
+        // dentro de una palabra solo se corta silencio real (< −50 dB), no una voz que baja
+        if (inWord(t + PAD, u - PAD)) { let t2 = t; while (t2 < u && !deep(t2)) t2 += step; let u2 = t2; while (u2 < u && deep(u2)) u2 += step; if (u2 - t2 >= MIN_GAP && u2 < b - PAD) { if (t2 + PAD - cur >= 0.15) segs.push({...s, in: r(cur), out: r(t2 + PAD)}); cur = u2 - PAD; } t = u; continue; }
         if (u - t >= MIN_GAP && u < b - PAD) { if (t + PAD - cur >= 0.15) segs.push({...s, in: r(cur), out: r(t + PAD)}); cur = u - PAD; }
         t = u;
       } else t += step;
     }
     segs.push({...s, in: r(cur), out: r(b)});
+  }
+  // cortes forzados en fuente: resto de «o fraccion…» que el borrador pega antes de «haciendo»
+  const CUT = [[149.3, 149.68]];
+  for (const [c0, c1] of CUT) {
+    for (let i = segs.length - 1; i >= 0; i--) {
+      const s = segs[i];
+      if (s.in >= c0 && s.out <= c1) segs.splice(i, 1);
+      else if (s.in < c1 && s.out > c1 && s.in >= c0) s.in = c1;
+      else if (s.in < c0 && s.out > c0 && s.out <= c1) s.out = c0;
+    }
   }
   segs.forEach((s, i) => { s.id = `s${String(i + 1).padStart(2, '0')}`; });
   const toSrc = (t) => { let acc = 0; for (const s of old) { const d = s.out - s.in; if (t <= acc + d + 1e-6) return s.in + (t - acc); acc += d; } return old.at(-1).out; };
@@ -84,13 +101,14 @@ const replaceRun = (first, n, words) => {
   F(() => { for (const c of e.captions) { if (norm(c.text) === 'diner') c.text = 'dinero'; } });
   T('sistema', 'sistema,');
   T('Haciendo', 'haciendo', S('sistema,'));
-  T('repositos', 'depósitos');
   T('Para', 'para', S('fraccionados'));
   T('bancos', 'bancos.', S('atención'));
   T('veces', 'veces', S('sabes'));
   F(() => replaceRun(at('llegan'), 1, ['llegan', 'yapes']));
   T('numeros', 'números');
-  T('empiezas', 'devuelvas.');
+  T('desconocidos', 'desconocidos.');
+  F(() => { const y = at('yapes'); const n = e.captions[e.captions.indexOf(y) + 1]; if (norm(n.text) === 'ya') e.captions.splice(e.captions.indexOf(n), 1); });
+  T('Ya', 'ya', S('veces,', S('mil')));
   T('dos', '2:');
   T('Estratificación', 'estratificación.');
   T('complicado', 'complicado,');
@@ -125,7 +143,9 @@ const replaceRun = (first, n, words) => {
   T('Pues', 'Pues');
   T('no', 'no,', S('Pues'));
   T('Dado', 'dado');
-  F(() => replaceRun(at('UIFP'), 2, ['UIF', 'Perú,']));
+  DEL('cuando', S('Perú?'));
+  e.captions = e.captions.filter((c) => c.text !== '-1');
+  T('Perú', 'Perú,', S('UIF'));
   T('Bancos', 'bancos,', S('UIF'));
   T('notarios', 'notarios,');
   T('casa', 'casas');
@@ -136,7 +156,6 @@ const replaceRun = (first, n, words) => {
   T('sospechosas', 'sospechosas.');
   T('eso', 'eso,', S('sospechosas.'));
   F(() => replaceRun(at('aprecia'), 2, ['ofrecen']));
-  F(() => replaceRun(at('recibirte'), 2, ['recibir', 'depósitos']));
   T('cuenta', 'cuenta');
   F(() => replaceRun(at('Ofigurar'), 1, ['o', 'figurar']));
   F(() => replaceRun(at('ven'), 1, ['dueño', 'de']));
@@ -165,7 +184,7 @@ const paso1 = S('Paso'), paso2 = S('Paso', paso1 + 1), paso3 = S('Paso', paso2 +
 const PTS = [{label: '1', sub: 'Colocación'}, {label: '2', sub: 'Estratificación'}, {label: '3', sub: 'Integración'}];
 [paso1, paso2, paso3].forEach((p, k) => {
   const endW = ['Lo', 'Suena', 'El'][k];
-  add({type: 'timeline', x: 0.5, y: 0.19, scale: 1.25, points: PTS, at: [0, 1, 2].map((j) => (j < k ? 0.05 : j === k ? r(S(['1:', '2:', '3:'][k], p) - p + 0.05) : 999)), start: p - 0.05, end: until(endW, p)}, `paso ${k + 1}`);
+  add({type: 'timeline', x: 0.47, y: 0.19, scale: 1.05, width: 700, points: PTS, at: [0, 1, 2].map((j) => (j < k ? 0.05 : j === k ? r(S(['1:', '2:', '3:'][k], p) - p + 0.05) : 999)), start: p - 0.05, end: until(endW, p)}, `paso ${k + 1}`);
 });
 
 const ac = S('¿Acaso');
@@ -186,7 +205,7 @@ e.segments[e.segments.length - 1].move = 'none';
   W(['CRIPTO'], S('criptomonedas.'), until('Todo'), 'cripto');
   W(['REGRESA', 'LIMPIO'], S('regresa'), until('a', S('regresa')), 'regresa limpio');
   W(['¿TAN', 'FÁCIL?'], S('tan', ac), until('Pues'), 'tan fácil');
-  W(['UIF', 'PERÚ'], S('UIF'), until('notarios'), 'UIF');
+  W(['UIF PERÚ'], S('UIF'), until('notarios'), 'UIF');
   W(['LAVADO DE', 'ACTIVOS'], S('es', S('favor,')), until('Y', S('favor,')), 'lavado de activos');
   W(['8 A 15 AÑOS', 'DE PRISIÓN'], S('8'), until('Así', S('8')), 'pena');
   W(['CUIDADO'], S('cuidado'), until('Sigue'), 'cuidado');

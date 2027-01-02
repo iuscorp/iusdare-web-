@@ -2,7 +2,7 @@
  "model": "small",
  "language": "es",
  "duration": 469.12,
- "text": "¿Cómo es que hacen los criminales para que el dinero sucio parezca limpio? Utilizando tan solo tres simples pasos. Y quizás no lo sepas, pero tal vez ya lo estás haciendo. Paso uno. Con locación. Lo que hacen es meter el dinero. Lo que hacen es meter el diner al sistema. Haciendo repositos pequeños o fraccionados. Para no llamar la atención de los bancos. Ya sabes por qué a veces te llegan de numeros desconocidos y te piden que lo empiezas. Paso dos. Estratificación. Suena complicado, pero es sencillo. Una desintrodución al diner del sistema, lo que hacen es que la mueven mil y un veces. Ya sea en transferencias, empresas, compras o ventas simuladas. Y hasta incluso en criptomonedas. Todo esto lo hacen para que nadie pueda racer el origen. Paso 3. Integración. ¿El dinero es sucio que ya fue invertido en negocios, criptos o depas? Regresa limpio. Limpio a las manos del ladrón. Con la corta... Con la cuarta de que es fruto de sus inversiones. ¿Acaso resulta tan fácil lavar dinero en el Perú? Sí, sí, sí, sí, bueno, pues no, dado que... Dado que la UIFP-1 Bancos notarios, casa de cambio. Inmobiliarias. Ya, hasta incluso casinos. ¿Están obligados a reportar este tipo de conductas sospechosas? Por eso, si te aprecia el dinero por recibirte positos en tu cuenta. ¿Ofigurar como ven un negocio que no conoces? No es que sea un favor. ¡Es lavado activos! Y la pena puede ir de 8 hasta 15 años de prisión. Así que ya sabes lo que se lavará activos. Y por eso tengo mucho cuidado cuando te depositen y luego te piden que lo deposites a otra cuenta. Sigue a vocare Iuris. Para saber más sobre tus derechos. Y obligaciones.",
+ "text": "¿Cómo es que hacen los criminales para que el dinero sucio parezca limpio? Utilizando tan solo tres simples pasos. Y quizás no lo sepas, pero tal vez ya lo estás haciendo. Paso uno. Con locación. Lo que hacen es meter el dinero. Lo que hacen es meter el diner al sistema. Haciendo depósitos pequeños o fraccionados. Para no llamar la atención de los bancos. Ya sabes por qué a veces te llegan ya de numeros desconocidos y te piensan... Paso dos. Estratificación. Suena complicado, pero es sencillo. Una desintrodución al diner del sistema, lo que hacen es que la mueven mil y un veces. Ya sea en transferencias, empresas, compras o ventas simuladas. Y hasta incluso en criptomonedas. Todo esto lo hacen para que nadie pueda racer el origen. Paso 3. Integración. ¿El dinero es sucio que ya fue invertido en negocios, criptos o depas? Regresa limpio. Limpio a las manos del ladrón. Con la corta... Con la cuarta de que es fruto de sus inversiones. ¿Acaso resulta tan fácil lavar dinero en el Perú? Sí, sí, si cuando... Pues no, dado que... Dado que la UIFP-1 Bancos notarios, casa de cambio. Inmobiliarias. Ya, hasta incluso casinos. ¿Están obligados a reportar este tipo de conductas sospechosas? Por eso, si te aprecia el dinero por recibirte positos en tu cuenta. ¿Ofigurar como ven un negocio que no conoces? No es que sea un favor. ¡Es lavado activos! Y la pena puede ir de 8 hasta 15 años de prisión. Así que ya sabes lo que se lavará activos. Y por eso tengo mucho cuidado cuando te depositen y luego te piden que lo deposites a otra cuenta. Sigue a vocare Iuris. Para saber más sobre tus derechos. Y obligaciones.",
  "segments": [
   {
    "start": 57.2,
@@ -41,9 +41,9 @@
    "take": 5
   },
   {
-   "start": 149.25,
+   "start": 149.31,
    "end": 152.03,
-   "text": "Haciendo repositos pequeños o fraccionados.",
+   "text": "Haciendo depósitos pequeños o fraccionados.",
    "take": 6
   },
   {
@@ -54,8 +54,8 @@
   },
   {
    "start": 181.2,
-   "end": 185.06,
-   "text": "Ya sabes por qué a veces te llegan de numeros desconocidos y te piden que lo empiezas.",
+   "end": 184.52,
+   "text": "Ya sabes por qué a veces te llegan ya de numeros desconocidos y te piensan...",
    "take": 8
   },
   {
@@ -133,7 +133,7 @@
   {
    "start": 344.2,
    "end": 346.32,
-   "text": "Sí, sí, sí, sí, bueno, pues no, dado que...",
+   "text": "Sí, sí, si cuando... Pues no, dado que...",
    "take": 21
   },
   {
@@ -144,7 +144,7 @@
   },
   {
    "start": 348.25,
-   "end": 350.19,
+   "end": 350.23,
    "text": "Bancos notarios, casa de cambio.",
    "take": 23
   },
@@ -538,37 +538,37 @@
   },
   {
    "w": "Haciendo",
-   "s": 149.5,
+   "s": 149.56,
    "e": 150.31,
-   "p": 0.621,
+   "p": 0.596,
    "take": 6
   },
   {
-   "w": "repositos",
+   "w": "depósitos",
    "s": 150.31,
-   "e": 150.63,
-   "p": 0.678,
+   "e": 150.65,
+   "p": 0.673,
    "take": 6
   },
   {
    "w": "pequeños",
-   "s": 150.63,
+   "s": 150.65,
    "e": 151.29,
-   "p": 0.997,
+   "p": 0.996,
    "take": 6
   },
   {
    "w": "o",
    "s": 151.29,
    "e": 151.43,
-   "p": 0.792,
+   "p": 0.712,
    "take": 6
   },
   {
    "w": "fraccionados.",
    "s": 151.43,
    "e": 152.03,
-   "p": 0.992,
+   "p": 0.993,
    "take": 6
   },
   {
@@ -631,119 +631,84 @@
    "w": "Ya",
    "s": 181.45,
    "e": 181.66,
-   "p": 0.536,
+   "p": 0.5,
    "take": 8
   },
   {
    "w": "sabes",
    "s": 181.66,
    "e": 181.88,
-   "p": 0.973,
+   "p": 0.976,
    "take": 8
   },
   {
    "w": "por",
    "s": 181.88,
    "e": 182.04,
-   "p": 0.741,
+   "p": 0.705,
    "take": 8
   },
   {
    "w": "qué",
    "s": 182.04,
    "e": 182.16,
-   "p": 0.877,
+   "p": 0.869,
    "take": 8
   },
   {
    "w": "a",
    "s": 182.16,
    "e": 182.2,
-   "p": 0.379,
+   "p": 0.433,
    "take": 8
   },
   {
    "w": "veces",
    "s": 182.2,
    "e": 182.32,
-   "p": 0.995,
+   "p": 0.997,
    "take": 8
   },
   {
    "w": "te",
    "s": 182.32,
    "e": 182.48,
-   "p": 0.946,
+   "p": 0.942,
    "take": 8
   },
   {
    "w": "llegan",
    "s": 182.48,
-   "e": 182.96,
-   "p": 0.976,
+   "e": 182.72,
+   "p": 0.982,
+   "take": 8
+  },
+  {
+   "w": "ya",
+   "s": 182.72,
+   "e": 182.8,
+   "p": 0.561,
    "take": 8
   },
   {
    "w": "de",
-   "s": 182.96,
-   "e": 182.96,
-   "p": 0.164,
+   "s": 182.8,
+   "e": 183.26,
+   "p": 0.315,
    "take": 8
   },
   {
    "w": "numeros",
-   "s": 182.96,
+   "s": 183.26,
    "e": 183.58,
-   "p": 0.327,
+   "p": 0.41,
    "take": 8
   },
   {
    "w": "desconocidos",
    "s": 183.58,
-   "e": 184.18,
-   "p": 0.961,
-   "take": 8
-  },
-  {
-   "w": "y",
-   "s": 184.18,
-   "e": 184.32,
-   "p": 0.889,
-   "take": 8
-  },
-  {
-   "w": "te",
-   "s": 184.32,
-   "e": 184.44,
-   "p": 0.979,
-   "take": 8
-  },
-  {
-   "w": "piden",
-   "s": 184.44,
-   "e": 184.62,
-   "p": 0.898,
-   "take": 8
-  },
-  {
-   "w": "que",
-   "s": 184.62,
-   "e": 184.74,
-   "p": 0.877,
-   "take": 8
-  },
-  {
-   "w": "lo",
-   "s": 184.74,
-   "e": 184.82,
-   "p": 0.428,
-   "take": 8
-  },
-  {
-   "w": "empiezas.",
-   "s": 184.82,
-   "e": 185.06,
-   "p": 0.455,
+   "e": 184.2,
+   "p": 0.948,
    "take": 8
   },
   {
@@ -1398,17 +1363,24 @@
    "take": 20
   },
   {
-   "w": "pues",
-   "s": 345.18,
-   "e": 345.34,
-   "p": 0.931,
+   "w": "cuando...",
+   "s": 344.7,
+   "e": 345.12,
+   "p": 0.223,
+   "take": 21
+  },
+  {
+   "w": "Pues",
+   "s": 345.12,
+   "e": 345.32,
+   "p": 0.574,
    "take": 21
   },
   {
    "w": "no,",
-   "s": 345.34,
+   "s": 345.32,
    "e": 345.56,
-   "p": 0.855,
+   "p": 0.829,
    "take": 21
   },
   {
@@ -1450,35 +1422,35 @@
    "w": "Bancos",
    "s": 348.5,
    "e": 348.87,
-   "p": 0.676,
+   "p": 0.682,
    "take": 23
   },
   {
    "w": "notarios,",
    "s": 348.87,
    "e": 349.39,
-   "p": 0.872,
+   "p": 0.864,
    "take": 23
   },
   {
    "w": "casa",
-   "s": 349.53,
+   "s": 349.51,
    "e": 349.65,
-   "p": 0.585,
+   "p": 0.517,
    "take": 23
   },
   {
    "w": "de",
    "s": 349.65,
    "e": 349.89,
-   "p": 0.994,
+   "p": 0.995,
    "take": 23
   },
   {
    "w": "cambio.",
    "s": 349.89,
-   "e": 350.19,
-   "p": 0.767,
+   "e": 350.23,
+   "p": 0.824,
    "take": 23
   },
   {

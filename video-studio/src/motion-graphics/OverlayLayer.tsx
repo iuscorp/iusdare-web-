@@ -42,7 +42,7 @@ export const renderOverlay = (o: Overlay, durationInFrames: number) => {
     case 'valueScale':
       return <ValueScale times={o.times} durationInFrames={durationInFrames} {...clean(pos)} />;
     case 'timeline':
-      return <Timeline points={o.points} at={o.at} span={o.span} scale={o.scale} durationInFrames={durationInFrames} {...clean(pos)} />;
+      return <Timeline points={o.points} at={o.at} span={o.span} scale={o.scale} width={o.width} durationInFrames={durationInFrames} {...clean(pos)} />;
     case 'signRefusal':
       return <SignRefusal title={o.title} left={o.left} right={o.right} refuseLabel={o.refuseLabel} times={o.times} scale={o.scale} durationInFrames={durationInFrames} {...clean(pos)} />;
     case 'signTypes':

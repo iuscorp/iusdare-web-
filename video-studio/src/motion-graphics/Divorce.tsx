@@ -23,12 +23,12 @@ export const Timeline: React.FC<{
   x?: number;
   y?: number;
   scale?: number;
+  width?: number;
   durationInFrames: number;
-}> = ({points, at = [], span, x = 0.47, y = 0.66, scale = 1, durationInFrames}) => {
+}> = ({points, at = [], span, x = 0.47, y = 0.66, scale = 1, width: W = 520, durationInFrames}) => {
   const frame = useCurrentFrame();
   const {fps, width, height} = useVideoConfig();
   const out = useOut(durationInFrames);
-  const W = 520;
   const n = points.length;
   const px = (i: number) => (n === 1 ? W / 2 : (i * W) / (n - 1));
   const inP = spring({frame, fps, config: {damping: 14, stiffness: 170}});
