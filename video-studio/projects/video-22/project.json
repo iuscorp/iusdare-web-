@@ -4,7 +4,7 @@
   "createdAt": "2027-01-02T02:16:43.046Z",
   "raw": "footage/raw/video-22/source.mov",
   "proxy": "footage/video-22/source.mp4",
-  "status": "borrador-edl",
+  "status": "preview-renderizado",
   "workflow": [
     "ANÁLISIS",
     "ESTRUCTURA NARRATIVA",
@@ -22,7 +22,7 @@
   },
   "lastRender": {
     "file": "../previews/video-22/video-22-preview.mp4",
-    "at": "2027-01-02T03:45:44.866Z",
+    "at": "2027-01-02T04:01:56.457Z",
     "preview": true
   }
 }

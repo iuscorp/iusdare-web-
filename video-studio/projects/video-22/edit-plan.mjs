@@ -60,7 +60,7 @@ const replaceRun = (first, n, words) => {
     segs.push({...s, in: r(cur), out: r(b)});
   }
   // cortes forzados en fuente: resto de «o fraccion…» que el borrador pega antes de «haciendo»
-  const CUT = [[149.3, 149.68]];
+  const CUT = [[149.3, 149.68], [184.12, 184.8]];
   for (const [c0, c1] of CUT) {
     for (let i = segs.length - 1; i >= 0; i--) {
       const s = segs[i];
@@ -183,8 +183,9 @@ const paso1 = S('Paso'), paso2 = S('Paso', paso1 + 1), paso3 = S('Paso', paso2 +
 // pasos como motion arriba de la presentadora (línea de tiempo que se va completando)
 const PTS = [{label: '1', sub: 'Colocación'}, {label: '2', sub: 'Estratificación'}, {label: '3', sub: 'Integración'}];
 [paso1, paso2, paso3].forEach((p, k) => {
-  const endW = ['Lo', 'Suena', 'El'][k];
-  add({type: 'timeline', x: 0.47, y: 0.19, scale: 1.05, width: 700, points: PTS, at: [0, 1, 2].map((j) => (j < k ? 0.05 : j === k ? r(S(['1:', '2:', '3:'][k], p) - p + 0.05) : 999)), start: p - 0.05, end: until(endW, p)}, `paso ${k + 1}`);
+  // la línea se queda mientras explica el paso, hasta la siguiente palabra roja
+  const endT = [() => until('yapes'), () => until('mil'), () => until('regresa')][k]();
+  add({type: 'timeline', x: 0.47, y: 0.19, scale: 1.05, width: 700, points: PTS, at: [0, 1, 2].map((j) => (j < k ? 0.05 : j === k ? r(S(['1:', '2:', '3:'][k], p) - p + 0.05) : 999)), start: p - 0.05, end: endT}, `paso ${k + 1}`);
 });
 
 const ac = S('¿Acaso');
