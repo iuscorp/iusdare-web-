@@ -1,0 +1,165 @@
+{
+  "checks": [
+    {
+      "name": "Resolución",
+      "ok": true,
+      "level": "ok",
+      "detail": "1080x1920 (revisión)"
+    },
+    {
+      "name": "Bitrate de video",
+      "ok": false,
+      "level": "warn",
+      "detail": "5.5 Mbps"
+    },
+    {
+      "name": "Espacio de color",
+      "ok": true,
+      "level": "ok",
+      "detail": "yuv420p · bt709 · rango tv (esperado bt709/tv como el original)"
+    },
+    {
+      "name": "FPS",
+      "ok": true,
+      "level": "ok",
+      "detail": "30 (footage 30)"
+    },
+    {
+      "name": "Duración",
+      "ok": true,
+      "level": "ok",
+      "detail": "45.50 s (EDL 45.43 s)"
+    },
+    {
+      "name": "Fotogramas negros",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Loudness",
+      "ok": true,
+      "level": "ok",
+      "detail": "-14 LUFS (objetivo −14 ±1)"
+    },
+    {
+      "name": "True peak",
+      "ok": true,
+      "level": "ok",
+      "detail": "-1.7 dBFS"
+    },
+    {
+      "name": "Silencios residuales (>0.6 s)",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Primera palabra en el frame 0",
+      "ok": true,
+      "level": "ok",
+      "detail": "0.01 s"
+    },
+    {
+      "name": "Sincronía de subtítulos",
+      "ok": true,
+      "level": "ok",
+      "detail": "mediana 3 ms, p90 |80| ms, 134/149 palabras alineadas"
+    },
+    {
+      "name": "Ortografía / términos",
+      "ok": false,
+      "level": "warn",
+      "detail": "15 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+    }
+  ],
+  "sync": {
+    "matched": 134,
+    "total": 149,
+    "medianOffset": 0.0030000000000001137,
+    "p90AbsOffset": 0.08000000000000185,
+    "mismatches": [
+      {
+        "at": 4.818,
+        "caption": "pagando",
+        "heard": "está estagando un impuesto"
+      },
+      {
+        "at": 13.48,
+        "caption": "grava",
+        "heard": "IGV graba casi"
+      },
+      {
+        "at": 15.883,
+        "caption": "ISC",
+        "heard": "el ICC graba"
+      },
+      {
+        "at": 16.163,
+        "caption": "grava",
+        "heard": "ICC graba"
+      },
+      {
+        "at": 17.557,
+        "caption": "tabaco,",
+        "heard": "drávaco,"
+      },
+      {
+        "at": 21.43,
+        "caption": "qué?",
+        "heard": "porque por dos"
+      },
+      {
+        "at": 25.563,
+        "caption": "dañan",
+        "heard": "porque bañan"
+      },
+      {
+        "at": 26.85,
+        "caption": "daño",
+        "heard": "o hacen baño al medio"
+      },
+      {
+        "at": 34.287,
+        "caption": "asumiendo.",
+        "heard": "lo está sumiendo."
+      },
+      {
+        "at": 36.127,
+        "caption": "precio",
+        "heard": "en el preso final."
+      },
+      {
+        "at": 37.85,
+        "caption": "veas",
+        "heard": "vez que ves el precio de"
+      },
+      {
+        "at": 40.24,
+        "caption": "impuesto",
+        "heard": "hay un importador. que"
+      },
+      {
+        "at": 41.347,
+        "caption": "Sigue",
+        "heard": "ves si abocare"
+      },
+      {
+        "at": 41.524,
+        "caption": "a",
+        "heard": "si abocare"
+      },
+      {
+        "at": 41.832,
+        "caption": "Vocare",
+        "heard": "abocare Iuris"
+      }
+    ]
+  },
+  "loudness": {
+    "integratedLufs": -14,
+    "lra": 6.2,
+    "truePeakDb": -1.7
+  },
+  "file": "/home/user/iusdare-web-/video-studio/previews/video-20/video-20-preview.mp4"
+}

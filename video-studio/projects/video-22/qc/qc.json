@@ -1,0 +1,230 @@
+{
+  "checks": [
+    {
+      "name": "Resolución",
+      "ok": true,
+      "level": "ok",
+      "detail": "1080x1920 (revisión)"
+    },
+    {
+      "name": "Bitrate de video",
+      "ok": true,
+      "level": "ok",
+      "detail": "7.0 Mbps"
+    },
+    {
+      "name": "Espacio de color",
+      "ok": true,
+      "level": "ok",
+      "detail": "yuv420p · bt709 · rango tv (esperado bt709/tv como el original)"
+    },
+    {
+      "name": "FPS",
+      "ok": true,
+      "level": "ok",
+      "detail": "30 (footage 30)"
+    },
+    {
+      "name": "Duración",
+      "ok": true,
+      "level": "ok",
+      "detail": "72.90 s (EDL 72.80 s)"
+    },
+    {
+      "name": "Fotogramas negros",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Loudness",
+      "ok": true,
+      "level": "ok",
+      "detail": "-14 LUFS (objetivo −14 ±1)"
+    },
+    {
+      "name": "True peak",
+      "ok": true,
+      "level": "ok",
+      "detail": "-1.4 dBFS"
+    },
+    {
+      "name": "Silencios residuales (>0.6 s)",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Primera palabra en el frame 0",
+      "ok": true,
+      "level": "ok",
+      "detail": "0.00 s"
+    },
+    {
+      "name": "Sincronía de subtítulos",
+      "ok": true,
+      "level": "ok",
+      "detail": "mediana -80 ms, p90 |190| ms, 264/292 palabras alineadas"
+    },
+    {
+      "name": "Ortografía / términos",
+      "ok": false,
+      "level": "warn",
+      "detail": "28 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+    }
+  ],
+  "sync": {
+    "matched": 264,
+    "total": 292,
+    "medianOffset": -0.0799999999999983,
+    "p90AbsOffset": 0.19000000000000128,
+    "mismatches": [
+      {
+        "at": 3.737,
+        "caption": "tres",
+        "heard": "tan sólo 3"
+      },
+      {
+        "at": 9.16,
+        "caption": "dinero",
+        "heard": "meter a adivinar el sistema."
+      },
+      {
+        "at": 9.38,
+        "caption": "al",
+        "heard": "a adivinar el sistema."
+      },
+      {
+        "at": 14.279,
+        "caption": "yapes",
+        "heard": "a veces te llegan ya pez"
+      },
+      {
+        "at": 15.726,
+        "caption": "pidiéndote",
+        "heard": "y no te que"
+      },
+      {
+        "at": 16.119,
+        "caption": "lo",
+        "heard": "y no te que le vuelvas"
+      },
+      {
+        "at": 16.316,
+        "caption": "devuelvas",
+        "heard": "te que le vuelvas otro"
+      },
+      {
+        "at": 16.513,
+        "caption": "a",
+        "heard": "que le vuelvas otro número."
+      },
+      {
+        "at": 18.566,
+        "caption": "Suena",
+        "heard": "Estratificación. Son complicados"
+      },
+      {
+        "at": 21.33,
+        "caption": "al",
+        "heard": "el dinero del sistema,"
+      },
+      {
+        "at": 23.493,
+        "caption": "una",
+        "heard": "mil y un beso."
+      },
+      {
+        "at": 23.543,
+        "caption": "veces,",
+        "heard": "mil y un beso. Ya"
+      },
+      {
+        "at": 24.853,
+        "caption": "entre",
+        "heard": "transferencias a empresas,"
+      },
+      {
+        "at": 27.953,
+        "caption": "criptomonedas.",
+        "heard": "en cruzumoneras."
+      },
+      {
+        "at": 29.816,
+        "caption": "rastrear",
+        "heard": "nadie pueda racer el"
+      },
+      {
+        "at": 34.04,
+        "caption": "criptos",
+        "heard": "cryptos"
+      },
+      {
+        "at": 34.96,
+        "caption": "depas",
+        "heard": "o tepas regresa"
+      },
+      {
+        "at": 38.34,
+        "caption": "coartada",
+        "heard": "Con la cuarta de"
+      },
+      {
+        "at": 38.98,
+        "caption": "esto",
+        "heard": "de que estos son frutos"
+      },
+      {
+        "at": 39.16,
+        "caption": "es",
+        "heard": "que estos son frutos"
+      },
+      {
+        "at": 40.393,
+        "caption": "que",
+        "heard": "negocios probablemente"
+      },
+      {
+        "at": 55.759,
+        "caption": "ofrecen",
+        "heard": "eso, si te aprecia el dinero"
+      },
+      {
+        "at": 58.275,
+        "caption": "dueño",
+        "heard": "o figurar como venio de"
+      },
+      {
+        "at": 68.612,
+        "caption": "pidan",
+        "heard": "y luego te piden que"
+      },
+      {
+        "at": 69.452,
+        "caption": "a",
+        "heard": "que lo depositas de otra cuenta."
+      },
+      {
+        "at": 70.01600000000012,
+        "caption": "Sigue",
+        "heard": "de otra cuenta."
+      },
+      {
+        "at": 70.156,
+        "caption": "a",
+        "heard": "otra cuenta."
+      },
+      {
+        "at": 70.236,
+        "caption": "Vocare",
+        "heard": "cuenta. Iuris"
+      }
+    ]
+  },
+  "loudness": {
+    "integratedLufs": -14,
+    "lra": 3.2,
+    "truePeakDb": -1.4
+  },
+  "file": "/home/user/iusdare-web-/video-studio/previews/video-22/video-22-preview.mp4"
+}

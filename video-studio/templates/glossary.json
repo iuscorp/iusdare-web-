@@ -1,0 +1,395 @@
+{
+  "_info": "Correcciones de transcripción aplicadas a los subtítulos. 'match' = palabras normalizadas (minúsculas, sin tildes ni signos) separadas por espacio; 'replace' = palabras finales tal como deben verse. Añadir aquí cada término que Whisper confunda. Errores reales observados en las referencias están marcados con REF.",
+  "corrections": [
+    {
+      "match": "esa es ilegal",
+      "replace": [
+        "Eso",
+        "es",
+        "ilegal"
+      ],
+      "src": "video-1026 y 92E3A94E (Whisper oye 'Esa')"
+    },
+    {
+      "match": "asi que si avocare iuris",
+      "replace": [
+        "así",
+        "que",
+        "sigue",
+        "a",
+        "Vocare",
+        "Iuris"
+      ],
+      "src": "video-1026"
+    },
+    {
+      "match": "avocare iuris",
+      "replace": [
+        "a",
+        "Vocare",
+        "Iuris"
+      ],
+      "src": "video-1026"
+    },
+    {
+      "match": "avocari iuris",
+      "replace": [
+        "a",
+        "Vocare",
+        "Iuris"
+      ]
+    },
+    {
+      "match": "bocari yuris",
+      "replace": [
+        "Vocare",
+        "Iuris"
+      ],
+      "src": "REF"
+    },
+    {
+      "match": "bocari yuri",
+      "replace": [
+        "Vocare",
+        "Iuris"
+      ],
+      "src": "REF"
+    },
+    {
+      "match": "vocar a yuri",
+      "replace": [
+        "Vocare",
+        "Iuris"
+      ],
+      "src": "REF"
+    },
+    {
+      "match": "vocari yuris",
+      "replace": [
+        "Vocare",
+        "Iuris"
+      ]
+    },
+    {
+      "match": "vocare yuris",
+      "replace": [
+        "Vocare",
+        "Iuris"
+      ]
+    },
+    {
+      "match": "bocare iuris",
+      "replace": [
+        "Vocare",
+        "Iuris"
+      ]
+    },
+    {
+      "match": "bocari iuris",
+      "replace": [
+        "Vocare",
+        "Iuris"
+      ]
+    },
+    {
+      "match": "evocada y juridica",
+      "replace": [
+        "Vocare",
+        "Iuris"
+      ],
+      "src": "REF"
+    },
+    {
+      "match": "se va a buscar yuris",
+      "replace": [
+        "sigue",
+        "a",
+        "Vocare",
+        "Iuris"
+      ],
+      "src": "REF"
+    },
+    {
+      "match": "guarda esta vida",
+      "replace": [
+        "guarda",
+        "este",
+        "video"
+      ],
+      "src": "REF"
+    },
+    {
+      "match": "guardas la vida",
+      "replace": [
+        "guarda",
+        "el",
+        "video"
+      ],
+      "src": "REF"
+    },
+    {
+      "match": "intercopy",
+      "replace": [
+        "Indecopi"
+      ],
+      "src": "REF"
+    },
+    {
+      "match": "indecomi",
+      "replace": [
+        "Indecopi"
+      ],
+      "src": "REF"
+    },
+    {
+      "match": "indecopy",
+      "replace": [
+        "Indecopi"
+      ]
+    },
+    {
+      "match": "tazas de interes",
+      "replace": [
+        "tasas",
+        "de",
+        "interés"
+      ],
+      "src": "REF"
+    },
+    {
+      "match": "sunafil",
+      "replace": [
+        "SUNAFIL"
+      ]
+    },
+    {
+      "match": "sunat",
+      "replace": [
+        "SUNAT"
+      ]
+    },
+    {
+      "match": "sbs",
+      "replace": [
+        "SBS"
+      ]
+    },
+    {
+      "match": "servir",
+      "replace": [
+        "SERVIR"
+      ],
+      "onlyAfter": [
+        "dicho",
+        "y"
+      ],
+      "_nota": "sólo como institución; revisar manualmente"
+    },
+    {
+      "match": "lineamentos",
+      "replace": [
+        "lineamientos"
+      ],
+      "src": "REF"
+    },
+    {
+      "match": "flagranz",
+      "replace": [
+        "flagrancia"
+      ],
+      "src": "REF"
+    },
+    {
+      "match": "corros incitacionales",
+      "replace": [
+        "correos",
+        "institucionales"
+      ]
+    },
+    {
+      "match": "acusiones oficiales",
+      "replace": [
+        "actuaciones",
+        "oficiales"
+      ]
+    },
+    {
+      "match": "ganas al calde",
+      "replace": [
+        "gana",
+        "tu",
+        "alcalde,"
+      ]
+    },
+    {
+      "match": "boca de yuris",
+      "replace": [
+        "Vocare",
+        "Iuris"
+      ]
+    },
+    {
+      "match": "bocareyuris",
+      "replace": [
+        "Vocare",
+        "Iuris"
+      ]
+    },
+    {
+      "match": "dos y si dos cinco",
+      "replace": [
+        "2,",
+        "inciso",
+        "5"
+      ]
+    },
+    {
+      "match": "icc",
+      "replace": [
+        "ISC"
+      ]
+    },
+    {
+      "match": "igb",
+      "replace": [
+        "IGV"
+      ]
+    },
+    {
+      "match": "isc graba",
+      "replace": [
+        "ISC",
+        "grava"
+      ]
+    },
+    {
+      "match": "igv graba",
+      "replace": [
+        "IGV",
+        "grava"
+      ]
+    },
+    {
+      "match": "si abocare iuris",
+      "replace": [
+        "Sigue",
+        "a",
+        "Vocare",
+        "Iuris"
+      ]
+    },
+    {
+      "match": "abocare iuris",
+      "replace": [
+        "a",
+        "Vocare",
+        "Iuris"
+      ]
+    },
+    {
+      "match": "recohacion",
+      "replace": [
+        "recaudación"
+      ]
+    },
+    {
+      "match": "fendalmar",
+      "replace": [
+        "frente",
+        "al",
+        "mar"
+      ]
+    },
+    {
+      "match": "plagas privadas",
+      "replace": [
+        "playas",
+        "privadas"
+      ]
+    },
+    {
+      "match": "mi siela",
+      "replace": [
+        "mi",
+        "cielo"
+      ]
+    },
+    {
+      "match": "juntas de propietarios",
+      "replace": [
+        "Junta",
+        "de",
+        "Propietarios"
+      ]
+    },
+    {
+      "match": "condominio",
+      "replace": [
+        "condominio"
+      ]
+    },
+    {
+      "match": "con locación",
+      "replace": [
+        "colocación"
+      ],
+      "src": "video-22 (Whisper)"
+    },
+    {
+      "match": "repositos",
+      "replace": [
+        "depósitos"
+      ],
+      "src": "video-22 (Whisper)"
+    },
+    {
+      "match": "cuartada",
+      "replace": [
+        "coartada"
+      ],
+      "src": "video-22 (Whisper)"
+    },
+    {
+      "match": "recibirte positos",
+      "replace": [
+        "recibir",
+        "depósitos"
+      ],
+      "src": "video-22 (Whisper)"
+    },
+    {
+      "match": "uifp",
+      "replace": [
+        "UIF",
+        "Perú"
+      ],
+      "src": "video-22 (Whisper)"
+    },
+    {
+      "match": "estatificación",
+      "replace": [
+        "estratificación"
+      ],
+      "src": "video-22 (Whisper)"
+    },
+    {
+      "match": "yape randoms",
+      "replace": [
+        "yapes",
+        "random"
+      ],
+      "src": "video-22 (Whisper)"
+    }
+  ],
+  "comunidad dina": "Comunidad Andina",
+  "mediente": "mediante",
+  "sessiones": "cesiones",
+  "merchant dice": "merchandising",
+  "sponsor shift": "sponsorships",
+  "bocari yuriz": "Vocare Iuris",
+  "conjugues": "cónyuges",
+  "conyugues": "cónyuges",
+  "jodizarmente": "judicialmente",
+  "angelina yolie": "Angelina Jolie",
+  "angelina yoli": "Angelina Jolie"
+}

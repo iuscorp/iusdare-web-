@@ -1,0 +1,28 @@
+{
+  "slug": "video-19",
+  "title": "¿Sabías que le puedes pedir al Estado cuánto gana tu alcalde? (acceso a la información pública)",
+  "createdAt": "2026-12-25T15:41:07.705Z",
+  "raw": "footage/raw/video-19/raw.mov",
+  "proxy": "footage/video-19/source.mp4",
+  "status": "preview-renderizado",
+  "workflow": [
+    "ANÁLISIS",
+    "ESTRUCTURA NARRATIVA",
+    "CÓDIGOS NATIVOS",
+    "CANVAS VISUAL",
+    "APROBACIÓN",
+    "EDICIÓN COMPLETA",
+    "CONTROL DE CALIDAD",
+    "EXPORTACIÓN"
+  ],
+  "approval": {
+    "approved": false,
+    "approvedAt": null,
+    "notes": []
+  },
+  "lastRender": {
+    "file": "../previews/video-19/video-19-preview.mp4",
+    "at": "2026-12-26T01:54:09.584Z",
+    "preview": true
+  }
+}

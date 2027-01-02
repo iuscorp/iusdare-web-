@@ -1,0 +1,125 @@
+{
+  "checks": [
+    {
+      "name": "Resolución",
+      "ok": true,
+      "level": "ok",
+      "detail": "1080x1920 (revisión)"
+    },
+    {
+      "name": "Bitrate de video",
+      "ok": true,
+      "level": "ok",
+      "detail": "9.9 Mbps"
+    },
+    {
+      "name": "Espacio de color",
+      "ok": true,
+      "level": "ok",
+      "detail": "yuv420p · bt709 · rango tv (esperado bt709/tv como el original)"
+    },
+    {
+      "name": "FPS",
+      "ok": true,
+      "level": "ok",
+      "detail": "24 (footage 24)"
+    },
+    {
+      "name": "Duración",
+      "ok": true,
+      "level": "ok",
+      "detail": "54.90 s (EDL 54.83 s)"
+    },
+    {
+      "name": "Fotogramas negros",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Loudness",
+      "ok": true,
+      "level": "ok",
+      "detail": "-14.2 LUFS (objetivo −14 ±1)"
+    },
+    {
+      "name": "True peak",
+      "ok": true,
+      "level": "ok",
+      "detail": "-1.4 dBFS"
+    },
+    {
+      "name": "Silencios residuales (>0.6 s)",
+      "ok": true,
+      "level": "ok",
+      "detail": "ninguno"
+    },
+    {
+      "name": "Primera palabra en el frame 0",
+      "ok": true,
+      "level": "ok",
+      "detail": "0.00 s"
+    },
+    {
+      "name": "Sincronía de subtítulos",
+      "ok": true,
+      "level": "ok",
+      "detail": "mediana 3 ms, p90 |55| ms, 178/185 palabras alineadas"
+    },
+    {
+      "name": "Ortografía / términos",
+      "ok": true,
+      "level": "ok",
+      "detail": "7 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+    }
+  ],
+  "sync": {
+    "matched": 178,
+    "total": 185,
+    "medianOffset": 0.0030000000000001137,
+    "p90AbsOffset": 0.054999999999999716,
+    "mismatches": [
+      {
+        "at": 3.217,
+        "caption": "cielo.",
+        "heard": "mi siela."
+      },
+      {
+        "at": 9.463,
+        "caption": "¿La",
+        "heard": "quién, ¿las juntas de"
+      },
+      {
+        "at": 13.248,
+        "caption": "del",
+        "heard": "de Perú son"
+      },
+      {
+        "at": 16.863,
+        "caption": "te",
+        "heard": "ni de las ganas"
+      },
+      {
+        "at": 18.603,
+        "caption": "ahí",
+        "heard": "sombrilla y 20"
+      },
+      {
+        "at": 30.356,
+        "caption": "en",
+        "heard": "alguien. un club"
+      },
+      {
+        "at": 52.303,
+        "caption": "sigue",
+        "heard": "siga a Vocare"
+      }
+    ]
+  },
+  "loudness": {
+    "integratedLufs": -14.2,
+    "lra": 3.2,
+    "truePeakDb": -1.4
+  },
+  "file": "/home/user/iusdare-web-/video-studio/previews/video-21/video-21-preview.mp4"
+}

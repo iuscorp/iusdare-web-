@@ -1,0 +1,1970 @@
+{
+  "ranges": [
+    {
+      "in": 67.81,
+      "out": 69.94,
+      "words": [
+        {
+          "w": "¿Te",
+          "s": 67.83,
+          "e": 67.91,
+          "p": 0.41,
+          "take": 0,
+          "s0": 67.45,
+          "sel": 0,
+          "i": 0
+        },
+        {
+          "w": "puedes",
+          "s": 67.91,
+          "e": 68.13,
+          "p": 0.989,
+          "take": 0,
+          "s0": 67.91,
+          "sel": 0,
+          "i": 1
+        },
+        {
+          "w": "divorciar",
+          "s": 68.13,
+          "e": 68.71,
+          "p": 0.926,
+          "take": 0,
+          "s0": 68.13,
+          "sel": 0,
+          "i": 2
+        },
+        {
+          "w": "de",
+          "s": 68.71,
+          "e": 68.81,
+          "p": 0.984,
+          "take": 0,
+          "s0": 68.71,
+          "sel": 0,
+          "i": 3
+        },
+        {
+          "w": "tu",
+          "s": 68.81,
+          "e": 68.91,
+          "p": 0.977,
+          "take": 0,
+          "s0": 68.81,
+          "sel": 0,
+          "i": 4
+        },
+        {
+          "w": "pareja",
+          "s": 68.91,
+          "e": 69.27,
+          "p": 0.994,
+          "take": 0,
+          "s0": 68.91,
+          "sel": 0,
+          "i": 5
+        },
+        {
+          "w": "si",
+          "s": 69.27,
+          "e": 69.47,
+          "p": 0.962,
+          "take": 0,
+          "s0": 69.27,
+          "sel": 0,
+          "i": 6
+        },
+        {
+          "w": "no",
+          "s": 69.47,
+          "e": 69.61,
+          "p": 0.995,
+          "take": 0,
+          "s0": 69.47,
+          "sel": 0,
+          "i": 7
+        },
+        {
+          "w": "quieres?",
+          "s": 69.61,
+          "e": 69.85,
+          "p": 0.402,
+          "take": 0,
+          "s0": 69.61,
+          "sel": 0,
+          "i": 8
+        }
+      ],
+      "text": "¿Te puedes divorciar de tu pareja si no quieres?"
+    },
+    {
+      "in": 35.97,
+      "out": 37.21,
+      "words": [
+        {
+          "w": "Te",
+          "s": 35.97,
+          "e": 36.05,
+          "p": 0.424,
+          "take": 1,
+          "s0": 35.69,
+          "sel": 1,
+          "i": 9
+        },
+        {
+          "w": "cuento",
+          "s": 36.05,
+          "e": 36.33,
+          "p": 0.991,
+          "take": 1,
+          "s0": 36.05,
+          "sel": 1,
+          "i": 10
+        },
+        {
+          "w": "el",
+          "s": 36.33,
+          "e": 36.43,
+          "p": 0.972,
+          "take": 1,
+          "s0": 36.33,
+          "sel": 1,
+          "i": 11
+        },
+        {
+          "w": "caso",
+          "s": 36.43,
+          "e": 36.59,
+          "p": 0.961,
+          "take": 1,
+          "s0": 36.43,
+          "sel": 1,
+          "i": 12
+        },
+        {
+          "w": "de",
+          "s": 36.59,
+          "e": 36.77,
+          "p": 0.941,
+          "take": 1,
+          "s0": 36.59,
+          "sel": 1,
+          "i": 13
+        },
+        {
+          "w": "Allení.",
+          "s": 36.77,
+          "e": 37.16,
+          "p": 0.275,
+          "take": 1,
+          "s0": 36.77,
+          "sel": 1,
+          "i": 14
+        }
+      ],
+      "text": "Te cuento el caso de Allení."
+    },
+    {
+      "in": 45.1,
+      "out": 46.63,
+      "words": [
+        {
+          "w": "Jolie",
+          "s": 45.56,
+          "e": 45.88,
+          "p": 0.784,
+          "take": 2,
+          "s0": 45.56,
+          "sel": 2,
+          "i": 15
+        },
+        {
+          "w": "y",
+          "s": 45.88,
+          "e": 46.14,
+          "p": 0.965,
+          "take": 2,
+          "s0": 45.88,
+          "sel": 2,
+          "i": 16
+        },
+        {
+          "w": "Brad",
+          "s": 46.14,
+          "e": 46.32,
+          "p": 0.991,
+          "take": 2,
+          "s0": 46.14,
+          "sel": 2,
+          "i": 17
+        },
+        {
+          "w": "Pitt.",
+          "s": 46.32,
+          "e": 46.56,
+          "p": 0.981,
+          "take": 2,
+          "s0": 46.32,
+          "sel": 2,
+          "i": 18
+        }
+      ],
+      "text": "Jolie y Brad Pitt."
+    },
+    {
+      "in": 82.13,
+      "out": 83.65,
+      "words": [
+        {
+          "w": "Después",
+          "s": 82.13,
+          "e": 82.37,
+          "p": 0.718,
+          "take": 3,
+          "s0": 81.93,
+          "sel": 3,
+          "i": 19
+        },
+        {
+          "w": "de",
+          "s": 82.37,
+          "e": 82.57,
+          "p": 0.979,
+          "take": 3,
+          "s0": 82.37,
+          "sel": 3,
+          "i": 20
+        },
+        {
+          "w": "dos",
+          "s": 82.57,
+          "e": 82.69,
+          "p": 0.546,
+          "take": 3,
+          "s0": 82.57,
+          "sel": 3,
+          "i": 21
+        },
+        {
+          "w": "años",
+          "s": 82.69,
+          "e": 82.93,
+          "p": 0.993,
+          "take": 3,
+          "s0": 82.69,
+          "sel": 3,
+          "i": 22
+        },
+        {
+          "w": "de",
+          "s": 82.93,
+          "e": 83.07,
+          "p": 0.946,
+          "take": 3,
+          "s0": 82.93,
+          "sel": 3,
+          "i": 23
+        },
+        {
+          "w": "casados...",
+          "s": 83.07,
+          "e": 83.65,
+          "p": 0.771,
+          "take": 3,
+          "s0": 83.07,
+          "sel": 3,
+          "i": 24
+        }
+      ],
+      "text": "Después de dos años de casados..."
+    },
+    {
+      "in": 86.7,
+      "out": 88.81,
+      "words": [
+        {
+          "w": "Angelina",
+          "s": 86.7071,
+          "e": 87.19,
+          "p": 0.574,
+          "take": 4,
+          "s0": 85.9,
+          "sel": 4,
+          "i": 25
+        },
+        {
+          "w": "decide",
+          "s": 87.19,
+          "e": 87.53,
+          "p": 0.518,
+          "take": 4,
+          "s0": 87.19,
+          "sel": 4,
+          "i": 26
+        },
+        {
+          "w": "pedir",
+          "s": 87.53,
+          "e": 88.03,
+          "p": 0.738,
+          "take": 4,
+          "s0": 87.53,
+          "sel": 4,
+          "i": 27
+        },
+        {
+          "w": "el",
+          "s": 88.03,
+          "e": 88.19,
+          "p": 0.977,
+          "take": 4,
+          "s0": 88.03,
+          "sel": 4,
+          "i": 28
+        },
+        {
+          "w": "divorcio.",
+          "s": 88.19,
+          "e": 88.75,
+          "p": 0.986,
+          "take": 4,
+          "s0": 88.19,
+          "sel": 4,
+          "i": 29
+        }
+      ],
+      "text": "Angelina decide pedir el divorcio."
+    },
+    {
+      "in": 91.03,
+      "out": 92.6,
+      "words": [
+        {
+          "w": "Pero",
+          "s": 91.05420000000001,
+          "e": 91.17,
+          "p": 0.651,
+          "take": 5,
+          "s0": 90.5,
+          "sel": 5,
+          "i": 30
+        },
+        {
+          "w": "Brad",
+          "s": 91.17,
+          "e": 91.41,
+          "p": 0.953,
+          "take": 5,
+          "s0": 91.17,
+          "sel": 5,
+          "i": 31
+        },
+        {
+          "w": "Pitt",
+          "s": 91.41,
+          "e": 91.61,
+          "p": 0.356,
+          "take": 5,
+          "s0": 91.41,
+          "sel": 5,
+          "i": 32
+        },
+        {
+          "w": "tenía",
+          "s": 91.61,
+          "e": 91.93,
+          "p": 0.272,
+          "take": 5,
+          "s0": 91.61,
+          "sel": 5,
+          "i": 33
+        },
+        {
+          "w": "a",
+          "s": 91.93,
+          "e": 92.09,
+          "p": 0.68,
+          "take": 5,
+          "s0": 91.93,
+          "sel": 5,
+          "i": 34
+        },
+        {
+          "w": "firmarlo.",
+          "s": 92.09,
+          "e": 92.51,
+          "p": 0.975,
+          "take": 5,
+          "s0": 92.09,
+          "sel": 5,
+          "i": 35
+        }
+      ],
+      "text": "Pero Brad Pitt tenía a firmarlo."
+    },
+    {
+      "in": 104.29,
+      "out": 105.5,
+      "words": [
+        {
+          "w": "En",
+          "s": 104.293,
+          "e": 104.45,
+          "p": 0.273,
+          "take": 6,
+          "s0": 103.6,
+          "sel": 6,
+          "i": 36
+        },
+        {
+          "w": "nuestra",
+          "s": 104.45,
+          "e": 104.65,
+          "p": 0.956,
+          "take": 6,
+          "s0": 104.45,
+          "sel": 6,
+          "i": 37
+        },
+        {
+          "w": "legislación",
+          "s": 104.65,
+          "e": 105.37,
+          "p": 0.983,
+          "take": 6,
+          "s0": 104.65,
+          "sel": 6,
+          "i": 38
+        }
+      ],
+      "text": "En nuestra legislación"
+    },
+    {
+      "in": 130.58,
+      "out": 132.2,
+      "words": [
+        {
+          "w": "La",
+          "s": 130.58,
+          "e": 130.69,
+          "p": 0.829,
+          "take": 7,
+          "s0": 130.2,
+          "sel": 7,
+          "i": 39
+        },
+        {
+          "w": "negativa",
+          "s": 130.69,
+          "e": 131.09,
+          "p": 0.998,
+          "take": 7,
+          "s0": 130.69,
+          "sel": 7,
+          "i": 40
+        },
+        {
+          "w": "de",
+          "s": 131.09,
+          "e": 131.21,
+          "p": 0.992,
+          "take": 7,
+          "s0": 131.09,
+          "sel": 7,
+          "i": 41
+        },
+        {
+          "w": "uno",
+          "s": 131.21,
+          "e": 131.37,
+          "p": 0.637,
+          "take": 7,
+          "s0": 131.21,
+          "sel": 7,
+          "i": 42
+        },
+        {
+          "w": "de",
+          "s": 131.37,
+          "e": 131.51,
+          "p": 0.846,
+          "take": 7,
+          "s0": 131.37,
+          "sel": 7,
+          "i": 43
+        },
+        {
+          "w": "los",
+          "s": 131.51,
+          "e": 131.59,
+          "p": 0.907,
+          "take": 7,
+          "s0": 131.51,
+          "sel": 7,
+          "i": 44
+        },
+        {
+          "w": "conjugues",
+          "s": 131.59,
+          "e": 132.11,
+          "p": 0.663,
+          "take": 7,
+          "s0": 131.59,
+          "sel": 7,
+          "i": 45
+        }
+      ],
+      "text": "La negativa de uno de los conjugues"
+    },
+    {
+      "in": 132.42,
+      "out": 134.44,
+      "words": [
+        {
+          "w": "no",
+          "s": 132.444,
+          "e": 132.67,
+          "p": 0.737,
+          "take": 7,
+          "s0": 132.11,
+          "sel": 7,
+          "i": 46
+        },
+        {
+          "w": "necesariamente",
+          "s": 132.67,
+          "e": 133.41,
+          "p": 0.972,
+          "take": 7,
+          "s0": 132.67,
+          "sel": 7,
+          "i": 47
+        },
+        {
+          "w": "impide",
+          "s": 133.41,
+          "e": 133.89,
+          "p": 0.923,
+          "take": 7,
+          "s0": 133.41,
+          "sel": 7,
+          "i": 48
+        },
+        {
+          "w": "el",
+          "s": 133.89,
+          "e": 133.99,
+          "p": 0.714,
+          "take": 7,
+          "s0": 133.89,
+          "sel": 7,
+          "i": 49
+        },
+        {
+          "w": "divorcio.",
+          "s": 133.99,
+          "e": 134.35,
+          "p": 0.996,
+          "take": 7,
+          "s0": 133.99,
+          "sel": 7,
+          "i": 50
+        }
+      ],
+      "text": "no necesariamente impide el divorcio."
+    },
+    {
+      "in": 140.62,
+      "out": 140.85,
+      "words": [
+        {
+          "w": "Un",
+          "s": 140.62,
+          "e": 140.85,
+          "p": 0.525,
+          "take": 8,
+          "s0": 140.5,
+          "sel": 8,
+          "i": 51
+        }
+      ],
+      "text": "Un"
+    },
+    {
+      "in": 140.96,
+      "out": 142.84,
+      "words": [
+        {
+          "w": "juez",
+          "s": 141.09,
+          "e": 141.47,
+          "p": 0.992,
+          "take": 8,
+          "s0": 141.09,
+          "sel": 8,
+          "i": 52
+        },
+        {
+          "w": "puede",
+          "s": 141.47,
+          "e": 141.67,
+          "p": 0.982,
+          "take": 8,
+          "s0": 141.47,
+          "sel": 8,
+          "i": 53
+        },
+        {
+          "w": "disolver",
+          "s": 141.67,
+          "e": 142.23,
+          "p": 0.925,
+          "take": 8,
+          "s0": 141.67,
+          "sel": 8,
+          "i": 54
+        },
+        {
+          "w": "el",
+          "s": 142.23,
+          "e": 142.33,
+          "p": 0.98,
+          "take": 8,
+          "s0": 142.23,
+          "sel": 8,
+          "i": 55
+        },
+        {
+          "w": "matrimonio.",
+          "s": 142.33,
+          "e": 142.79,
+          "p": 0.998,
+          "take": 8,
+          "s0": 142.33,
+          "sel": 8,
+          "i": 56
+        }
+      ],
+      "text": "juez puede disolver el matrimonio."
+    },
+    {
+      "in": 146.97,
+      "out": 148.66,
+      "words": [
+        {
+          "w": "Basándose",
+          "s": 146.99,
+          "e": 147.47,
+          "p": 0.715,
+          "take": 9,
+          "s0": 146.99,
+          "sel": 9,
+          "i": 57
+        },
+        {
+          "w": "en",
+          "s": 147.47,
+          "e": 147.71,
+          "p": 0.99,
+          "take": 9,
+          "s0": 147.47,
+          "sel": 9,
+          "i": 58
+        },
+        {
+          "w": "la",
+          "s": 147.71,
+          "e": 147.79,
+          "p": 0.978,
+          "take": 9,
+          "s0": 147.71,
+          "sel": 9,
+          "i": 59
+        },
+        {
+          "w": "separación",
+          "s": 147.79,
+          "e": 148.27,
+          "p": 0.997,
+          "take": 9,
+          "s0": 147.79,
+          "sel": 9,
+          "i": 60
+        },
+        {
+          "w": "de",
+          "s": 148.27,
+          "e": 148.39,
+          "p": 0.886,
+          "take": 9,
+          "s0": 148.27,
+          "sel": 9,
+          "i": 61
+        },
+        {
+          "w": "hecho.",
+          "s": 148.39,
+          "e": 148.57,
+          "p": 0.884,
+          "take": 9,
+          "s0": 148.39,
+          "sel": 9,
+          "i": 62
+        }
+      ],
+      "text": "Basándose en la separación de hecho."
+    },
+    {
+      "in": 155.61,
+      "out": 157.6,
+      "words": [
+        {
+          "w": "Así",
+          "s": 155.62599999999998,
+          "e": 155.87,
+          "p": 0.205,
+          "take": 10,
+          "s0": 155,
+          "sel": 10,
+          "i": 63
+        },
+        {
+          "w": "que",
+          "s": 155.87,
+          "e": 156.07,
+          "p": 0.986,
+          "take": 10,
+          "s0": 155.87,
+          "sel": 10,
+          "i": 64
+        },
+        {
+          "w": "no",
+          "s": 156.07,
+          "e": 156.49,
+          "p": 0.685,
+          "take": 10,
+          "s0": 156.07,
+          "sel": 10,
+          "i": 65
+        },
+        {
+          "w": "necesita",
+          "s": 156.49,
+          "e": 156.87,
+          "p": 0.882,
+          "take": 10,
+          "s0": 156.49,
+          "sel": 10,
+          "i": 66
+        },
+        {
+          "w": "su",
+          "s": 156.87,
+          "e": 157.09,
+          "p": 0.957,
+          "take": 10,
+          "s0": 156.87,
+          "sel": 10,
+          "i": 67
+        },
+        {
+          "w": "permiso.",
+          "s": 157.09,
+          "e": 157.43,
+          "p": 0.954,
+          "take": 10,
+          "s0": 157.09,
+          "sel": 10,
+          "i": 68
+        }
+      ],
+      "text": "Así que no necesita su permiso."
+    },
+    {
+      "in": 161.13,
+      "out": 161.67,
+      "words": [
+        {
+          "w": "Por",
+          "s": 161.14399999999998,
+          "e": 161.23,
+          "p": 0.389,
+          "take": 11,
+          "s0": 160.2,
+          "sel": 11,
+          "i": 69
+        },
+        {
+          "w": "ejemplo,",
+          "s": 161.23,
+          "e": 161.43,
+          "p": 0.994,
+          "take": 11,
+          "s0": 161.23,
+          "sel": 11,
+          "i": 70
+        }
+      ],
+      "text": "Por ejemplo,"
+    },
+    {
+      "in": 161.86,
+      "out": 163.39,
+      "words": [
+        {
+          "w": "Angelina",
+          "s": 161.86,
+          "e": 162.27,
+          "p": 0.765,
+          "take": 11,
+          "s0": 161.85,
+          "sel": 11,
+          "i": 71
+        },
+        {
+          "w": "Jolie",
+          "s": 162.27,
+          "e": 162.59,
+          "p": 0.756,
+          "take": 11,
+          "s0": 162.27,
+          "sel": 11,
+          "i": 72
+        },
+        {
+          "w": "y",
+          "s": 162.59,
+          "e": 162.83,
+          "p": 0.898,
+          "take": 11,
+          "s0": 162.59,
+          "sel": 11,
+          "i": 73
+        },
+        {
+          "w": "Brad",
+          "s": 162.83,
+          "e": 163.01,
+          "p": 0.989,
+          "take": 11,
+          "s0": 162.83,
+          "sel": 11,
+          "i": 74
+        },
+        {
+          "w": "Pitt.",
+          "s": 163.01,
+          "e": 163.31,
+          "p": 0.983,
+          "take": 11,
+          "s0": 163.01,
+          "sel": 11,
+          "i": 75
+        }
+      ],
+      "text": "Angelina Jolie y Brad Pitt."
+    },
+    {
+      "in": 166.05,
+      "out": 167.67,
+      "words": [
+        {
+          "w": "Llevaron",
+          "s": 166.05,
+          "e": 166.37,
+          "p": 0.657,
+          "take": 12,
+          "s0": 165.97,
+          "sel": 12,
+          "i": 76
+        },
+        {
+          "w": "más",
+          "s": 166.37,
+          "e": 166.53,
+          "p": 0.844,
+          "take": 12,
+          "s0": 166.37,
+          "sel": 12,
+          "i": 77
+        },
+        {
+          "w": "de",
+          "s": 166.53,
+          "e": 166.65,
+          "p": 0.992,
+          "take": 12,
+          "s0": 166.53,
+          "sel": 12,
+          "i": 78
+        },
+        {
+          "w": "dos",
+          "s": 166.65,
+          "e": 166.85,
+          "p": 0.834,
+          "take": 12,
+          "s0": 166.65,
+          "sel": 12,
+          "i": 79
+        },
+        {
+          "w": "años",
+          "s": 166.85,
+          "e": 167.07,
+          "p": 0.993,
+          "take": 12,
+          "s0": 166.85,
+          "sel": 12,
+          "i": 80
+        },
+        {
+          "w": "separados.",
+          "s": 167.07,
+          "e": 167.61,
+          "p": 0.959,
+          "take": 12,
+          "s0": 167.07,
+          "sel": 12,
+          "i": 81
+        }
+      ],
+      "text": "Llevaron más de dos años separados."
+    },
+    {
+      "in": 180.8,
+      "out": 184.56,
+      "words": [
+        {
+          "w": "Angelina",
+          "s": 180.8,
+          "e": 181.27,
+          "p": 0.957,
+          "take": 13,
+          "s0": 180.4,
+          "sel": 13,
+          "i": 82
+        },
+        {
+          "w": "solicita",
+          "s": 181.27,
+          "e": 181.89,
+          "p": 0.994,
+          "take": 13,
+          "s0": 181.27,
+          "sel": 13,
+          "i": 83
+        },
+        {
+          "w": "el",
+          "s": 181.89,
+          "e": 182.01,
+          "p": 0.966,
+          "take": 13,
+          "s0": 181.89,
+          "sel": 13,
+          "i": 84
+        },
+        {
+          "w": "divorcio",
+          "s": 182.01,
+          "e": 182.39,
+          "p": 0.942,
+          "take": 13,
+          "s0": 182.01,
+          "sel": 13,
+          "i": 85
+        },
+        {
+          "w": "judicialmente",
+          "s": 182.39,
+          "e": 183.25,
+          "p": 0.984,
+          "take": 13,
+          "s0": 182.39,
+          "sel": 13,
+          "i": 86
+        },
+        {
+          "w": "por",
+          "s": 183.25,
+          "e": 183.51,
+          "p": 0.951,
+          "take": 13,
+          "s0": 183.25,
+          "sel": 13,
+          "i": 87
+        },
+        {
+          "w": "separación",
+          "s": 183.51,
+          "e": 184.09,
+          "p": 0.993,
+          "take": 13,
+          "s0": 183.51,
+          "sel": 13,
+          "i": 88
+        },
+        {
+          "w": "de",
+          "s": 184.09,
+          "e": 184.25,
+          "p": 0.938,
+          "take": 13,
+          "s0": 184.09,
+          "sel": 13,
+          "i": 89
+        },
+        {
+          "w": "hecho.",
+          "s": 184.25,
+          "e": 184.47,
+          "p": 0.981,
+          "take": 13,
+          "s0": 184.25,
+          "sel": 13,
+          "i": 90
+        }
+      ],
+      "text": "Angelina solicita el divorcio judicialmente por separación de hecho."
+    },
+    {
+      "in": 187.99,
+      "out": 190.67,
+      "words": [
+        {
+          "w": "Les",
+          "s": 187.99,
+          "e": 188.24,
+          "p": 0.206,
+          "take": 14,
+          "s0": 187.65,
+          "sel": 14,
+          "i": 91
+        },
+        {
+          "w": "tomo",
+          "s": 188.24,
+          "e": 188.54,
+          "p": 0.858,
+          "take": 14,
+          "s0": 188.24,
+          "sel": 14,
+          "i": 92
+        },
+        {
+          "w": "más",
+          "s": 188.54,
+          "e": 188.72,
+          "p": 0.914,
+          "take": 14,
+          "s0": 188.54,
+          "sel": 14,
+          "i": 93
+        },
+        {
+          "w": "de",
+          "s": 188.72,
+          "e": 188.86,
+          "p": 0.996,
+          "take": 14,
+          "s0": 188.72,
+          "sel": 14,
+          "i": 94
+        },
+        {
+          "w": "8",
+          "s": 188.86,
+          "e": 189.42,
+          "p": 0.487,
+          "take": 14,
+          "s0": 188.86,
+          "sel": 14,
+          "i": 95
+        },
+        {
+          "w": "años",
+          "s": 189.42,
+          "e": 189.84,
+          "p": 0.998,
+          "take": 14,
+          "s0": 189.42,
+          "sel": 14,
+          "i": 96
+        },
+        {
+          "w": "de",
+          "s": 189.84,
+          "e": 189.98,
+          "p": 0.956,
+          "take": 14,
+          "s0": 189.84,
+          "sel": 14,
+          "i": 97
+        },
+        {
+          "w": "separación.",
+          "s": 189.98,
+          "e": 190.54,
+          "p": 0.996,
+          "take": 14,
+          "s0": 189.98,
+          "sel": 14,
+          "i": 98
+        }
+      ],
+      "text": "Les tomo más de 8 años de separación."
+    },
+    {
+      "in": 195.68,
+      "out": 196.68,
+      "words": [
+        {
+          "w": "Y",
+          "s": 195.677,
+          "e": 195.81,
+          "p": 0.162,
+          "take": 15,
+          "s0": 195.1,
+          "sel": 15,
+          "i": 99
+        },
+        {
+          "w": "peleas",
+          "s": 195.81,
+          "e": 196.19,
+          "p": 0.915,
+          "take": 15,
+          "s0": 195.81,
+          "sel": 15,
+          "i": 100
+        },
+        {
+          "w": "legales.",
+          "s": 196.19,
+          "e": 196.63,
+          "p": 0.86,
+          "take": 15,
+          "s0": 196.19,
+          "sel": 15,
+          "i": 101
+        }
+      ],
+      "text": "Y peleas legales."
+    },
+    {
+      "in": 200.97,
+      "out": 202.57,
+      "words": [
+        {
+          "w": "Solo",
+          "s": 200.97,
+          "e": 201.11,
+          "p": 0.229,
+          "take": 16,
+          "s0": 200.4,
+          "sel": 16,
+          "i": 102
+        },
+        {
+          "w": "para",
+          "s": 201.11,
+          "e": 201.33,
+          "p": 0.995,
+          "take": 16,
+          "s0": 201.11,
+          "sel": 16,
+          "i": 103
+        },
+        {
+          "w": "firmar",
+          "s": 201.33,
+          "e": 201.81,
+          "p": 0.814,
+          "take": 16,
+          "s0": 201.33,
+          "sel": 16,
+          "i": 104
+        },
+        {
+          "w": "el",
+          "s": 201.81,
+          "e": 201.95,
+          "p": 0.987,
+          "take": 16,
+          "s0": 201.81,
+          "sel": 16,
+          "i": 105
+        },
+        {
+          "w": "acuerdo",
+          "s": 201.95,
+          "e": 202.13,
+          "p": 0.82,
+          "take": 16,
+          "s0": 201.95,
+          "sel": 16,
+          "i": 106
+        },
+        {
+          "w": "legal.",
+          "s": 202.13,
+          "e": 202.41,
+          "p": 0.991,
+          "take": 16,
+          "s0": 202.13,
+          "sel": 16,
+          "i": 107
+        }
+      ],
+      "text": "Solo para firmar el acuerdo legal."
+    },
+    {
+      "in": 209.36,
+      "out": 212.3,
+      "words": [
+        {
+          "w": "Brad",
+          "s": 209.36,
+          "e": 209.61,
+          "p": 0.928,
+          "take": 17,
+          "s0": 208.7,
+          "sel": 17,
+          "i": 108
+        },
+        {
+          "w": "Pitt",
+          "s": 209.61,
+          "e": 209.85,
+          "p": 0.904,
+          "take": 17,
+          "s0": 209.61,
+          "sel": 17,
+          "i": 109
+        },
+        {
+          "w": "solo",
+          "s": 209.85,
+          "e": 210.19,
+          "p": 0.782,
+          "take": 17,
+          "s0": 209.85,
+          "sel": 17,
+          "i": 110
+        },
+        {
+          "w": "puede",
+          "s": 210.19,
+          "e": 210.51,
+          "p": 0.984,
+          "take": 17,
+          "s0": 210.19,
+          "sel": 17,
+          "i": 111
+        },
+        {
+          "w": "defenderse",
+          "s": 210.51,
+          "e": 211.31,
+          "p": 0.978,
+          "take": 17,
+          "s0": 210.51,
+          "sel": 17,
+          "i": 112
+        },
+        {
+          "w": "durante",
+          "s": 211.31,
+          "e": 211.57,
+          "p": 0.976,
+          "take": 17,
+          "s0": 211.31,
+          "sel": 17,
+          "i": 113
+        },
+        {
+          "w": "el",
+          "s": 211.57,
+          "e": 211.79,
+          "p": 0.993,
+          "take": 17,
+          "s0": 211.57,
+          "sel": 17,
+          "i": 114
+        },
+        {
+          "w": "proceso.",
+          "s": 211.79,
+          "e": 212.15,
+          "p": 0.999,
+          "take": 17,
+          "s0": 211.79,
+          "sel": 17,
+          "i": 115
+        }
+      ],
+      "text": "Brad Pitt solo puede defenderse durante el proceso."
+    },
+    {
+      "in": 214.56,
+      "out": 215.84,
+      "words": [
+        {
+          "w": "Pero",
+          "s": 214.56799999999998,
+          "e": 214.71,
+          "p": 0.638,
+          "take": 18,
+          "s0": 214,
+          "sel": 18,
+          "i": 116
+        },
+        {
+          "w": "no",
+          "s": 214.71,
+          "e": 214.95,
+          "p": 0.952,
+          "take": 18,
+          "s0": 214.71,
+          "sel": 18,
+          "i": 117
+        },
+        {
+          "w": "impedirlo.",
+          "s": 214.95,
+          "e": 215.75,
+          "p": 0.833,
+          "take": 18,
+          "s0": 214.95,
+          "sel": 18,
+          "i": 118
+        }
+      ],
+      "text": "Pero no impedirlo."
+    },
+    {
+      "in": 227.07,
+      "out": 228.08,
+      "words": [
+        {
+          "w": "Aunque",
+          "s": 227.09099999999998,
+          "e": 227.27,
+          "p": 0.144,
+          "take": 19,
+          "s0": 226.6,
+          "sel": 19,
+          "i": 119
+        },
+        {
+          "w": "no",
+          "s": 227.27,
+          "e": 227.47,
+          "p": 0.977,
+          "take": 19,
+          "s0": 227.27,
+          "sel": 19,
+          "i": 120
+        },
+        {
+          "w": "esté",
+          "s": 227.47,
+          "e": 227.63,
+          "p": 0.447,
+          "take": 19,
+          "s0": 227.47,
+          "sel": 19,
+          "i": 121
+        },
+        {
+          "w": "de",
+          "s": 227.63,
+          "e": 227.71,
+          "p": 0.991,
+          "take": 19,
+          "s0": 227.63,
+          "sel": 19,
+          "i": 122
+        },
+        {
+          "w": "acuerdo.",
+          "s": 227.71,
+          "e": 227.99,
+          "p": 1,
+          "take": 19,
+          "s0": 227.71,
+          "sel": 19,
+          "i": 123
+        }
+      ],
+      "text": "Aunque no esté de acuerdo."
+    },
+    {
+      "in": 230.55,
+      "out": 231.11,
+      "words": [
+        {
+          "w": "Y",
+          "s": 230.57,
+          "e": 230.67,
+          "p": 0.28,
+          "take": 20,
+          "s0": 230.1,
+          "sel": 20,
+          "i": 124
+        },
+        {
+          "w": "ojo",
+          "s": 230.67,
+          "e": 230.99,
+          "p": 0.821,
+          "take": 20,
+          "s0": 230.67,
+          "sel": 20,
+          "i": 125
+        }
+      ],
+      "text": "Y ojo"
+    },
+    {
+      "in": 231.16,
+      "out": 232.54,
+      "words": [
+        {
+          "w": "tenian",
+          "s": 231.16,
+          "e": 231.47,
+          "p": 0.283,
+          "take": 20,
+          "s0": 230.99,
+          "sel": 20,
+          "i": 126
+        },
+        {
+          "w": "6",
+          "s": 231.47,
+          "e": 231.89,
+          "p": 0.677,
+          "take": 20,
+          "s0": 231.47,
+          "sel": 20,
+          "i": 127
+        },
+        {
+          "w": "hijos",
+          "s": 231.89,
+          "e": 232.3,
+          "p": 0.943,
+          "take": 20,
+          "s0": 231.89,
+          "sel": 20,
+          "i": 128
+        }
+      ],
+      "text": "tenian 6 hijos"
+    },
+    {
+      "in": 240.1,
+      "out": 240.53,
+      "words": [
+        {
+          "w": "Lo",
+          "s": 240.1,
+          "e": 240.485,
+          "p": 0.106,
+          "take": 21,
+          "s0": 240,
+          "sel": 21,
+          "i": 129
+        }
+      ],
+      "text": "Lo"
+    },
+    {
+      "in": 241.43,
+      "out": 243.69,
+      "words": [
+        {
+          "w": "que",
+          "s": 241.434,
+          "e": 241.67,
+          "p": 0.97,
+          "take": 21,
+          "s0": 240.65,
+          "sel": 21,
+          "i": 130
+        },
+        {
+          "w": "generó",
+          "s": 241.67,
+          "e": 242.11,
+          "p": 0.934,
+          "take": 21,
+          "s0": 241.67,
+          "sel": 21,
+          "i": 131
+        },
+        {
+          "w": "consecuencias",
+          "s": 242.11,
+          "e": 242.91,
+          "p": 0.913,
+          "take": 21,
+          "s0": 242.11,
+          "sel": 21,
+          "i": 132
+        },
+        {
+          "w": "sobre",
+          "s": 242.91,
+          "e": 243.17,
+          "p": 0.986,
+          "take": 21,
+          "s0": 242.91,
+          "sel": 21,
+          "i": 133
+        },
+        {
+          "w": "alimentos.",
+          "s": 243.17,
+          "e": 243.53,
+          "p": 0.905,
+          "take": 21,
+          "s0": 243.17,
+          "sel": 21,
+          "i": 134
+        }
+      ],
+      "text": "que generó consecuencias sobre alimentos."
+    },
+    {
+      "in": 245.71,
+      "out": 247.19,
+      "words": [
+        {
+          "w": "Tenencia",
+          "s": 245.708,
+          "e": 246.25,
+          "p": 0.525,
+          "take": 22,
+          "s0": 245.2,
+          "sel": 22,
+          "i": 135
+        },
+        {
+          "w": "y",
+          "s": 246.25,
+          "e": 246.49,
+          "p": 0.935,
+          "take": 22,
+          "s0": 246.25,
+          "sel": 22,
+          "i": 136
+        },
+        {
+          "w": "Patrimonio.",
+          "s": 246.49,
+          "e": 247.11,
+          "p": 0.809,
+          "take": 22,
+          "s0": 246.49,
+          "sel": 22,
+          "i": 137
+        }
+      ],
+      "text": "Tenencia y Patrimonio."
+    }
+  ],
+  "removed": [
+    {
+      "kind": "silence",
+      "from": 132.11,
+      "to": 132.444,
+      "text": "0.33 s → 0.17 s"
+    },
+    {
+      "kind": "silence",
+      "from": 161.43,
+      "to": 161.85,
+      "text": "0.42 s → 0.17 s"
+    },
+    {
+      "kind": "silence",
+      "from": 240.485,
+      "to": 240.944,
+      "text": "0.46 s → 0.17 s"
+    }
+  ],
+  "keptPauses": [],
+  "flags": [
+    {
+      "kind": "low-confidence",
+      "at": 67.83,
+      "text": "¿Te",
+      "p": 0.41,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 69.61,
+      "text": "quieres?",
+      "p": 0.402,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 35.69,
+      "text": "Te",
+      "p": 0.424,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 36.77,
+      "text": "Allení.",
+      "p": 0.275,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 82.57,
+      "text": "dos",
+      "p": 0.546,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 87.19,
+      "text": "decide",
+      "p": 0.518,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 91.41,
+      "text": "Pitt",
+      "p": 0.356,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 91.61,
+      "text": "tenía",
+      "p": 0.272,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 104.07300000000001,
+      "text": "En",
+      "p": 0.273,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 140.5,
+      "text": "Un",
+      "p": 0.525,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 155.62599999999998,
+      "text": "Así",
+      "p": 0.205,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 161.14399999999998,
+      "text": "Por",
+      "p": 0.389,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 187.65,
+      "text": "Les",
+      "p": 0.206,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 188.86,
+      "text": "8",
+      "p": 0.487,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 195.337,
+      "text": "Y",
+      "p": 0.162,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 200.4,
+      "text": "Solo",
+      "p": 0.229,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 227.09099999999998,
+      "text": "Aunque",
+      "p": 0.144,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "soft-filler",
+      "at": 227.47,
+      "text": "esté",
+      "note": "Revisar: puede tener función (transición o traducción)."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 227.47,
+      "text": "esté",
+      "p": 0.447,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 230.57,
+      "text": "Y",
+      "p": 0.28,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 230.99,
+      "text": "tenian",
+      "p": 0.283,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 240,
+      "text": "Lo",
+      "p": 0.106,
+      "note": "Verificar ortografía/término en subtítulo."
+    },
+    {
+      "kind": "low-confidence",
+      "at": 245.468,
+      "text": "Tenencia",
+      "p": 0.525,
+      "note": "Verificar ortografía/término en subtítulo."
+    }
+  ],
+  "stats": {
+    "sourceDuration": 271.04,
+    "sourceSpeechSpan": 179.28,
+    "outputDuration": 44.81,
+    "savedSeconds": 222.161,
+    "words": 138,
+    "wordsPerSecond": 2.823,
+    "acousticAirRemoved": 5.323
+  },
+  "speaker": [
+    {
+      "in": 67.81,
+      "out": 69.94,
+      "text": "¿Te puedes divorciar de tu pareja si no quieres?",
+      "timeline": "NNNNNNNNNNNNNNNNNNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 35.97,
+      "out": 37.21,
+      "text": "Te cuento el caso de Allení.",
+      "timeline": "NNNNNNNNNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 45.1,
+      "out": 46.63,
+      "text": "Jolie y Brad Pitt.",
+      "timeline": "NNNNNNNNNNNNNNN.",
+      "offCamera": 0
+    },
+    {
+      "in": 82.13,
+      "out": 83.65,
+      "text": "Después de dos años de casados...",
+      "timeline": "NNNNNNNNNNNNNNN.",
+      "offCamera": 0
+    },
+    {
+      "in": 86.7,
+      "out": 88.81,
+      "text": "Angelina decide pedir el divorcio.",
+      "timeline": "NNNNNNNNNNNNNNNNNNNNNd",
+      "offCamera": 0.05
+    },
+    {
+      "in": 91.03,
+      "out": 92.6,
+      "text": "Pero Brad Pitt tenía a firmarlo.",
+      "timeline": "NNNNNNNNNNNNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 104.29,
+      "out": 105.5,
+      "text": "En nuestra legislación",
+      "timeline": "NNNNNNNNNNNNd",
+      "offCamera": 0.08
+    },
+    {
+      "in": 130.58,
+      "out": 132.2,
+      "text": "La negativa de uno de los conjugues",
+      "timeline": "NNNNNNNNNNNNNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 132.42,
+      "out": 134.44,
+      "text": "no necesariamente impide el divorcio.",
+      "timeline": "NNNNNNNNNNNNNNNNNNNN.",
+      "offCamera": 0
+    },
+    {
+      "in": 140.62,
+      "out": 140.85,
+      "text": "Un",
+      "timeline": "NN.",
+      "offCamera": 0
+    },
+    {
+      "in": 140.96,
+      "out": 142.84,
+      "text": "juez puede disolver el matrimonio.",
+      "timeline": "NNNNNNNNNNNNNNNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 146.97,
+      "out": 148.66,
+      "text": "Basándose en la separación de hecho.",
+      "timeline": "NNNNNNNNNNNNNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 155.61,
+      "out": 157.6,
+      "text": "Así que no necesita su permiso.",
+      "timeline": "NNNNNNNNNNNNNNNNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 161.13,
+      "out": 161.67,
+      "text": "Por ejemplo,",
+      "timeline": "NNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 161.86,
+      "out": 163.39,
+      "text": "Angelina Jolie y Brad Pitt.",
+      "timeline": "NNNNNNNNNNNNNNN.",
+      "offCamera": 0
+    },
+    {
+      "in": 166.05,
+      "out": 167.67,
+      "text": "Llevaron más de dos años separados.",
+      "timeline": "NNNNNNNNNNNNNNNN.",
+      "offCamera": 0
+    },
+    {
+      "in": 180.8,
+      "out": 184.56,
+      "text": "Angelina solicita el divorcio judicialmente por separación de hecho.",
+      "timeline": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 187.99,
+      "out": 190.67,
+      "text": "Les tomo más de 8 años de separación.",
+      "timeline": ".NNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 195.68,
+      "out": 196.68,
+      "text": "Y peleas legales.",
+      "timeline": "NNNNNNNNNN.",
+      "offCamera": 0
+    },
+    {
+      "in": 200.97,
+      "out": 202.57,
+      "text": "Solo para firmar el acuerdo legal.",
+      "timeline": "NNNNNNNNNNNNNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 209.36,
+      "out": 212.3,
+      "text": "Brad Pitt solo puede defenderse durante el proceso.",
+      "timeline": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNN.",
+      "offCamera": 0
+    },
+    {
+      "in": 214.56,
+      "out": 215.84,
+      "text": "Pero no impedirlo.",
+      "timeline": "NNNNNNNNNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 227.07,
+      "out": 228.08,
+      "text": "Aunque no esté de acuerdo.",
+      "timeline": "NNNNNNNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 230.55,
+      "out": 231.11,
+      "text": "Y ojo",
+      "timeline": "NNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 231.16,
+      "out": 232.54,
+      "text": "tenian 6 hijos",
+      "timeline": "NNNNNNNNNNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 240.1,
+      "out": 240.53,
+      "text": "Lo",
+      "timeline": "NNNN.",
+      "offCamera": 0
+    },
+    {
+      "in": 241.43,
+      "out": 243.69,
+      "text": "que generó consecuencias sobre alimentos.",
+      "timeline": "NNNNNNNNNNNNNNNNNNNNNNN",
+      "offCamera": 0
+    },
+    {
+      "in": 245.71,
+      "out": 247.19,
+      "text": "Tenencia y Patrimonio.",
+      "timeline": "NNNNNNNNNNNNNN.",
+      "offCamera": 0
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "video-18",
+  "title": "¿Te puedes divorciar si tu pareja no quiere? (Angelina Jolie y Brad Pitt)",
+  "createdAt": "2026-12-22T03:34:51.203Z",
+  "raw": "footage/raw/video-18/raw.mov",
+  "proxy": "footage/video-18/source.mp4",
+  "status": "preview-renderizado",
+  "workflow": [
+    "ANÁLISIS",
+    "ESTRUCTURA NARRATIVA",
+    "CÓDIGOS NATIVOS",
+    "CANVAS VISUAL",
+    "APROBACIÓN",
+    "EDICIÓN COMPLETA",
+    "CONTROL DE CALIDAD",
+    "EXPORTACIÓN"
+  ],
+  "approval": {
+    "approved": false,
+    "approvedAt": null,
+    "notes": []
+  },
+  "lastRender": {
+    "file": "../previews/video-18/video-18-preview.mp4",
+    "at": "2026-12-22T04:49:26.325Z",
+    "preview": true
+  }
+}

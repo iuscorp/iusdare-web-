@@ -1,0 +1,880 @@
+{
+ "model": "small",
+ "language": "es",
+ "duration": 44.736,
+ "text": "Te puedes divorciar de tu pareja si no quieres, te cuento el caso de Ajeni, Angelina Jolie y Brad Pitt. Después de dos años de casados, Angelina decide pedir el divorcio, pero Brad Pitt tenía a firmarlo. En nuestra legislación, la negativa de uno de los conjugues no necesariamente impide el divorcio. Un juez puede disolver el matrimonio, basándose en la separación de hecho. Así que no necesita su permiso. Por ejemplo, Angelina Jolie y Brad Pitt llevaron más de dos años separados. Angelina solicita el divorcio judicialmente por separación. De hecho, les tomó más de ocho años de separación. Y peleas legales, solo para firmar el acuerdo legal. Brad Pitt solo puede defenderse durante el proceso, pero no impedirlo, aunque no sea de acuerdo. Y ojo, tenían 6 hijos. Hijaos. Lo que generó consecuencias sobre alimentos, tenencia y patrimonio.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.84,
+   "text": "Te puedes divorciar de tu pareja si no quieres, te cuento el caso de Ajeni, Angelina Jolie y Brad Pitt."
+  },
+  {
+   "start": 4.96,
+   "end": 10.04,
+   "text": "Después de dos años de casados, Angelina decide pedir el divorcio, pero Brad Pitt tenía a firmarlo."
+  },
+  {
+   "start": 10.0,
+   "end": 14.48,
+   "text": "En nuestra legislación, la negativa de uno de los conjugues no necesariamente impide el"
+  },
+  {
+   "start": 14.48,
+   "end": 19.02,
+   "text": "divorcio. Un juez puede disolver el matrimonio, basándose en la separación de hecho. Así"
+  },
+  {
+   "start": 19.02,
+   "end": 20.48,
+   "text": "que no necesita su permiso."
+  },
+  {
+   "start": 20.0,
+   "end": 24.3,
+   "text": "Por ejemplo, Angelina Jolie y Brad Pitt llevaron más de dos años separados."
+  },
+  {
+   "start": 24.44,
+   "end": 27.7,
+   "text": "Angelina solicita el divorcio judicialmente por separación."
+  },
+  {
+   "start": 27.84,
+   "end": 30.48,
+   "text": "De hecho, les tomó más de ocho años de separación."
+  },
+  {
+   "start": 30.0,
+   "end": 35.62,
+   "text": "Y peleas legales, solo para firmar el acuerdo legal. Brad Pitt solo puede defenderse durante"
+  },
+  {
+   "start": 35.62,
+   "end": 40.4,
+   "text": "el proceso, pero no impedirlo, aunque no sea de acuerdo. Y ojo, tenían 6 hijos."
+  },
+  {
+   "start": 40.0,
+   "end": 40.94,
+   "text": "Hijaos."
+  },
+  {
+   "start": 40.94,
+   "end": 44.6,
+   "text": "Lo que generó consecuencias sobre alimentos, tenencia y patrimonio."
+  }
+ ],
+ "words": [
+  {
+   "w": "Te",
+   "s": 0.0,
+   "e": 0.12,
+   "p": 0.05
+  },
+  {
+   "w": "puedes",
+   "s": 0.12,
+   "e": 0.32,
+   "p": 0.974
+  },
+  {
+   "w": "divorciar",
+   "s": 0.32,
+   "e": 0.9,
+   "p": 0.972
+  },
+  {
+   "w": "de",
+   "s": 0.9,
+   "e": 1.0,
+   "p": 0.976
+  },
+  {
+   "w": "tu",
+   "s": 1.0,
+   "e": 1.1,
+   "p": 0.961
+  },
+  {
+   "w": "pareja",
+   "s": 1.1,
+   "e": 1.48,
+   "p": 0.994
+  },
+  {
+   "w": "si",
+   "s": 1.48,
+   "e": 1.66,
+   "p": 0.948
+  },
+  {
+   "w": "no",
+   "s": 1.66,
+   "e": 1.8,
+   "p": 0.993
+  },
+  {
+   "w": "quieres,",
+   "s": 1.8,
+   "e": 2.08,
+   "p": 0.791
+  },
+  {
+   "w": "te",
+   "s": 2.16,
+   "e": 2.24,
+   "p": 0.979
+  },
+  {
+   "w": "cuento",
+   "s": 2.24,
+   "e": 2.5,
+   "p": 0.991
+  },
+  {
+   "w": "el",
+   "s": 2.5,
+   "e": 2.58,
+   "p": 0.99
+  },
+  {
+   "w": "caso",
+   "s": 2.58,
+   "e": 2.74,
+   "p": 0.995
+  },
+  {
+   "w": "de",
+   "s": 2.74,
+   "e": 2.96,
+   "p": 0.99
+  },
+  {
+   "w": "Ajeni,",
+   "s": 2.96,
+   "e": 3.34,
+   "p": 0.455
+  },
+  {
+   "w": "Angelina",
+   "s": 3.38,
+   "e": 3.84,
+   "p": 0.955
+  },
+  {
+   "w": "Jolie",
+   "s": 3.84,
+   "e": 4.12,
+   "p": 0.726
+  },
+  {
+   "w": "y",
+   "s": 4.12,
+   "e": 4.4,
+   "p": 0.955
+  },
+  {
+   "w": "Brad",
+   "s": 4.4,
+   "e": 4.6,
+   "p": 0.986
+  },
+  {
+   "w": "Pitt.",
+   "s": 4.6,
+   "e": 4.84,
+   "p": 0.633
+  },
+  {
+   "w": "Después",
+   "s": 4.96,
+   "e": 5.12,
+   "p": 0.958
+  },
+  {
+   "w": "de",
+   "s": 5.12,
+   "e": 5.32,
+   "p": 0.993
+  },
+  {
+   "w": "dos",
+   "s": 5.32,
+   "e": 5.46,
+   "p": 0.745
+  },
+  {
+   "w": "años",
+   "s": 5.46,
+   "e": 5.66,
+   "p": 0.995
+  },
+  {
+   "w": "de",
+   "s": 5.66,
+   "e": 5.82,
+   "p": 0.945
+  },
+  {
+   "w": "casados,",
+   "s": 5.82,
+   "e": 6.26,
+   "p": 0.953
+  },
+  {
+   "w": "Angelina",
+   "s": 6.46,
+   "e": 6.94,
+   "p": 0.995
+  },
+  {
+   "w": "decide",
+   "s": 6.94,
+   "e": 7.24,
+   "p": 0.909
+  },
+  {
+   "w": "pedir",
+   "s": 7.24,
+   "e": 7.68,
+   "p": 0.993
+  },
+  {
+   "w": "el",
+   "s": 7.68,
+   "e": 7.92,
+   "p": 0.952
+  },
+  {
+   "w": "divorcio,",
+   "s": 7.92,
+   "e": 8.44,
+   "p": 0.984
+  },
+  {
+   "w": "pero",
+   "s": 8.56,
+   "e": 8.68,
+   "p": 0.988
+  },
+  {
+   "w": "Brad",
+   "s": 8.68,
+   "e": 8.88,
+   "p": 0.998
+  },
+  {
+   "w": "Pitt",
+   "s": 8.88,
+   "e": 9.12,
+   "p": 0.968
+  },
+  {
+   "w": "tenía",
+   "s": 9.12,
+   "e": 9.4,
+   "p": 0.242
+  },
+  {
+   "w": "a",
+   "s": 9.4,
+   "e": 9.58,
+   "p": 0.695
+  },
+  {
+   "w": "firmarlo.",
+   "s": 9.58,
+   "e": 10.04,
+   "p": 0.932
+  },
+  {
+   "w": "legislación,",
+   "s": 10.46,
+   "e": 11.2,
+   "p": 0.993
+  },
+  {
+   "w": "la",
+   "s": 11.34,
+   "e": 11.42,
+   "p": 0.986
+  },
+  {
+   "w": "negativa",
+   "s": 11.42,
+   "e": 11.82,
+   "p": 0.977
+  },
+  {
+   "w": "de",
+   "s": 11.82,
+   "e": 11.94,
+   "p": 0.99
+  },
+  {
+   "w": "uno",
+   "s": 11.94,
+   "e": 12.1,
+   "p": 0.753
+  },
+  {
+   "w": "de",
+   "s": 12.1,
+   "e": 12.24,
+   "p": 0.758
+  },
+  {
+   "w": "los",
+   "s": 12.24,
+   "e": 12.32,
+   "p": 0.981
+  },
+  {
+   "w": "conjugues",
+   "s": 12.32,
+   "e": 12.84,
+   "p": 0.749
+  },
+  {
+   "w": "no",
+   "s": 12.84,
+   "e": 13.18,
+   "p": 0.569
+  },
+  {
+   "w": "necesariamente",
+   "s": 13.18,
+   "e": 13.88,
+   "p": 0.985
+  },
+  {
+   "w": "impide",
+   "s": 13.88,
+   "e": 14.38,
+   "p": 0.972
+  },
+  {
+   "w": "el",
+   "s": 14.38,
+   "e": 14.48,
+   "p": 0.842
+  },
+  {
+   "w": "divorcio.",
+   "s": 14.48,
+   "e": 14.86,
+   "p": 0.996
+  },
+  {
+   "w": "Un",
+   "s": 15.16,
+   "e": 15.32,
+   "p": 0.981
+  },
+  {
+   "w": "juez",
+   "s": 15.32,
+   "e": 15.62,
+   "p": 0.996
+  },
+  {
+   "w": "puede",
+   "s": 15.62,
+   "e": 15.88,
+   "p": 0.987
+  },
+  {
+   "w": "disolver",
+   "s": 15.88,
+   "e": 16.42,
+   "p": 0.94
+  },
+  {
+   "w": "el",
+   "s": 16.42,
+   "e": 16.52,
+   "p": 0.99
+  },
+  {
+   "w": "matrimonio,",
+   "s": 16.52,
+   "e": 17.02,
+   "p": 0.998
+  },
+  {
+   "w": "basándose",
+   "s": 17.08,
+   "e": 17.54,
+   "p": 0.982
+  },
+  {
+   "w": "en",
+   "s": 17.54,
+   "e": 17.78,
+   "p": 0.997
+  },
+  {
+   "w": "la",
+   "s": 17.78,
+   "e": 17.84,
+   "p": 0.97
+  },
+  {
+   "w": "separación",
+   "s": 17.84,
+   "e": 18.32,
+   "p": 0.999
+  },
+  {
+   "w": "de",
+   "s": 18.32,
+   "e": 18.44,
+   "p": 0.969
+  },
+  {
+   "w": "hecho.",
+   "s": 18.44,
+   "e": 18.62,
+   "p": 0.935
+  },
+  {
+   "w": "Así",
+   "s": 18.88,
+   "e": 19.02,
+   "p": 0.939
+  },
+  {
+   "w": "que",
+   "s": 19.02,
+   "e": 19.26,
+   "p": 0.989
+  },
+  {
+   "w": "no",
+   "s": 19.26,
+   "e": 19.62,
+   "p": 0.656
+  },
+  {
+   "w": "necesita",
+   "s": 19.62,
+   "e": 20.0,
+   "p": 0.847
+  },
+  {
+   "w": "su",
+   "s": 20.0,
+   "e": 20.24,
+   "p": 0.937
+  },
+  {
+   "w": "permiso.",
+   "s": 20.24,
+   "e": 20.48,
+   "p": 0.967
+  },
+  {
+   "w": "ejemplo,",
+   "s": 20.3,
+   "e": 21.02,
+   "p": 0.989
+  },
+  {
+   "w": "Angelina",
+   "s": 21.3,
+   "e": 21.68,
+   "p": 0.975
+  },
+  {
+   "w": "Jolie",
+   "s": 21.68,
+   "e": 21.98,
+   "p": 0.59
+  },
+  {
+   "w": "y",
+   "s": 21.98,
+   "e": 22.22,
+   "p": 0.987
+  },
+  {
+   "w": "Brad",
+   "s": 22.22,
+   "e": 22.42,
+   "p": 0.996
+  },
+  {
+   "w": "Pitt",
+   "s": 22.42,
+   "e": 22.7,
+   "p": 0.992
+  },
+  {
+   "w": "llevaron",
+   "s": 22.7,
+   "e": 23.12,
+   "p": 0.958
+  },
+  {
+   "w": "más",
+   "s": 23.12,
+   "e": 23.26,
+   "p": 0.959
+  },
+  {
+   "w": "de",
+   "s": 23.26,
+   "e": 23.38,
+   "p": 0.995
+  },
+  {
+   "w": "dos",
+   "s": 23.38,
+   "e": 23.62,
+   "p": 0.731
+  },
+  {
+   "w": "años",
+   "s": 23.62,
+   "e": 23.8,
+   "p": 0.99
+  },
+  {
+   "w": "separados.",
+   "s": 23.8,
+   "e": 24.3,
+   "p": 0.974
+  },
+  {
+   "w": "Angelina",
+   "s": 24.44,
+   "e": 24.9,
+   "p": 0.979
+  },
+  {
+   "w": "solicita",
+   "s": 24.9,
+   "e": 25.5,
+   "p": 0.993
+  },
+  {
+   "w": "el",
+   "s": 25.5,
+   "e": 25.6,
+   "p": 0.922
+  },
+  {
+   "w": "divorcio",
+   "s": 25.6,
+   "e": 25.98,
+   "p": 0.93
+  },
+  {
+   "w": "judicialmente",
+   "s": 25.98,
+   "e": 26.86,
+   "p": 0.973
+  },
+  {
+   "w": "por",
+   "s": 26.86,
+   "e": 27.08,
+   "p": 0.934
+  },
+  {
+   "w": "separación.",
+   "s": 27.08,
+   "e": 27.7,
+   "p": 0.988
+  },
+  {
+   "w": "De",
+   "s": 27.84,
+   "e": 27.84,
+   "p": 0.86
+  },
+  {
+   "w": "hecho,",
+   "s": 27.84,
+   "e": 28.06,
+   "p": 0.999
+  },
+  {
+   "w": "les",
+   "s": 28.3,
+   "e": 28.42,
+   "p": 0.845
+  },
+  {
+   "w": "tomó",
+   "s": 28.42,
+   "e": 28.72,
+   "p": 0.903
+  },
+  {
+   "w": "más",
+   "s": 28.72,
+   "e": 28.88,
+   "p": 0.982
+  },
+  {
+   "w": "de",
+   "s": 28.88,
+   "e": 29.04,
+   "p": 0.995
+  },
+  {
+   "w": "ocho",
+   "s": 29.04,
+   "e": 29.76,
+   "p": 0.748
+  },
+  {
+   "w": "años",
+   "s": 29.76,
+   "e": 30.0,
+   "p": 0.988
+  },
+  {
+   "w": "de",
+   "s": 30.0,
+   "e": 30.16,
+   "p": 0.955
+  },
+  {
+   "w": "separación.",
+   "s": 30.16,
+   "e": 30.48,
+   "p": 0.918
+  },
+  {
+   "w": "peleas",
+   "s": 30.8,
+   "e": 31.36,
+   "p": 0.941
+  },
+  {
+   "w": "legales,",
+   "s": 31.36,
+   "e": 31.74,
+   "p": 0.982
+  },
+  {
+   "w": "solo",
+   "s": 31.86,
+   "e": 31.98,
+   "p": 0.667
+  },
+  {
+   "w": "para",
+   "s": 31.98,
+   "e": 32.2,
+   "p": 0.996
+  },
+  {
+   "w": "firmar",
+   "s": 32.2,
+   "e": 32.66,
+   "p": 0.806
+  },
+  {
+   "w": "el",
+   "s": 32.66,
+   "e": 32.82,
+   "p": 0.986
+  },
+  {
+   "w": "acuerdo",
+   "s": 32.82,
+   "e": 33.0,
+   "p": 0.895
+  },
+  {
+   "w": "legal.",
+   "s": 33.0,
+   "e": 33.32,
+   "p": 0.929
+  },
+  {
+   "w": "Brad",
+   "s": 33.46,
+   "e": 33.66,
+   "p": 0.989
+  },
+  {
+   "w": "Pitt",
+   "s": 33.66,
+   "e": 33.94,
+   "p": 0.986
+  },
+  {
+   "w": "solo",
+   "s": 33.94,
+   "e": 34.26,
+   "p": 0.91
+  },
+  {
+   "w": "puede",
+   "s": 34.26,
+   "e": 34.58,
+   "p": 0.982
+  },
+  {
+   "w": "defenderse",
+   "s": 34.58,
+   "e": 35.38,
+   "p": 0.985
+  },
+  {
+   "w": "durante",
+   "s": 35.38,
+   "e": 35.62,
+   "p": 0.954
+  },
+  {
+   "w": "el",
+   "s": 35.62,
+   "e": 35.86,
+   "p": 0.993
+  },
+  {
+   "w": "proceso,",
+   "s": 35.86,
+   "e": 36.26,
+   "p": 0.999
+  },
+  {
+   "w": "pero",
+   "s": 36.38,
+   "e": 36.52,
+   "p": 0.959
+  },
+  {
+   "w": "no",
+   "s": 36.52,
+   "e": 36.74,
+   "p": 0.993
+  },
+  {
+   "w": "impedirlo,",
+   "s": 36.74,
+   "e": 37.54,
+   "p": 0.918
+  },
+  {
+   "w": "aunque",
+   "s": 37.68,
+   "e": 37.8,
+   "p": 0.976
+  },
+  {
+   "w": "no",
+   "s": 37.8,
+   "e": 38.04,
+   "p": 0.997
+  },
+  {
+   "w": "sea",
+   "s": 38.04,
+   "e": 38.2,
+   "p": 0.369
+  },
+  {
+   "w": "de",
+   "s": 38.2,
+   "e": 38.34,
+   "p": 0.979
+  },
+  {
+   "w": "acuerdo.",
+   "s": 38.34,
+   "e": 38.54,
+   "p": 1.0
+  },
+  {
+   "w": "Y",
+   "s": 38.68,
+   "e": 38.76,
+   "p": 0.858
+  },
+  {
+   "w": "ojo,",
+   "s": 38.76,
+   "e": 39.02,
+   "p": 0.808
+  },
+  {
+   "w": "tenían",
+   "s": 39.18,
+   "e": 39.38,
+   "p": 0.898
+  },
+  {
+   "w": "6",
+   "s": 39.38,
+   "e": 39.92,
+   "p": 0.45
+  },
+  {
+   "w": "hijos.",
+   "s": 39.92,
+   "e": 40.4,
+   "p": 0.98
+  },
+  {
+   "w": "Lo",
+   "s": 40.94,
+   "e": 41.04,
+   "p": 0.427
+  },
+  {
+   "w": "que",
+   "s": 41.04,
+   "e": 41.2,
+   "p": 0.979
+  },
+  {
+   "w": "generó",
+   "s": 41.2,
+   "e": 41.68,
+   "p": 0.947
+  },
+  {
+   "w": "consecuencias",
+   "s": 41.68,
+   "e": 42.42,
+   "p": 0.925
+  },
+  {
+   "w": "sobre",
+   "s": 42.42,
+   "e": 42.7,
+   "p": 0.992
+  },
+  {
+   "w": "alimentos,",
+   "s": 42.7,
+   "e": 43.0,
+   "p": 0.888
+  },
+  {
+   "w": "tenencia",
+   "s": 43.28,
+   "e": 43.78,
+   "p": 0.845
+  },
+  {
+   "w": "y",
+   "s": 43.78,
+   "e": 44.0,
+   "p": 0.929
+  },
+  {
+   "w": "patrimonio.",
+   "s": 44.0,
+   "e": 44.6,
+   "p": 0.995
+  }
+ ]
+}

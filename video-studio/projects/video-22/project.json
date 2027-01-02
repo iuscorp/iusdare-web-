@@ -1,0 +1,28 @@
+{
+  "slug": "video-22",
+  "title": "video-22",
+  "createdAt": "2027-01-02T02:16:43.046Z",
+  "raw": "footage/raw/video-22/source.mov",
+  "proxy": "footage/video-22/source.mp4",
+  "status": "preview-renderizado",
+  "workflow": [
+    "ANÁLISIS",
+    "ESTRUCTURA NARRATIVA",
+    "CÓDIGOS NATIVOS",
+    "CANVAS VISUAL",
+    "APROBACIÓN",
+    "EDICIÓN COMPLETA",
+    "CONTROL DE CALIDAD",
+    "EXPORTACIÓN"
+  ],
+  "approval": {
+    "approved": false,
+    "approvedAt": null,
+    "notes": []
+  },
+  "lastRender": {
+    "file": "../previews/video-22/video-22-preview.mp4",
+    "at": "2027-01-02T19:13:44.780Z",
+    "preview": true
+  }
+}

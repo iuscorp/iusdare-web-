@@ -1,0 +1,141 @@
+{
+  "key": "97800688-1797519810571.2842",
+  "raw": {
+    "file": "/home/user/iusdare-web-/video-studio/footage/raw/video-15/raw.mov",
+    "duration": 66.45551,
+    "sizeMB": 97.8,
+    "bitrateKbps": 11772,
+    "video": {
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "pixFmt": "yuv420p",
+      "rotation": 0,
+      "colorTransfer": "bt709"
+    },
+    "audio": {
+      "codec": "aac",
+      "sampleRate": 44100,
+      "channels": 2
+    }
+  },
+  "proxy": {
+    "file": "/home/user/iusdare-web-/video-studio/public/footage/video-15/source.mp4",
+    "duration": 66.45551,
+    "sizeMB": 97.8,
+    "bitrateKbps": 11773,
+    "video": {
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "pixFmt": "yuv420p",
+      "rotation": 0,
+      "colorTransfer": "bt709"
+    },
+    "audio": {
+      "codec": "aac",
+      "sampleRate": 44100,
+      "channels": 2
+    }
+  },
+  "audio": {
+    "integratedLufs": -24,
+    "lra": 5.2,
+    "truePeakDb": -6.1,
+    "silences": [
+      {
+        "start": 0,
+        "end": 0.287846
+      },
+      {
+        "start": 3.66916,
+        "end": 4.04422
+      },
+      {
+        "start": 4.81234,
+        "end": 5.32472
+      },
+      {
+        "start": 8.77324,
+        "end": 9.18102
+      },
+      {
+        "start": 11.0563,
+        "end": 11.4249
+      },
+      {
+        "start": 13.8053,
+        "end": 14.0644
+      },
+      {
+        "start": 16.859,
+        "end": 17.1704
+      },
+      {
+        "start": 20.5624,
+        "end": 20.9237
+      },
+      {
+        "start": 22.3753,
+        "end": 22.8656
+      },
+      {
+        "start": 23.9296,
+        "end": 24.2471
+      },
+      {
+        "start": 26.1244,
+        "end": 26.5535
+      },
+      {
+        "start": 28.1292,
+        "end": 28.4734
+      },
+      {
+        "start": 30.9098,
+        "end": 31.2983
+      },
+      {
+        "start": 32.6217,
+        "end": 33.0199
+      },
+      {
+        "start": 38.566,
+        "end": 38.9825
+      },
+      {
+        "start": 40.4251,
+        "end": 40.7438
+      },
+      {
+        "start": 41.0508,
+        "end": 41.318
+      },
+      {
+        "start": 51.6507,
+        "end": 52.0078
+      },
+      {
+        "start": 52.3317,
+        "end": 52.589
+      },
+      {
+        "start": 53.8475,
+        "end": 54.1799
+      },
+      {
+        "start": 66.1961,
+        "end": 66.4555
+      }
+    ],
+    "silenceTotal": 7.46
+  },
+  "video": {
+    "blackSegments": [],
+    "lumaAvg": 135.6,
+    "saturationAvg": 8.1
+  },
+  "warnings": []
+}

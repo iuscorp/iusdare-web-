@@ -1,0 +1,12 @@
+{
+ "_info": "video-13 cargos de confianza",
+ "corrections": [
+  {
+   "match": "bocariyuris",
+   "replace": [
+    "Vocare",
+    "Iuris"
+   ]
+  }
+ ]
+}
