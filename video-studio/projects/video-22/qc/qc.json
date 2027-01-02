@@ -28,7 +28,7 @@
       "name": "Duración",
       "ok": true,
       "level": "ok",
-      "detail": "70.40 s (EDL 70.37 s)"
+      "detail": "70.00 s (EDL 69.90 s)"
     },
     {
       "name": "Fotogramas negros",
@@ -64,20 +64,20 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana -10 ms, p90 |110| ms, 223/273 palabras alineadas"
+      "detail": "mediana -20 ms, p90 |124| ms, 220/273 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": false,
       "level": "warn",
-      "detail": "50 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "53 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 223,
+    "matched": 220,
     "total": 273,
-    "medianOffset": -0.00999999999999801,
-    "p90AbsOffset": 0.10999999999999943,
+    "medianOffset": -0.01999999999999602,
+    "p90AbsOffset": 0.12399999999999878,
     "mismatches": [
       {
         "at": 3.747,
@@ -95,245 +95,260 @@
         "heard": "a adivinar el sistema, haciendo..."
       },
       {
+        "at": 10.364,
+        "caption": "depósitos",
+        "heard": "repositos pequeños"
+      },
+      {
+        "at": 12.697,
+        "caption": "la",
+        "heard": "no llamar atención de los"
+      },
+      {
         "at": 14.18,
         "caption": "a",
-        "heard": "por qué es este día"
+        "heard": "por qué dice este día"
       },
       {
         "at": 14.23,
         "caption": "veces",
-        "heard": "por qué es este día de"
+        "heard": "por qué dice este día de"
       },
       {
         "at": 14.34,
         "caption": "te",
-        "heard": "por qué es este día de diapresa,"
+        "heard": "qué dice este día de diálogo?"
       },
       {
         "at": 14.5,
         "caption": "llegan",
-        "heard": "qué es este día de diapresa,"
+        "heard": "qué dice este día de diálogo?"
       },
       {
         "at": 14.62,
         "caption": "yapes",
-        "heard": "es este día de diapresa,"
+        "heard": "dice este día de diálogo?"
       },
       {
         "at": 15.28,
         "caption": "números",
-        "heard": "denominados conocidos"
+        "heard": "Denuncias conocidos."
       },
       {
         "at": 15.6,
         "caption": "desconocidos.",
-        "heard": "denominados conocidos"
+        "heard": "Denuncias conocidos."
       },
       {
-        "at": 16.984,
-        "caption": "2:",
-        "heard": "Paso dos, estratificación."
+        "at": 20.31,
+        "caption": "al",
+        "heard": "el dineral... Lo"
       },
       {
-        "at": 18.017,
-        "caption": "Suena",
-        "heard": "Son complicados,"
+        "at": 20.41,
+        "caption": "sistema,",
+        "heard": "el dineral... Lo"
       },
       {
-        "at": 22.604,
+        "at": 22.124,
         "caption": "mil",
-        "heard": "lo muevan mínimo un"
+        "heard": "lo mueven mínimo un"
       },
       {
-        "at": 22.864,
+        "at": 22.384,
         "caption": "y",
-        "heard": "mínimo un beso."
+        "heard": "mínimo un beso,"
       },
       {
-        "at": 22.964,
+        "at": 22.484,
         "caption": "una",
-        "heard": "mínimo un beso. Ya"
+        "heard": "mínimo un beso, ya"
       },
       {
-        "at": 23.014,
+        "at": 22.534,
         "caption": "veces,",
-        "heard": "mínimo un beso. Ya"
+        "heard": "mínimo un beso, ya"
       },
       {
-        "at": 24.324,
+        "at": 23.844,
         "caption": "entre",
         "heard": "transferencias a empresas,"
       },
       {
-        "at": 27.17,
-        "caption": "en",
-        "heard": "incluso, incluso"
-      },
-      {
-        "at": 27.524,
+        "at": 27.044,
         "caption": "criptomonedas.",
-        "heard": "incluso monedas."
+        "heard": "en que comunedas."
       },
       {
-        "at": 29.397,
+        "at": 28.917,
         "caption": "rastrear",
         "heard": "nadie pueda racer el"
       },
       {
-        "at": 30.32,
-        "caption": "Paso",
-        "heard": "origen. 3."
-      },
-      {
-        "at": 32.47,
-        "caption": "sucio",
-        "heard": "El dinero asocio que ya fue"
-      },
-      {
-        "at": 33.93,
+        "at": 33.45,
         "caption": "criptos",
         "heard": "cryptos"
       },
       {
-        "at": 34.85,
+        "at": 34.37,
         "caption": "depas",
         "heard": "o tepas regresa"
       },
       {
-        "at": 37.667,
-        "caption": "del",
-        "heard": "manos de la dronca."
+        "at": 37.867,
+        "caption": "con",
+        "heard": "(nada)"
       },
       {
-        "at": 37.827,
-        "caption": "ladrón,",
-        "heard": "manos de la dronca."
+        "at": 38.09,
+        "caption": "la",
+        "heard": "(nada)"
       },
       {
-        "at": 38.69,
+        "at": 38.21,
         "caption": "coartada",
-        "heard": "Con la cuarta"
+        "heard": "(nada)"
       },
       {
-        "at": 40.23,
+        "at": 38.67,
         "caption": "de",
-        "heard": "fruto eso."
+        "heard": "(nada)"
       },
       {
-        "at": 40.33,
+        "at": 38.95,
+        "caption": "que",
+        "heard": "(nada)"
+      },
+      {
+        "at": 39.09,
+        "caption": "es",
+        "heard": "(nada)"
+      },
+      {
+        "at": 39.31,
+        "caption": "fruto",
+        "heard": "(nada)"
+      },
+      {
+        "at": 39.75,
+        "caption": "de",
+        "heard": "(nada)"
+      },
+      {
+        "at": 39.85,
         "caption": "sus",
-        "heard": "eso."
+        "heard": "(nada)"
       },
       {
-        "at": 40.47,
+        "at": 39.99,
         "caption": "inversiones.",
-        "heard": "eso."
+        "heard": "(nada)"
       },
       {
-        "at": 42.104,
+        "at": 41.624,
         "caption": "lavar",
         "heard": "tan fácil la bar de dinero"
       },
       {
-        "at": 45.154,
+        "at": 44.674,
         "caption": "bancos,",
         "heard": "(nada)"
       },
       {
-        "at": 45.424,
+        "at": 44.944,
         "caption": "notarios,",
         "heard": "(nada)"
       },
       {
-        "at": 46.064,
+        "at": 45.584,
         "caption": "casas",
         "heard": "(nada)"
       },
       {
-        "at": 46.204,
+        "at": 45.724,
         "caption": "de",
         "heard": "(nada)"
       },
       {
-        "at": 46.444,
+        "at": 45.964,
         "caption": "cambio,",
         "heard": "(nada)"
       },
       {
-        "at": 50.6,
-        "caption": "este",
-        "heard": "reportar."
-      },
-      {
-        "at": 50.7,
-        "caption": "tipo",
-        "heard": "(nada)"
-      },
-      {
-        "at": 51,
+        "at": 50.52,
         "caption": "de",
-        "heard": "(nada)"
+        "heard": "este tipo."
       },
       {
-        "at": 51.14,
+        "at": 50.66,
         "caption": "conductas",
-        "heard": "(nada)"
+        "heard": "tipo."
       },
       {
-        "at": 51.5,
+        "at": 51.02,
         "caption": "sospechosas.",
         "heard": "(nada)"
       },
       {
-        "at": 55.727,
+        "at": 52.69,
+        "caption": "ofrecen",
+        "heard": "si te aprecia el dinero"
+      },
+      {
+        "at": 55.247,
         "caption": "dueño",
         "heard": "figurar como venio de un negocio"
       },
       {
-        "at": 58.3,
+        "at": 57.82,
         "caption": "lavado",
-        "heard": "es la vada activos"
+        "heard": "es la vada de activos"
       },
       {
-        "at": 58.47,
-        "caption": "de",
-        "heard": "es la vada activos"
-      },
-      {
-        "at": 60.01,
+        "at": 59.53,
         "caption": "8",
-        "heard": "ir de a ocho... hasta"
+        "heard": "ir de a ocho"
       },
       {
-        "at": 62.65,
+        "at": 62.17,
         "caption": "es",
-        "heard": "sabes lo que se lavará activos"
+        "heard": "sabes lo que se lavará activos."
       },
       {
-        "at": 62.76,
+        "at": 62.28,
         "caption": "el",
-        "heard": "lo que se lavará activos"
+        "heard": "lo que se lavará activos."
       },
       {
-        "at": 62.98,
+        "at": 62.5,
         "caption": "de",
-        "heard": "que se lavará activos"
+        "heard": "que se lavará activos."
       },
       {
-        "at": 66.184,
+        "at": 63.35,
+        "caption": "ten",
+        "heard": "Y por eso tengo mucho cuidado"
+      },
+      {
+        "at": 65.704,
         "caption": "pidan",
         "heard": "luego te piden que lo"
       },
       {
-        "at": 67.587,
+        "at": 67.107,
         "caption": "Sigue",
-        "heard": "cuenta. Siga a Vocare"
+        "heard": "cuenta. Y sigo a vocare"
+      },
+      {
+        "at": 68.727,
+        "caption": "tus",
+        "heard": "más sobre tu derecho y"
       }
     ]
   },
   "loudness": {
     "integratedLufs": -14,
-    "lra": 4.4,
+    "lra": 4.5,
     "truePeakDb": -1.4
   },
   "file": "/home/user/iusdare-web-/video-studio/previews/video-22/video-22-preview.mp4"

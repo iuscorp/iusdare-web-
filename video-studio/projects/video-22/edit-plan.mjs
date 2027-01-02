@@ -185,7 +185,7 @@ const PTS = [{label: '1', sub: 'Colocación'}, {label: '2', sub: 'Estratificaci�
 [paso1, paso2, paso3].forEach((p, k) => {
   // la línea se queda mientras explica el paso, hasta la siguiente palabra roja
   const endT = [() => until('yapes'), () => until('mil'), () => until('regresa')][k]();
-  add({type: 'timeline', x: 0.47, y: 0.19, scale: 1.05, width: 700, points: PTS, at: [0, 1, 2].map((j) => (j < k ? 0.05 : j === k ? r(S(['1:', '2:', '3:'][k], p) - p + 0.05) : 999)), start: p - 0.05, end: endT}, `paso ${k + 1}`);
+  add({type: 'timeline', x: 0.5, y: 0.19, scale: 1.05, width: 640, points: PTS, at: [0, 1, 2].map((j) => (j < k ? 0.05 : j === k ? r(S(['1:', '2:', '3:'][k], p) - p + 0.05) : 999)), start: p - 0.05, end: endT}, `paso ${k + 1}`);
 });
 
 const ac = S('¿Acaso');
@@ -201,7 +201,7 @@ e.segments[e.segments.length - 1].move = 'none';
   W(['¿DINERO', 'SUCIO?'], S('dinero'), until('utilizando'), 'gancho');
   W(['3 PASOS'], S('tres'), until('Y'), 'tres pasos');
   W(['¿YA LO', 'HACES?'], S('ya', S('vez')), until('Paso'), 'ya lo haces');
-  W(['YAPES', 'RANDOM'], S('yapes'), until('Paso', S('yapes')), 'yapes');
+  W(['YAPES DE', 'DESCONOCIDOS'], S('yapes'), until('Paso', S('yapes')), 'yapes');
   W(['MIL Y UNA', 'VECES'], S('mil'), until('ya', S('mil')), 'mil veces');
   W(['CRIPTO'], S('criptomonedas.'), until('Todo'), 'cripto');
   W(['REGRESA', 'LIMPIO'], S('regresa'), until('a', S('regresa')), 'regresa limpio');

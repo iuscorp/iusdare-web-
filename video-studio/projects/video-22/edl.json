@@ -2331,10 +2331,10 @@
     },
     {
       "type": "timeline",
-      "x": 0.47,
+      "x": 0.5,
       "y": 0.19,
       "scale": 1.05,
-      "width": 700,
+      "width": 640,
       "points": [
         {
           "label": "1",
@@ -2368,8 +2368,8 @@
     {
       "type": "kineticWord",
       "syllables": [
-        "YAPES",
-        "RANDOM"
+        "YAPES DE",
+        "DESCONOCIDOS"
       ],
       "layout": "rows",
       "perRow": true,
@@ -2385,10 +2385,10 @@
     },
     {
       "type": "timeline",
-      "x": 0.47,
+      "x": 0.5,
       "y": 0.19,
       "scale": 1.05,
-      "width": 700,
+      "width": 640,
       "points": [
         {
           "label": "1",
@@ -2456,10 +2456,10 @@
     },
     {
       "type": "timeline",
-      "x": 0.47,
+      "x": 0.5,
       "y": 0.19,
       "scale": 1.05,
-      "width": 700,
+      "width": 640,
       "points": [
         {
           "label": "1",
