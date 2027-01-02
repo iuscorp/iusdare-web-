@@ -242,7 +242,7 @@ e.overlays = overlays;
   let alt = 0;
   const tick = (at) => (alt++ % 2 === 0 ? add('click', at, -12) : add('shutter', at + 0.03, -20));
   // el pop tras el whoosh solo en las palabras rojas clave; en las demás, solo el whoosh
-  const POP = new Set(['gancho', 'tres pasos', 'lavado de activos', 'pena']);
+  const POP = new Set(); // sin pop: solo el whoosh (pedido del usuario)
   const cues = [];
   e.overlays.forEach((o) => {
     if (o.type === 'flash') add('whoosh', o.start - 0.08, -20);

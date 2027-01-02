@@ -2755,19 +2755,9 @@
       "volumeDb": -18
     },
     {
-      "name": "pop",
-      "at": 1.493,
-      "volumeDb": -20
-    },
-    {
       "name": "whoosh",
       "at": 3.687,
       "volumeDb": -18
-    },
-    {
-      "name": "pop",
-      "at": 3.847,
-      "volumeDb": -20
     },
     {
       "name": "whoosh",
@@ -2845,11 +2835,6 @@
       "volumeDb": -18
     },
     {
-      "name": "pop",
-      "at": 62.039,
-      "volumeDb": -20
-    },
-    {
       "name": "whoosh",
       "at": 63.789,
       "volumeDb": -18
@@ -2858,11 +2843,6 @@
       "name": "stamp",
       "at": 63.899,
       "volumeDb": -16
-    },
-    {
-      "name": "pop",
-      "at": 63.949,
-      "volumeDb": -20
     },
     {
       "name": "riser",

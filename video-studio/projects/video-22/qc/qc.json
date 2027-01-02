@@ -64,25 +64,25 @@
       "name": "Sincronía de subtítulos",
       "ok": true,
       "level": "ok",
-      "detail": "mediana 2 ms, p90 |103| ms, 259/292 palabras alineadas"
+      "detail": "mediana 2 ms, p90 |105| ms, 262/292 palabras alineadas"
     },
     {
       "name": "Ortografía / términos",
       "ok": false,
       "level": "warn",
-      "detail": "33 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
+      "detail": "30 palabras de subtítulo no coinciden con lo que se oye (revisar lista)"
     }
   ],
   "sync": {
-    "matched": 259,
+    "matched": 262,
     "total": 292,
     "medianOffset": 0.001999999999995339,
-    "p90AbsOffset": 0.10300000000000153,
+    "p90AbsOffset": 0.10499999999999687,
     "mismatches": [
       {
-        "at": 7.17,
-        "caption": "1:",
-        "heard": "Paso uno, colocación."
+        "at": 7.523,
+        "caption": "colocación.",
+        "heard": "1. Con locación."
       },
       {
         "at": 9.19,
@@ -122,17 +122,22 @@
       {
         "at": 23.383,
         "caption": "mil",
-        "heard": "lo mueven millón veces,"
+        "heard": "lo mueven mínimo un vez."
       },
       {
         "at": 23.643,
         "caption": "y",
-        "heard": "millón veces,"
+        "heard": "mínimo un vez."
       },
       {
         "at": 23.743,
         "caption": "una",
-        "heard": "millón veces, ya"
+        "heard": "mínimo un vez. Ya"
+      },
+      {
+        "at": 23.793,
+        "caption": "veces,",
+        "heard": "mínimo un vez. Ya"
       },
       {
         "at": 25.103,
@@ -140,44 +145,29 @@
         "heard": "transferencias a empresas,"
       },
       {
+        "at": 27.95,
+        "caption": "en",
+        "heard": "hasta incluso, incluso monedas."
+      },
+      {
+        "at": 28.303,
+        "caption": "criptomonedas.",
+        "heard": "incluso monedas."
+      },
+      {
         "at": 30.176,
         "caption": "rastrear",
-        "heard": "nadie pueda arrastrar."
-      },
-      {
-        "at": 30.536,
-        "caption": "el",
-        "heard": "arrastrar."
-      },
-      {
-        "at": 30.676,
-        "caption": "origen.",
-        "heard": "(nada)"
-      },
-      {
-        "at": 31.1,
-        "caption": "Paso",
-        "heard": "(nada)"
-      },
-      {
-        "at": 31.31,
-        "caption": "3:",
-        "heard": "(nada)"
-      },
-      {
-        "at": 31.796,
-        "caption": "integración.",
-        "heard": "(nada)"
+        "heard": "nadie pueda arrastrar. el"
       },
       {
         "at": 39.35,
         "caption": "coartada",
-        "heard": "Con la cuartada de"
+        "heard": "Con la cuarta de"
       },
       {
         "at": 45.176,
         "caption": "lavar",
-        "heard": "tan fácil haber dinero en"
+        "heard": "tan fácil labar dinero en"
       },
       {
         "at": 57.009,
@@ -227,12 +217,7 @@
       {
         "at": 70.022,
         "caption": "pidan",
-        "heard": "luego te piden que lo... que lo"
-      },
-      {
-        "at": 70.862,
-        "caption": "a",
-        "heard": "depositas otra cuenta."
+        "heard": "y luego te piden que lo... que lo"
       },
       {
         "at": 71.4259999999999,
