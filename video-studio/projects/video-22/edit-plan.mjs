@@ -241,11 +241,13 @@ e.overlays = overlays;
   const add = (name, at, volumeDb) => fx.push({name, at: r(at), volumeDb});
   let alt = 0;
   const tick = (at) => (alt++ % 2 === 0 ? add('click', at, -12) : add('shutter', at + 0.03, -20));
+  // el pop tras el whoosh solo en las palabras rojas clave; en las demás, solo el whoosh
+  const POP = new Set(['gancho', 'tres pasos', 'lavado de activos', 'pena']);
   const cues = [];
   e.overlays.forEach((o) => {
     if (o.type === 'flash') add('whoosh', o.start - 0.08, -20);
     if (o.type === 'timeline') cues.push(o.start + o.at[o.at.length - 1]);
-    if (o.type === 'kineticWord') add('whoosh', o.start - 0.06, -18), add('hit', o.start + 0.1, -22);
+    if (o.type === 'kineticWord') add('whoosh', o.start - 0.06, -18), (POP.has(o.note) && add('pop', o.start + 0.1, -20));
   });
   cues.sort((a, b) => a - b).forEach(tick);
   add('wrong-buzzer', S('Pues') + 0.05, -24);

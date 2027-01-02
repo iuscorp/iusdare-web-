@@ -2755,9 +2755,9 @@
       "volumeDb": -18
     },
     {
-      "name": "hit",
+      "name": "pop",
       "at": 1.493,
-      "volumeDb": -22
+      "volumeDb": -20
     },
     {
       "name": "whoosh",
@@ -2765,19 +2765,14 @@
       "volumeDb": -18
     },
     {
-      "name": "hit",
+      "name": "pop",
       "at": 3.847,
-      "volumeDb": -22
+      "volumeDb": -20
     },
     {
       "name": "whoosh",
       "at": 6.133,
       "volumeDb": -18
-    },
-    {
-      "name": "hit",
-      "at": 6.293,
-      "volumeDb": -22
     },
     {
       "name": "whoosh",
@@ -2790,11 +2785,6 @@
       "volumeDb": -18
     },
     {
-      "name": "hit",
-      "at": 14.499,
-      "volumeDb": -22
-    },
-    {
       "name": "whoosh",
       "at": 17.243,
       "volumeDb": -20
@@ -2805,19 +2795,9 @@
       "volumeDb": -18
     },
     {
-      "name": "hit",
-      "at": 23.483,
-      "volumeDb": -22
-    },
-    {
       "name": "whoosh",
       "at": 28.243,
       "volumeDb": -18
-    },
-    {
-      "name": "hit",
-      "at": 28.403,
-      "volumeDb": -22
     },
     {
       "name": "whoosh",
@@ -2835,11 +2815,6 @@
       "volumeDb": -18
     },
     {
-      "name": "hit",
-      "at": 36.466,
-      "volumeDb": -22
-    },
-    {
       "name": "whoosh",
       "at": 44.126,
       "volumeDb": -20
@@ -2848,11 +2823,6 @@
       "name": "whoosh",
       "at": 44.796,
       "volumeDb": -18
-    },
-    {
-      "name": "hit",
-      "at": 44.956,
-      "volumeDb": -22
     },
     {
       "name": "wrong-buzzer",
@@ -2870,19 +2840,14 @@
       "volumeDb": -20
     },
     {
-      "name": "hit",
-      "at": 47.363,
-      "volumeDb": -22
-    },
-    {
       "name": "whoosh",
       "at": 61.879,
       "volumeDb": -18
     },
     {
-      "name": "hit",
+      "name": "pop",
       "at": 62.039,
-      "volumeDb": -22
+      "volumeDb": -20
     },
     {
       "name": "whoosh",
@@ -2895,9 +2860,9 @@
       "volumeDb": -16
     },
     {
-      "name": "hit",
+      "name": "pop",
       "at": 63.949,
-      "volumeDb": -22
+      "volumeDb": -20
     },
     {
       "name": "riser",
@@ -2913,11 +2878,6 @@
       "name": "whoosh",
       "at": 67.929,
       "volumeDb": -18
-    },
-    {
-      "name": "hit",
-      "at": 68.089,
-      "volumeDb": -22
     },
     {
       "name": "whoosh",
