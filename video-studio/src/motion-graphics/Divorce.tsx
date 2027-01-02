@@ -34,7 +34,9 @@ export const Timeline: React.FC<{
   const inP = spring({frame, fps, config: {damping: 14, stiffness: 170}});
   const pop = (i: number) => spring({frame: frame - (at[i] ?? i * 0.5) * fps, fps, config: {damping: 11, stiffness: 190}});
   const last = Math.max(0, ...points.map((_, i) => (pop(i) > 0.05 ? i : 0)));
-  const lineP = interpolate(frame, [(at[0] ?? 0) * fps, (at[n - 1] ?? (n - 1) * 0.5) * fps], [0, 1], {...clamp, easing: Easing.out(Easing.cubic)});
+  // la línea avanza hasta el último hito visible (los hitos futuros pueden tener «at» lejano y no aparecer)
+  const reach = spring({frame: frame - (at[last] ?? last * 0.5) * fps, fps, config: {damping: 16, stiffness: 120}});
+  const lineP = n === 1 ? 1 : (px(Math.max(0, last - 1)) + (px(last) - px(Math.max(0, last - 1))) * reach) / W;
   const spanP = span ? spring({frame: frame - (span.at ?? at[span.to] ?? 0) * fps, fps, config: {damping: 12, stiffness: 160}}) : 0;
   return (
     <div style={{position: 'absolute', left: x * width, top: y * height, transform: `translate(-50%, -50%) scale(${scale * (0.85 + 0.15 * inP)})`, opacity: out * Math.min(1, inP * 1.4), width: W, height: 220}}>

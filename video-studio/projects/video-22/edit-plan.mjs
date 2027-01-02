@@ -165,7 +165,7 @@ const paso1 = S('Paso'), paso2 = S('Paso', paso1 + 1), paso3 = S('Paso', paso2 +
 const PTS = [{label: '1', sub: 'Colocación'}, {label: '2', sub: 'Estratificación'}, {label: '3', sub: 'Integración'}];
 [paso1, paso2, paso3].forEach((p, k) => {
   const endW = ['Lo', 'Suena', 'El'][k];
-  add({type: 'timeline', x: 0.5, y: 0.19, scale: 1.25, points: PTS.slice(0, k + 1), at: [...Array(k).fill(0.05), r(S(['1:', '2:', '3:'][k], p) - p + 0.05)], start: p - 0.05, end: until(endW, p)}, `paso ${k + 1}`);
+  add({type: 'timeline', x: 0.5, y: 0.19, scale: 1.25, points: PTS, at: [0, 1, 2].map((j) => (j < k ? 0.05 : j === k ? r(S(['1:', '2:', '3:'][k], p) - p + 0.05) : 999)), start: p - 0.05, end: until(endW, p)}, `paso ${k + 1}`);
 });
 
 const ac = S('¿Acaso');

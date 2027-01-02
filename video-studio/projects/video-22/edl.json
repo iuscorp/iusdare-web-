@@ -2384,10 +2384,20 @@
         {
           "label": "1",
           "sub": "Colocación"
+        },
+        {
+          "label": "2",
+          "sub": "Estratificación"
+        },
+        {
+          "label": "3",
+          "sub": "Integración"
         }
       ],
       "at": [
-        0.28
+        0.28,
+        999,
+        999
       ],
       "start": 6.72,
       "end": 7.903,
@@ -2431,11 +2441,16 @@
         {
           "label": "2",
           "sub": "Estratificación"
+        },
+        {
+          "label": "3",
+          "sub": "Integración"
         }
       ],
       "at": [
         0.05,
-        0.404
+        0.404,
+        999
       ],
       "start": 17.233,
       "end": 18.64,
@@ -2684,11 +2699,6 @@
       "volumeDb": -20
     },
     {
-      "name": "click",
-      "at": 7,
-      "volumeDb": -12
-    },
-    {
       "name": "whoosh",
       "at": 14.767,
       "volumeDb": -18
@@ -2706,11 +2716,6 @@
     {
       "name": "whoosh",
       "at": 17.183,
-      "volumeDb": -20
-    },
-    {
-      "name": "shutter",
-      "at": 17.667,
       "volumeDb": -20
     },
     {
@@ -2842,6 +2847,16 @@
       "name": "gear",
       "at": 66.663,
       "volumeDb": -13
+    },
+    {
+      "name": "shutter",
+      "at": 1005.75,
+      "volumeDb": -20
+    },
+    {
+      "name": "click",
+      "at": 1016.233,
+      "volumeDb": -12
     }
   ],
   "showSafeZones": false,
@@ -30997,5 +31012,6 @@
       0.308,
       0.3077
     ]
-  }
+  },
+  "personMatte": "footage/video-22/person.webm"
 }
