@@ -327,6 +327,58 @@
       "replace": [
         "condominio"
       ]
+    },
+    {
+      "match": "con locación",
+      "replace": [
+        "colocación"
+      ],
+      "src": "video-22 (Whisper)"
+    },
+    {
+      "match": "repositos",
+      "replace": [
+        "depósitos"
+      ],
+      "src": "video-22 (Whisper)"
+    },
+    {
+      "match": "cuartada",
+      "replace": [
+        "coartada"
+      ],
+      "src": "video-22 (Whisper)"
+    },
+    {
+      "match": "recibirte positos",
+      "replace": [
+        "recibir",
+        "depósitos"
+      ],
+      "src": "video-22 (Whisper)"
+    },
+    {
+      "match": "uifp",
+      "replace": [
+        "UIF",
+        "Perú"
+      ],
+      "src": "video-22 (Whisper)"
+    },
+    {
+      "match": "estatificación",
+      "replace": [
+        "estratificación"
+      ],
+      "src": "video-22 (Whisper)"
+    },
+    {
+      "match": "yape randoms",
+      "replace": [
+        "yapes",
+        "random"
+      ],
+      "src": "video-22 (Whisper)"
     }
   ],
   "comunidad dina": "Comunidad Andina",

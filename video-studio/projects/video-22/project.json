@@ -1,0 +1,23 @@
+{
+  "slug": "video-22",
+  "title": "video-22",
+  "createdAt": "2027-01-02T02:16:43.046Z",
+  "raw": "footage/raw/video-22/source.mov",
+  "proxy": "footage/video-22/source.mp4",
+  "status": "borrador-edl",
+  "workflow": [
+    "ANÁLISIS",
+    "ESTRUCTURA NARRATIVA",
+    "CÓDIGOS NATIVOS",
+    "CANVAS VISUAL",
+    "APROBACIÓN",
+    "EDICIÓN COMPLETA",
+    "CONTROL DE CALIDAD",
+    "EXPORTACIÓN"
+  ],
+  "approval": {
+    "approved": false,
+    "approvedAt": null,
+    "notes": []
+  }
+}

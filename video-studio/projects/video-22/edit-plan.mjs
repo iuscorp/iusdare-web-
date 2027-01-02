@@ -1,0 +1,226 @@
+#!/usr/bin/env node
+/**
+ * Plan de edición — «¿Cómo hacen los criminales para que el dinero sucio parezca limpio?»
+ * Lavado de activos: colocación, estratificación, integración. D. Leg. 1106 (pena de 8 a 15 años),
+ * sujetos obligados a reportar operaciones sospechosas a la UIF-Perú.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+
+const dir = path.dirname(fileURLToPath(import.meta.url));
+const e = JSON.parse(fs.readFileSync(path.join(dir, 'edl-draft.json'), 'utf8'));
+const norm = (w) => w.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9ñ]/g, '');
+const at = (word, after = 0) => {
+  const c = e.captions.find((x) => norm(x.text) === norm(word) && x.start >= after);
+  if (!c) throw new Error(`palabra no encontrada: ${word} (después de ${after})`);
+  return c;
+};
+const S = (w, after = 0) => at(w, after).start;
+const r = (x) => Math.round(x * 1000) / 1000;
+const overlays = [];
+const add = (o, note) => overlays.push({...o, start: r(o.start), end: r(o.end), note});
+const until = (w, after = 0) => S(w, after) - 0.03;
+const replaceRun = (first, n, words) => {
+  const i = e.captions.indexOf(first);
+  const run = e.captions.slice(i, i + n);
+  const t0 = run[0].start, t1 = run[run.length - 1].end, d = (t1 - t0) / words.length;
+  e.captions.splice(i, n, ...words.map((w, k) => ({...run[0], text: w, start: r(t0 + k * d), end: r(t0 + (k + 1) * d)})));
+};
+
+// ── recorte de silencios: colas de cada plano ≤ 0,05 s y pausas internas ≥ 0,18 s fuera
+{
+  const L = JSON.parse(fs.readFileSync(path.join(dir, 'analysis', 'loudness-10ms.json'), 'utf8'));
+  // pausa interna: mediana de 70 ms bajo −40 dB (ignora picos sueltos de ruido de fondo)
+  const quiet = (t) => { const k = Math.floor(t / L.hop); const w = L.db.slice(Math.max(0, k - 3), k + 4).sort((x, y) => x - y); return (w[3] ?? -99) < -40; };
+  const silent = (t) => (L.db[Math.floor(t / L.hop)] ?? -99) < -50; // bordes: no comerse finales suaves
+  const PAD = 0.05, MIN_GAP = 0.18, step = L.hop;
+  const old = e.segments.map((s) => ({...s}));
+  const segs = [];
+  for (const s of old) {
+    let a = s.in, b = s.out;
+    while (a < b - 0.1 && silent(a)) a += step;
+    while (b > a + 0.1 && silent(b - step)) b -= step;
+    a = Math.max(s.in, a - PAD); b = Math.min(s.out, b + PAD);
+    let cur = a;
+    for (let t = a + PAD; t < b - PAD; ) {
+      if (quiet(t)) {
+        let u = t; while (u < b && quiet(u)) u += step;
+        if (u - t >= MIN_GAP && u < b - PAD) { if (t + PAD - cur >= 0.15) segs.push({...s, in: r(cur), out: r(t + PAD)}); cur = u - PAD; }
+        t = u;
+      } else t += step;
+    }
+    segs.push({...s, in: r(cur), out: r(b)});
+  }
+  segs.forEach((s, i) => { s.id = `s${String(i + 1).padStart(2, '0')}`; });
+  const toSrc = (t) => { let acc = 0; for (const s of old) { const d = s.out - s.in; if (t <= acc + d + 1e-6) return s.in + (t - acc); acc += d; } return old.at(-1).out; };
+  const toOut = (src) => { let acc = 0; for (const s of segs) { if (src < s.in) return acc; if (src <= s.out) return acc + (src - s.in); acc += s.out - s.in; } return acc; };
+  const before = old.reduce((x, s) => x + s.out - s.in, 0);
+  // cada palabra se asigna según su fuente (los segmentos antiguos pueden solaparse en fuente → usar el índice del plano)
+  const oldStarts = []; { let acc = 0; for (const s of old) { oldStarts.push(acc); acc += s.out - s.in; } }
+  const mapT = (t) => {
+    let k = oldStarts.findLastIndex((x) => x <= t + 1e-6); if (k < 0) k = 0;
+    const src = old[k].in + (t - oldStarts[k]);
+    let acc = 0; for (const s of segs) { if (s.id && s.note === old[k].note && src >= s.in - 1e-6 && src <= s.out + 1e-6) return acc + (src - s.in); acc += s.out - s.in; }
+    return toOut(src);
+  };
+  for (const c of e.captions) { c.start = r(mapT(c.start)); c.end = r(Math.max(c.start + 0.08, mapT(c.end))); }
+  e.segments = segs;
+  console.log(`  silencios: ${before.toFixed(2)} s → ${segs.reduce((x, s) => x + s.out - s.in, 0).toFixed(2)} s, ${old.length} → ${segs.length} planos`);
+}
+
+// ── subtítulos
+{
+  const F = (fn) => { try { fn(); } catch (err) { console.warn('  regla omitida:', err.message); } };
+  const T = (w, txt, after = 0) => F(() => { at(w, after).text = txt; });
+  const DEL = (w, after = 0) => F(() => { e.captions.splice(e.captions.indexOf(at(w, after)), 1); });
+  T('Cómo', '¿Cómo');
+  T('limpio', 'limpio');
+  T('Utilizando', 'utilizando');
+  T('pasos', 'pasos?');
+  T('haciendo', 'haciendo.', S('estás'));
+  T('uno', '1:');
+  F(() => replaceRun(at('Con', S('Paso')), 2, ['colocación.']));
+  F(() => { for (const c of e.captions) { if (norm(c.text) === 'diner') c.text = 'dinero'; } });
+  T('sistema', 'sistema,');
+  T('Haciendo', 'haciendo', S('sistema,'));
+  T('repositos', 'depósitos');
+  T('Para', 'para', S('fraccionados'));
+  T('bancos', 'bancos.', S('atención'));
+  T('veces', 'veces', S('sabes'));
+  F(() => replaceRun(at('llegan'), 1, ['llegan', 'yapes']));
+  T('numeros', 'números');
+  T('empiezas', 'devuelvas.');
+  T('dos', '2:');
+  T('Estratificación', 'estratificación.');
+  T('complicado', 'complicado,');
+  T('sencillo', 'sencillo.');
+  F(() => replaceRun(at('desintrodución'), 1, ['vez', 'introducido']));
+  T('al', 'el', S('introducido'));
+  T('del', 'al', S('introducido'));
+  T('sistema', 'sistema,', S('introducido'));
+  T('la', 'lo', S('que', S('introducido')));
+  T('un', 'una', S('mil'));
+  T('veces', 'veces,', S('mil'));
+  F(() => replaceRun(at('transferencias'), 1, ['transferencias', 'entre']));
+  T('empresas', 'empresas,');
+  T('Ya', 'ya', S('veces,'));
+  T('simuladas', 'simuladas');
+  T('Y', 'y', S('simuladas'));
+  T('criptomonedas', 'criptomonedas.');
+  T('racer', 'rastrear');
+  T('origen', 'origen.');
+  T('3', '3:');
+  T('Integración', 'integración.');
+  DEL('es', S('integración.'));
+  T('negocios', 'negocios,');
+  T('depas', 'depas');
+  T('Regresa', 'regresa');
+  T('ladrón', 'ladrón,');
+  F(() => { const c = at('Con', S('ladrón,')); const n = e.captions[e.captions.indexOf(c) + 1]; if (norm(n.text) === 'con') e.captions.splice(e.captions.indexOf(n), 1); c.text = 'con'; });
+  T('cuarta', 'coartada');
+  T('inversiones', 'inversiones.');
+  T('Acaso', '¿Acaso');
+  T('Perú', 'Perú?');
+  T('Pues', 'Pues');
+  T('no', 'no,', S('Pues'));
+  T('Dado', 'dado');
+  F(() => replaceRun(at('UIFP'), 2, ['UIF', 'Perú,']));
+  T('Bancos', 'bancos,', S('UIF'));
+  T('notarios', 'notarios,');
+  T('casa', 'casas');
+  T('cambio', 'cambio,');
+  T('Inmobiliarias', 'inmobiliarias');
+  T('Ya', 'y', S('inmobiliarias'));
+  T('Están', 'están');
+  T('sospechosas', 'sospechosas.');
+  T('eso', 'eso,', S('sospechosas.'));
+  F(() => replaceRun(at('aprecia'), 2, ['ofrecen']));
+  F(() => replaceRun(at('recibirte'), 2, ['recibir', 'depósitos']));
+  T('cuenta', 'cuenta');
+  F(() => replaceRun(at('Ofigurar'), 1, ['o', 'figurar']));
+  F(() => replaceRun(at('ven'), 1, ['dueño', 'de']));
+  T('conoces', 'conoces,');
+  T('No', 'no', S('conoces,'));
+  T('favor', 'favor,');
+  T('Es', 'es', S('favor,'));
+  F(() => replaceRun(at('lavado', S('favor,')), 1, ['lavado', 'de']));
+  T('activos', 'activos.', S('favor,'));
+  T('prisión', 'prisión.');
+  F(() => replaceRun(at('se', S('prisión.')), 2, ['es', 'el', 'lavado', 'de']));
+  T('activos', 'activos.', S('prisión.'));
+  T('tengo', 'ten');
+  T('piden', 'pidan', S('depositen'));
+  T('cuenta', 'cuenta.', S('deposites'));
+  T('vocare', 'Vocare');
+  T('Para', 'para', S('Iuris'));
+  T('Y', 'y', S('derechos'));
+  T('obligaciones', 'obligaciones.');
+}
+for (const c of e.captions) c.emphasis = false;
+
+const rel = (t0, ws) => ws.map((t) => r(t - t0 + 0.05));
+const paso1 = S('Paso'), paso2 = S('Paso', paso1 + 1), paso3 = S('Paso', paso2 + 1);
+// pasos como motion arriba de la presentadora (línea de tiempo que se va completando)
+const PTS = [{label: '1', sub: 'Colocación'}, {label: '2', sub: 'Estratificación'}, {label: '3', sub: 'Integración'}];
+[paso1, paso2, paso3].forEach((p, k) => {
+  const endW = ['Lo', 'Suena', 'El'][k];
+  add({type: 'timeline', x: 0.5, y: 0.19, scale: 1.25, points: PTS.slice(0, k + 1), at: [...Array(k).fill(0.05), r(S(['1:', '2:', '3:'][k], p) - p + 0.05)], start: p - 0.05, end: until(endW, p)}, `paso ${k + 1}`);
+});
+
+const ac = S('¿Acaso');
+const asi = S('Así', S('prisión.'));
+for (const t of [paso1, paso2, paso3, ac, asi, S('Sigue')]) overlays.push({type: 'flash', opacity: 0.45, start: r(t - 0.02), end: r(t + 0.14), note: 'transición'});
+
+e.segments.forEach((s, i) => { s.framing = ['base', 'subtleIn'][Math.floor(i / 3) % 2]; s.move = 'slowPush'; });
+e.segments[e.segments.length - 1].move = 'none';
+
+// palabras rojas detrás de la presentadora (grandes, centradas); los datos van aquí
+{
+  const W = (syllables, start, end, note) => add({type: 'kineticWord', syllables, layout: 'rows', perRow: true, uppercase: true, color: '#E5252A', behindPerson: true, keepCaptions: true, stepFrames: 4, y: syllables.length === 1 ? 0.2 : 0.15, start, end}, note);
+  W(['¿DINERO', 'SUCIO?'], S('dinero'), until('utilizando'), 'gancho');
+  W(['3 PASOS'], S('tres'), until('Y'), 'tres pasos');
+  W(['¿YA LO', 'HACES?'], S('ya', S('vez')), until('Paso'), 'ya lo haces');
+  W(['YAPES', 'RANDOM'], S('yapes'), until('Paso', S('yapes')), 'yapes');
+  W(['MIL Y UNA', 'VECES'], S('mil'), until('ya', S('mil')), 'mil veces');
+  W(['CRIPTO'], S('criptomonedas.'), until('Todo'), 'cripto');
+  W(['REGRESA', 'LIMPIO'], S('regresa'), until('a', S('regresa')), 'regresa limpio');
+  W(['¿TAN', 'FÁCIL?'], S('tan', ac), until('Pues'), 'tan fácil');
+  W(['UIF', 'PERÚ'], S('UIF'), until('notarios'), 'UIF');
+  W(['LAVADO DE', 'ACTIVOS'], S('es', S('favor,')), until('Y', S('favor,')), 'lavado de activos');
+  W(['8 A 15 AÑOS', 'DE PRISIÓN'], S('8'), until('Así', S('8')), 'pena');
+  W(['CUIDADO'], S('cuidado'), until('Sigue'), 'cuidado');
+}
+overlays.sort((a, b) => a.start - b.start);
+e.overlays = overlays;
+
+// efectos de sonido (paleta original)
+{
+  const fx = [];
+  const add = (name, at, volumeDb) => fx.push({name, at: r(at), volumeDb});
+  let alt = 0;
+  const tick = (at) => (alt++ % 2 === 0 ? add('click', at, -12) : add('shutter', at + 0.03, -20));
+  const cues = [];
+  e.overlays.forEach((o) => {
+    if (o.type === 'flash') add('whoosh', o.start - 0.08, -20);
+    if (o.type === 'timeline') cues.push(o.start + o.at[o.at.length - 1]);
+    if (o.type === 'kineticWord') add('whoosh', o.start - 0.06, -18), add('hit', o.start + 0.1, -22);
+  });
+  cues.sort((a, b) => a - b).forEach(tick);
+  add('wrong-buzzer', S('Pues') + 0.05, -24);
+  add('ding', S('UIF') + 0.05, -20);
+  add('stamp', S('8') + 0.05, -16);
+  add('notification', S('yapes') - 0.05, -16);
+  add('riser', asi - 0.6, -22);
+  add('gear', S('Sigue'), -13);
+  e.sfx = fx.sort((a, b) => a.at - b.at);
+}
+
+// subtítulos siempre visibles: con palabras rojas o la línea de tiempo arriba, bajan al pecho
+for (const c of e.captions) {
+  if (e.overlays.some((o) => (o.type === 'kineticWord' || o.type === 'timeline') && c.start < o.end && c.end > o.start)) c.y = 0.6;
+}
+
+e.colorPreset = 'none';
+fs.writeFileSync(path.join(dir, 'edl.json'), JSON.stringify(e, null, 2));
+console.log(`✓ plan: ${e.overlays.length} recursos, ${e.sfx.length} sfx`);
