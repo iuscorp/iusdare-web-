@@ -30,7 +30,7 @@
   "note": "meter el dinero al sistema,"
  },
  {
-  "in": 149.66,
+  "in": 150.05,
   "out": 152.25,
   "note": "haciendo depósitos pequeños o fraccionados"
  },
@@ -41,8 +41,13 @@
  },
  {
   "in": 181.55,
-  "out": 184.2,
+  "out": 184.12,
   "note": "Ya sabes por qué a veces te llegan yapes de números desconocidos"
+ },
+ {
+  "in": 206.22,
+  "out": 207.75,
+  "note": "pidiéndote que lo devuelvas a otro número."
  },
  {
   "in": 221.6,
@@ -90,14 +95,24 @@
   "note": "regresa limpio"
  },
  {
-  "in": 298.3,
+  "in": 298.45,
   "out": 299.6,
   "note": "a las manos del ladrón,"
  },
  {
-  "in": 285.2,
-  "out": 287.95,
-  "note": "con la coartada de que es fruto de sus inversiones."
+  "in": 309.3,
+  "out": 311.78,
+  "note": "con la coartada de que esto es un fruto de sus negocios"
+ },
+ {
+  "in": 316.35,
+  "out": 317.78,
+  "note": "que probablemente nunca hayas visto"
+ },
+ {
+  "in": 327.85,
+  "out": 329.25,
+  "note": "o que probablemente no se muevan."
  },
  {
   "in": 337.1,
@@ -115,8 +130,8 @@
   "note": "dado que a la UIF Perú,"
  },
  {
-  "in": 348.6,
-  "out": 350.6,
+  "in": 350.55,
+  "out": 353.95,
   "note": "bancos, notarios, casas de cambio,"
  },
  {

@@ -60,7 +60,8 @@ const replaceRun = (first, n, words) => {
     segs.push({...s, in: r(cur), out: r(b)});
   }
   // cortes forzados en fuente: resto de «o fraccion…» que el borrador pega antes de «haciendo»
-  const CUT = [[149.3, 149.68], [184.12, 184.8]];
+  // «sospechosamente» y «que» sueltos sin el «exitosos» (ese lo dijo la voz fuera de cámara)
+  const CUT = [[311.8, 312.2], [317.76, 318.4]];
   for (const [c0, c1] of CUT) {
     for (let i = segs.length - 1; i >= 0; i--) {
       const s = segs[i];
@@ -68,6 +69,14 @@ const replaceRun = (first, n, words) => {
       else if (s.in < c1 && s.out > c1 && s.in >= c0) s.in = c1;
       else if (s.in < c0 && s.out > c0 && s.out <= c1) s.out = c0;
     }
+  }
+  // clips sueltos de menos de 0,19 s (restos de una palabra repetida o ruido): fuera
+  // (si está pegado en fuente al plano siguiente, se une a él: es el inicio de la misma frase)
+  for (let i = segs.length - 1; i >= 0; i--) {
+    if (segs[i].out - segs[i].in >= 0.19) continue;
+    const nx = segs[i + 1];
+    if (nx && nx.in - segs[i].out >= 0 && nx.in - segs[i].out < 0.12) { nx.in = segs[i].in; nx.note = segs[i].note + ' ' + nx.note; }
+    segs.splice(i, 1);
   }
   segs.forEach((s, i) => { s.id = `s${String(i + 1).padStart(2, '0')}`; });
   const toSrc = (t) => { let acc = 0; for (const s of old) { const d = s.out - s.in; if (t <= acc + d + 1e-6) return s.in + (t - acc); acc += d; } return old.at(-1).out; };
@@ -78,10 +87,15 @@ const replaceRun = (first, n, words) => {
   const mapT = (t) => {
     let k = oldStarts.findLastIndex((x) => x <= t + 1e-6); if (k < 0) k = 0;
     const src = old[k].in + (t - oldStarts[k]);
-    let acc = 0; for (const s of segs) { if (s.id && s.note === old[k].note && src >= s.in - 1e-6 && src <= s.out + 1e-6) return acc + (src - s.in); acc += s.out - s.in; }
-    return toOut(src);
+    let acc = 0; for (const s of segs) { if (s.id && s.note.includes(old[k].note) && src >= s.in - 1e-6 && src <= s.out + 1e-6) return acc + (src - s.in); acc += s.out - s.in; }
+    return null;
   };
-  for (const c of e.captions) { c.start = r(mapT(c.start)); c.end = r(Math.max(c.start + 0.08, mapT(c.end))); }
+  // palabras de planos eliminados se descartan (no se apilan sobre el siguiente)
+  e.captions = e.captions.filter((c) => { let a0 = mapT((c.start + c.end) / 2) ?? mapT(c.end - 0.02);
+    if (a0 === null) { // palabra cuyo plano diminuto se quitó: si el plano siguiente empieza enseguida en fuente, la palabra está ahí
+      const src = toSrc(c.end); const nx = segs.find((x) => x.in >= src - 0.3 && x.in - src < 0.5);
+      if (!nx) return false; a0 = toOut(nx.in); c.start = a0; c.end = a0 + 0.2; return true;
+    } const st = mapT(c.start) ?? Math.max(0, a0 - 0.1); const en = mapT(c.end) ?? st + (c.end - c.start); c.start = r(st); c.end = r(Math.max(st + 0.08, en)); return true; });
   e.segments = segs;
   console.log(`  silencios: ${before.toFixed(2)} s → ${segs.reduce((x, s) => x + s.out - s.in, 0).toFixed(2)} s, ${old.length} → ${segs.length} planos`);
 }
@@ -106,7 +120,8 @@ const replaceRun = (first, n, words) => {
   T('veces', 'veces', S('sabes'));
   F(() => replaceRun(at('llegan'), 1, ['llegan', 'yapes']));
   T('numeros', 'números');
-  T('desconocidos', 'desconocidos.');
+  T('desconocidos', 'desconocidos,');
+  F(() => { const w = e.captions.find((c) => /^pi.*ndote$/i.test(norm(c.text)) || norm(c.text) === 'piendote'); const i = e.captions.indexOf(w); const j = e.captions.findIndex((c, k) => k > i && norm(c.text) === 'numero'); replaceRun(w, j - i + 1, ['pidiéndote', 'que', 'lo', 'devuelvas', 'a', 'otro', 'número.']); });
   F(() => { const y = at('yapes'); const n = e.captions[e.captions.indexOf(y) + 1]; if (norm(n.text) === 'ya') e.captions.splice(e.captions.indexOf(n), 1); });
   T('Ya', 'ya', S('veces,', S('mil')));
   T('dos', '2:');
@@ -134,16 +149,22 @@ const replaceRun = (first, n, words) => {
   T('negocios', 'negocios,');
   T('depas', 'depas');
   T('Regresa', 'regresa');
+  F(() => replaceRun(at('las', S('regresa')), 1, ['a', 'las']));
   T('ladrón', 'ladrón,');
   F(() => { const c = at('Con', S('ladrón,')); const n = e.captions[e.captions.indexOf(c) + 1]; if (norm(n.text) === 'con') e.captions.splice(e.captions.indexOf(n), 1); c.text = 'con'; });
   T('cuarta', 'coartada');
-  T('inversiones', 'inversiones.');
+  T('estos', 'esto', S('coartada'));
+  T('son', 'es', S('coartada'));
+  T('frutos', 'fruto');
+  T('Que', 'que', S('fruto'));
+  T('visto', 'visto,', S('fruto'));
+  T('O', 'o', S('fruto'));
+  T('muevan', 'muevan.');
   T('Acaso', '¿Acaso');
   T('Perú', 'Perú?');
   T('Pues', 'Pues');
   T('no', 'no,', S('Pues'));
   T('Dado', 'dado');
-  DEL('cuando', S('Perú?'));
   e.captions = e.captions.filter((c) => c.text !== '-1');
   T('Perú', 'Perú,', S('UIF'));
   T('Bancos', 'bancos,', S('UIF'));
@@ -230,7 +251,6 @@ e.overlays = overlays;
   add('wrong-buzzer', S('Pues') + 0.05, -24);
   add('ding', S('UIF') + 0.05, -20);
   add('stamp', S('8') + 0.05, -16);
-  add('notification', S('yapes') - 0.05, -16);
   add('riser', asi - 0.6, -22);
   add('gear', S('Sigue'), -13);
   e.sfx = fx.sort((a, b) => a.at - b.at);
