@@ -1,5 +1,5 @@
 # QC — video-22
-Archivo: `previews/video-22/video-22-preview.mp4` · 2027-01-02T05:11:57.070Z
+Archivo: `previews/video-22/video-22-preview.mp4` · 2027-01-02T14:04:31.632Z
 
 | Verificación | Estado | Detalle |
 |---|---|---|
@@ -13,42 +13,41 @@ Archivo: `previews/video-22/video-22-preview.mp4` · 2027-01-02T05:11:57.070Z
 | True peak | ✅ | -1.4 dBFS |
 | Silencios residuales (>0.6 s) | ✅ | ninguno |
 | Primera palabra en el frame 0 | ✅ | 0.00 s |
-| Sincronía de subtítulos | ✅ | mediana 2 ms, p90 |103| ms, 258/292 palabras alineadas |
-| Ortografía / términos | ⚠️ | 34 palabras de subtítulo no coinciden con lo que se oye (revisar lista) |
+| Sincronía de subtítulos | ✅ | mediana 2 ms, p90 |103| ms, 259/292 palabras alineadas |
+| Ortografía / términos | ⚠️ | 33 palabras de subtítulo no coinciden con lo que se oye (revisar lista) |
 
 ## Palabras a verificar
 - 7.17 s: subtítulo “1:” / se oye “Paso uno, colocación.”
-- 9.19 s: subtítulo “dinero” / se oye “meter a adivinar el sistema,”
-- 9.41 s: subtítulo “al” / se oye “a adivinar el sistema,”
-- 14.40 s: subtítulo “yapes” / se oye “veces te llegan ya pedes”
+- 9.19 s: subtítulo “dinero” / se oye “meter a adivinar el sistema.”
+- 9.41 s: subtítulo “al” / se oye “a adivinar el sistema.”
+- 14.40 s: subtítulo “yapes” / se oye “veces te llegan ya de números”
 - 16.35 s: subtítulo “lo” / se oye “pidiendo que le vuelvas”
 - 16.55 s: subtítulo “devuelvas” / se oye “que le vuelvas a otro”
-- 18.80 s: subtítulo “Suena” / se oye “Estratificación. Son complicados”
+- 18.80 s: subtítulo “Suena” / se oye “Estratificación. Son complicados,”
 - 21.57 s: subtítulo “al” / se oye “el dinero del sistema,”
-- 23.38 s: subtítulo “mil” / se oye “lo mueven mínimo un vez.”
-- 23.64 s: subtítulo “y” / se oye “mínimo un vez.”
-- 23.74 s: subtítulo “una” / se oye “mínimo un vez. Ya”
-- 23.79 s: subtítulo “veces,” / se oye “mínimo un vez. Ya”
+- 23.38 s: subtítulo “mil” / se oye “lo mueven millón veces,”
+- 23.64 s: subtítulo “y” / se oye “millón veces,”
+- 23.74 s: subtítulo “una” / se oye “millón veces, ya”
 - 25.10 s: subtítulo “entre” / se oye “transferencias a empresas,”
-- 27.95 s: subtítulo “en” / se oye “hasta incluso, incluso monedas.”
-- 28.30 s: subtítulo “criptomonedas.” / se oye “incluso monedas.”
-- 30.54 s: subtítulo “el” / se oye “rastrear.”
+- 30.18 s: subtítulo “rastrear” / se oye “nadie pueda arrastrar.”
+- 30.54 s: subtítulo “el” / se oye “arrastrar.”
 - 30.68 s: subtítulo “origen.” / se oye “(nada)”
 - 31.10 s: subtítulo “Paso” / se oye “(nada)”
 - 31.31 s: subtítulo “3:” / se oye “(nada)”
 - 31.80 s: subtítulo “integración.” / se oye “(nada)”
-- 39.35 s: subtítulo “coartada” / se oye “Con la cuarta de”
-- 45.18 s: subtítulo “lavar” / se oye “tan fácil labar dinero en”
+- 39.35 s: subtítulo “coartada” / se oye “Con la cuartada de”
+- 45.18 s: subtítulo “lavar” / se oye “tan fácil haber dinero en”
 - 57.01 s: subtítulo “ofrecen” / se oye “si te aprecia el dinero”
 - 59.56 s: subtítulo “dueño” / se oye “figurar como venio de un negocio”
 - 60.55 s: subtítulo “conoces,” / se oye “que no... es”
 - 61.07 s: subtítulo “no” / se oye “que sea un”
 - 61.24 s: subtítulo “es” / se oye “que sea un favor,”
-- 62.14 s: subtítulo “lavado” / se oye “es la vada de activos”
+- 62.14 s: subtítulo “lavado” / se oye “es la vada de”
 - 66.60 s: subtítulo “el” / se oye “lo que es la vada de activos”
 - 66.71 s: subtítulo “lavado” / se oye “lo que es la vada de activos”
 - 67.67 s: subtítulo “ten” / se oye “y por eso tengo mucho cuidado”
-- 70.02 s: subtítulo “pidan” / se oye “y luego te piden que lo... que lo”
+- 70.02 s: subtítulo “pidan” / se oye “luego te piden que lo... que lo”
+- 70.86 s: subtítulo “a” / se oye “depositas otra cuenta.”
 - 71.43 s: subtítulo “Sigue” / se oye “cuenta. Siga a Vocare”
 - 72.91 s: subtítulo “tus” / se oye “más sobre tu derecho y”
 

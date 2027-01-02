@@ -2,21 +2,21 @@
  "model": "small",
  "language": "es",
  "duration": 74.069,
- "text": "¿Cómo es que hacen los criminales para que el dinero sucio parezca limpio utilizando tan solo tres simples pasos? Y quizás no lo sepas, pero tal vez ya lo estás haciendo. Paso uno, colocación. Lo que hacen es meter a adivinar el sistema, haciendo depósito. Siendo depósitos pequeños o fraccionados para no llamar la atención de los bancos. Ya sabes por qué a veces te llegan ya pedes de números desconocidos, pidiendo que le vuelvas a otro número. Paso 2. Estratificación. Son complicados pero es sencillo. Es sencillo. Una vez introducido el dinero del sistema, lo que hacen es que lo mueven mínimo un vez. Ya sea en transferencias a empresas, compras o ventas simuladas. Y hasta incluso, incluso monedas. Todo esto lo hacen para que nadie pueda rastrear. El dinero sucio que ya fue invertido en negocios, criptos o depas regresa limpio a las manos del ladrón. Con la cuarta de que esto es un fruto. Porque estos son frutos de sus negocios que probablemente nunca hayas visto o que probablemente no se muevan. ¿Acaso resulta tan fácil labar dinero en el Perú? Pues no, dado que la UIF Perú, bancos, notarios, casas de cambio... De cambio, inmobiliarias y hasta incluso casinos están obligados a reportar este tipo de conductas sospechosas. Por eso, si te aprecia el dinero por recibir depósitos en tu cuenta o figurar como venio de un negocio que no... No es que sea un favor, es la vada de activos y la pena puede ir de 8 hasta 15 años de prisión. Así que ya sabes lo que es la vada de activos y por eso tengo mucho cuidado cuando te depositen y luego te piden que lo... Te piden que lo depositas a otra cuenta. Siga a Vocare Iuris para saber más sobre tu derecho y obligaciones.",
+ "text": "¿Cómo es que hacen los criminales para que el dinero sucio parezca limpio, utilizando tan solo tres simples pasos? Y quizás no lo sepas, pero tal vez ya lo estás haciendo. Paso uno, colocación. Lo que hacen es meter a adivinar el sistema. Haciendo depósito. Siendo depósitos pequeños o fraccionados para no llamar la atención de los bancos. Ya sabes por qué a veces te llegan ya de números desconocidos, pidiendo que le vuelvas a otro número. Paso 2. Estratificación. Son complicados, pero es sencillo. Es sencillo. Una vez introducido el dinero del sistema, lo que hacen es que lo mueven millón veces, ya sea en transferencias a empresas, compras o ventas simuladas, y hasta incluso en criptomonedas. Todo esto lo hacen para que nadie pueda arrastrar. El dinero sucio que ya fue invertido en negocios, criptos o depas regresa limpio a las manos del ladrón. Con la cuartada de que esto es un fruto. Porque estos son frutos de sus negocios que probablemente nunca hayas visto o que probablemente no se muevan. ¿Acaso resulta tan fácil haber dinero en el Perú? Pues no, dado que la UIF Perú, bancos, notarios, casas de cambio... De cambio, inmobiliarias y hasta incluso casinos, están obligados a reportar este tipo de conductas sospechosas. Por eso, si te aprecia el dinero por recibir depósitos en tu cuenta o figurar como venio de un negocio que no... No es que sea un favor, es la vada de activos y la pena puede ir de 8 hasta 15 años de prisión. Así que ya sabes lo que es la vada de activos y por eso tengo mucho cuidado cuando te depositen y luego te piden que lo... Te piden que lo depositas otra cuenta. Siga a Vocare Iuris para saber más sobre tu derecho y obligaciones.",
  "segments": [
   {
    "start": 0.0,
-   "end": 2.8,
-   "text": "¿Cómo es que hacen los criminales para que el dinero sucio parezca limpio"
+   "end": 2.82,
+   "text": "¿Cómo es que hacen los criminales para que el dinero sucio parezca limpio,"
   },
   {
-   "start": 2.8,
+   "start": 2.88,
    "end": 4.86,
    "text": "utilizando tan solo tres simples pasos?"
   },
   {
    "start": 4.94,
-   "end": 6.82,
+   "end": 6.8,
    "text": "Y quizás no lo sepas, pero tal vez ya lo estás haciendo."
   },
   {
@@ -26,8 +26,13 @@
   },
   {
    "start": 8.16,
+   "end": 9.74,
+   "text": "Lo que hacen es meter a adivinar el sistema."
+  },
+  {
+   "start": 9.9,
    "end": 10.42,
-   "text": "Lo que hacen es meter a adivinar el sistema, haciendo depósito."
+   "text": "Haciendo depósito."
   },
   {
    "start": 10.0,
@@ -37,22 +42,22 @@
   {
    "start": 13.42,
    "end": 15.9,
-   "text": "Ya sabes por qué a veces te llegan ya pedes de números desconocidos,"
+   "text": "Ya sabes por qué a veces te llegan ya de números desconocidos,"
   },
   {
    "start": 15.94,
-   "end": 17.24,
+   "end": 17.26,
    "text": "pidiendo que le vuelvas a otro número."
   },
   {
-   "start": 17.46,
-   "end": 18.7,
+   "start": 17.48,
+   "end": 18.68,
    "text": "Paso 2. Estratificación."
   },
   {
    "start": 18.84,
    "end": 20.44,
-   "text": "Son complicados pero es sencillo."
+   "text": "Son complicados, pero es sencillo."
   },
   {
    "start": 20.0,
@@ -61,28 +66,28 @@
   },
   {
    "start": 23.36,
-   "end": 27.62,
-   "text": "mínimo un vez. Ya sea en transferencias a empresas, compras o ventas simuladas. Y hasta"
+   "end": 27.96,
+   "text": "millón veces, ya sea en transferencias a empresas, compras o ventas simuladas, y hasta incluso"
   },
   {
-   "start": 27.62,
-   "end": 30.48,
-   "text": "incluso, incluso monedas. Todo esto lo hacen para que nadie pueda rastrear."
+   "start": 27.96,
+   "end": 30.44,
+   "text": "en criptomonedas. Todo esto lo hacen para que nadie pueda arrastrar."
   },
   {
-   "start": 32.4,
+   "start": 32.44,
    "end": 38.22,
    "text": "El dinero sucio que ya fue invertido en negocios, criptos o depas regresa limpio a las manos"
   },
   {
    "start": 38.22,
-   "end": 38.78,
+   "end": 38.8,
    "text": "del ladrón."
   },
   {
-   "start": 38.94,
+   "start": 38.96,
    "end": 40.48,
-   "text": "Con la cuarta de que esto es un fruto."
+   "text": "Con la cuartada de que esto es un fruto."
   },
   {
    "start": 40.0,
@@ -95,9 +100,9 @@
    "text": "no se muevan."
   },
   {
-   "start": 44.24,
+   "start": 44.26,
    "end": 46.1,
-   "text": "¿Acaso resulta tan fácil labar dinero en el Perú?"
+   "text": "¿Acaso resulta tan fácil haber dinero en el Perú?"
   },
   {
    "start": 46.3,
@@ -107,7 +112,7 @@
   {
    "start": 50.0,
    "end": 56.06,
-   "text": "De cambio, inmobiliarias y hasta incluso casinos están obligados a reportar este tipo de conductas sospechosas."
+   "text": "De cambio, inmobiliarias y hasta incluso casinos, están obligados a reportar este tipo de conductas sospechosas."
   },
   {
    "start": 56.06,
@@ -121,18 +126,18 @@
   },
   {
    "start": 65.72,
-   "end": 69.6,
+   "end": 69.5,
    "text": "Así que ya sabes lo que es la vada de activos y por eso tengo mucho cuidado cuando te depositen"
   },
   {
-   "start": 69.6,
+   "start": 69.5,
    "end": 70.48,
    "text": "y luego te piden que lo..."
   },
   {
    "start": 70.0,
-   "end": 71.32,
-   "text": "Te piden que lo depositas a otra cuenta."
+   "end": 71.34,
+   "text": "Te piden que lo depositas otra cuenta."
   },
   {
    "start": 71.48,
@@ -145,13 +150,13 @@
    "w": "¿Cómo",
    "s": 0.0,
    "e": 0.14,
-   "p": 0.739
+   "p": 0.738
   },
   {
    "w": "es",
    "s": 0.14,
    "e": 0.24,
-   "p": 0.974
+   "p": 0.98
   },
   {
    "w": "que",
@@ -163,7 +168,7 @@
    "w": "hacen",
    "s": 0.26,
    "e": 0.44,
-   "p": 0.973
+   "p": 0.975
   },
   {
    "w": "los",
@@ -175,13 +180,13 @@
    "w": "criminales",
    "s": 0.52,
    "e": 1.02,
-   "p": 0.961
+   "p": 0.955
   },
   {
    "w": "para",
    "s": 1.02,
    "e": 1.2,
-   "p": 0.897
+   "p": 0.857
   },
   {
    "w": "que",
@@ -193,19 +198,19 @@
    "w": "el",
    "s": 1.32,
    "e": 1.38,
-   "p": 0.997
+   "p": 0.995
   },
   {
    "w": "dinero",
    "s": 1.38,
    "e": 1.52,
-   "p": 0.992
+   "p": 0.988
   },
   {
    "w": "sucio",
    "s": 1.52,
    "e": 1.96,
-   "p": 0.959
+   "p": 0.969
   },
   {
    "w": "parezca",
@@ -214,76 +219,76 @@
    "p": 0.978
   },
   {
-   "w": "limpio",
+   "w": "limpio,",
    "s": 2.38,
-   "e": 2.8,
+   "e": 2.82,
    "p": 0.991
   },
   {
    "w": "utilizando",
-   "s": 2.8,
+   "s": 2.88,
    "e": 3.34,
-   "p": 0.732
+   "p": 0.979
   },
   {
    "w": "tan",
    "s": 3.34,
    "e": 3.48,
-   "p": 0.924
+   "p": 0.913
   },
   {
    "w": "solo",
    "s": 3.48,
-   "e": 3.76,
-   "p": 0.724
+   "e": 3.74,
+   "p": 0.732
   },
   {
    "w": "tres",
-   "s": 3.76,
+   "s": 3.74,
    "e": 4.22,
-   "p": 0.608
+   "p": 0.596
   },
   {
    "w": "simples",
    "s": 4.22,
    "e": 4.46,
-   "p": 0.947
+   "p": 0.92
   },
   {
    "w": "pasos?",
    "s": 4.46,
    "e": 4.86,
-   "p": 0.993
+   "p": 0.994
   },
   {
    "w": "Y",
    "s": 4.94,
    "e": 4.98,
-   "p": 0.808
+   "p": 0.829
   },
   {
    "w": "quizás",
    "s": 4.98,
    "e": 5.18,
-   "p": 0.956
+   "p": 0.96
   },
   {
    "w": "no",
    "s": 5.18,
    "e": 5.28,
-   "p": 0.99
+   "p": 0.989
   },
   {
    "w": "lo",
    "s": 5.28,
    "e": 5.38,
-   "p": 0.966
+   "p": 0.967
   },
   {
    "w": "sepas,",
    "s": 5.38,
-   "e": 5.72,
-   "p": 0.956
+   "e": 5.7,
+   "p": 0.96
   },
   {
    "w": "pero",
@@ -295,121 +300,121 @@
    "w": "tal",
    "s": 5.88,
    "e": 6.06,
-   "p": 0.969
+   "p": 0.973
   },
   {
    "w": "vez",
    "s": 6.06,
-   "e": 6.22,
+   "e": 6.2,
    "p": 0.997
   },
   {
    "w": "ya",
-   "s": 6.22,
+   "s": 6.2,
    "e": 6.3,
-   "p": 0.913
+   "p": 0.903
   },
   {
    "w": "lo",
    "s": 6.3,
-   "e": 6.34,
-   "p": 0.979
+   "e": 6.36,
+   "p": 0.972
   },
   {
    "w": "estás",
-   "s": 6.34,
+   "s": 6.36,
    "e": 6.5,
-   "p": 0.849
+   "p": 0.856
   },
   {
    "w": "haciendo.",
    "s": 6.5,
-   "e": 6.82,
-   "p": 0.998
+   "e": 6.8,
+   "p": 0.999
   },
   {
    "w": "Paso",
    "s": 6.94,
    "e": 7.18,
-   "p": 0.977
+   "p": 0.98
   },
   {
    "w": "uno,",
    "s": 7.18,
    "e": 7.36,
-   "p": 0.611
+   "p": 0.55
   },
   {
    "w": "colocación.",
    "s": 7.58,
    "e": 7.96,
-   "p": 0.969
+   "p": 0.973
   },
   {
    "w": "Lo",
    "s": 8.16,
    "e": 8.24,
-   "p": 0.983
+   "p": 0.984
   },
   {
    "w": "que",
    "s": 8.24,
    "e": 8.36,
-   "p": 0.998
+   "p": 0.999
   },
   {
    "w": "hacen",
    "s": 8.36,
    "e": 8.58,
-   "p": 0.994
+   "p": 0.995
   },
   {
    "w": "es",
    "s": 8.58,
    "e": 8.86,
-   "p": 0.945
+   "p": 0.915
   },
   {
    "w": "meter",
    "s": 8.86,
    "e": 9.02,
-   "p": 0.961
+   "p": 0.964
   },
   {
    "w": "a",
    "s": 9.02,
    "e": 9.14,
-   "p": 0.204
+   "p": 0.195
   },
   {
    "w": "adivinar",
    "s": 9.14,
    "e": 9.4,
-   "p": 0.736
+   "p": 0.754
   },
   {
    "w": "el",
    "s": 9.4,
    "e": 9.48,
-   "p": 0.793
+   "p": 0.733
   },
   {
-   "w": "sistema,",
+   "w": "sistema.",
    "s": 9.48,
    "e": 9.74,
    "p": 0.998
   },
   {
-   "w": "haciendo",
-   "s": 9.88,
-   "e": 10.06,
-   "p": 0.976
+   "w": "Haciendo",
+   "s": 9.9,
+   "e": 10.08,
+   "p": 0.948
   },
   {
    "w": "depósito.",
-   "s": 10.06,
+   "s": 10.08,
    "e": 10.42,
-   "p": 0.747
+   "p": 0.766
   },
   {
    "w": "pequeños",
@@ -421,7 +426,7 @@
    "w": "o",
    "s": 10.94,
    "e": 11.08,
-   "p": 0.891
+   "p": 0.896
   },
   {
    "w": "fraccionados",
@@ -433,31 +438,31 @@
    "w": "para",
    "s": 11.62,
    "e": 12.02,
-   "p": 0.869
+   "p": 0.88
   },
   {
    "w": "no",
    "s": 12.02,
    "e": 12.18,
-   "p": 0.993
+   "p": 0.992
   },
   {
    "w": "llamar",
    "s": 12.18,
    "e": 12.46,
-   "p": 0.993
+   "p": 0.992
   },
   {
    "w": "la",
    "s": 12.46,
    "e": 12.52,
-   "p": 0.383
+   "p": 0.485
   },
   {
    "w": "atención",
    "s": 12.52,
    "e": 12.72,
-   "p": 0.855
+   "p": 0.836
   },
   {
    "w": "de",
@@ -469,7 +474,7 @@
    "w": "los",
    "s": 12.86,
    "e": 12.96,
-   "p": 0.984
+   "p": 0.983
   },
   {
    "w": "bancos.",
@@ -481,73 +486,67 @@
    "w": "Ya",
    "s": 13.42,
    "e": 13.46,
-   "p": 0.807
+   "p": 0.818
   },
   {
    "w": "sabes",
    "s": 13.46,
    "e": 13.66,
-   "p": 0.983
+   "p": 0.985
   },
   {
    "w": "por",
    "s": 13.66,
    "e": 13.82,
-   "p": 0.734
+   "p": 0.704
   },
   {
    "w": "qué",
    "s": 13.82,
    "e": 13.94,
-   "p": 0.916
+   "p": 0.928
   },
   {
    "w": "a",
    "s": 13.94,
    "e": 14.02,
-   "p": 0.594
+   "p": 0.456
   },
   {
    "w": "veces",
    "s": 14.02,
-   "e": 14.12,
-   "p": 0.98
+   "e": 14.1,
+   "p": 0.987
   },
   {
    "w": "te",
-   "s": 14.12,
+   "s": 14.1,
    "e": 14.28,
-   "p": 0.959
+   "p": 0.958
   },
   {
    "w": "llegan",
    "s": 14.28,
    "e": 14.5,
-   "p": 0.974
+   "p": 0.977
   },
   {
    "w": "ya",
    "s": 14.5,
-   "e": 14.6,
-   "p": 0.759
-  },
-  {
-   "w": "pedes",
-   "s": 14.6,
-   "e": 15.0,
-   "p": 0.21
+   "e": 14.62,
+   "p": 0.713
   },
   {
    "w": "de",
-   "s": 15.0,
-   "e": 15.1,
-   "p": 0.873
+   "s": 14.62,
+   "e": 14.76,
+   "p": 0.178
   },
   {
    "w": "números",
-   "s": 15.1,
+   "s": 14.76,
    "e": 15.26,
-   "p": 0.602
+   "p": 0.648
   },
   {
    "w": "desconocidos,",
@@ -559,91 +558,91 @@
    "w": "pidiendo",
    "s": 15.94,
    "e": 16.16,
-   "p": 0.413
+   "p": 0.324
   },
   {
    "w": "que",
    "s": 16.16,
-   "e": 16.36,
-   "p": 0.678
+   "e": 16.38,
+   "p": 0.8
   },
   {
    "w": "le",
-   "s": 16.36,
+   "s": 16.38,
    "e": 16.54,
-   "p": 0.859
+   "p": 0.866
   },
   {
    "w": "vuelvas",
    "s": 16.54,
-   "e": 16.84,
-   "p": 0.47
+   "e": 16.82,
+   "p": 0.498
   },
   {
    "w": "a",
-   "s": 16.84,
+   "s": 16.82,
    "e": 16.88,
-   "p": 0.358
+   "p": 0.331
   },
   {
    "w": "otro",
    "s": 16.88,
    "e": 17.02,
-   "p": 0.986
+   "p": 0.988
   },
   {
    "w": "número.",
    "s": 17.02,
-   "e": 17.24,
+   "e": 17.26,
    "p": 0.971
   },
   {
    "w": "Paso",
-   "s": 17.46,
+   "s": 17.48,
    "e": 17.76,
-   "p": 0.731
+   "p": 0.746
   },
   {
    "w": "2.",
    "s": 17.76,
    "e": 17.9,
-   "p": 0.503
+   "p": 0.517
   },
   {
    "w": "Estratificación.",
-   "s": 18.38,
-   "e": 18.7,
-   "p": 0.916
+   "s": 18.36,
+   "e": 18.68,
+   "p": 0.92
   },
   {
    "w": "Son",
    "s": 18.84,
    "e": 18.88,
-   "p": 0.296
+   "p": 0.336
   },
   {
-   "w": "complicados",
+   "w": "complicados,",
    "s": 18.88,
-   "e": 19.38,
-   "p": 0.734
+   "e": 19.4,
+   "p": 0.744
   },
   {
    "w": "pero",
-   "s": 19.38,
+   "s": 19.52,
    "e": 19.6,
-   "p": 0.61
+   "p": 0.992
   },
   {
    "w": "es",
    "s": 19.6,
    "e": 20.0,
-   "p": 0.896
+   "p": 0.916
   },
   {
    "w": "sencillo.",
    "s": 20.0,
    "e": 20.44,
-   "p": 0.992
+   "p": 0.99
   },
   {
    "w": "Una",
@@ -655,31 +654,31 @@
    "w": "vez",
    "s": 20.7,
    "e": 20.88,
-   "p": 0.99
+   "p": 0.991
   },
   {
    "w": "introducido",
    "s": 20.88,
    "e": 21.32,
-   "p": 0.764
+   "p": 0.743
   },
   {
    "w": "el",
    "s": 21.32,
    "e": 21.4,
-   "p": 0.937
+   "p": 0.935
   },
   {
    "w": "dinero",
    "s": 21.4,
    "e": 21.54,
-   "p": 0.485
+   "p": 0.597
   },
   {
    "w": "del",
    "s": 21.54,
    "e": 21.68,
-   "p": 0.587
+   "p": 0.595
   },
   {
    "w": "sistema,",
@@ -691,151 +690,145 @@
    "w": "lo",
    "s": 22.26,
    "e": 22.32,
-   "p": 0.977
+   "p": 0.979
   },
   {
    "w": "que",
    "s": 22.32,
    "e": 22.44,
-   "p": 0.993
+   "p": 0.995
   },
   {
    "w": "hacen",
    "s": 22.44,
    "e": 22.62,
-   "p": 0.917
+   "p": 0.94
   },
   {
    "w": "es",
    "s": 22.62,
    "e": 22.84,
-   "p": 0.971
+   "p": 0.97
   },
   {
    "w": "que",
    "s": 22.84,
    "e": 22.96,
-   "p": 0.943
+   "p": 0.94
   },
   {
    "w": "lo",
    "s": 22.96,
    "e": 23.08,
-   "p": 0.9
+   "p": 0.916
   },
   {
    "w": "mueven",
    "s": 23.08,
    "e": 23.36,
-   "p": 0.629
+   "p": 0.649
   },
   {
-   "w": "mínimo",
+   "w": "millón",
    "s": 23.36,
-   "e": 23.68,
-   "p": 0.289
+   "e": 23.78,
+   "p": 0.477
   },
   {
-   "w": "un",
-   "s": 23.68,
-   "e": 23.82,
-   "p": 0.563
+   "w": "veces,",
+   "s": 23.78,
+   "e": 23.98,
+   "p": 0.97
   },
   {
-   "w": "vez.",
-   "s": 23.82,
-   "e": 23.96,
-   "p": 0.21
-  },
-  {
-   "w": "Ya",
-   "s": 24.14,
-   "e": 24.28,
-   "p": 0.977
+   "w": "ya",
+   "s": 24.16,
+   "e": 24.26,
+   "p": 0.956
   },
   {
    "w": "sea",
-   "s": 24.28,
-   "e": 24.52,
-   "p": 0.71
+   "s": 24.26,
+   "e": 24.54,
+   "p": 0.938
   },
   {
    "w": "en",
-   "s": 24.52,
+   "s": 24.54,
    "e": 24.84,
-   "p": 0.841
+   "p": 0.881
   },
   {
    "w": "transferencias",
    "s": 24.84,
    "e": 25.24,
-   "p": 0.832
+   "p": 0.849
   },
   {
    "w": "a",
    "s": 25.24,
    "e": 25.34,
-   "p": 0.894
+   "p": 0.817
   },
   {
    "w": "empresas,",
    "s": 25.34,
-   "e": 25.58,
+   "e": 25.6,
    "p": 0.995
   },
   {
    "w": "compras",
    "s": 25.82,
    "e": 26.26,
-   "p": 0.982
+   "p": 0.98
   },
   {
    "w": "o",
    "s": 26.26,
    "e": 26.5,
-   "p": 0.748
+   "p": 0.737
   },
   {
    "w": "ventas",
    "s": 26.5,
    "e": 26.9,
-   "p": 0.92
+   "p": 0.919
   },
   {
-   "w": "simuladas.",
+   "w": "simuladas,",
    "s": 26.9,
    "e": 27.36,
-   "p": 0.983
+   "p": 0.981
   },
   {
-   "w": "Y",
+   "w": "y",
    "s": 27.46,
    "e": 27.5,
-   "p": 0.808
+   "p": 0.897
   },
   {
    "w": "hasta",
    "s": 27.5,
    "e": 27.62,
-   "p": 0.969
-  },
-  {
-   "w": "incluso,",
-   "s": 27.62,
-   "e": 27.96,
-   "p": 0.914
+   "p": 0.974
   },
   {
    "w": "incluso",
-   "s": 28.2,
-   "e": 28.4,
-   "p": 0.302
+   "s": 27.62,
+   "e": 27.96,
+   "p": 0.932
   },
   {
-   "w": "monedas.",
-   "s": 28.4,
-   "e": 28.88,
-   "p": 0.967
+   "w": "en",
+   "s": 27.96,
+   "e": 28.32,
+   "p": 0.232
+  },
+  {
+   "w": "criptomonedas.",
+   "s": 28.32,
+   "e": 28.9,
+   "p": 0.642
   },
   {
    "w": "Todo",
@@ -847,19 +840,19 @@
    "w": "esto",
    "s": 29.04,
    "e": 29.2,
-   "p": 0.92
+   "p": 0.941
   },
   {
    "w": "lo",
    "s": 29.2,
    "e": 29.32,
-   "p": 0.978
+   "p": 0.979
   },
   {
    "w": "hacen",
    "s": 29.32,
    "e": 29.46,
-   "p": 0.972
+   "p": 0.97
   },
   {
    "w": "para",
@@ -871,85 +864,85 @@
    "w": "que",
    "s": 29.64,
    "e": 29.78,
-   "p": 0.991
+   "p": 0.99
   },
   {
    "w": "nadie",
    "s": 29.78,
    "e": 29.94,
-   "p": 0.995
+   "p": 0.996
   },
   {
    "w": "pueda",
    "s": 29.94,
    "e": 30.18,
-   "p": 0.957
+   "p": 0.963
   },
   {
-   "w": "rastrear.",
+   "w": "arrastrar.",
    "s": 30.18,
-   "e": 30.48,
-   "p": 0.646
+   "e": 30.44,
+   "p": 0.712
   },
   {
    "w": "El",
-   "s": 32.4,
-   "e": 32.74,
-   "p": 0.01
+   "s": 32.44,
+   "e": 32.76,
+   "p": 0.009
   },
   {
    "w": "dinero",
-   "s": 32.74,
+   "s": 32.76,
    "e": 33.08,
-   "p": 0.805
+   "p": 0.818
   },
   {
    "w": "sucio",
    "s": 33.08,
    "e": 33.4,
-   "p": 0.793
+   "p": 0.806
   },
   {
    "w": "que",
    "s": 33.4,
    "e": 33.48,
-   "p": 0.902
+   "p": 0.904
   },
   {
    "w": "ya",
    "s": 33.48,
    "e": 33.58,
-   "p": 0.963
+   "p": 0.961
   },
   {
    "w": "fue",
    "s": 33.58,
    "e": 33.68,
-   "p": 0.869
+   "p": 0.891
   },
   {
    "w": "invertido",
    "s": 33.68,
    "e": 34.0,
-   "p": 0.883
+   "p": 0.895
   },
   {
    "w": "en",
    "s": 34.0,
    "e": 34.08,
-   "p": 0.982
+   "p": 0.983
   },
   {
    "w": "negocios,",
    "s": 34.08,
    "e": 34.5,
-   "p": 0.964
+   "p": 0.972
   },
   {
    "w": "criptos",
-   "s": 34.7,
+   "s": 34.66,
    "e": 35.46,
-   "p": 0.801
+   "p": 0.813
   },
   {
    "w": "o",
@@ -961,289 +954,289 @@
    "w": "depas",
    "s": 35.62,
    "e": 36.1,
-   "p": 0.619
+   "p": 0.638
   },
   {
    "w": "regresa",
    "s": 36.1,
-   "e": 36.68,
-   "p": 0.726
+   "e": 36.7,
+   "p": 0.742
   },
   {
    "w": "limpio",
-   "s": 36.68,
-   "e": 37.78,
-   "p": 0.922
+   "s": 36.7,
+   "e": 37.76,
+   "p": 0.94
   },
   {
    "w": "a",
-   "s": 37.78,
+   "s": 37.76,
    "e": 37.92,
-   "p": 0.842
+   "p": 0.83
   },
   {
    "w": "las",
    "s": 37.92,
    "e": 38.04,
-   "p": 0.932
+   "p": 0.933
   },
   {
    "w": "manos",
    "s": 38.04,
    "e": 38.22,
-   "p": 0.993
+   "p": 0.992
   },
   {
    "w": "del",
    "s": 38.22,
    "e": 38.38,
-   "p": 0.762
+   "p": 0.761
   },
   {
    "w": "ladrón.",
    "s": 38.38,
-   "e": 38.78,
-   "p": 0.95
+   "e": 38.8,
+   "p": 0.954
   },
   {
    "w": "Con",
-   "s": 38.94,
+   "s": 38.96,
    "e": 39.26,
-   "p": 0.9
+   "p": 0.878
   },
   {
    "w": "la",
    "s": 39.26,
    "e": 39.36,
-   "p": 0.99
+   "p": 0.987
   },
   {
-   "w": "cuarta",
+   "w": "cuartada",
    "s": 39.36,
-   "e": 39.64,
-   "p": 0.749
+   "e": 39.8,
+   "p": 0.705
   },
   {
    "w": "de",
-   "s": 39.64,
-   "e": 39.88,
-   "p": 0.549
+   "s": 39.8,
+   "e": 39.92,
+   "p": 0.92
   },
   {
    "w": "que",
-   "s": 39.88,
-   "e": 40.02,
-   "p": 0.923
+   "s": 39.92,
+   "e": 40.0,
+   "p": 0.968
   },
   {
    "w": "esto",
-   "s": 40.02,
+   "s": 40.0,
    "e": 40.14,
-   "p": 0.525
+   "p": 0.479
   },
   {
    "w": "es",
    "s": 40.14,
    "e": 40.3,
-   "p": 0.486
+   "p": 0.481
   },
   {
    "w": "un",
    "s": 40.3,
    "e": 40.38,
-   "p": 0.922
+   "p": 0.899
   },
   {
    "w": "fruto.",
    "s": 40.38,
    "e": 40.48,
-   "p": 0.295
+   "p": 0.267
   },
   {
    "w": "frutos",
    "s": 40.34,
    "e": 40.62,
-   "p": 0.847
+   "p": 0.853
   },
   {
    "w": "de",
    "s": 40.62,
-   "e": 40.78,
-   "p": 0.984
+   "e": 40.76,
+   "p": 0.978
   },
   {
    "w": "sus",
-   "s": 40.78,
-   "e": 40.9,
-   "p": 0.607
+   "s": 40.76,
+   "e": 40.92,
+   "p": 0.511
   },
   {
    "w": "negocios",
-   "s": 40.9,
+   "s": 40.92,
    "e": 41.32,
-   "p": 0.995
+   "p": 0.996
   },
   {
    "w": "que",
    "s": 41.32,
    "e": 41.48,
-   "p": 0.597
+   "p": 0.692
   },
   {
    "w": "probablemente",
    "s": 41.48,
-   "e": 42.06,
-   "p": 0.952
+   "e": 42.08,
+   "p": 0.94
   },
   {
    "w": "nunca",
-   "s": 42.06,
+   "s": 42.08,
    "e": 42.34,
-   "p": 0.85
+   "p": 0.818
   },
   {
    "w": "hayas",
    "s": 42.34,
    "e": 42.6,
-   "p": 0.974
+   "p": 0.972
   },
   {
    "w": "visto",
    "s": 42.6,
    "e": 42.74,
-   "p": 0.988
+   "p": 0.984
   },
   {
    "w": "o",
    "s": 42.74,
    "e": 42.88,
-   "p": 0.424
+   "p": 0.393
   },
   {
    "w": "que",
    "s": 42.88,
    "e": 42.96,
-   "p": 0.929
+   "p": 0.931
   },
   {
    "w": "probablemente",
    "s": 42.96,
    "e": 43.5,
-   "p": 0.978
+   "p": 0.974
   },
   {
    "w": "no",
    "s": 43.5,
    "e": 43.7,
-   "p": 0.96
+   "p": 0.969
   },
   {
    "w": "se",
    "s": 43.7,
    "e": 43.82,
-   "p": 0.997
+   "p": 0.996
   },
   {
    "w": "muevan.",
    "s": 43.82,
    "e": 44.16,
-   "p": 0.941
+   "p": 0.945
   },
   {
    "w": "¿Acaso",
-   "s": 44.24,
+   "s": 44.26,
    "e": 44.56,
-   "p": 0.901
+   "p": 0.911
   },
   {
    "w": "resulta",
    "s": 44.56,
    "e": 44.88,
-   "p": 0.968
+   "p": 0.972
   },
   {
    "w": "tan",
    "s": 44.88,
    "e": 44.92,
-   "p": 0.984
+   "p": 0.978
   },
   {
    "w": "fácil",
    "s": 44.92,
-   "e": 45.18,
-   "p": 0.977
+   "e": 45.2,
+   "p": 0.976
   },
   {
-   "w": "labar",
-   "s": 45.18,
-   "e": 45.48,
-   "p": 0.466
+   "w": "haber",
+   "s": 45.2,
+   "e": 45.4,
+   "p": 0.113
   },
   {
    "w": "dinero",
-   "s": 45.48,
-   "e": 45.6,
-   "p": 0.731
+   "s": 45.4,
+   "e": 45.62,
+   "p": 0.776
   },
   {
    "w": "en",
-   "s": 45.6,
+   "s": 45.62,
    "e": 45.78,
-   "p": 0.975
+   "p": 0.977
   },
   {
    "w": "el",
    "s": 45.78,
    "e": 45.88,
-   "p": 0.979
+   "p": 0.978
   },
   {
    "w": "Perú?",
    "s": 45.88,
    "e": 46.1,
-   "p": 0.922
+   "p": 0.916
   },
   {
    "w": "Pues",
    "s": 46.3,
    "e": 46.3,
-   "p": 0.958
+   "p": 0.954
   },
   {
    "w": "no,",
    "s": 46.3,
    "e": 46.56,
-   "p": 0.874
+   "p": 0.854
   },
   {
    "w": "dado",
    "s": 46.68,
    "e": 46.8,
-   "p": 0.973
+   "p": 0.977
   },
   {
    "w": "que",
    "s": 46.8,
    "e": 47.08,
-   "p": 0.991
+   "p": 0.992
   },
   {
    "w": "la",
    "s": 47.08,
    "e": 47.28,
-   "p": 0.884
+   "p": 0.871
   },
   {
    "w": "UIF",
    "s": 47.28,
-   "e": 47.7,
-   "p": 0.816
+   "e": 47.72,
+   "p": 0.833
   },
   {
    "w": "Perú,",
-   "s": 47.7,
-   "e": 48.16,
-   "p": 0.792
+   "s": 47.72,
+   "e": 48.2,
+   "p": 0.771
   },
   {
    "w": "bancos,",
@@ -1253,7 +1246,7 @@
   },
   {
    "w": "notarios,",
-   "s": 49.02,
+   "s": 49.0,
    "e": 49.52,
    "p": 0.988
   },
@@ -1261,7 +1254,7 @@
    "w": "casas",
    "s": 49.74,
    "e": 49.98,
-   "p": 0.982
+   "p": 0.985
   },
   {
    "w": "de",
@@ -1273,47 +1266,47 @@
    "w": "cambio...",
    "s": 50.06,
    "e": 50.48,
-   "p": 0.718
+   "p": 0.71
   },
   {
    "w": "inmobiliarias",
    "s": 50.68,
    "e": 51.54,
-   "p": 0.92
+   "p": 0.913
   },
   {
    "w": "y",
    "s": 51.54,
    "e": 51.66,
-   "p": 0.714
+   "p": 0.679
   },
   {
    "w": "hasta",
    "s": 51.66,
    "e": 51.78,
-   "p": 0.876
+   "p": 0.879
   },
   {
    "w": "incluso",
    "s": 51.78,
    "e": 52.04,
-   "p": 0.664
+   "p": 0.691
   },
   {
-   "w": "casinos",
+   "w": "casinos,",
    "s": 52.04,
    "e": 52.6,
-   "p": 0.834
+   "p": 0.818
   },
   {
    "w": "están",
-   "s": 52.6,
-   "e": 53.02,
-   "p": 0.33
+   "s": 52.8,
+   "e": 53.1,
+   "p": 0.93
   },
   {
    "w": "obligados",
-   "s": 53.02,
+   "s": 53.1,
    "e": 53.9,
    "p": 0.981
   },
@@ -1321,19 +1314,19 @@
    "w": "a",
    "s": 53.9,
    "e": 54.0,
-   "p": 0.976
+   "p": 0.983
   },
   {
    "w": "reportar",
    "s": 54.0,
    "e": 54.38,
-   "p": 0.983
+   "p": 0.981
   },
   {
    "w": "este",
    "s": 54.38,
    "e": 54.48,
-   "p": 0.933
+   "p": 0.944
   },
   {
    "w": "tipo",
@@ -1351,31 +1344,31 @@
    "w": "conductas",
    "s": 54.92,
    "e": 55.28,
-   "p": 0.635
+   "p": 0.666
   },
   {
    "w": "sospechosas.",
    "s": 55.28,
    "e": 56.06,
-   "p": 0.977
+   "p": 0.98
   },
   {
    "w": "Por",
    "s": 56.06,
    "e": 56.34,
-   "p": 0.949
+   "p": 0.966
   },
   {
    "w": "eso,",
    "s": 56.34,
    "e": 56.58,
-   "p": 0.982
+   "p": 0.985
   },
   {
    "w": "si",
    "s": 56.82,
    "e": 56.9,
-   "p": 0.984
+   "p": 0.986
   },
   {
    "w": "te",
@@ -1387,13 +1380,13 @@
    "w": "aprecia",
    "s": 57.0,
    "e": 57.18,
-   "p": 0.482
+   "p": 0.516
   },
   {
    "w": "el",
    "s": 57.18,
    "e": 57.24,
-   "p": 0.863
+   "p": 0.878
   },
   {
    "w": "dinero",
@@ -1405,31 +1398,31 @@
    "w": "por",
    "s": 57.46,
    "e": 57.64,
-   "p": 0.978
+   "p": 0.979
   },
   {
    "w": "recibir",
    "s": 57.64,
    "e": 57.94,
-   "p": 0.928
+   "p": 0.929
   },
   {
    "w": "depósitos",
    "s": 57.94,
    "e": 58.44,
-   "p": 0.707
+   "p": 0.744
   },
   {
    "w": "en",
    "s": 58.44,
    "e": 58.58,
-   "p": 0.927
+   "p": 0.9
   },
   {
    "w": "tu",
    "s": 58.58,
    "e": 58.66,
-   "p": 0.979
+   "p": 0.982
   },
   {
    "w": "cuenta",
@@ -1441,37 +1434,37 @@
    "w": "o",
    "s": 58.92,
    "e": 59.12,
-   "p": 0.583
+   "p": 0.41
   },
   {
    "w": "figurar",
    "s": 59.12,
    "e": 59.44,
-   "p": 0.683
+   "p": 0.691
   },
   {
    "w": "como",
    "s": 59.44,
    "e": 59.58,
-   "p": 0.808
+   "p": 0.817
   },
   {
    "w": "venio",
    "s": 59.58,
    "e": 59.82,
-   "p": 0.368
+   "p": 0.385
   },
   {
    "w": "de",
    "s": 59.82,
    "e": 59.88,
-   "p": 0.758
+   "p": 0.791
   },
   {
    "w": "un",
    "s": 59.88,
    "e": 59.94,
-   "p": 0.951
+   "p": 0.964
   },
   {
    "w": "negocio",
@@ -1483,37 +1476,37 @@
    "w": "que",
    "s": 60.26,
    "e": 60.4,
-   "p": 0.964
+   "p": 0.965
   },
   {
    "w": "no...",
    "s": 60.4,
    "e": 60.48,
-   "p": 0.512
+   "p": 0.522
   },
   {
    "w": "es",
    "s": 60.56,
    "e": 61.32,
-   "p": 0.759
+   "p": 0.776
   },
   {
    "w": "que",
    "s": 61.32,
    "e": 61.4,
-   "p": 0.904
+   "p": 0.921
   },
   {
    "w": "sea",
    "s": 61.4,
    "e": 61.5,
-   "p": 0.936
+   "p": 0.916
   },
   {
    "w": "un",
    "s": 61.5,
    "e": 61.56,
-   "p": 0.993
+   "p": 0.994
   },
   {
    "w": "favor,",
@@ -1531,23 +1524,23 @@
    "w": "la",
    "s": 62.14,
    "e": 62.32,
-   "p": 0.344
+   "p": 0.271
   },
   {
    "w": "vada",
    "s": 62.32,
    "e": 62.48,
-   "p": 0.691
+   "p": 0.675
   },
   {
    "w": "de",
    "s": 62.48,
-   "e": 62.56,
-   "p": 0.526
+   "e": 62.6,
+   "p": 0.482
   },
   {
    "w": "activos",
-   "s": 62.56,
+   "s": 62.6,
    "e": 62.96,
    "p": 0.992
   },
@@ -1555,25 +1548,25 @@
    "w": "y",
    "s": 62.96,
    "e": 63.06,
-   "p": 0.546
+   "p": 0.561
   },
   {
    "w": "la",
    "s": 63.06,
    "e": 63.2,
-   "p": 0.947
+   "p": 0.968
   },
   {
    "w": "pena",
    "s": 63.2,
    "e": 63.34,
-   "p": 0.987
+   "p": 0.99
   },
   {
    "w": "puede",
    "s": 63.34,
    "e": 63.62,
-   "p": 0.901
+   "p": 0.922
   },
   {
    "w": "ir",
@@ -1584,20 +1577,20 @@
   {
    "w": "de",
    "s": 63.74,
-   "e": 63.84,
-   "p": 0.947
+   "e": 63.86,
+   "p": 0.951
   },
   {
    "w": "8",
-   "s": 63.84,
+   "s": 63.86,
    "e": 64.18,
-   "p": 0.77
+   "p": 0.729
   },
   {
    "w": "hasta",
    "s": 64.18,
    "e": 64.58,
-   "p": 0.687
+   "p": 0.666
   },
   {
    "w": "15",
@@ -1609,79 +1602,79 @@
    "w": "años",
    "s": 64.9,
    "e": 65.12,
-   "p": 0.984
+   "p": 0.985
   },
   {
    "w": "de",
    "s": 65.12,
    "e": 65.22,
-   "p": 0.982
+   "p": 0.984
   },
   {
    "w": "prisión.",
    "s": 65.22,
    "e": 65.6,
-   "p": 0.98
+   "p": 0.982
   },
   {
    "w": "Así",
    "s": 65.72,
    "e": 65.84,
-   "p": 0.719
+   "p": 0.737
   },
   {
    "w": "que",
    "s": 65.84,
    "e": 65.98,
-   "p": 0.988
+   "p": 0.991
   },
   {
    "w": "ya",
    "s": 65.98,
    "e": 66.06,
-   "p": 0.95
+   "p": 0.94
   },
   {
    "w": "sabes",
    "s": 66.06,
    "e": 66.26,
-   "p": 0.975
+   "p": 0.978
   },
   {
    "w": "lo",
    "s": 66.26,
    "e": 66.42,
-   "p": 0.919
+   "p": 0.928
   },
   {
    "w": "que",
    "s": 66.42,
    "e": 66.5,
-   "p": 0.993
+   "p": 0.994
   },
   {
    "w": "es",
    "s": 66.5,
    "e": 66.58,
-   "p": 0.935
+   "p": 0.938
   },
   {
    "w": "la",
    "s": 66.58,
    "e": 66.68,
-   "p": 0.917
+   "p": 0.912
   },
   {
    "w": "vada",
    "s": 66.68,
    "e": 66.84,
-   "p": 0.984
+   "p": 0.985
   },
   {
    "w": "de",
    "s": 66.84,
    "e": 66.92,
-   "p": 0.96
+   "p": 0.971
   },
   {
    "w": "activos",
@@ -1693,7 +1686,7 @@
    "w": "y",
    "s": 67.32,
    "e": 67.44,
-   "p": 0.61
+   "p": 0.633
   },
   {
    "w": "por",
@@ -1705,139 +1698,133 @@
    "w": "eso",
    "s": 67.56,
    "e": 67.66,
-   "p": 0.99
+   "p": 0.992
   },
   {
    "w": "tengo",
    "s": 67.66,
    "e": 67.82,
-   "p": 0.218
+   "p": 0.224
   },
   {
    "w": "mucho",
    "s": 67.82,
    "e": 68.0,
-   "p": 0.987
+   "p": 0.988
   },
   {
    "w": "cuidado",
    "s": 68.0,
-   "e": 68.32,
-   "p": 0.998
+   "e": 68.34,
+   "p": 0.997
   },
   {
    "w": "cuando",
-   "s": 68.32,
+   "s": 68.34,
    "e": 68.74,
-   "p": 0.957
+   "p": 0.959
   },
   {
    "w": "te",
    "s": 68.74,
    "e": 68.98,
-   "p": 0.976
+   "p": 0.977
   },
   {
    "w": "depositen",
    "s": 68.98,
-   "e": 69.6,
-   "p": 0.611
+   "e": 69.5,
+   "p": 0.765
   },
   {
    "w": "y",
-   "s": 69.6,
+   "s": 69.5,
    "e": 69.74,
-   "p": 0.916
+   "p": 0.893
   },
   {
    "w": "luego",
    "s": 69.74,
    "e": 69.88,
-   "p": 0.991
+   "p": 0.992
   },
   {
    "w": "te",
    "s": 69.88,
-   "e": 70.04,
-   "p": 0.983
+   "e": 70.02,
+   "p": 0.98
   },
   {
    "w": "piden",
-   "s": 70.04,
+   "s": 70.02,
    "e": 70.28,
-   "p": 0.85
+   "p": 0.847
   },
   {
    "w": "que",
    "s": 70.28,
    "e": 70.4,
-   "p": 0.918
+   "p": 0.898
   },
   {
    "w": "lo...",
    "s": 70.4,
    "e": 70.48,
-   "p": 0.31
+   "p": 0.313
   },
   {
    "w": "que",
    "s": 70.28,
    "e": 70.4,
-   "p": 0.973
+   "p": 0.972
   },
   {
    "w": "lo",
    "s": 70.4,
    "e": 70.5,
-   "p": 0.811
+   "p": 0.774
   },
   {
    "w": "depositas",
    "s": 70.5,
-   "e": 70.86,
-   "p": 0.528
-  },
-  {
-   "w": "a",
-   "s": 70.86,
-   "e": 70.96,
-   "p": 0.492
+   "e": 70.92,
+   "p": 0.52
   },
   {
    "w": "otra",
-   "s": 70.96,
-   "e": 71.1,
-   "p": 0.969
+   "s": 70.92,
+   "e": 71.06,
+   "p": 0.47
   },
   {
    "w": "cuenta.",
-   "s": 71.1,
-   "e": 71.32,
-   "p": 0.941
+   "s": 71.06,
+   "e": 71.34,
+   "p": 0.926
   },
   {
    "w": "Siga",
    "s": 71.48,
    "e": 71.62,
-   "p": 0.292
+   "p": 0.351
   },
   {
    "w": "a",
    "s": 71.62,
    "e": 71.66,
-   "p": 0.865
+   "p": 0.847
   },
   {
    "w": "Vocare",
    "s": 71.66,
    "e": 71.88,
-   "p": 0.074
+   "p": 0.073
   },
   {
    "w": "Iuris",
    "s": 71.88,
    "e": 72.2,
-   "p": 0.628
+   "p": 0.622
   },
   {
    "w": "para",
@@ -1849,37 +1836,37 @@
    "w": "saber",
    "s": 72.36,
    "e": 72.56,
-   "p": 0.993
+   "p": 0.992
   },
   {
    "w": "más",
    "s": 72.56,
    "e": 72.76,
-   "p": 0.936
+   "p": 0.939
   },
   {
    "w": "sobre",
    "s": 72.76,
    "e": 72.92,
-   "p": 0.992
+   "p": 0.994
   },
   {
    "w": "tu",
    "s": 72.92,
    "e": 73.06,
-   "p": 0.504
+   "p": 0.465
   },
   {
    "w": "derecho",
    "s": 73.06,
    "e": 73.34,
-   "p": 0.424
+   "p": 0.406
   },
   {
    "w": "y",
    "s": 73.34,
    "e": 73.5,
-   "p": 0.876
+   "p": 0.875
   },
   {
    "w": "obligaciones.",
