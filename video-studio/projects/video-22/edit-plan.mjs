@@ -32,10 +32,11 @@ const replaceRun = (first, n, words) => {
 {
   const L = JSON.parse(fs.readFileSync(path.join(dir, 'analysis', 'loudness-10ms.json'), 'utf8'));
   // pausa interna: mediana de 70 ms bajo −40 dB (ignora picos sueltos de ruido de fondo)
-  const quiet = (t) => { const k = Math.floor(t / L.hop); const w = L.db.slice(Math.max(0, k - 3), k + 4).sort((x, y) => x - y); return (w[3] ?? -99) < -40; };
+  const quiet = (t) => { const k = Math.floor(t / L.hop); const w = L.db.slice(Math.max(0, k - 3), k + 4).sort((x, y) => x - y); return (w[3] ?? -99) < -37; };
   const deep = (t) => { const k = Math.floor(t / L.hop); const w = L.db.slice(Math.max(0, k - 3), k + 4).sort((x, y) => x - y); return (w[3] ?? -99) < -50; };
-  const silent = (t) => (L.db[Math.floor(t / L.hop)] ?? -99) < -50; // bordes: no comerse finales suaves
-  const PAD = 0.05, MIN_GAP = 0.18, step = L.hop;
+  const medDb = (t) => { const k = Math.floor(t / L.hop); const w = L.db.slice(Math.max(0, k - 3), k + 4).sort((x, y) => x - y); return w[3] ?? -99; };
+  const silent = (t) => (L.db[Math.floor(t / L.hop)] ?? -99) < -45; // bordes: no comerse finales suaves
+  const PAD = 0.04, MIN_GAP = 0.12, step = L.hop;
   const old = e.segments.map((s) => ({...s}));
   const segs = [];
   // palabras en tiempo fuente: una pausa interna nunca corta dentro de una palabra (voz que baja al final)
@@ -44,8 +45,10 @@ const replaceRun = (first, n, words) => {
   const inWord = (t, u) => words.some(([w0, w1]) => t < w1 - 0.04 && u > w0 + 0.04);
   for (const s of old) {
     let a = s.in, b = s.out;
-    while (a < b - 0.1 && silent(a)) a += step;
-    while (b > a + 0.1 && silent(b - step)) b -= step;
+    // bordes: fuera lo que es silencio o ruido de sala (mediana < −41 dB), pero nunca dentro de una palabra
+    const edge = (t) => silent(t) || (medDb(t) < -41 && !inWord(t, t + step));
+    while (a < b - 0.1 && edge(a)) a += step;
+    while (b > a + 0.1 && edge(b - step)) b -= step;
     a = Math.max(s.in, a - PAD); b = Math.min(s.out, b + PAD);
     let cur = a;
     for (let t = a + PAD; t < b - PAD; ) {
